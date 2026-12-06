@@ -11,23 +11,24 @@ input,select{font:inherit;font-size:13px;padding:5px 9px;border:1px solid #d2d2d
 <p class=muted>10,130 faults found while writing the Constitution, the ADCT and the federal leis, decretos-leis and medidas provisórias in force in Lean 4.</p>
 <h2>How each fault is known</h2>
 <p><b>Proved (1,887)</b>: the Lean kernel checks the fault's evidence against the structure of the law built from the official text (for example, that the cited article does not exist in the act, or that the cited dispositivo is revoked). <b>Mechanical (389)</b>: found by a fixed check of the words (an amount in a former currency) and recorded, not proved. <b>Reading (7,854)</b>: found by one reading of the article and confirmed by a second, independent reading; recorded with the exact words, never marked proved.</p>
-<h2>Totals</h2><table><tr><th>Family</th><th>Kind</th><th>Proved</th><th>Mechanical</th><th>Reading</th><th>All</th></tr>
-<tr><td>reference</td><td>danglingRef</td><td class=n>46</td><td class=n>0</td><td class=n>0</td><td class=n>46</td></tr>
-<tr><td>reference</td><td>refToInactive</td><td class=n>1641</td><td class=n>0</td><td class=n>0</td><td class=n>1641</td></tr>
-<tr><td>reference</td><td>wrongReference</td><td class=n>0</td><td class=n>0</td><td class=n>187</td><td class=n>187</td></tr>
-<tr><td>reference</td><td>wrongYear</td><td class=n>17</td><td class=n>0</td><td class=n>0</td><td class=n>17</td></tr>
-<tr><td>structure</td><td>duplicateDesignation</td><td class=n>56</td><td class=n>0</td><td class=n>0</td><td class=n>56</td></tr>
-<tr><td>structure</td><td>loneFirstParagraph</td><td class=n>6</td><td class=n>0</td><td class=n>0</td><td class=n>6</td></tr>
-<tr><td>structure</td><td>unbalancedParens</td><td class=n>105</td><td class=n>0</td><td class=n>0</td><td class=n>105</td></tr>
-<tr><td>structure</td><td>uniqueWithNumbered</td><td class=n>16</td><td class=n>0</td><td class=n>0</td><td class=n>16</td></tr>
-<tr><td>text</td><td>draftingError</td><td class=n>0</td><td class=n>0</td><td class=n>2022</td><td class=n>2022</td></tr>
-<tr><td>logic</td><td>contradiction</td><td class=n>0</td><td class=n>0</td><td class=n>18</td><td class=n>18</td></tr>
-<tr><td>logic</td><td>numericInconsistency</td><td class=n>0</td><td class=n>0</td><td class=n>32</td><td class=n>32</td></tr>
-<tr><td>currency</td><td>expired</td><td class=n>0</td><td class=n>0</td><td class=n>2491</td><td class=n>2491</td></tr>
-<tr><td>currency</td><td>staleCurrency</td><td class=n>0</td><td class=n>389</td><td class=n>0</td><td class=n>389</td></tr>
-<tr><td>currency</td><td>staleName</td><td class=n>0</td><td class=n>0</td><td class=n>1099</td><td class=n>1099</td></tr>
-<tr><td>currency</td><td>sunset</td><td class=n>0</td><td class=n>0</td><td class=n>2005</td><td class=n>2005</td></tr>
-<tr><th>All</th><th></th><th class=n>1887</th><th class=n>389</th><th class=n>7854</th><th class=n>10130</th></tr></table>
+<h2>Totals</h2><table><tr><th>Family</th><th>Kind</th><th>What</th><th>Proved</th><th>Mechanical</th><th>Reading</th><th>All</th></tr>
+<tr><td>reference</td><td>danglingRef</td><td>cites a provision, article or act that does not exist</td><td class=n>46</td><td class=n>0</td><td class=n>0</td><td class=n>46</td></tr>
+<tr><td>reference</td><td>refToInactive</td><td>cites a provision that is revoked, vetoed or past its term</td><td class=n>1641</td><td class=n>0</td><td class=n>0</td><td class=n>1641</td></tr>
+<tr><td>reference</td><td>wrongReference</td><td>a reference that exists but cannot be the one meant</td><td class=n>0</td><td class=n>0</td><td class=n>187</td><td class=n>187</td></tr>
+<tr><td>reference</td><td>wrongYear</td><td>a citation with the wrong year</td><td class=n>17</td><td class=n>0</td><td class=n>0</td><td class=n>17</td></tr>
+<tr><td>structure</td><td>duplicateDesignation</td><td>two provisions with one designation</td><td class=n>56</td><td class=n>0</td><td class=n>0</td><td class=n>56</td></tr>
+<tr><td>structure</td><td>loneFirstParagraph</td><td>a § 1º standing alone</td><td class=n>6</td><td class=n>0</td><td class=n>0</td><td class=n>6</td></tr>
+<tr><td>structure</td><td>unbalancedParens</td><td>parentheses that do not close</td><td class=n>105</td><td class=n>0</td><td class=n>0</td><td class=n>105</td></tr>
+<tr><td>structure</td><td>uniqueWithNumbered</td><td>a parágrafo único beside numbered paragraphs</td><td class=n>16</td><td class=n>0</td><td class=n>0</td><td class=n>16</td></tr>
+<tr><td>text</td><td>draftingError</td><td>a drafting error: wrong word, missing word, agreement</td><td class=n>0</td><td class=n>0</td><td class=n>2022</td><td class=n>2022</td></tr>
+<tr><td>logic</td><td>contradiction</td><td>a contradiction</td><td class=n>0</td><td class=n>0</td><td class=n>18</td><td class=n>18</td></tr>
+<tr><td>logic</td><td>numericInconsistency</td><td>numbers that do not agree</td><td class=n>0</td><td class=n>0</td><td class=n>32</td><td class=n>32</td></tr>
+<tr><td>currency</td><td>expired</td><td>a deadline already passed, read as a current duty</td><td class=n>0</td><td class=n>0</td><td class=n>2491</td><td class=n>2491</td></tr>
+<tr><td>currency</td><td>staleCurrency</td><td>an amount in a former currency</td><td class=n>0</td><td class=n>389</td><td class=n>0</td><td class=n>389</td></tr>
+<tr><td>currency</td><td>staleName</td><td>a body named by a name that no longer exists</td><td class=n>0</td><td class=n>0</td><td class=n>1099</td><td class=n>1099</td></tr>
+<tr><td>currency</td><td>sunset</td><td>a provision whose own term has ended</td><td class=n>0</td><td class=n>0</td><td class=n>2005</td><td class=n>2005</td></tr>
+<tr><th>All</th><th></th><th></th><th class=n>1887</th><th class=n>389</th><th class=n>7854</th><th class=n>10130</th></tr></table>
+<p>Every fault, searchable and paged, one page per family: <a href='html/reference.html'>reference</a> · <a href='html/structure.html'>structure</a> · <a href='html/text.html'>text</a> · <a href='html/logic.html'>logic</a> · <a href='html/currency.html'>currency</a></p>
 <h2>Logic faults (50)</h2><p class=muted>Each was found by one reading and confirmed by a second, independent one. The words are highlighted in the dispositivo.</p>
 <div class=fault id='f6ca37d65cd52'><div class=h>contradiction · <a href='https://www.planalto.gov.br/ccivil_03/LEIS/L4737.htm'>Lei nº 4.737/1965, art. 26</a> · other provision: Art. 25, I, a<span class=tag>in the film</span></div><div class=q>O Presidente e o Vice-Presidente do Tribunal Regional serão eleitos por este <mark>dentre os três desembargadores do Tribunal</mark> de Justiça; o terceiro desembargador será o Corregedor Regional da Justiça Eleitoral.</div><div>Art. 26 assumes three desembargadores sit on the Regional Electoral Court, contradicting Art. 25, I, &#x27;a&#x27;, which provides for only two.</div><div class=h>Hand check: holds: art. 25, I, a (1984) seats two desembargadores; art. 26 still elects from three</div></div>
 <div class=fault id='f7b1cc9046fda'><div class=h>contradiction · <a href='https://www.planalto.gov.br/ccivil_03/LEIS/L9656.htm'>Lei nº 9.656/1998, art. 31, § 3º</a> · other provision: § 2º (same article)<span class=tag>in the film</span></div><div class=q>Para gozo do direito assegurado neste artigo, <mark>observar-se-ão as mesmas condições estabelecidas nos §§ 2º e 4º</mark> do art. 30.</div><div>Paragraph 3 applies only §§ 2º and 4º of art. 30, contradicting paragraph 2 which applies §§ 2º through 6º.</div><div class=h>Hand check: holds: § 2º (2001) applies §§ 2º to 6º of art. 30; § 3º (1998, not revoked) only §§ 2º and 4º</div></div>
@@ -90,4 +91,5 @@ for(const r of D){if(f&&r[0]!==f)continue;if(b&&r[2]!==b)continue;if(t&&!(r.join
 if(h.length<1500)h.push('<tr><td>'+e(r[0])+'</td><td>'+e(r[1])+'</td><td>'+e(r[2])+'</td><td><a href="'+e(r[4])+'">'+e(r[3])+'</a></td><td>'+e(r[5])+'</td><td>'+e(r[6])+'</td><td>'+e(r[7])+'</td></tr>')}
 tb.innerHTML=h.join('');cnt.textContent=n.toLocaleString()+' faults'+(n>1500?' (first 1,500 shown)':'')}
 q.oninput=fam.onchange=bas.onchange=draw;draw();</script>
+<h2>Files</h2><table><tr><th>File</th><th>Holds</th><th class=n>Rows</th></tr><tr><td>faults.csv / .jsonl / .json / .parquet / .xlsx / .sqlite</td><td>every fault</td><td class=n>10,130</td></tr><tr><td>by-family/reference.csv / .jsonl</td><td>reference faults</td><td class=n>1,891</td></tr><tr><td>by-family/structure.csv / .jsonl</td><td>structure faults</td><td class=n>183</td></tr><tr><td>by-family/text.csv / .jsonl</td><td>text faults</td><td class=n>2,022</td></tr><tr><td>by-family/logic.csv / .jsonl</td><td>logic faults</td><td class=n>50</td></tr><tr><td>by-family/currency.csv / .jsonl</td><td>currency faults</td><td class=n>5,984</td></tr><tr><td>mechanical.csv / .jsonl</td><td>proved, or found by a fixed check</td><td class=n>2,276</td></tr><tr><td>logical.csv / .jsonl</td><td>logic faults (confirmed readings)</td><td class=n>50</td></tr><tr><td>proved.csv / .jsonl</td><td>proved in Lean</td><td class=n>1,887</td></tr><tr><td>summary.csv / .json</td><td>counts by family, kind and basis</td><td class=n>15</td></tr><tr><td>html/&lt;family&gt;.html</td><td>every fault of one family, searchable and paged</td><td class=n>10,130</td></tr></table><p class=muted>Columns are described in SCHEMA.md.</p>
 </main></body></html>

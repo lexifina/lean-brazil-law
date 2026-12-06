@@ -4,8 +4,9 @@
     python3 tools/export_results.py [repo_dir]
 
 Reads data/faults.jsonl (written by gen_lean.py), data/featured.json (ids of the faults shown in the film) and
-data/screen.jsonl (hand-check notes: {"id", "verdict", "note"}). Writes results/: index.html, faults.{csv,jsonl,json,
-parquet,xlsx,sqlite}, by-family/<family>.{csv,jsonl}, mechanical.*, logical.*, proved.*, summary.{json,csv}, SCHEMA.md.
+data/screen.jsonl (hand-check notes: {"id", "verdict", "note"}). Writes results/: index.html, html/<family>.html,
+faults.{csv,jsonl,json,parquet,xlsx,sqlite}, by-family/<family>.{csv,jsonl}, mechanical.*, logical.*, proved.*,
+summary.{json,csv}, SCHEMA.md.
 """
 import csv, html, json, re, sqlite3, sys
 csv.field_size_limit(1 << 30)
@@ -16,6 +17,25 @@ R = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 D, OUT = R / "data", R / "results"
 FAMILIES = ["reference", "structure", "text", "logic", "currency"]
 TYPE = {"lei": "Lei", "lc": "Lei Complementar", "ldl": "Lei Delegada", "dl": "Decreto-Lei", "mp": "Medida Provisória"}
+FAMDESC = {"reference": "a reference that cannot be followed", "structure": "the numbering or nesting of the text",
+           "text": "the words as written", "logic": "rules that cannot all hold", "currency": "words that describe a world that is gone"}
+KDESC = {
+    "refToInactive": "cites a provision that is revoked, vetoed or past its term",
+    "wrongReference": "a reference that exists but cannot be the one meant",
+    "danglingRef": "cites a provision, article or act that does not exist",
+    "wrongYear": "a citation with the wrong year",
+    "unbalancedParens": "parentheses that do not close",
+    "duplicateDesignation": "two provisions with one designation",
+    "uniqueWithNumbered": "a parágrafo único beside numbered paragraphs",
+    "loneFirstParagraph": "a § 1º standing alone",
+    "draftingError": "a drafting error: wrong word, missing word, agreement",
+    "numericInconsistency": "numbers that do not agree",
+    "contradiction": "a contradiction",
+    "expired": "a deadline already passed, read as a current duty",
+    "sunset": "a provision whose own term has ended",
+    "staleName": "a body named by a name that no longer exists",
+    "staleCurrency": "an amount in a former currency",
+}
 COLUMNS = OrderedDict([
     ("id", "stable id of the fault (hash of kind, place and words)"),
     ("family", "reference, structure, text, logic or currency"),
@@ -182,7 +202,7 @@ def mark(context, words):
     return esc(c[:k]) + f"<mark>{esc(w)}</mark>" + esc(c[k + len(w):])
 
 
-def index_html(rs, summary):
+def index_html(rs, summary, files=()):
     fam = Counter(r["family"] for r in rs)
     basis = Counter(r["basis"] for r in rs)
     kinds = Counter((r["family"], r["kind"]) for r in rs)
@@ -209,12 +229,16 @@ input,select{font:inherit;font-size:13px;padding:5px 9px;border:1px solid #d2d2d
            f"(an amount in a former currency) and recorded, not proved. <b>Reading ({basis['reading']:,})</b>: found by one "
            "reading of the article and confirmed by a second, independent reading; recorded with the exact words, never "
            "marked proved.</p>",
-           "<h2>Totals</h2><table><tr><th>Family</th><th>Kind</th><th>Proved</th><th>Mechanical</th><th>Reading</th><th>All</th></tr>"]
+           "<h2>Totals</h2><table><tr><th>Family</th><th>Kind</th><th>What</th><th>Proved</th><th>Mechanical</th><th>Reading</th>"
+           "<th>All</th></tr>"]
     for s in summary:
-        out.append(f"<tr><td>{esc(s['family'])}</td><td>{esc(s['kind'])}</td><td class=n>{s['proved']}</td>"
-                   f"<td class=n>{s['mechanical']}</td><td class=n>{s['reading']}</td><td class=n>{s['all']}</td></tr>")
-    out.append(f"<tr><th>All</th><th></th><th class=n>{basis['proved']}</th><th class=n>{basis['mechanical']}</th>"
+        out.append(f"<tr><td>{esc(s['family'])}</td><td>{esc(s['kind'])}</td><td>{esc(KDESC.get(s['kind'], ''))}</td>"
+                   f"<td class=n>{s['proved']}</td><td class=n>{s['mechanical']}</td><td class=n>{s['reading']}</td>"
+                   f"<td class=n>{s['all']}</td></tr>")
+    out.append(f"<tr><th>All</th><th></th><th></th><th class=n>{basis['proved']}</th><th class=n>{basis['mechanical']}</th>"
                f"<th class=n>{basis['reading']}</th><th class=n>{len(rs)}</th></tr></table>")
+    out.append("<p>Every fault, searchable and paged, one page per family: "
+               + " · ".join(f"<a href='html/{f}.html'>{f}</a>" for f in FAMILIES) + "</p>")
     out.append(f"<h2>Logic faults ({len(logic)})</h2><p class=muted>Each was found by one reading and confirmed by a second, "
                "independent one. The words are highlighted in the dispositivo.</p>")
     for r in logic:
@@ -240,8 +264,49 @@ for(const r of D){if(f&&r[0]!==f)continue;if(b&&r[2]!==b)continue;if(t&&!(r.join
 if(h.length<1500)h.push('<tr><td>'+e(r[0])+'</td><td>'+e(r[1])+'</td><td>'+e(r[2])+'</td><td><a href="'+e(r[4])+'">'+e(r[3])+'</a></td><td>'+e(r[5])+'</td><td>'+e(r[6])+'</td><td>'+e(r[7])+'</td></tr>')}
 tb.innerHTML=h.join('');cnt.textContent=n.toLocaleString()+' faults'+(n>1500?' (first 1,500 shown)':'')}
 q.oninput=fam.onchange=bas.onchange=draw;draw();</script>""")
+    if files:
+        out.append("<h2>Files</h2><table><tr><th>File</th><th>Holds</th><th class=n>Rows</th></tr>"
+                   + "".join(f"<tr><td>{esc(a)}</td><td>{esc(b)}</td><td class=n>{n:,}</td></tr>" for a, b, n in files)
+                   + "</table><p class=muted>Columns are described in SCHEMA.md.</p>")
     out.append("</main></body></html>")
     return "\n".join(out)
+
+
+PAGE_CSS = """body{font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:#1d1d1f;background:#fbfbfa;margin:0}
+main{max-width:1100px;margin:0 auto;padding:32px 24px 80px}h1{font-size:26px;font-weight:600;margin:0 0 6px}p{margin:8px 0}
+.muted{color:#6e6e73}a{color:#0b57d0}table{border-collapse:collapse;width:100%;font-size:13px;background:#fff}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #e5e5e3;vertical-align:top}th{font-weight:600;background:#f2f2f0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}#q{flex:1;min-width:220px}
+input,select{font:inherit;font-size:13px;padding:5px 9px;border:1px solid #d2d2d0;border-radius:16px;background:#fff}
+.pager{display:flex;gap:8px;align-items:center;margin:10px 0}
+button{font:inherit;font-size:13px;padding:4px 12px;border:1px solid #d2d2d0;border-radius:16px;background:#fff;cursor:pointer}
+td.w{max-width:340px;overflow-wrap:anywhere}"""
+
+PAGE_JS = """const D=JSON.parse(document.getElementById('d').textContent),R=D.r,P=100;let page=0,hits=R;
+const q=document.getElementById('q'),k=document.getElementById('k'),b=document.getElementById('b'),t=document.getElementById('t'),info=document.getElementById('info');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function run(){const s=q.value.toLowerCase(),kk=k.value,bb=b.value;hits=R.filter(r=>(!kk||r[2]===kk)&&(!bb||r[3]===bb)&&(!s||r.join(' ').toLowerCase().includes(s)));page=0;draw()}
+function draw(){const a=page*P,rs=hits.slice(a,a+P);t.innerHTML=rs.map(r=>'<tr><td>'+(r[5]?'<a href="'+esc(r[5])+'">'+esc(r[4])+'</a>':esc(r[4]))+'</td><td>'+esc(r[2])+'</td><td>'+esc(r[3])+'</td><td class="w">'+esc(r[6])+'</td><td class="w">'+esc(r[7])+(r[8]?' <b>'+esc(r[8])+'</b>':'')+'</td><td class="w">'+esc(r[9])+'</td></tr>').join('');
+info.textContent=(hits.length?(a+1)+'–'+Math.min(a+P,hits.length):'0')+' of '+hits.length}
+document.getElementById('prev').onclick=()=>{if(page>0){page--;draw()}};document.getElementById('next').onclick=()=>{if((page+1)*P<hits.length){page++;draw()}};
+q.oninput=run;k.onchange=run;b.onchange=run;run();"""
+
+
+def table_page(title, rs, back="../index.html"):
+    """One family's faults on one page: search, filters by kind and basis, 100 rows a page."""
+    data = {"r": [[r["id"], r["family"], r["kind"], r["basis"], r["citation"], r["official_url"], r["words"][:400],
+                   r["explanation"], r["target_citation"], r["screen_note"]] for r in rs]}
+    opts = "".join(f"<option value='{k}'>{k}</option>" for k in sorted({r["kind"] for r in rs}))
+    blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return (f"<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
+            f"<title>{esc(title)}</title><style>{PAGE_CSS}</style></head><body><main><p><a href='{back}'>All results</a></p>"
+            f"<h1>{esc(title)}</h1><p class=muted>{len(rs):,} faults. Search any words; filter by kind and by how the fault is known.</p>"
+            f"<div class=bar><input id=q placeholder='Search citation, words or explanation'><select id=k><option value=''>All kinds</option>{opts}</select>"
+            "<select id=b><option value=''>Any basis</option><option value=proved>proved</option><option value=mechanical>mechanical</option>"
+            "<option value=reading>reading</option></select></div><div class=pager><button id=prev>Previous</button><span id=info></span>"
+            "<button id=next>Next</button></div><table><thead><tr><th>Provision</th><th>Kind</th><th>Basis</th><th>Words</th>"
+            "<th>Explanation</th><th>Hand check</th></tr></thead><tbody id=t></tbody></table></main>"
+            f"<script id=d type='application/json'>{blob}</script><script>{PAGE_JS}</script></body></html>")
 
 
 def main():
@@ -283,12 +348,25 @@ def main():
         sub = [r for r in rs if r["family"] == fam]
         write_csv(OUT / "by-family" / f"{fam}.csv", sub)
         write_jsonl(OUT / "by-family" / f"{fam}.jsonl", sub)
-    for name, sub in (("mechanical", [r for r in rs if r["basis"] in ("proved", "mechanical")]),
-                      ("logical", [r for r in rs if r["family"] == "logic"]),
-                      ("proved", [r for r in rs if r["basis"] == "proved"])):
+    splits = (("mechanical", [r for r in rs if r["basis"] in ("proved", "mechanical")]),
+              ("logical", [r for r in rs if r["family"] == "logic"]),
+              ("proved", [r for r in rs if r["basis"] == "proved"]))
+    for name, sub in splits:
         write_csv(OUT / f"{name}.csv", sub)
         write_jsonl(OUT / f"{name}.jsonl", sub)
-    (OUT / "index.html").write_text(index_html(rs, summary), encoding="utf-8", newline="\n")
+    (OUT / "html").mkdir(exist_ok=True)
+    for fam in FAMILIES:
+        (OUT / "html" / f"{fam}.html").write_text(table_page(f"{fam.capitalize()} faults: {FAMDESC[fam]}",
+                                                             [r for r in rs if r["family"] == fam]), encoding="utf-8", newline="\n")
+    rows_in = {name: len(sub) for name, sub in splits}
+    files = [("faults.csv / .jsonl / .json / .parquet / .xlsx / .sqlite", "every fault", len(rs))] + \
+            [(f"by-family/{fam}.csv / .jsonl", f"{fam} faults", sum(r["family"] == fam for r in rs)) for fam in FAMILIES] + \
+            [("mechanical.csv / .jsonl", "proved, or found by a fixed check", rows_in["mechanical"]),
+             ("logical.csv / .jsonl", "logic faults (confirmed readings)", rows_in["logical"]),
+             ("proved.csv / .jsonl", "proved in Lean", rows_in["proved"]),
+             ("summary.csv / .json", "counts by family, kind and basis", len(summary)),
+             ("html/<family>.html", "every fault of one family, searchable and paged", len(rs))]
+    (OUT / "index.html").write_text(index_html(rs, summary, files), encoding="utf-8", newline="\n")
     schema = ["# results/ schema", "", "Every file holds one row per fault with these columns (the splits hold a subset of the rows).", "",
               "| column | meaning |", "|---|---|"] + [f"| `{k}` | {v} |" for k, v in COLUMNS.items()]
     schema += ["", "## Files", "", "| file | rows |", "|---|---|"]
@@ -297,7 +375,9 @@ def main():
             with open(p, encoding="utf-8", newline="") as fi:
                 n = sum(1 for _ in csv.reader(fi)) - 1 if p.suffix == ".csv" else sum(1 for _ in fi)
             schema.append(f"| `{p.relative_to(OUT).as_posix()}` | {n} |")
-    schema += ["", "`summary.json` / `summary.csv`: counts by family, kind and basis. `faults.sqlite`: tables `faults` and `summary`.", ""]
+    schema += ["", "`summary.json` / `summary.csv`: counts by family, kind and basis. `faults.sqlite`: tables `faults` and `summary`.", "",
+               "`index.html`: totals, every logic fault with its words highlighted, and a search of all faults. "
+               "`html/<family>.html`: every fault of one family, searchable by words, kind and basis, 100 rows a page.", ""]
     (OUT / "SCHEMA.md").write_text("\n".join(schema), encoding="utf-8", newline="\n")
     big = [p for p in OUT.rglob("*") if p.is_file() and p.stat().st_size > 50 * 1024 * 1024]
     print(f"{len(rs)} faults; {total['by_basis']}; featured {total['featured']}; files over 50 MB: {len(big)}")

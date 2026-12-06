@@ -60,11 +60,31 @@ Left out, with the reason (`data/excluded.jsonl`):
 | currency | staleName | 0 | 0 | 1,099 | 1,099 |
 | currency | staleCurrency | 0 | 389 | 0 | 389 |
 
+## Lean
+
+| Layer | Files | Theorems |
+|---|---:|---:|
+| Kernel | 4 | 7 |
+| Structure | 147 | 33 index checks |
+| References | 152 | 152 |
+| Rules | 970 | 1,435 |
+| Faults | 26 | 559 |
+| Test | 1 | 3 |
+| Imports (`BrLaw.lean` and one per layer) | 5 | 0 |
+| **all** | **1,305** | **2,156** |
+
+Each catalogue bucket's index is checked by `#index_complete`, which fails the build if the index and the acts declared
+in the bucket differ. Every theorem is closed by `decide +kernel` (or a short proof in the kernel), save the one theorem
+of each fault module that joins its parts with `simp`: no `sorry`, no `native_decide`, no axioms beyond Lean's own.
+
 ## Checks
 
-- Mutation tests: 19 of 19 as expected (every mutant fails to build, every unchanged control builds); `mutation_results.json`.
+- Mutation tests: 19 of 19 as expected (every mutant fails to build, every unchanged control builds); `tests/mutation_results.json`.
 - Fresh-code re-check of proved faults: 797 of 800 confirmed from the official pages by separate code (`tools/recheck.py`, 8 random samples). The 3 others were read by hand against the official pages and hold: each cites a provision Planalto prints only as "(Revogado)" or that was renumbered (CF art. 105, parágrafo único, now § 1º; Lei 11.101/2005, art. 6º, § 7º, replaced by §§ 7º-A and 7º-B), which the re-check code does not read as a label.
 - Hand check of logic faults: 30 drawn at random and read against the official text; 27 hold, a precision of 90%. Notes in `data/screen.jsonl` and the `screen_note` column.
+- Secondary review of all 50 logic faults against the official text: 45 hold, 3 are not faults, 2 are doubtful;
+  `data/secondary-review/`.
+- The mutation tests, the re-check and the broken references, tab by tab: `tests/mechanical-test-results.html`.
 
 ## Narrowings
 
@@ -77,3 +97,12 @@ Left out, with the reason (`data/excluded.jsonl`):
 - A provision whose own term has ended is left out only when the second reading confirmed the end date; a reference to it is not counted as a fault.
 - 7,327 dispositivos in force have no rules: their reading did not pass the checks (exact quotes, known places) in two tries.
 - Logic, text and currency faults come from reading one article at a time; a term defined elsewhere can make one of them wrong. The hand check above measures this.
+
+## Changes
+
+- **Secondary review of the logic faults; mechanical tests** (6 December 2026). Every logic fault was read again against
+  Planalto: 45 of the 50 hold, 3 are not faults (Lei nº 2.036/1953, art. 1º; Lei nº 13.464/2017, arts. 44 and 58) and 2
+  are doubtful (Lei nº 8.538/1992, art. 1º, § 3º; Lei nº 13.105/2015, art. 1.048, § 4º). The verdicts are in
+  `data/secondary-review/`; `results/` and every figure above are unchanged. The mutation tests, the re-check of the
+  proved faults and the broken references are set out in `tests/mechanical-test-results.html`, and the mutation results
+  moved to `tests/`. `results/html/` gives each family's faults on a searchable page.

@@ -3,7 +3,7 @@
 must build. Each copy is compiled alone with `lake env lean` against the built package (nothing in the package is
 changed).
 
-    python3 tools/mutation_tests.py [--out mutation_results.json]
+    python3 tools/mutation_tests.py [--out tests/mutation_results.json]
 
 Mutants:
   index-drop       a bucket's `cat` leaves out one act               -> #index_complete fails
@@ -52,7 +52,7 @@ LOC = re.compile(r"⟨BrLaw\.S\.(\w+)\.cat, (\d+), \"([^\"]+)\", some (\d+), \"(
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=str(P / "mutation_results.json"))
+    ap.add_argument("--out", default=str(P / "tests" / "mutation_results.json"))
     a = ap.parse_args()
     M.mkdir(exist_ok=True)
 

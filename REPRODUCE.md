@@ -69,3 +69,6 @@ python3 tools/mutation_tests.py      # copies with one deliberate error must fai
 python tools/recheck.py . 100        # re-derives a sample of proved faults from the official pages with separate code
 python3 tools/export_results.py .    # results/
 ```
+
+The mutation results are in `tests/mutation_results.json`; both checks, with the broken references, are set out in
+`tests/mechanical-test-results.html`.

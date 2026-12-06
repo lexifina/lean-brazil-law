@@ -53,3 +53,5 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 | `proved.jsonl` | 1887 |
 
 `summary.json` / `summary.csv`: counts by family, kind and basis. `faults.sqlite`: tables `faults` and `summary`.
+
+`index.html`: totals, every logic fault with its words highlighted, and a search of all faults. `html/<family>.html`: every fault of one family, searchable by words, kind and basis, 100 rows a page.
