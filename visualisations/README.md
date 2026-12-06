@@ -6,11 +6,11 @@ Every chart of [error-analysis.html](error-analysis.html), "Faults in Brazilian 
 
 > Old taxonomy: the repository's own families, kinds and bases, unchanged. A new taxonomy has so far been applied to US federal law only.
 
-### Faults by part of the law (old taxonomy)
+### Faults by part of the law and family (old taxonomy)
 
-Ordinary laws (leis ordinárias) hold the most faults (6,754), then decree-laws (2,728) and complementary laws (300); by rate decree-laws lead, at 52.3 per 1,000.
+Ordinary laws (leis ordinárias) hold the most faults (6,754), then decree-laws (2,728); currency is the largest family in every part with faults. 50 are logic faults, 36 of them in ordinary laws.
 
-![Faults by part of the law (old taxonomy)](01-part.png)
+![Faults by part of the law and family (old taxonomy)](01-part.png)
 
 ### Faults by family and part of the law (old taxonomy)
 

@@ -74,7 +74,7 @@ dl.defs{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-siz
 <p class="banner">Old taxonomy: the repository's own families, kinds and bases, unchanged. A new taxonomy has so far been applied to US federal law only.</p>
 <p>A provision is an article or one of its subdivisions in force, from the structure files (<code>BrLaw/S</code>): 114,375 articles and 193,382 subdivisions below them in 12,786 acts. Rates divide each part's faults by its provisions.</p>
 <p class="note">Proved: a theorem Lean's kernel checks from the official structure. Check: a fixed check of the words, recorded but not proved. Reading: a reading confirmed by a second, independent reading (reference, text and currency families). Logic: the logic family, all from reading.</p>
-<div class="card chart" id="c-part" data-m="count"><div class="card-head"><div><h3>Faults by part of the law (old taxonomy)</h3><p class="take" data-show="count">Ordinary laws (leis ordinárias) hold the most faults (6,754), then decree-laws (2,728) and complementary laws (300); by rate decree-laws lead, at 52.3 per 1,000.</p><p class="take" data-show="rate" hidden>Decree-laws (decretos-leis) have the highest rate, 52.3 per 1,000; codes and the CLT (códigos) the lowest, 7.4.</p></div><div class="tools"><div class="mswitch" role="group" aria-label="Measure"><button type="button" data-m="count" aria-pressed="true">Faults</button><button type="button" data-m="rate" aria-pressed="false">Per 1,000</button></div><button class="tbtn" type="button" aria-pressed="false">Table</button></div></div><ul class="legend"><li><span class="sw" style="background:var(--s1)"></span>Proved in Lean</li><li><span class="sw" style="background:var(--s2)"></span>Check, not proved</li><li><span class="sw" style="background:var(--s3)"></span>Reading (other families)</li><li><span class="sw" style="background:var(--s4)"></span>Logic (reading)</li></ul><div class="plot"></div><p class="note">* fewer than 2,000 provisions: rates are unstable. Codes: the 14 codes in force and the CLT, listed in section 4. 2,005 sunset faults sit on provisions whose own term has ended, outside the provisions in force; they are counted in the rates all the same.</p></div>
+<div class="card chart" id="c-part"><div class="card-head"><div><h3>Faults by part of the law and family (old taxonomy)</h3><p class="take">Ordinary laws (leis ordinárias) hold the most faults (6,754), then decree-laws (2,728); currency is the largest family in every part with faults. 50 are logic faults, 36 of them in ordinary laws.</p></div><div class="tools"><button class="tbtn" type="button" aria-pressed="false">Table</button></div></div><ul class="legend"><li><span class="sw" style="background:#3b6fb6"></span>Reference</li><li><span class="sw" style="background:#5aa9a0"></span>Structure</li><li><span class="sw" style="background:#9aa3b2"></span>Text</li><li><span class="sw" style="background:#c9b37e"></span>Currency</li><li><span class="sw" style="background:#e0457b"></span>Logic</li></ul><div class="plot"></div><p class="note">Codes: the 14 codes in force and the CLT, listed in section 4. 2,005 sunset faults sit on provisions whose own term has ended, outside the provisions in force; they are counted here all the same.</p></div>
 <div class="card chart" id="c-fampart" data-m="count"><div class="card-head"><div><h3>Faults by family and part of the law (old taxonomy)</h3><p class="take" data-show="count">5,984 of the 10,130 faults are currency faults (59%) and 1,891 reference faults; ordinary laws hold the most currency faults (4,179). By rate, currency faults are densest in decree-laws (27.0 per 1,000).</p><p class="take" data-show="rate" hidden>Currency faults set the rate: 27.0 per 1,000 in decree-laws. Reference faults are densest in provisional measures (10.4); logic faults are rare everywhere.</p></div><div class="tools"><div class="mswitch" role="group" aria-label="Measure"><button type="button" data-m="count" aria-pressed="true">Faults</button><button type="button" data-m="rate" aria-pressed="false">Per 1,000</button></div><button class="tbtn" type="button" aria-pressed="false">Table</button></div></div><div class="plot"></div><p class="note">* fewer than 2,000 provisions. Shading is logarithmic, by the measure shown. Last column: all parts together.</p></div>
 
 <h2>2. What kind of fault</h2>
@@ -391,18 +391,38 @@ dl.defs{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-siz
   const small = (r) => r.prov < 2000;
   const lab = (r) => r.name + (small(r) ? '*' : '');
 
-  card('c-part', (box, m) => {
-    const rate = m === 'rate';
-    hbar(box, {
-      rows: D.parts.slice().sort((a, b) => (rate ? (small(a) - small(b)) || (sumG(b) / (b.prov || 1)) - (sumG(a) / (a.prov || 1)) : sumG(b) - sumG(a))), keys: G, colors: COL(), names: GL, labelW: 260,
-      val: (r, k) => (rate ? (r.prov ? (1000 * r[k]) / r.prov : 0) : r[k]),
-      fmtVal: (v) => (rate ? fmt1(v) + ' per 1,000' : fmt(v)),
-      label: (r) => [lab(r), r.native],
-      title: (r) => `${r.name} (${r.native}): ${fmt(sumG(r))} faults, ${fmt1((1000 * sumG(r)) / r.prov)} per 1,000 of ${fmt(r.prov)} provisions in ${fmt(r.acts)} acts`,
-      endLabel: (r, t) => (rate ? fmt1(t) : fmt(t)), aria: 'Faults by part of the law',
-    });
-  }, (box) => tableView(box, ['Part of the law', 'Acts', 'Provisions in force', 'Faults', 'Per 1,000', ...G.map((k) => GL[k])],
-    D.parts.map((r) => [`${r.name} (${r.native})`, fmt(r.acts), fmt(r.prov), fmt(sumG(r)), fmt1((1000 * sumG(r)) / r.prov), ...G.map((k) => fmt(r[k]))])));
+  // Faults by part of the law and family: counts only. Logic, the lead family, is stacked last in its own colour and its
+  // count stands beside every bar ("6,754 · logic 36"). Colours and order shared with the US chart of the same kind.
+  const FAM_STACK = ['reference', 'structure', 'text', 'currency', 'logic'];
+  const FAM_COL = { reference: '#3b6fb6', structure: '#5aa9a0', text: '#9aa3b2', currency: '#c9b37e', logic: '#e0457b' };
+  const FAM_NAME = { reference: 'Reference', structure: 'Structure', text: 'Text', currency: 'Currency', logic: 'Logic' };
+  const famTot = (r) => FAM_STACK.reduce((s, k) => s + r[k], 0);
+  card('c-part', (box) => {
+    const rows = D.parts.slice().sort((a, b) => famTot(b) - famTot(a));
+    box.replaceChildren();
+    const inner = h('div', null, null, box);
+    let spare = 0;
+    for (let pass = 0; pass < 2; pass += 1) {
+      inner.style.width = Math.max(280, box.clientWidth - spare) + 'px';
+      hbar(inner, {
+        rows, keys: FAM_STACK, colors: FAM_COL, names: FAM_NAME, labelW: 260, val: (r, k) => r[k],
+        label: (r) => [r.name, r.native],
+        title: (r) => `${r.name} (${r.native}): ${fmt(famTot(r))} faults, ${fmt(r.logic)} of them logic, in ${fmt(r.acts)} acts`,
+        endLabel: (r, t) => `${fmt(t)} · `, aria: 'Faults by part of the law and family',
+      });
+      const svg = inner.querySelector('svg');
+      svg.style.overflow = 'visible';
+      const labs = [...svg.querySelectorAll('text.endlab')];
+      labs.forEach((t, i) => {
+        const ts = window.VZ.el('tspan', { style: `fill:${FAM_COL.logic};font-weight:600` }, t);
+        ts.textContent = `logic ${fmt(rows[i].logic)}`;
+      });
+      const over = Math.max(...labs.map((t) => t.getBBox().x + t.getBBox().width)) + 4 - box.clientWidth;
+      if (over <= 0) break;
+      spare += over;
+    }
+  }, (box) => tableView(box, ['Part of the law', 'Acts', 'Faults', ...FAM_STACK.map((k) => FAM_NAME[k])],
+    D.parts.slice().sort((a, b) => famTot(b) - famTot(a)).map((r) => [`${r.name} (${r.native})`, fmt(r.acts), fmt(famTot(r)), ...FAM_STACK.map((k) => fmt(r[k]))])));
 
   card('c-fampart', (box, m) => {
     const rate = m === 'rate';

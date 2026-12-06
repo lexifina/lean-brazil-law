@@ -8,8 +8,8 @@ Todas as falhas encontradas: [results/](results/index.html). Números e cobertur
 [English below](#english).
 
 **Por espécie de norma.** As leis ordinárias reúnem o maior número de falhas (6.754), seguidas dos decretos-leis
-(2.728) e das leis complementares (300); em proporção, os decretos-leis vêm à frente, com 52,3 falhas por mil
-dispositivos.
+(2.728); as falhas de vigência predominam em todas as espécies que têm falhas. Há 50 falhas de lógica, 36 delas nas
+leis ordinárias.
 
 ![Falhas por espécie de norma](visualisations/01-part.png)
 
@@ -117,8 +117,8 @@ proof checker can check what the text says about itself and find where it fails.
 
 Every fault found: [results/](results/index.html). Figures and coverage: [REPORT.md](REPORT.md).
 
-**By part of the law.** Ordinary laws hold the most faults (6,754), then decree-laws (2,728) and complementary laws
-(300); by rate decree-laws lead, at 52.3 per 1,000 provisions.
+**By part of the law.** Ordinary laws hold the most faults (6,754), then decree-laws (2,728); currency is the largest
+family in every part with faults. 50 are logic faults, 36 of them in ordinary laws.
 
 ![Faults by part of the law](visualisations/01-part.png)
 
