@@ -1,0 +1,41 @@
+{"id": "01d64736c1d4", "verdict": "holds", "note": "7 + 8 + 8 makes 23 functions against the 26 created", "sample": true}
+{"id": "1a401fdde266", "verdict": "holds", "note": "the figure says 675 million, the words 665 million", "sample": true}
+{"id": "288907afcb7b", "verdict": "holds", "note": "four lots are given five areas, 'respectivamente'", "sample": true}
+{"id": "28a298e24984", "verdict": "holds", "note": "Planalto's ementa says Cr$ 2.500,00 a month; art. 1º grants Cr$ 4.000,00", "sample": true}
+{"id": "2cb3a14b0d24", "verdict": "holds", "note": "the range runs from forty down to thirty days", "sample": false}
+{"id": "310cb5c1dfa3", "verdict": "holds", "note": "§ 4º 'reduces' to 60% a threshold the caput now sets at 50%", "sample": false}
+{"id": "4ffc733ee004", "verdict": "holds", "note": "the parts add up to the total only with 128.526.000, as the words say", "sample": false}
+{"id": "5a120960e47f", "verdict": "holds", "note": "the three loans of art. 3º add up to Cr$ 130 million, as the words say", "sample": false}
+{"id": "5ffbd68e8309", "verdict": "holds", "note": "Cr$ 40.000.000.000 is forty billion; the words say forty million", "sample": true}
+{"id": "7093f6e29d67", "verdict": "holds", "note": "Carnaubeiras da Penha is listed under both Floresta and Serra Talhada", "sample": false}
+{"id": "7dc09e2be134", "verdict": "holds", "note": "Sarandi is listed under both Carazinho and Palmeira das Missões", "sample": false}
+{"id": "9d16a60fe162", "verdict": "holds", "note": "the caput sends the files within 10 days; the parágrafo único allows up to 30", "sample": true}
+{"id": "a2c9ac76bd1e", "verdict": "holds", "note": "inciso III requires a convênio with private entities; § 5º dispenses with it", "sample": false}
+{"id": "b6942b156b72", "verdict": "holds", "note": "arts. 44 and 58 give Annex XLV of Lei 12.702/2012 two different new texts (Annexes XXI and XXIII)", "sample": true}
+{"id": "85a231d5ae74", "verdict": "holds", "note": "arts. 44 and 58 give Annex XLV of Lei 12.702/2012 two different new texts (Annexes XXI and XXIII)", "sample": true}
+{"id": "bc27c840a9bc", "verdict": "holds", "note": "7.500.000 + 1.000.000 makes 8.500.000 against the 9.000.000 stated", "sample": true}
+{"id": "bfe9df0dc497", "verdict": "holds", "note": "Agudos do Sul, Mandirituba and Quitandinha are listed under both Curitiba and São José dos Pinhais", "sample": false}
+{"id": "c18a82ed2ffe", "verdict": "holds", "note": "Planalto's ementa says Cr$ 320.000.000,00; art. 1º says 330", "sample": false}
+{"id": "c30b0f6f45a6", "verdict": "holds", "note": "arts. 15, VIII and 16, VIII give the same power to the collegiate board and to its president", "sample": true}
+{"id": "ce9ef1713622", "verdict": "holds", "note": "arts. 15, VIII and 16, VIII give the same power to the collegiate board and to its president", "sample": true}
+{"id": "cba949fbce2c", "verdict": "holds", "note": "with doubt: § 4º can be read as a rule for the registry, but §§ 1º and 2º still speak of a request and a grant", "sample": true}
+{"id": "cda709650c9c", "verdict": "holds", "note": "the figure 31 is written out as 'oitenta e um' (81)", "sample": true}
+{"id": "d285b20c7272", "verdict": "does not hold", "note": "art. 45 falls inside the range 'arts. 40 a 45' but names no posts itself; the range does no harm", "sample": true}
+{"id": "dc9b2d743b57", "verdict": "holds", "note": "60.257,00 m² is written out as 'sessenta e sete metros quadrados'", "sample": true}
+{"id": "ddb9e65576ae", "verdict": "holds", "note": "5.186.640 is written out as 5.180.640", "sample": false}
+{"id": "dd784eb6a6ec", "verdict": "holds", "note": "7.046.640 is written out as 7.047.640", "sample": true}
+{"id": "e8bb28cbabf5", "verdict": "does not hold", "note": "the ementa itself says 'revigorando' (reviving) both decree-laws, as art. 6º does", "sample": true}
+{"id": "f3ee61ae35cd", "verdict": "holds", "note": "Cr$ 1.500,00 is written out as one and a half million", "sample": true}
+{"id": "ffedfb48d3eb", "verdict": "holds", "note": "34:300$000 is written out as 34:100$000", "sample": true}
+{"id": "30cdbc9b53e9", "verdict": "holds", "note": "Santa Cruz is listed under both Araripina and Salgueiro", "sample": true}
+{"id": "54548b96e400", "verdict": "holds", "note": "20% is written out as 'dois por cento' (2%)", "sample": true}
+{"id": "555849c4203a", "verdict": "holds", "note": "'Cr$ 3.00,00' is no amount; the words say three thousand", "sample": true}
+{"id": "8aab4b6c6d30", "verdict": "holds", "note": "Planalto's ementa says Cr$ 12.600.000,00; art. 1º opens Cr$ 12.000.000,00", "sample": true}
+{"id": "d6fcde27c6cc", "verdict": "holds", "note": "incisos I to VI share out 30 + 20 + 20 + 20 + 20 + 20 = 130%", "sample": true}
+{"id": "dbf2b5e98937", "verdict": "holds", "note": "Cr$ 912.700.000,00 is written out as nine billion, nine hundred and twelve million", "sample": true}
+{"id": "dc3de6e0d032", "verdict": "holds", "note": "§ 3º (1973) gives apelação and § 4º (1937, not revoked) gives agravo de petição against the same judgments", "sample": true}
+{"id": "e6a170b63481", "verdict": "holds", "note": "Cr$ 10.000,00 is written out as ten million", "sample": true}
+{"id": "69f58de7a82f", "verdict": "holds", "note": "'14ª à 20ª' names seven courts against the six stated", "sample": true}
+{"id": "6ca37d65cd52", "verdict": "holds", "note": "art. 25, I, a (1984) seats two desembargadores; art. 26 still elects from three", "sample": true}
+{"id": "7b1cc9046fda", "verdict": "holds", "note": "§ 2º (2001) applies §§ 2º to 6º of art. 30; § 3º (1998, not revoked) only §§ 2º and 4º", "sample": false}
+{"id": "ee034fc397e5", "verdict": "does not hold", "note": "art. 4º lets the 4th Region's court install it while the 6th Region's court is not working; in 2015 the 6th Region was the one EC 73/2013 planned for Paraná. Since 2021 the 6th Region is Minas Gerais, so the paragraph is out of date", "sample": true}

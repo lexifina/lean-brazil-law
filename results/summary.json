@@ -1,0 +1,138 @@
+{
+ "faults": 10130,
+ "by_family": {
+  "reference": 1891,
+  "structure": 183,
+  "currency": 5984,
+  "text": 2022,
+  "logic": 50
+ },
+ "by_basis": {
+  "proved": 1887,
+  "mechanical": 389,
+  "reading": 7854
+ },
+ "featured": 5,
+ "rows": [
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "proved": 46,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 46
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "proved": 1641,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 1641
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 187,
+   "all": 187
+  },
+  {
+   "family": "reference",
+   "kind": "wrongYear",
+   "proved": 17,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 17
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "proved": 56,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 56
+  },
+  {
+   "family": "structure",
+   "kind": "loneFirstParagraph",
+   "proved": 6,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 6
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "proved": 105,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 105
+  },
+  {
+   "family": "structure",
+   "kind": "uniqueWithNumbered",
+   "proved": 16,
+   "mechanical": 0,
+   "reading": 0,
+   "all": 16
+  },
+  {
+   "family": "text",
+   "kind": "draftingError",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 2022,
+   "all": 2022
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 18,
+   "all": 18
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 32,
+   "all": 32
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 2491,
+   "all": 2491
+  },
+  {
+   "family": "currency",
+   "kind": "staleCurrency",
+   "proved": 0,
+   "mechanical": 389,
+   "reading": 0,
+   "all": 389
+  },
+  {
+   "family": "currency",
+   "kind": "staleName",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 1099,
+   "all": 1099
+  },
+  {
+   "family": "currency",
+   "kind": "sunset",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 2005,
+   "all": 2005
+  }
+ ]
+}

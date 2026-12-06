@@ -1,0 +1,16 @@
+family,kind,proved,mechanical,reading,all
+reference,danglingRef,46,0,0,46
+reference,refToInactive,1641,0,0,1641
+reference,wrongReference,0,0,187,187
+reference,wrongYear,17,0,0,17
+structure,duplicateDesignation,56,0,0,56
+structure,loneFirstParagraph,6,0,0,6
+structure,unbalancedParens,105,0,0,105
+structure,uniqueWithNumbered,16,0,0,16
+text,draftingError,0,0,2022,2022
+logic,contradiction,0,0,18,18
+logic,numericInconsistency,0,0,32,32
+currency,expired,0,0,2491,2491
+currency,staleCurrency,0,389,0,389
+currency,staleName,0,0,1099,1099
+currency,sunset,0,0,2005,2005

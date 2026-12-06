@@ -1,0 +1,173 @@
+[
+ {
+  "name": "index-control",
+  "what": "BrLaw/S/lc_0.lean unchanged",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 0.6
+ },
+ {
+  "name": "index-drop",
+  "what": "lc_0: cat leaves out \u00ablc-1-1967\u00bb.act",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "index-drop.lean:15:0: error: #index_complete: BrLaw.S.lc_0.cat leaves out BrLaw.S.lc_0.\u00ablc-1-1967\u00bb.act",
+  "secs": 0.5
+ },
+ {
+  "name": "index-dup",
+  "what": "lc_0: cat lists \u00ablc-1-1967\u00bb.act twice",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "index-dup.lean:15:0: error: #index_complete: BrLaw.S.lc_0.cat lists a declaration twice",
+  "secs": 0.6
+ },
+ {
+  "name": "ref-control",
+  "what": "BrLaw/R/R0.lean unchanged",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 1.6
+ },
+ {
+  "name": "ref-path",
+  "what": "BrLaw/R/R0.lean: target path I -> ZZZ",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "ref-path.lean:415:42: error: Tactic `decide` proved that the proposition",
+  "secs": 0.7
+ },
+ {
+  "name": "ref-pos",
+  "what": "BrLaw/R/R0.lean: target position 0 -> 1",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "ref-pos.lean:415:42: error: Tactic `decide` proved that the proposition",
+  "secs": 0.7
+ },
+ {
+  "name": "ref-act",
+  "what": "BrLaw/R/R0.lean: target act adct-1988 -> lei-0-1900",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "ref-act.lean:415:42: error: Tactic `decide` proved that the proposition",
+  "secs": 0.7
+ },
+ {
+  "name": "ref-live-control",
+  "what": "reference to adct-1988 art. 38 p1 (in force)",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 0.5
+ },
+ {
+  "name": "ref-revoked",
+  "what": "reference to adct-1988 art. 38 pu (revoked)",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "ref-revoked.lean:4:169: error: Tactic `decide` proved that the proposition",
+  "secs": 0.5
+ },
+ {
+  "name": "status-control",
+  "what": "bucket adct_1 rebuilt in one file, reference to a dispositivo in force",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 0.4
+ },
+ {
+  "name": "status-flip",
+  "what": "same, with adct-1988 art. 38 p1 marked revoked",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "status-flip.lean:168:169: error: Tactic `decide` proved that the proposition",
+  "secs": 0.4
+ },
+ {
+  "name": "fault-control",
+  "what": "BrLaw/F/F0.lean unchanged",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 10.8
+ },
+ {
+  "name": "fault-noart",
+  "what": "no-article fault in dl-292-1938 (art. 1 cited) made to name art. 2, which exists",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "fault-noart.lean:55:46: error: (kernel) application type mismatch",
+  "secs": 9.9
+ },
+ {
+  "name": "fault-inactive",
+  "what": "a revoked-dispositivo fault made to point at the article's caput (in force)",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "fault-inactive.lean:55:46: error: (kernel) application type mismatch",
+  "secs": 9.9
+ },
+ {
+  "name": "fault-year",
+  "what": "a year-slip fault given the act's real year",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "fault-year.lean:127:46: error: (kernel) application type mismatch",
+  "secs": 10.5
+ },
+ {
+  "name": "fault-count",
+  "what": "the count of proved faults off by one",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "fault-count.lean:520:72: error: (kernel) application type mismatch",
+  "secs": 10.5
+ },
+ {
+  "name": "cov-control",
+  "what": "BrLaw/N/adct_1/N0.lean unchanged",
+  "expect": "builds",
+  "built": true,
+  "pass": true,
+  "error": "",
+  "secs": 1.8
+ },
+ {
+  "name": "cov-drop",
+  "what": "BrLaw/N/adct_1/N0.lean: one dispositivo in force left out of a coverage",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "cov-drop.lean:1045:1287: error: Tactic `decide` proved that the proposition",
+  "secs": 1.5
+ },
+ {
+  "name": "cov-ref",
+  "what": "BrLaw/N/adct_1/N0.lean: a rule cites article position 99999",
+  "expect": "fails",
+  "built": false,
+  "pass": true,
+  "error": "cov-ref.lean:1046:1287: error: Tactic `decide` proved that the proposition",
+  "secs": 1.5
+ }
+]

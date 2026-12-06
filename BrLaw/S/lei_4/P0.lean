@@ -1,0 +1,2011 @@
+import BrLaw.Kernel.Basic
+
+namespace BrLaw.S.lei_4
+open BrLaw
+
+noncomputable def «lei-4000-1961».act : Act := ⟨"lei-4000-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4001-1961».act : Act := ⟨"lei-4001-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4002-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4002-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4002-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4002-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4002-1961».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4002-1961».act : Act := ⟨"lei-4002-1961", .inForce, 1961, [«lei-4002-1961».a0, «lei-4002-1961».a1, «lei-4002-1961».a2, «lei-4002-1961».a3, «lei-4002-1961».a4]⟩
+
+noncomputable def «lei-4003-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4003-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4003-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4003-1961».act : Act := ⟨"lei-4003-1961", .inForce, 1961, [«lei-4003-1961».a0, «lei-4003-1961».a1, «lei-4003-1961».a2]⟩
+
+noncomputable def «lei-4004-1961».a0 : Art := ⟨"1", .expired, [("a", .expired), ("b", .expired), ("c", .expired)]⟩
+noncomputable def «lei-4004-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4004-1961».a2 : Art := ⟨"3", .expired, []⟩
+noncomputable def «lei-4004-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4004-1961».act : Act := ⟨"lei-4004-1961", .inForce, 1961, [«lei-4004-1961».a0, «lei-4004-1961».a1, «lei-4004-1961».a2, «lei-4004-1961».a3]⟩
+
+noncomputable def «lei-4005-1961».a0 : Art := ⟨"1", .expired, []⟩
+noncomputable def «lei-4005-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4005-1961».act : Act := ⟨"lei-4005-1961", .inForce, 1961, [«lei-4005-1961».a0, «lei-4005-1961».a1]⟩
+
+noncomputable def «lei-4006-1961».a0 : Art := ⟨"1", .inForce, [("2", .inForce), ("3", .inForce), ("43", .inForce), ("08", .inForce), ("3", .inForce), ("3", .inForce), ("13", .inForce), ("22", .inForce), ("13", .inForce), ("22", .inForce), ("3", .inForce), ("3", .inForce)]⟩
+noncomputable def «lei-4006-1961».a1 : Art := ⟨"2", .revoked, []⟩
+noncomputable def «lei-4006-1961».act : Act := ⟨"lei-4006-1961", .inForce, 1961, [«lei-4006-1961».a0, «lei-4006-1961».a1]⟩
+
+noncomputable def «lei-4007-1961».act : Act := ⟨"lei-4007-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4008-1961».act : Act := ⟨"lei-4008-1961", .revoked, 1961, []⟩
+
+noncomputable def «lei-4009-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4009-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4009-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4009-1961».act : Act := ⟨"lei-4009-1961", .inForce, 1961, [«lei-4009-1961».a0, «lei-4009-1961».a1, «lei-4009-1961».a2]⟩
+
+noncomputable def «lei-4010-1961».act : Act := ⟨"lei-4010-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4011-1961».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4011-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4011-1961».act : Act := ⟨"lei-4011-1961", .inForce, 1961, [«lei-4011-1961».a0, «lei-4011-1961».a1]⟩
+
+noncomputable def «lei-4012-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4012-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4012-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4012-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4012-1961».act : Act := ⟨"lei-4012-1961", .inForce, 1961, [«lei-4012-1961».a0, «lei-4012-1961».a1, «lei-4012-1961».a2, «lei-4012-1961».a3]⟩
+
+noncomputable def «lei-4013-1961».act : Act := ⟨"lei-4013-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4014-1961».act : Act := ⟨"lei-4014-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4015-1961».act : Act := ⟨"lei-4015-1961", .revoked, 1961, []⟩
+
+noncomputable def «lei-4016-1961».a0 : Art := ⟨"1", .expired, []⟩
+noncomputable def «lei-4016-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4016-1961».act : Act := ⟨"lei-4016-1961", .inForce, 1961, [«lei-4016-1961».a0, «lei-4016-1961».a1]⟩
+
+noncomputable def «lei-4017-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4017-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4017-1961».a2 : Art := ⟨"3", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4017-1961».a3 : Art := ⟨"4", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4017-1961».a4 : Art := ⟨"5", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4017-1961».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4017-1961».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4017-1961».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4017-1961».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4017-1961».a9 : Art := ⟨"10", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4017-1961».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4017-1961».a11 : Art := ⟨"12", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4017-1961».a12 : Art := ⟨"13", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4017-1961».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4017-1961».a14 : Art := ⟨"15", .expired, []⟩
+noncomputable def «lei-4017-1961».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4017-1961».act : Act := ⟨"lei-4017-1961", .inForce, 1961, [«lei-4017-1961».a0, «lei-4017-1961».a1, «lei-4017-1961».a2, «lei-4017-1961».a3, «lei-4017-1961».a4, «lei-4017-1961».a5, «lei-4017-1961».a6, «lei-4017-1961».a7, «lei-4017-1961».a8, «lei-4017-1961».a9, «lei-4017-1961».a10, «lei-4017-1961».a11, «lei-4017-1961».a12, «lei-4017-1961».a13, «lei-4017-1961».a14, «lei-4017-1961».a15]⟩
+
+noncomputable def «lei-4018-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4018-1961».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4018-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4018-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4018-1961».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4018-1961».act : Act := ⟨"lei-4018-1961", .inForce, 1961, [«lei-4018-1961».a0, «lei-4018-1961».a1, «lei-4018-1961».a2, «lei-4018-1961».a3, «lei-4018-1961».a4]⟩
+
+noncomputable def «lei-4019-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4019-1961».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4019-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4019-1961».a3 : Art := ⟨"4", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4019-1961».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4019-1961».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4019-1961».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4019-1961».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4019-1961».a8 : Art := ⟨"9", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4019-1961».a9 : Art := ⟨"10", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4019-1961».a10 : Art := ⟨"11", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «lei-4019-1961».a11 : Art := ⟨"12", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4019-1961».a12 : Art := ⟨"13", .vetoed, []⟩
+noncomputable def «lei-4019-1961».a13 : Art := ⟨"14", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4019-1961».a14 : Art := ⟨"15", .inForce, []⟩
+noncomputable def «lei-4019-1961».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4019-1961».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4019-1961».act : Act := ⟨"lei-4019-1961", .inForce, 1961, [«lei-4019-1961».a0, «lei-4019-1961».a1, «lei-4019-1961».a2, «lei-4019-1961».a3, «lei-4019-1961».a4, «lei-4019-1961».a5, «lei-4019-1961».a6, «lei-4019-1961».a7, «lei-4019-1961».a8, «lei-4019-1961».a9, «lei-4019-1961».a10, «lei-4019-1961».a11, «lei-4019-1961».a12, «lei-4019-1961».a13, «lei-4019-1961».a14, «lei-4019-1961».a15, «lei-4019-1961».a16]⟩
+
+noncomputable def «lei-4020-1961».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4020-1961».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4020-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4020-1961».act : Act := ⟨"lei-4020-1961", .inForce, 1961, [«lei-4020-1961».a0, «lei-4020-1961».a1, «lei-4020-1961».a2]⟩
+
+noncomputable def «lei-4021-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4021-1961».a1 : Art := ⟨"2", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4021-1961».a2 : Art := ⟨"3", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4021-1961».a3 : Art := ⟨"4", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4021-1961».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4021-1961».a5 : Art := ⟨"6", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4021-1961».a6 : Art := ⟨"7", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4021-1961».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4021-1961».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4021-1961».a9 : Art := ⟨"10", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4021-1961».a10 : Art := ⟨"11", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4021-1961».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4021-1961».a12 : Art := ⟨"13", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4021-1961».a13 : Art := ⟨"14", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce)]⟩
+noncomputable def «lei-4021-1961».a14 : Art := ⟨"15", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4021-1961».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4021-1961».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4021-1961».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4021-1961».act : Act := ⟨"lei-4021-1961", .inForce, 1961, [«lei-4021-1961».a0, «lei-4021-1961».a1, «lei-4021-1961».a2, «lei-4021-1961».a3, «lei-4021-1961».a4, «lei-4021-1961».a5, «lei-4021-1961».a6, «lei-4021-1961».a7, «lei-4021-1961».a8, «lei-4021-1961».a9, «lei-4021-1961».a10, «lei-4021-1961».a11, «lei-4021-1961».a12, «lei-4021-1961».a13, «lei-4021-1961».a14, «lei-4021-1961».a15, «lei-4021-1961».a16, «lei-4021-1961».a17]⟩
+
+noncomputable def «lei-4022-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4022-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4022-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4022-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4022-1961».act : Act := ⟨"lei-4022-1961", .inForce, 1961, [«lei-4022-1961».a0, «lei-4022-1961».a1, «lei-4022-1961».a2, «lei-4022-1961».a3]⟩
+
+noncomputable def «lei-4023-1961».act : Act := ⟨"lei-4023-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4024-1961».a0 : Art := ⟨"1", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("d", .revoked), ("e", .revoked), ("f", .revoked), ("g", .revoked)]⟩
+noncomputable def «lei-4024-1961».a1 : Art := ⟨"2", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a2 : Art := ⟨"3", .revoked, [("I", .revoked), ("II", .revoked)]⟩
+noncomputable def «lei-4024-1961».a3 : Art := ⟨"4", .revoked, []⟩
+noncomputable def «lei-4024-1961».a4 : Art := ⟨"5", .revoked, []⟩
+noncomputable def «lei-4024-1961».a5 : Art := ⟨"6", .inForce, [("pu", .revoked), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4024-1961».a6 : Art := ⟨"7", .revoked, [("p1", .revoked), ("p1/a", .revoked), ("p1/b", .revoked), ("p1/c", .revoked), ("p1/d", .revoked), ("p1/e", .revoked), ("p1/f", .revoked), ("p1/g", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked)]⟩
+noncomputable def «lei-4024-1961».a7 : Art := ⟨"8", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p3", .revoked), ("p4", .revoked), ("p5", .revoked), ("p6", .revoked), ("p7", .revoked)]⟩
+noncomputable def «lei-4024-1961».a8 : Art := ⟨"9", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("d", .revoked), ("e", .revoked), ("f", .revoked), ("g", .revoked), ("h", .revoked), ("i", .revoked), ("j", .revoked), ("l", .revoked), ("m", .revoked), ("n", .revoked), ("o", .revoked), ("p", .revoked), ("q", .revoked), ("p1", .revoked), ("p1/a", .revoked), ("p1/b", .revoked), ("p1/c", .revoked), ("p1/d", .revoked), ("p1/e", .revoked), ("p1/f", .revoked), ("p1/g", .revoked), ("p2", .revoked), ("p2/a", .revoked), ("p2/b", .revoked), ("p2/c", .revoked), ("p2/d", .revoked), ("p2/e", .revoked), ("p2/f", .revoked), ("p2/g", .revoked), ("p2/h", .revoked), ("p2/i", .revoked), ("p2/j", .revoked), ("p3", .revoked), ("p4", .revoked)]⟩
+noncomputable def «lei-4024-1961».a9 : Art := ⟨"10", .revoked, []⟩
+noncomputable def «lei-4024-1961».a10 : Art := ⟨"10", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a11 : Art := ⟨"11", .revoked, []⟩
+noncomputable def «lei-4024-1961».a12 : Art := ⟨"12", .revoked, []⟩
+noncomputable def «lei-4024-1961».a13 : Art := ⟨"13", .revoked, []⟩
+noncomputable def «lei-4024-1961».a14 : Art := ⟨"14", .revoked, []⟩
+noncomputable def «lei-4024-1961».a15 : Art := ⟨"15", .revoked, []⟩
+noncomputable def «lei-4024-1961».a16 : Art := ⟨"16", .revoked, [("p1", .revoked), ("p1/a", .revoked), ("p1/b", .revoked), ("p1/c", .revoked), ("p1/d", .revoked), ("p1/e", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4024-1961».a17 : Art := ⟨"17", .revoked, []⟩
+noncomputable def «lei-4024-1961».a18 : Art := ⟨"18", .revoked, []⟩
+noncomputable def «lei-4024-1961».a19 : Art := ⟨"19", .revoked, []⟩
+noncomputable def «lei-4024-1961».a20 : Art := ⟨"20", .revoked, [("a", .revoked), ("b", .revoked)]⟩
+noncomputable def «lei-4024-1961».a21 : Art := ⟨"21", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4024-1961».a22 : Art := ⟨"22", .revoked, []⟩
+noncomputable def «lei-4024-1961».a23 : Art := ⟨"22", .revoked, []⟩
+noncomputable def «lei-4024-1961».a24 : Art := ⟨"23", .revoked, []⟩
+noncomputable def «lei-4024-1961».a25 : Art := ⟨"24", .revoked, []⟩
+noncomputable def «lei-4024-1961».a26 : Art := ⟨"25", .revoked, []⟩
+noncomputable def «lei-4024-1961».a27 : Art := ⟨"26", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a28 : Art := ⟨"27", .revoked, []⟩
+noncomputable def «lei-4024-1961».a29 : Art := ⟨"28", .revoked, [("a", .revoked), ("b", .revoked)]⟩
+noncomputable def «lei-4024-1961».a30 : Art := ⟨"29", .revoked, []⟩
+noncomputable def «lei-4024-1961».a31 : Art := ⟨"30", .revoked, [("pu", .revoked), ("pu/a", .revoked), ("pu/b", .revoked), ("pu/c", .revoked), ("pu/d", .revoked)]⟩
+noncomputable def «lei-4024-1961».a32 : Art := ⟨"31", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4024-1961».a33 : Art := ⟨"32", .revoked, []⟩
+noncomputable def «lei-4024-1961».a34 : Art := ⟨"33", .revoked, []⟩
+noncomputable def «lei-4024-1961».a35 : Art := ⟨"34", .revoked, []⟩
+noncomputable def «lei-4024-1961».a36 : Art := ⟨"35", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4024-1961».a37 : Art := ⟨"36", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a38 : Art := ⟨"37", .revoked, []⟩
+noncomputable def «lei-4024-1961».a39 : Art := ⟨"38", .revoked, [("I", .revoked), ("I/a", .revoked), ("I/b", .revoked), ("II", .revoked), ("III", .revoked), ("IV", .revoked), ("V", .revoked), ("VI", .revoked)]⟩
+noncomputable def «lei-4024-1961».a40 : Art := ⟨"39", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4024-1961».a41 : Art := ⟨"40", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked)]⟩
+noncomputable def «lei-4024-1961».a42 : Art := ⟨"41", .revoked, []⟩
+noncomputable def «lei-4024-1961».a43 : Art := ⟨"42", .revoked, []⟩
+noncomputable def «lei-4024-1961».a44 : Art := ⟨"43", .revoked, []⟩
+noncomputable def «lei-4024-1961».a45 : Art := ⟨"44", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4024-1961».a46 : Art := ⟨"45", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a47 : Art := ⟨"46", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4024-1961».a48 : Art := ⟨"47", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a49 : Art := ⟨"48", .revoked, []⟩
+noncomputable def «lei-4024-1961».a50 : Art := ⟨"49", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked), ("p5", .revoked)]⟩
+noncomputable def «lei-4024-1961».a51 : Art := ⟨"50", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a52 : Art := ⟨"51", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4024-1961».a53 : Art := ⟨"51", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a54 : Art := ⟨"52", .revoked, []⟩
+noncomputable def «lei-4024-1961».a55 : Art := ⟨"53", .revoked, [("a", .revoked), ("b", .revoked)]⟩
+noncomputable def «lei-4024-1961».a56 : Art := ⟨"54", .revoked, []⟩
+noncomputable def «lei-4024-1961».a57 : Art := ⟨"55", .revoked, []⟩
+noncomputable def «lei-4024-1961».a58 : Art := ⟨"56", .revoked, []⟩
+noncomputable def «lei-4024-1961».a59 : Art := ⟨"57", .revoked, []⟩
+noncomputable def «lei-4024-1961».a60 : Art := ⟨"58", .revoked, []⟩
+noncomputable def «lei-4024-1961».a61 : Art := ⟨"59", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a62 : Art := ⟨"60", .revoked, []⟩
+noncomputable def «lei-4024-1961».a63 : Art := ⟨"61", .revoked, []⟩
+noncomputable def «lei-4024-1961».a64 : Art := ⟨"62", .revoked, []⟩
+noncomputable def «lei-4024-1961».a65 : Art := ⟨"63", .revoked, []⟩
+noncomputable def «lei-4024-1961».a66 : Art := ⟨"64", .revoked, []⟩
+noncomputable def «lei-4024-1961».a67 : Art := ⟨"65", .revoked, []⟩
+noncomputable def «lei-4024-1961».a68 : Art := ⟨"66", .revoked, []⟩
+noncomputable def «lei-4024-1961».a69 : Art := ⟨"67", .revoked, []⟩
+noncomputable def «lei-4024-1961».a70 : Art := ⟨"68", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a71 : Art := ⟨"69", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked)]⟩
+noncomputable def «lei-4024-1961».a72 : Art := ⟨"70", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a73 : Art := ⟨"71", .revoked, []⟩
+noncomputable def «lei-4024-1961».a74 : Art := ⟨"72", .revoked, []⟩
+noncomputable def «lei-4024-1961».a75 : Art := ⟨"73", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4024-1961».a76 : Art := ⟨"74", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked), ("p5", .revoked), ("p6", .revoked), ("p7", .revoked)]⟩
+noncomputable def «lei-4024-1961».a77 : Art := ⟨"75", .revoked, [("I", .revoked), ("II", .revoked), ("III", .revoked), ("IV", .revoked), ("V", .revoked), ("VI", .revoked), ("VII", .revoked), ("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked)]⟩
+noncomputable def «lei-4024-1961».a78 : Art := ⟨"76", .revoked, []⟩
+noncomputable def «lei-4024-1961».a79 : Art := ⟨"77", .revoked, []⟩
+noncomputable def «lei-4024-1961».a80 : Art := ⟨"78", .revoked, []⟩
+noncomputable def «lei-4024-1961».a81 : Art := ⟨"79", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked), ("p5", .revoked)]⟩
+noncomputable def «lei-4024-1961».a82 : Art := ⟨"80", .revoked, [("p1", .revoked), ("p1/a", .revoked), ("p1/b", .revoked), ("p2", .revoked), ("p2/a", .revoked), ("p2/b", .revoked), ("p2/c", .revoked), ("p2/d", .revoked), ("p2/e", .revoked), ("p3", .revoked), ("p3/a", .revoked), ("p3/b", .revoked), ("p3/c", .revoked)]⟩
+noncomputable def «lei-4024-1961».a83 : Art := ⟨"81", .revoked, []⟩
+noncomputable def «lei-4024-1961».a84 : Art := ⟨"82", .revoked, []⟩
+noncomputable def «lei-4024-1961».a85 : Art := ⟨"83", .revoked, []⟩
+noncomputable def «lei-4024-1961».a86 : Art := ⟨"84", .revoked, []⟩
+noncomputable def «lei-4024-1961».a87 : Art := ⟨"85", .revoked, []⟩
+noncomputable def «lei-4024-1961».a88 : Art := ⟨"86", .revoked, []⟩
+noncomputable def «lei-4024-1961».a89 : Art := ⟨"87", .revoked, []⟩
+noncomputable def «lei-4024-1961».a90 : Art := ⟨"88", .revoked, []⟩
+noncomputable def «lei-4024-1961».a91 : Art := ⟨"89", .revoked, []⟩
+noncomputable def «lei-4024-1961».a92 : Art := ⟨"90", .revoked, []⟩
+noncomputable def «lei-4024-1961».a93 : Art := ⟨"91", .revoked, []⟩
+noncomputable def «lei-4024-1961».a94 : Art := ⟨"92", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4024-1961».a95 : Art := ⟨"93", .revoked, [("1", .revoked), ("2", .revoked), ("3", .revoked), ("4", .revoked), ("p1", .revoked), ("p1/a", .revoked), ("p1/b", .revoked), ("p1/c", .revoked), ("p1/d", .revoked), ("p2", .revoked), ("p2/a", .revoked), ("p2/b", .revoked), ("p2/c", .revoked)]⟩
+noncomputable def «lei-4024-1961».a96 : Art := ⟨"94", .revoked, [("a", .revoked), ("b", .revoked), ("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p3/a", .revoked), ("p3/b", .revoked), ("p3/c", .revoked), ("p4", .revoked), ("p5", .revoked)]⟩
+noncomputable def «lei-4024-1961».a97 : Art := ⟨"95", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("p1", .revoked), ("p1/a", .revoked), ("p1/b", .revoked), ("p1/c", .revoked), ("p1/d", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4024-1961».a98 : Art := ⟨"96", .revoked, [("a", .revoked), ("b", .revoked)]⟩
+noncomputable def «lei-4024-1961».a99 : Art := ⟨"97", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4024-1961».a100 : Art := ⟨"98", .revoked, []⟩
+noncomputable def «lei-4024-1961».a101 : Art := ⟨"99", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a102 : Art := ⟨"99", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a103 : Art := ⟨"100", .revoked, []⟩
+noncomputable def «lei-4024-1961».a104 : Art := ⟨"100", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("p1", .revoked), ("p1/I", .revoked), ("p1/II", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4024-1961».a105 : Art := ⟨"101", .revoked, []⟩
+noncomputable def «lei-4024-1961».a106 : Art := ⟨"102", .revoked, []⟩
+noncomputable def «lei-4024-1961».a107 : Art := ⟨"103", .revoked, []⟩
+noncomputable def «lei-4024-1961».a108 : Art := ⟨"104", .revoked, []⟩
+noncomputable def «lei-4024-1961».a109 : Art := ⟨"105", .revoked, []⟩
+noncomputable def «lei-4024-1961».a110 : Art := ⟨"106", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4024-1961».a111 : Art := ⟨"107", .revoked, []⟩
+noncomputable def «lei-4024-1961».a112 : Art := ⟨"108", .revoked, []⟩
+noncomputable def «lei-4024-1961».a113 : Art := ⟨"109", .revoked, []⟩
+noncomputable def «lei-4024-1961».a114 : Art := ⟨"110", .revoked, []⟩
+noncomputable def «lei-4024-1961».a115 : Art := ⟨"111", .revoked, []⟩
+noncomputable def «lei-4024-1961».a116 : Art := ⟨"112", .revoked, []⟩
+noncomputable def «lei-4024-1961».a117 : Art := ⟨"113", .revoked, []⟩
+noncomputable def «lei-4024-1961».a118 : Art := ⟨"114", .revoked, []⟩
+noncomputable def «lei-4024-1961».a119 : Art := ⟨"115", .revoked, []⟩
+noncomputable def «lei-4024-1961».a120 : Art := ⟨"116", .revoked, []⟩
+noncomputable def «lei-4024-1961».a121 : Art := ⟨"117", .revoked, []⟩
+noncomputable def «lei-4024-1961».a122 : Art := ⟨"118", .revoked, []⟩
+noncomputable def «lei-4024-1961».a123 : Art := ⟨"119", .revoked, []⟩
+noncomputable def «lei-4024-1961».a124 : Art := ⟨"120", .revoked, []⟩
+noncomputable def «lei-4024-1961».act : Act := ⟨"lei-4024-1961", .inForce, 1961, [«lei-4024-1961».a0, «lei-4024-1961».a1, «lei-4024-1961».a2, «lei-4024-1961».a3, «lei-4024-1961».a4, «lei-4024-1961».a5, «lei-4024-1961».a6, «lei-4024-1961».a7, «lei-4024-1961».a8, «lei-4024-1961».a9, «lei-4024-1961».a10, «lei-4024-1961».a11, «lei-4024-1961».a12, «lei-4024-1961».a13, «lei-4024-1961».a14, «lei-4024-1961».a15, «lei-4024-1961».a16, «lei-4024-1961».a17, «lei-4024-1961».a18, «lei-4024-1961».a19, «lei-4024-1961».a20, «lei-4024-1961».a21, «lei-4024-1961».a22, «lei-4024-1961».a23, «lei-4024-1961».a24, «lei-4024-1961».a25, «lei-4024-1961».a26, «lei-4024-1961».a27, «lei-4024-1961».a28, «lei-4024-1961».a29, «lei-4024-1961».a30, «lei-4024-1961».a31, «lei-4024-1961».a32, «lei-4024-1961».a33, «lei-4024-1961».a34, «lei-4024-1961».a35, «lei-4024-1961».a36, «lei-4024-1961».a37, «lei-4024-1961».a38, «lei-4024-1961».a39, «lei-4024-1961».a40, «lei-4024-1961».a41, «lei-4024-1961».a42, «lei-4024-1961».a43, «lei-4024-1961».a44, «lei-4024-1961».a45, «lei-4024-1961».a46, «lei-4024-1961».a47, «lei-4024-1961».a48, «lei-4024-1961».a49, «lei-4024-1961».a50, «lei-4024-1961».a51, «lei-4024-1961».a52, «lei-4024-1961».a53, «lei-4024-1961».a54, «lei-4024-1961».a55, «lei-4024-1961».a56, «lei-4024-1961».a57, «lei-4024-1961».a58, «lei-4024-1961».a59, «lei-4024-1961».a60, «lei-4024-1961».a61, «lei-4024-1961».a62, «lei-4024-1961».a63, «lei-4024-1961».a64, «lei-4024-1961».a65, «lei-4024-1961».a66, «lei-4024-1961».a67, «lei-4024-1961».a68, «lei-4024-1961».a69, «lei-4024-1961».a70, «lei-4024-1961».a71, «lei-4024-1961».a72, «lei-4024-1961».a73, «lei-4024-1961».a74, «lei-4024-1961».a75, «lei-4024-1961».a76, «lei-4024-1961».a77, «lei-4024-1961».a78, «lei-4024-1961».a79, «lei-4024-1961».a80, «lei-4024-1961».a81, «lei-4024-1961».a82, «lei-4024-1961».a83, «lei-4024-1961».a84, «lei-4024-1961».a85, «lei-4024-1961».a86, «lei-4024-1961».a87, «lei-4024-1961».a88, «lei-4024-1961».a89, «lei-4024-1961».a90, «lei-4024-1961».a91, «lei-4024-1961».a92, «lei-4024-1961».a93, «lei-4024-1961».a94, «lei-4024-1961».a95, «lei-4024-1961».a96, «lei-4024-1961».a97, «lei-4024-1961».a98, «lei-4024-1961».a99, «lei-4024-1961».a100, «lei-4024-1961».a101, «lei-4024-1961».a102, «lei-4024-1961».a103, «lei-4024-1961».a104, «lei-4024-1961».a105, «lei-4024-1961».a106, «lei-4024-1961».a107, «lei-4024-1961».a108, «lei-4024-1961».a109, «lei-4024-1961».a110, «lei-4024-1961».a111, «lei-4024-1961».a112, «lei-4024-1961».a113, «lei-4024-1961».a114, «lei-4024-1961».a115, «lei-4024-1961».a116, «lei-4024-1961».a117, «lei-4024-1961».a118, «lei-4024-1961».a119, «lei-4024-1961».a120, «lei-4024-1961».a121, «lei-4024-1961».a122, «lei-4024-1961».a123, «lei-4024-1961».a124]⟩
+
+noncomputable def «lei-4025-1961».act : Act := ⟨"lei-4025-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4026-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4026-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4026-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4026-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4026-1961».act : Act := ⟨"lei-4026-1961", .inForce, 1961, [«lei-4026-1961».a0, «lei-4026-1961».a1, «lei-4026-1961».a2, «lei-4026-1961».a3]⟩
+
+noncomputable def «lei-4027-1961».act : Act := ⟨"lei-4027-1961", .revoked, 1961, []⟩
+
+noncomputable def «lei-4028-1920».act : Act := ⟨"lei-4028-1920", .unknown, 1920, []⟩
+
+noncomputable def «lei-4028-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4028-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4028-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4028-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4028-1961».act : Act := ⟨"lei-4028-1961", .inForce, 1961, [«lei-4028-1961».a0, «lei-4028-1961».a1, «lei-4028-1961».a2, «lei-4028-1961».a3]⟩
+
+noncomputable def «lei-4029-1961».act : Act := ⟨"lei-4029-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4030-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4030-1961».a1 : Art := ⟨"2", .expired, []⟩
+noncomputable def «lei-4030-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4030-1961».act : Act := ⟨"lei-4030-1961", .inForce, 1961, [«lei-4030-1961».a0, «lei-4030-1961».a1, «lei-4030-1961».a2]⟩
+
+noncomputable def «lei-4031-1961».act : Act := ⟨"lei-4031-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4032-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4032-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4032-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4032-1961».act : Act := ⟨"lei-4032-1961", .inForce, 1961, [«lei-4032-1961».a0, «lei-4032-1961».a1, «lei-4032-1961».a2]⟩
+
+noncomputable def «lei-4033-1961».act : Act := ⟨"lei-4033-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4034-1961».act : Act := ⟨"lei-4034-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4035-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4035-1961».a1 : Art := ⟨"2", .revoked, []⟩
+noncomputable def «lei-4035-1961».act : Act := ⟨"lei-4035-1961", .inForce, 1961, [«lei-4035-1961».a0, «lei-4035-1961».a1]⟩
+
+noncomputable def «lei-4036-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4036-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4036-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4036-1961».act : Act := ⟨"lei-4036-1961", .inForce, 1961, [«lei-4036-1961».a0, «lei-4036-1961».a1, «lei-4036-1961».a2]⟩
+
+noncomputable def «lei-4037-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4037-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4037-1961».a2 : Art := ⟨"3", .expired, []⟩
+noncomputable def «lei-4037-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4037-1961».act : Act := ⟨"lei-4037-1961", .inForce, 1961, [«lei-4037-1961».a0, «lei-4037-1961».a1, «lei-4037-1961».a2, «lei-4037-1961».a3]⟩
+
+noncomputable def «lei-4038-1961».act : Act := ⟨"lei-4038-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4039-1961».act : Act := ⟨"lei-4039-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4040-1961».act : Act := ⟨"lei-4040-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4041-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4041-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4041-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4041-1961».act : Act := ⟨"lei-4041-1961", .inForce, 1961, [«lei-4041-1961».a0, «lei-4041-1961».a1, «lei-4041-1961».a2]⟩
+
+noncomputable def «lei-4042-1961».act : Act := ⟨"lei-4042-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4043-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4043-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4043-1961».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4043-1961».act : Act := ⟨"lei-4043-1961", .inForce, 1961, [«lei-4043-1961».a0, «lei-4043-1961».a1, «lei-4043-1961».a2]⟩
+
+noncomputable def «lei-4044-1961».a0 : Art := ⟨"1", .expired, []⟩
+noncomputable def «lei-4044-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4044-1961».act : Act := ⟨"lei-4044-1961", .inForce, 1961, [«lei-4044-1961».a0, «lei-4044-1961».a1]⟩
+
+noncomputable def «lei-4045-1961».act : Act := ⟨"lei-4045-1961", .expired, 1961, []⟩
+
+noncomputable def «lei-4046-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4046-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4046-1961».act : Act := ⟨"lei-4046-1961", .inForce, 1961, [«lei-4046-1961».a0, «lei-4046-1961».a1]⟩
+
+noncomputable def «lei-4047-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4047-1961».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4047-1961».a2 : Art := ⟨"3", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4047-1961».a3 : Art := ⟨"4", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4047-1961».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4047-1961».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4047-1961».a6 : Art := ⟨"7", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce)]⟩
+noncomputable def «lei-4047-1961».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4047-1961».a8 : Art := ⟨"9", .inForce, [("a", .inForce), ("b", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4047-1961».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4047-1961».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4047-1961».a11 : Art := ⟨"12", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4047-1961».a12 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4047-1961».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4047-1961».a14 : Art := ⟨"15", .inForce, []⟩
+noncomputable def «lei-4047-1961».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4047-1961».a16 : Art := ⟨"17", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4047-1961».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4047-1961».act : Act := ⟨"lei-4047-1961", .inForce, 1961, [«lei-4047-1961».a0, «lei-4047-1961».a1, «lei-4047-1961».a2, «lei-4047-1961».a3, «lei-4047-1961».a4, «lei-4047-1961».a5, «lei-4047-1961».a6, «lei-4047-1961».a7, «lei-4047-1961».a8, «lei-4047-1961».a9, «lei-4047-1961».a10, «lei-4047-1961».a11, «lei-4047-1961».a12, «lei-4047-1961».a13, «lei-4047-1961».a14, «lei-4047-1961».a15, «lei-4047-1961».a16, «lei-4047-1961».a17]⟩
+
+noncomputable def «lei-4048-1961».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4048-1961».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4048-1961».a2 : Art := ⟨"3", .inForce, [("I", .inForce), ("II", .inForce), ("I", .inForce), ("II", .inForce), ("III", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4048-1961».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4048-1961».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4048-1961».a5 : Art := ⟨"6", .inForce, [("I", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4048-1961».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4048-1961».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4048-1961».a8 : Art := ⟨"9", .inForce, [("I", .inForce), ("II", .inForce)]⟩
+noncomputable def «lei-4048-1961».a9 : Art := ⟨"10", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4048-1961».a10 : Art := ⟨"11", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4048-1961».a11 : Art := ⟨"12", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4048-1961».a12 : Art := ⟨"13", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VII", .inForce)]⟩
+noncomputable def «lei-4048-1961».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4048-1961».a14 : Art := ⟨"15", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4048-1961».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4048-1961».a16 : Art := ⟨"17", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4048-1961».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4048-1961».a18 : Art := ⟨"19", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4048-1961».a19 : Art := ⟨"20", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce)]⟩
+noncomputable def «lei-4048-1961».a20 : Art := ⟨"21", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4048-1961».a21 : Art := ⟨"22", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4048-1961».a22 : Art := ⟨"23", .inForce, []⟩
+noncomputable def «lei-4048-1961».a23 : Art := ⟨"24", .inForce, []⟩
+noncomputable def «lei-4048-1961».a24 : Art := ⟨"25", .inForce, []⟩
+noncomputable def «lei-4048-1961».a25 : Art := ⟨"26", .inForce, []⟩
+noncomputable def «lei-4048-1961».a26 : Art := ⟨"27", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4048-1961».a27 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4048-1961».a28 : Art := ⟨"29", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce)]⟩
+noncomputable def «lei-4048-1961».a29 : Art := ⟨"30", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce)]⟩
+noncomputable def «lei-4048-1961».a30 : Art := ⟨"31", .inForce, []⟩
+noncomputable def «lei-4048-1961».a31 : Art := ⟨"32", .inForce, []⟩
+noncomputable def «lei-4048-1961».a32 : Art := ⟨"33", .inForce, []⟩
+noncomputable def «lei-4048-1961».a33 : Art := ⟨"34", .inForce, []⟩
+noncomputable def «lei-4048-1961».a34 : Art := ⟨"35", .inForce, []⟩
+noncomputable def «lei-4048-1961».a35 : Art := ⟨"36", .inForce, []⟩
+noncomputable def «lei-4048-1961».a36 : Art := ⟨"37", .inForce, []⟩
+noncomputable def «lei-4048-1961».a37 : Art := ⟨"38", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4048-1961».a38 : Art := ⟨"39", .inForce, []⟩
+noncomputable def «lei-4048-1961».a39 : Art := ⟨"40", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4048-1961».a40 : Art := ⟨"41", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4048-1961».a41 : Art := ⟨"42", .inForce, []⟩
+noncomputable def «lei-4048-1961».a42 : Art := ⟨"43", .inForce, []⟩
+noncomputable def «lei-4048-1961».a43 : Art := ⟨"44", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4048-1961».a44 : Art := ⟨"45", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4048-1961».a45 : Art := ⟨"46", .inForce, []⟩
+noncomputable def «lei-4048-1961».a46 : Art := ⟨"47", .inForce, []⟩
+noncomputable def «lei-4048-1961».a47 : Art := ⟨"48", .inForce, []⟩
+noncomputable def «lei-4048-1961».a48 : Art := ⟨"49", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4048-1961».a49 : Art := ⟨"50", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4048-1961».a50 : Art := ⟨"51", .inForce, []⟩
+noncomputable def «lei-4048-1961».a51 : Art := ⟨"52", .inForce, []⟩
+noncomputable def «lei-4048-1961».a52 : Art := ⟨"53", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4048-1961».a53 : Art := ⟨"54", .inForce, []⟩
+noncomputable def «lei-4048-1961».a54 : Art := ⟨"55", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4048-1961».a55 : Art := ⟨"56", .inForce, []⟩
+noncomputable def «lei-4048-1961».a56 : Art := ⟨"57", .inForce, []⟩
+noncomputable def «lei-4048-1961».a57 : Art := ⟨"58", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4048-1961».a58 : Art := ⟨"59", .inForce, []⟩
+noncomputable def «lei-4048-1961».a59 : Art := ⟨"60", .inForce, []⟩
+noncomputable def «lei-4048-1961».a60 : Art := ⟨"61", .inForce, []⟩
+noncomputable def «lei-4048-1961».a61 : Art := ⟨"62", .inForce, []⟩
+noncomputable def «lei-4048-1961».a62 : Art := ⟨"63", .vetoed, []⟩
+noncomputable def «lei-4048-1961».a63 : Art := ⟨"64", .inForce, []⟩
+noncomputable def «lei-4048-1961».a64 : Art := ⟨"65", .inForce, []⟩
+noncomputable def «lei-4048-1961».act : Act := ⟨"lei-4048-1961", .inForce, 1961, [«lei-4048-1961».a0, «lei-4048-1961».a1, «lei-4048-1961».a2, «lei-4048-1961».a3, «lei-4048-1961».a4, «lei-4048-1961».a5, «lei-4048-1961».a6, «lei-4048-1961».a7, «lei-4048-1961».a8, «lei-4048-1961».a9, «lei-4048-1961».a10, «lei-4048-1961».a11, «lei-4048-1961».a12, «lei-4048-1961».a13, «lei-4048-1961».a14, «lei-4048-1961».a15, «lei-4048-1961».a16, «lei-4048-1961».a17, «lei-4048-1961».a18, «lei-4048-1961».a19, «lei-4048-1961».a20, «lei-4048-1961».a21, «lei-4048-1961».a22, «lei-4048-1961».a23, «lei-4048-1961».a24, «lei-4048-1961».a25, «lei-4048-1961».a26, «lei-4048-1961».a27, «lei-4048-1961».a28, «lei-4048-1961».a29, «lei-4048-1961».a30, «lei-4048-1961».a31, «lei-4048-1961».a32, «lei-4048-1961».a33, «lei-4048-1961».a34, «lei-4048-1961».a35, «lei-4048-1961».a36, «lei-4048-1961».a37, «lei-4048-1961».a38, «lei-4048-1961».a39, «lei-4048-1961».a40, «lei-4048-1961».a41, «lei-4048-1961».a42, «lei-4048-1961».a43, «lei-4048-1961».a44, «lei-4048-1961».a45, «lei-4048-1961».a46, «lei-4048-1961».a47, «lei-4048-1961».a48, «lei-4048-1961».a49, «lei-4048-1961».a50, «lei-4048-1961».a51, «lei-4048-1961».a52, «lei-4048-1961».a53, «lei-4048-1961».a54, «lei-4048-1961».a55, «lei-4048-1961».a56, «lei-4048-1961».a57, «lei-4048-1961».a58, «lei-4048-1961».a59, «lei-4048-1961».a60, «lei-4048-1961».a61, «lei-4048-1961».a62, «lei-4048-1961».a63, «lei-4048-1961».a64]⟩
+
+noncomputable def «lei-4049-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4049-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4049-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4049-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4049-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4049-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4049-1962».a6 : Art := ⟨"7", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p4/a", .inForce), ("p4/b", .inForce), ("p4/c", .inForce)]⟩
+noncomputable def «lei-4049-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4049-1962».a8 : Art := ⟨"9", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4049-1962».a9 : Art := ⟨"10", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4049-1962».a10 : Art := ⟨"11", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4049-1962».a11 : Art := ⟨"12", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4049-1962».a12 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4049-1962».a13 : Art := ⟨"14", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4049-1962».a14 : Art := ⟨"15", .inForce, []⟩
+noncomputable def «lei-4049-1962».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4049-1962».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4049-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4049-1962».a18 : Art := ⟨"19", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4049-1962».a19 : Art := ⟨"20", .inForce, []⟩
+noncomputable def «lei-4049-1962».a20 : Art := ⟨"21", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VII", .inForce), ("VIII", .inForce), ("IX", .inForce), ("X", .inForce), ("XI", .inForce), ("XII", .inForce), ("XIII", .inForce), ("XIV", .inForce), ("XV", .inForce), ("XVI", .inForce), ("XVII", .inForce), ("XVIII", .inForce), ("XIX", .inForce), ("XX", .inForce), ("XXI", .inForce)]⟩
+noncomputable def «lei-4049-1962».a21 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4049-1962».act : Act := ⟨"lei-4049-1962", .inForce, 1962, [«lei-4049-1962».a0, «lei-4049-1962».a1, «lei-4049-1962».a2, «lei-4049-1962».a3, «lei-4049-1962».a4, «lei-4049-1962».a5, «lei-4049-1962».a6, «lei-4049-1962».a7, «lei-4049-1962».a8, «lei-4049-1962».a9, «lei-4049-1962».a10, «lei-4049-1962».a11, «lei-4049-1962».a12, «lei-4049-1962».a13, «lei-4049-1962».a14, «lei-4049-1962».a15, «lei-4049-1962».a16, «lei-4049-1962».a17, «lei-4049-1962».a18, «lei-4049-1962».a19, «lei-4049-1962».a20, «lei-4049-1962».a21]⟩
+
+noncomputable def «lei-4050-1920».act : Act := ⟨"lei-4050-1920", .unknown, 1920, []⟩
+
+noncomputable def «lei-4050-1962».act : Act := ⟨"lei-4050-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4051-1962».act : Act := ⟨"lei-4051-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4052-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4052-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4052-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4052-1962».act : Act := ⟨"lei-4052-1962", .inForce, 1962, [«lei-4052-1962».a0, «lei-4052-1962».a1, «lei-4052-1962».a2]⟩
+
+noncomputable def «lei-4053-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4053-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4053-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4053-1962».act : Act := ⟨"lei-4053-1962", .inForce, 1962, [«lei-4053-1962».a0, «lei-4053-1962».a1, «lei-4053-1962».a2]⟩
+
+noncomputable def «lei-4054-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4054-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4054-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4054-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4054-1962».a4 : Art := ⟨"5", .suspended, [("pu", .suspended)]⟩
+noncomputable def «lei-4054-1962».a5 : Art := ⟨"6", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4054-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4054-1962».act : Act := ⟨"lei-4054-1962", .inForce, 1962, [«lei-4054-1962».a0, «lei-4054-1962».a1, «lei-4054-1962».a2, «lei-4054-1962».a3, «lei-4054-1962».a4, «lei-4054-1962».a5, «lei-4054-1962».a6]⟩
+
+noncomputable def «lei-4055-1962».act : Act := ⟨"lei-4055-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4056-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4056-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4056-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4056-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4056-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4056-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4056-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4056-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4056-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4056-1962».act : Act := ⟨"lei-4056-1962", .inForce, 1962, [«lei-4056-1962».a0, «lei-4056-1962».a1, «lei-4056-1962».a2, «lei-4056-1962».a3, «lei-4056-1962».a4, «lei-4056-1962».a5, «lei-4056-1962».a6, «lei-4056-1962».a7, «lei-4056-1962».a8]⟩
+
+noncomputable def «lei-4057-1962».act : Act := ⟨"lei-4057-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4058-1962».act : Act := ⟨"lei-4058-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4059-1962».a0 : Art := ⟨"1", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4059-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4059-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4059-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4059-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4059-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4059-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4059-1962».act : Act := ⟨"lei-4059-1962", .inForce, 1962, [«lei-4059-1962».a0, «lei-4059-1962».a1, «lei-4059-1962».a2, «lei-4059-1962».a3, «lei-4059-1962».a4, «lei-4059-1962».a5, «lei-4059-1962».a6]⟩
+
+noncomputable def «lei-4060-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4060-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4060-1962».act : Act := ⟨"lei-4060-1962", .inForce, 1962, [«lei-4060-1962».a0, «lei-4060-1962».a1]⟩
+
+noncomputable def «lei-4061-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4061-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4061-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4061-1962».a3 : Art := ⟨"4", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4061-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4061-1962».a5 : Art := ⟨"6", .vetoed, []⟩
+noncomputable def «lei-4061-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4061-1962».act : Act := ⟨"lei-4061-1962", .inForce, 1962, [«lei-4061-1962».a0, «lei-4061-1962».a1, «lei-4061-1962».a2, «lei-4061-1962».a3, «lei-4061-1962».a4, «lei-4061-1962».a5, «lei-4061-1962».a6]⟩
+
+noncomputable def «lei-4062-1962».act : Act := ⟨"lei-4062-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4063-1962».act : Act := ⟨"lei-4063-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4064-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4064-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4064-1962».act : Act := ⟨"lei-4064-1962", .inForce, 1962, [«lei-4064-1962».a0, «lei-4064-1962».a1]⟩
+
+noncomputable def «lei-4065-1962».act : Act := ⟨"lei-4065-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4066-1962».act : Act := ⟨"lei-4066-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4067-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4067-1962».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4067-1962».a2 : Art := ⟨"3", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4067-1962».a3 : Art := ⟨"4", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4067-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4067-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4067-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4067-1962».a7 : Art := ⟨"8", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce)]⟩
+noncomputable def «lei-4067-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4067-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4067-1962».a10 : Art := ⟨"11", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4067-1962».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4067-1962».a12 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4067-1962».a13 : Art := ⟨"14", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4067-1962».a14 : Art := ⟨"15", .expired, []⟩
+noncomputable def «lei-4067-1962».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4067-1962».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4067-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4067-1962».act : Act := ⟨"lei-4067-1962", .inForce, 1962, [«lei-4067-1962».a0, «lei-4067-1962».a1, «lei-4067-1962».a2, «lei-4067-1962».a3, «lei-4067-1962».a4, «lei-4067-1962».a5, «lei-4067-1962».a6, «lei-4067-1962».a7, «lei-4067-1962».a8, «lei-4067-1962».a9, «lei-4067-1962».a10, «lei-4067-1962».a11, «lei-4067-1962».a12, «lei-4067-1962».a13, «lei-4067-1962».a14, «lei-4067-1962».a15, «lei-4067-1962».a16, «lei-4067-1962».a17]⟩
+
+noncomputable def «lei-4068-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4068-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4068-1962».a2 : Art := ⟨"3", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4068-1962».a3 : Art := ⟨"4", .inForce, [("a", .inForce), ("b", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4068-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4068-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4068-1962».act : Act := ⟨"lei-4068-1962", .inForce, 1962, [«lei-4068-1962».a0, «lei-4068-1962».a1, «lei-4068-1962».a2, «lei-4068-1962».a3, «lei-4068-1962».a4, «lei-4068-1962».a5]⟩
+
+noncomputable def «lei-4069-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4069-1962».a1 : Art := ⟨"2", .inForce, [("p1", .inForce), ("p2", .revoked)]⟩
+noncomputable def «lei-4069-1962».a2 : Art := ⟨"3", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4069-1962».a4 : Art := ⟨"5", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce)]⟩
+noncomputable def «lei-4069-1962».a5 : Art := ⟨"6", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4069-1962».a7 : Art := ⟨"8", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a8 : Art := ⟨"9", .inForce, [("p1", .inForce), ("p2", .inForce), ("p2/a", .revoked), ("p2/b", .inForce), ("p3", .inForce), ("p4", .inForce), ("p4/a", .inForce), ("p4/b", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce)]⟩
+noncomputable def «lei-4069-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4069-1962».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4069-1962».a11 : Art := ⟨"12", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4069-1962».a12 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4069-1962».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4069-1962».a14 : Art := ⟨"15", .inForce, []⟩
+noncomputable def «lei-4069-1962».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4069-1962».a16 : Art := ⟨"17", .inForce, [("pu", .revoked)]⟩
+noncomputable def «lei-4069-1962».a17 : Art := ⟨"18", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4069-1962».a18 : Art := ⟨"19", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a19 : Art := ⟨"20", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a20 : Art := ⟨"21", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a21 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4069-1962».a22 : Art := ⟨"23", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a23 : Art := ⟨"24", .inForce, []⟩
+noncomputable def «lei-4069-1962».a24 : Art := ⟨"25", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a25 : Art := ⟨"26", .inForce, []⟩
+noncomputable def «lei-4069-1962».a26 : Art := ⟨"27", .inForce, []⟩
+noncomputable def «lei-4069-1962».a27 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4069-1962».a28 : Art := ⟨"29", .inForce, []⟩
+noncomputable def «lei-4069-1962».a29 : Art := ⟨"30", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4069-1962».a30 : Art := ⟨"31", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a31 : Art := ⟨"32", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4069-1962».a32 : Art := ⟨"33", .inForce, []⟩
+noncomputable def «lei-4069-1962».a33 : Art := ⟨"34", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4069-1962».a34 : Art := ⟨"35", .inForce, []⟩
+noncomputable def «lei-4069-1962».a35 : Art := ⟨"36", .inForce, []⟩
+noncomputable def «lei-4069-1962».a36 : Art := ⟨"37", .inForce, []⟩
+noncomputable def «lei-4069-1962».a37 : Art := ⟨"38", .inForce, []⟩
+noncomputable def «lei-4069-1962».a38 : Art := ⟨"39", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4069-1962».a39 : Art := ⟨"40", .inForce, []⟩
+noncomputable def «lei-4069-1962».a40 : Art := ⟨"41", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4069-1962».a41 : Art := ⟨"42", .inForce, []⟩
+noncomputable def «lei-4069-1962».act : Act := ⟨"lei-4069-1962", .inForce, 1962, [«lei-4069-1962».a0, «lei-4069-1962».a1, «lei-4069-1962».a2, «lei-4069-1962».a3, «lei-4069-1962».a4, «lei-4069-1962».a5, «lei-4069-1962».a6, «lei-4069-1962».a7, «lei-4069-1962».a8, «lei-4069-1962».a9, «lei-4069-1962».a10, «lei-4069-1962».a11, «lei-4069-1962».a12, «lei-4069-1962».a13, «lei-4069-1962».a14, «lei-4069-1962».a15, «lei-4069-1962».a16, «lei-4069-1962».a17, «lei-4069-1962».a18, «lei-4069-1962».a19, «lei-4069-1962».a20, «lei-4069-1962».a21, «lei-4069-1962».a22, «lei-4069-1962».a23, «lei-4069-1962».a24, «lei-4069-1962».a25, «lei-4069-1962».a26, «lei-4069-1962».a27, «lei-4069-1962».a28, «lei-4069-1962».a29, «lei-4069-1962».a30, «lei-4069-1962».a31, «lei-4069-1962».a32, «lei-4069-1962».a33, «lei-4069-1962».a34, «lei-4069-1962».a35, «lei-4069-1962».a36, «lei-4069-1962».a37, «lei-4069-1962».a38, «lei-4069-1962».a39, «lei-4069-1962».a40, «lei-4069-1962».a41]⟩
+
+noncomputable def «lei-4070-1962».act : Act := ⟨"lei-4070-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4071-1962».a0 : Art := ⟨"1", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «lei-4071-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4071-1962».a2 : Art := ⟨"3", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «lei-4071-1962».a3 : Art := ⟨"4", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4071-1962».a4 : Art := ⟨"5", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4071-1962».a5 : Art := ⟨"6", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4071-1962».a6 : Art := ⟨"7", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4071-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4071-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4071-1962».a9 : Art := ⟨"10", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4071-1962».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4071-1962».act : Act := ⟨"lei-4071-1962", .inForce, 1962, [«lei-4071-1962».a0, «lei-4071-1962».a1, «lei-4071-1962».a2, «lei-4071-1962».a3, «lei-4071-1962».a4, «lei-4071-1962».a5, «lei-4071-1962».a6, «lei-4071-1962».a7, «lei-4071-1962».a8, «lei-4071-1962».a9, «lei-4071-1962».a10]⟩
+
+noncomputable def «lei-4072-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4072-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4072-1962».act : Act := ⟨"lei-4072-1962", .inForce, 1962, [«lei-4072-1962».a0, «lei-4072-1962».a1]⟩
+
+noncomputable def «lei-4073-1962».act : Act := ⟨"lei-4073-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4074-1962».a0 : Art := ⟨"1", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «lei-4074-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4074-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4074-1962».act : Act := ⟨"lei-4074-1962", .inForce, 1962, [«lei-4074-1962».a0, «lei-4074-1962».a1, «lei-4074-1962».a2]⟩
+
+noncomputable def «lei-4075-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4075-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4075-1962».act : Act := ⟨"lei-4075-1962", .inForce, 1962, [«lei-4075-1962».a0, «lei-4075-1962».a1]⟩
+
+noncomputable def «lei-4076-1962».a0 : Art := ⟨"1", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4076-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4076-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4076-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4076-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4076-1962».a5 : Art := ⟨"6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4076-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4076-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4076-1962».act : Act := ⟨"lei-4076-1962", .inForce, 1962, [«lei-4076-1962».a0, «lei-4076-1962».a1, «lei-4076-1962».a2, «lei-4076-1962».a3, «lei-4076-1962».a4, «lei-4076-1962».a5, «lei-4076-1962».a6, «lei-4076-1962».a7]⟩
+
+noncomputable def «lei-4077-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4077-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4077-1962».act : Act := ⟨"lei-4077-1962", .inForce, 1962, [«lei-4077-1962».a0, «lei-4077-1962».a1]⟩
+
+noncomputable def «lei-4078-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4078-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4078-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4078-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4078-1962».act : Act := ⟨"lei-4078-1962", .inForce, 1962, [«lei-4078-1962».a0, «lei-4078-1962».a1, «lei-4078-1962».a2, «lei-4078-1962».a3]⟩
+
+noncomputable def «lei-4079-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4079-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4079-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4079-1962».act : Act := ⟨"lei-4079-1962", .inForce, 1962, [«lei-4079-1962».a0, «lei-4079-1962».a1, «lei-4079-1962».a2]⟩
+
+noncomputable def «lei-4080-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4080-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4080-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4080-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4080-1962».act : Act := ⟨"lei-4080-1962", .inForce, 1962, [«lei-4080-1962».a0, «lei-4080-1962».a1, «lei-4080-1962».a2, «lei-4080-1962».a3]⟩
+
+noncomputable def «lei-4081-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4081-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4081-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4081-1962».act : Act := ⟨"lei-4081-1962", .inForce, 1962, [«lei-4081-1962».a0, «lei-4081-1962».a1, «lei-4081-1962».a2]⟩
+
+noncomputable def «lei-4082-1962».act : Act := ⟨"lei-4082-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4083-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4083-1962».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4083-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4083-1962».a3 : Art := ⟨"4", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4083-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4083-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4083-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4083-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4083-1962».a8 : Art := ⟨"9", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4083-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4083-1962».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4083-1962».a11 : Art := ⟨"12", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4083-1962».a12 : Art := ⟨"13", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4083-1962».a13 : Art := ⟨"14", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4083-1962».a14 : Art := ⟨"15", .inForce, []⟩
+noncomputable def «lei-4083-1962».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4083-1962».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4083-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4083-1962».a18 : Art := ⟨"19", .inForce, []⟩
+noncomputable def «lei-4083-1962».a19 : Art := ⟨"20", .inForce, []⟩
+noncomputable def «lei-4083-1962».a20 : Art := ⟨"21", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4083-1962».a21 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4083-1962».a22 : Art := ⟨"23", .inForce, []⟩
+noncomputable def «lei-4083-1962».a23 : Art := ⟨"24", .inForce, []⟩
+noncomputable def «lei-4083-1962».a24 : Art := ⟨"25", .inForce, []⟩
+noncomputable def «lei-4083-1962».a25 : Art := ⟨"26", .inForce, []⟩
+noncomputable def «lei-4083-1962».a26 : Art := ⟨"27", .inForce, []⟩
+noncomputable def «lei-4083-1962».a27 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4083-1962».act : Act := ⟨"lei-4083-1962", .inForce, 1962, [«lei-4083-1962».a0, «lei-4083-1962».a1, «lei-4083-1962».a2, «lei-4083-1962».a3, «lei-4083-1962».a4, «lei-4083-1962».a5, «lei-4083-1962».a6, «lei-4083-1962».a7, «lei-4083-1962».a8, «lei-4083-1962».a9, «lei-4083-1962».a10, «lei-4083-1962».a11, «lei-4083-1962».a12, «lei-4083-1962».a13, «lei-4083-1962».a14, «lei-4083-1962».a15, «lei-4083-1962».a16, «lei-4083-1962».a17, «lei-4083-1962».a18, «lei-4083-1962».a19, «lei-4083-1962».a20, «lei-4083-1962».a21, «lei-4083-1962».a22, «lei-4083-1962».a23, «lei-4083-1962».a24, «lei-4083-1962».a25, «lei-4083-1962».a26, «lei-4083-1962».a27]⟩
+
+noncomputable def «lei-4084-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4084-1962».a1 : Art := ⟨"2", .inForce, [("a", .inForce), ("b", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4084-1962».a2 : Art := ⟨"3", .inForce, [("pu", .revoked)]⟩
+noncomputable def «lei-4084-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4084-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4084-1962».a5 : Art := ⟨"6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «lei-4084-1962».a6 : Art := ⟨"7", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «lei-4084-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4084-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4084-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4084-1962».a10 : Art := ⟨"11", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4084-1962».a11 : Art := ⟨"12", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4084-1962».a12 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4084-1962».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4084-1962».a14 : Art := ⟨"15", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4084-1962».a15 : Art := ⟨"16", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4084-1962».a16 : Art := ⟨"17", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4084-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4084-1962».a18 : Art := ⟨"19", .inForce, []⟩
+noncomputable def «lei-4084-1962».a19 : Art := ⟨"20", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce)]⟩
+noncomputable def «lei-4084-1962».a20 : Art := ⟨"21", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4084-1962».a21 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4084-1962».a22 : Art := ⟨"23", .inForce, []⟩
+noncomputable def «lei-4084-1962».a23 : Art := ⟨"24", .inForce, []⟩
+noncomputable def «lei-4084-1962».a24 : Art := ⟨"25", .inForce, []⟩
+noncomputable def «lei-4084-1962».a25 : Art := ⟨"26", .inForce, []⟩
+noncomputable def «lei-4084-1962».a26 : Art := ⟨"27", .inForce, []⟩
+noncomputable def «lei-4084-1962».a27 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4084-1962».a28 : Art := ⟨"29", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «lei-4084-1962».a29 : Art := ⟨"30", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «lei-4084-1962».a30 : Art := ⟨"31", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4084-1962».a31 : Art := ⟨"32", .inForce, []⟩
+noncomputable def «lei-4084-1962».a32 : Art := ⟨"33", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «lei-4084-1962».a33 : Art := ⟨"34", .inForce, []⟩
+noncomputable def «lei-4084-1962».a34 : Art := ⟨"35", .inForce, []⟩
+noncomputable def «lei-4084-1962».a35 : Art := ⟨"36", .inForce, []⟩
+noncomputable def «lei-4084-1962».a36 : Art := ⟨"37", .inForce, []⟩
+noncomputable def «lei-4084-1962».act : Act := ⟨"lei-4084-1962", .inForce, 1962, [«lei-4084-1962».a0, «lei-4084-1962».a1, «lei-4084-1962».a2, «lei-4084-1962».a3, «lei-4084-1962».a4, «lei-4084-1962».a5, «lei-4084-1962».a6, «lei-4084-1962».a7, «lei-4084-1962».a8, «lei-4084-1962».a9, «lei-4084-1962».a10, «lei-4084-1962».a11, «lei-4084-1962».a12, «lei-4084-1962».a13, «lei-4084-1962».a14, «lei-4084-1962».a15, «lei-4084-1962».a16, «lei-4084-1962».a17, «lei-4084-1962».a18, «lei-4084-1962».a19, «lei-4084-1962».a20, «lei-4084-1962».a21, «lei-4084-1962».a22, «lei-4084-1962».a23, «lei-4084-1962».a24, «lei-4084-1962».a25, «lei-4084-1962».a26, «lei-4084-1962».a27, «lei-4084-1962».a28, «lei-4084-1962».a29, «lei-4084-1962».a30, «lei-4084-1962».a31, «lei-4084-1962».a32, «lei-4084-1962».a33, «lei-4084-1962».a34, «lei-4084-1962».a35, «lei-4084-1962».a36]⟩
+
+noncomputable def «lei-4085-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4085-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4085-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4085-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4085-1962».a4 : Art := ⟨"5", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4085-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4085-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4085-1962».act : Act := ⟨"lei-4085-1962", .inForce, 1962, [«lei-4085-1962».a0, «lei-4085-1962».a1, «lei-4085-1962».a2, «lei-4085-1962».a3, «lei-4085-1962».a4, «lei-4085-1962».a5, «lei-4085-1962».a6]⟩
+
+noncomputable def «lei-4086-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4086-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4086-1962».a2 : Art := ⟨"3", .revoked, []⟩
+noncomputable def «lei-4086-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4086-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4086-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4086-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4086-1962».a7 : Art := ⟨"8", .vetoed, []⟩
+noncomputable def «lei-4086-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4086-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4086-1962».a10 : Art := ⟨"11", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4086-1962».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4086-1962».act : Act := ⟨"lei-4086-1962", .inForce, 1962, [«lei-4086-1962».a0, «lei-4086-1962».a1, «lei-4086-1962».a2, «lei-4086-1962».a3, «lei-4086-1962».a4, «lei-4086-1962».a5, «lei-4086-1962».a6, «lei-4086-1962».a7, «lei-4086-1962».a8, «lei-4086-1962».a9, «lei-4086-1962».a10, «lei-4086-1962».a11]⟩
+
+noncomputable def «lei-4087-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4087-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4087-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4087-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4087-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4087-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4087-1962».act : Act := ⟨"lei-4087-1962", .inForce, 1962, [«lei-4087-1962».a0, «lei-4087-1962».a1, «lei-4087-1962».a2, «lei-4087-1962».a3, «lei-4087-1962».a4, «lei-4087-1962».a5]⟩
+
+noncomputable def «lei-4088-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4088-1962».a1 : Art := ⟨"2", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce)]⟩
+noncomputable def «lei-4088-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4088-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4088-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4088-1962».a5 : Art := ⟨"6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4088-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4088-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4088-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4088-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4088-1962».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4088-1962».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4088-1962».a12 : Art := ⟨"13", .expired, []⟩
+noncomputable def «lei-4088-1962».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4088-1962».a14 : Art := ⟨"15", .inForce, []⟩
+noncomputable def «lei-4088-1962».act : Act := ⟨"lei-4088-1962", .inForce, 1962, [«lei-4088-1962».a0, «lei-4088-1962».a1, «lei-4088-1962».a2, «lei-4088-1962».a3, «lei-4088-1962».a4, «lei-4088-1962».a5, «lei-4088-1962».a6, «lei-4088-1962».a7, «lei-4088-1962».a8, «lei-4088-1962».a9, «lei-4088-1962».a10, «lei-4088-1962».a11, «lei-4088-1962».a12, «lei-4088-1962».a13, «lei-4088-1962».a14]⟩
+
+noncomputable def «lei-4089-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a1 : Art := ⟨"2", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("l", .inForce), ("m", .inForce), ("n", .inForce), ("o", .inForce), ("p", .inForce), ("q", .inForce), ("r", .inForce), ("s", .inForce), ("t", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4089-1962».a2 : Art := ⟨"3", .inForce, [("I", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/b", .inForce), ("II/c", .inForce), ("II/d", .inForce), ("II/e", .inForce)]⟩
+noncomputable def «lei-4089-1962».a3 : Art := ⟨"4", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4089-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4089-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4089-1962».a7 : Art := ⟨"8", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a8 : Art := ⟨"9", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «lei-4089-1962».a9 : Art := ⟨"10", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4089-1962».a10 : Art := ⟨"11", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4089-1962».a11 : Art := ⟨"12", .inForce, [("I", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("I/c", .inForce), ("I/d", .inForce), ("I/e", .inForce), ("I/f", .inForce), ("I/g", .inForce), ("I/h", .inForce), ("I/i", .inForce), ("I/j", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/b", .inForce), ("II/c", .inForce), ("II/d", .inForce), ("II/e", .inForce), ("II/f", .inForce), ("II/g", .inForce), ("II/h", .inForce), ("II/i", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a12 : Art := ⟨"13", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("l", .inForce), ("l/1", .inForce), ("l/2", .inForce), ("l/3", .inForce), ("m", .inForce), ("n", .inForce), ("o", .inForce), ("p", .inForce), ("q", .inForce), ("r", .inForce)]⟩
+noncomputable def «lei-4089-1962».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4089-1962».a14 : Art := ⟨"15", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «lei-4089-1962».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4089-1962».a16 : Art := ⟨"17", .inForce, [("p1", .inForce), ("p2", .inForce), ("p2/I", .inForce), ("p2/II", .inForce), ("p2/III", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4089-1962».a17 : Art := ⟨"18", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce)]⟩
+noncomputable def «lei-4089-1962».a18 : Art := ⟨"19", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a19 : Art := ⟨"20", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a20 : Art := ⟨"21", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("l", .inForce), ("m", .inForce)]⟩
+noncomputable def «lei-4089-1962».a21 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4089-1962».a22 : Art := ⟨"23", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4089-1962».a23 : Art := ⟨"24", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a24 : Art := ⟨"25", .inForce, []⟩
+noncomputable def «lei-4089-1962».a25 : Art := ⟨"26", .vetoed, [("pu", .vetoed)]⟩
+noncomputable def «lei-4089-1962».a26 : Art := ⟨"27", .vetoed, []⟩
+noncomputable def «lei-4089-1962».a27 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4089-1962».a28 : Art := ⟨"29", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4089-1962».a29 : Art := ⟨"30", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4089-1962».a30 : Art := ⟨"31", .inForce, []⟩
+noncomputable def «lei-4089-1962».a31 : Art := ⟨"32", .inForce, []⟩
+noncomputable def «lei-4089-1962».a32 : Art := ⟨"33", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce), ("p8", .inForce)]⟩
+noncomputable def «lei-4089-1962».a33 : Art := ⟨"34", .inForce, []⟩
+noncomputable def «lei-4089-1962».a34 : Art := ⟨"35", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4089-1962».a35 : Art := ⟨"36", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a36 : Art := ⟨"37", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4089-1962».a37 : Art := ⟨"38", .inForce, []⟩
+noncomputable def «lei-4089-1962».a38 : Art := ⟨"39", .inForce, []⟩
+noncomputable def «lei-4089-1962».a39 : Art := ⟨"40", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a40 : Art := ⟨"41", .inForce, []⟩
+noncomputable def «lei-4089-1962».a41 : Art := ⟨"42", .vetoed, []⟩
+noncomputable def «lei-4089-1962».a42 : Art := ⟨"43", .inForce, []⟩
+noncomputable def «lei-4089-1962».a43 : Art := ⟨"44", .inForce, []⟩
+noncomputable def «lei-4089-1962».a44 : Art := ⟨"45", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4089-1962».a45 : Art := ⟨"46", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4089-1962».a46 : Art := ⟨"47", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4089-1962».a47 : Art := ⟨"48", .expired, []⟩
+noncomputable def «lei-4089-1962».a48 : Art := ⟨"49", .inForce, []⟩
+noncomputable def «lei-4089-1962».a49 : Art := ⟨"50", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4089-1962».a50 : Art := ⟨"51", .inForce, []⟩
+noncomputable def «lei-4089-1962».act : Act := ⟨"lei-4089-1962", .inForce, 1962, [«lei-4089-1962».a0, «lei-4089-1962».a1, «lei-4089-1962».a2, «lei-4089-1962».a3, «lei-4089-1962».a4, «lei-4089-1962».a5, «lei-4089-1962».a6, «lei-4089-1962».a7, «lei-4089-1962».a8, «lei-4089-1962».a9, «lei-4089-1962».a10, «lei-4089-1962».a11, «lei-4089-1962».a12, «lei-4089-1962».a13, «lei-4089-1962».a14, «lei-4089-1962».a15, «lei-4089-1962».a16, «lei-4089-1962».a17, «lei-4089-1962».a18, «lei-4089-1962».a19, «lei-4089-1962».a20, «lei-4089-1962».a21, «lei-4089-1962».a22, «lei-4089-1962».a23, «lei-4089-1962».a24, «lei-4089-1962».a25, «lei-4089-1962».a26, «lei-4089-1962».a27, «lei-4089-1962».a28, «lei-4089-1962».a29, «lei-4089-1962».a30, «lei-4089-1962».a31, «lei-4089-1962».a32, «lei-4089-1962».a33, «lei-4089-1962».a34, «lei-4089-1962».a35, «lei-4089-1962».a36, «lei-4089-1962».a37, «lei-4089-1962».a38, «lei-4089-1962».a39, «lei-4089-1962».a40, «lei-4089-1962».a41, «lei-4089-1962».a42, «lei-4089-1962».a43, «lei-4089-1962».a44, «lei-4089-1962».a45, «lei-4089-1962».a46, «lei-4089-1962».a47, «lei-4089-1962».a48, «lei-4089-1962».a49, «lei-4089-1962».a50]⟩
+
+noncomputable def «lei-4090-1962».a0 : Art := ⟨"1", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p3/I", .inForce), ("p3/II", .inForce)]⟩
+noncomputable def «lei-4090-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4090-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4090-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4090-1962».act : Act := ⟨"lei-4090-1962", .inForce, 1962, [«lei-4090-1962».a0, «lei-4090-1962».a1, «lei-4090-1962».a2, «lei-4090-1962».a3]⟩
+
+noncomputable def «lei-4091-1962».act : Act := ⟨"lei-4091-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4092-1962».act : Act := ⟨"lei-4092-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4093-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4093-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4093-1962».act : Act := ⟨"lei-4093-1962", .inForce, 1962, [«lei-4093-1962».a0, «lei-4093-1962».a1]⟩
+
+noncomputable def «lei-4094-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4094-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4094-1962».act : Act := ⟨"lei-4094-1962", .inForce, 1962, [«lei-4094-1962».a0, «lei-4094-1962».a1]⟩
+
+noncomputable def «lei-4095-1962».a0 : Art := ⟨"1", .expired, []⟩
+noncomputable def «lei-4095-1962».act : Act := ⟨"lei-4095-1962", .inForce, 1962, [«lei-4095-1962».a0]⟩
+
+noncomputable def «lei-4096-1962».act : Act := ⟨"lei-4096-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4097-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4097-1962».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4097-1962».a2 : Art := ⟨"3", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4097-1962».a3 : Art := ⟨"4", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4097-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4097-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4097-1962».a6 : Art := ⟨"7", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «lei-4097-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4097-1962».a8 : Art := ⟨"9", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4097-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4097-1962».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4097-1962».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4097-1962».a12 : Art := ⟨"13", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4097-1962».a13 : Art := ⟨"14", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4097-1962».a14 : Art := ⟨"15", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4097-1962».a15 : Art := ⟨"16", .expired, []⟩
+noncomputable def «lei-4097-1962».a16 : Art := ⟨"17", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4097-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4097-1962».act : Act := ⟨"lei-4097-1962", .inForce, 1962, [«lei-4097-1962».a0, «lei-4097-1962».a1, «lei-4097-1962».a2, «lei-4097-1962».a3, «lei-4097-1962».a4, «lei-4097-1962».a5, «lei-4097-1962».a6, «lei-4097-1962».a7, «lei-4097-1962».a8, «lei-4097-1962».a9, «lei-4097-1962».a10, «lei-4097-1962».a11, «lei-4097-1962».a12, «lei-4097-1962».a13, «lei-4097-1962».a14, «lei-4097-1962».a15, «lei-4097-1962».a16, «lei-4097-1962».a17]⟩
+
+noncomputable def «lei-4098-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4098-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4098-1962».act : Act := ⟨"lei-4098-1962", .inForce, 1962, [«lei-4098-1962».a0, «lei-4098-1962».a1]⟩
+
+noncomputable def «lei-4099-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4099-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4099-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4099-1962».act : Act := ⟨"lei-4099-1962", .inForce, 1962, [«lei-4099-1962».a0, «lei-4099-1962».a1, «lei-4099-1962».a2]⟩
+
+noncomputable def «lei-4100-1962».act : Act := ⟨"lei-4100-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4101-1962».act : Act := ⟨"lei-4101-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4102-1962».act : Act := ⟨"lei-4102-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4103-1962».act : Act := ⟨"lei-4103-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4104-1962».act : Act := ⟨"lei-4104-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4105-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4105-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4105-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4105-1962».act : Act := ⟨"lei-4105-1962", .inForce, 1962, [«lei-4105-1962».a0, «lei-4105-1962».a1, «lei-4105-1962».a2]⟩
+
+noncomputable def «lei-4106-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4106-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4106-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4106-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4106-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4106-1962».act : Act := ⟨"lei-4106-1962", .inForce, 1962, [«lei-4106-1962».a0, «lei-4106-1962».a1, «lei-4106-1962».a2, «lei-4106-1962».a3, «lei-4106-1962».a4]⟩
+
+noncomputable def «lei-4107-1962».act : Act := ⟨"lei-4107-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4108-1962».act : Act := ⟨"lei-4108-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4109-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4109-1962».a1 : Art := ⟨"2", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4109-1962».a2 : Art := ⟨"3", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4109-1962».a3 : Art := ⟨"4", .inForce, [("p1", .revoked), ("p2", .inForce), ("p3", .revoked)]⟩
+noncomputable def «lei-4109-1962».a4 : Art := ⟨"5", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked)]⟩
+noncomputable def «lei-4109-1962».a5 : Art := ⟨"6", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4109-1962».a6 : Art := ⟨"7", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked)]⟩
+noncomputable def «lei-4109-1962».a7 : Art := ⟨"8", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4109-1962».a8 : Art := ⟨"9", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4109-1962».a9 : Art := ⟨"10", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4109-1962».a10 : Art := ⟨"11", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4109-1962».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4109-1962».a12 : Art := ⟨"13", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce), ("p8", .inForce), ("p9", .inForce), ("p10", .inForce), ("p11", .inForce), ("p12", .inForce), ("p13", .inForce), ("p14", .inForce)]⟩
+noncomputable def «lei-4109-1962».a13 : Art := ⟨"14", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4109-1962».a14 : Art := ⟨"15", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4109-1962».a15 : Art := ⟨"16", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4109-1962».a16 : Art := ⟨"17", .revoked, [("35", .revoked)]⟩
+noncomputable def «lei-4109-1962».a17 : Art := ⟨"18", .revoked, [("p2", .revoked)]⟩
+noncomputable def «lei-4109-1962».a18 : Art := ⟨"19", .revoked, []⟩
+noncomputable def «lei-4109-1962».a19 : Art := ⟨"20", .inForce, []⟩
+noncomputable def «lei-4109-1962».act : Act := ⟨"lei-4109-1962", .inForce, 1962, [«lei-4109-1962».a0, «lei-4109-1962».a1, «lei-4109-1962».a2, «lei-4109-1962».a3, «lei-4109-1962».a4, «lei-4109-1962».a5, «lei-4109-1962».a6, «lei-4109-1962».a7, «lei-4109-1962».a8, «lei-4109-1962».a9, «lei-4109-1962».a10, «lei-4109-1962».a11, «lei-4109-1962».a12, «lei-4109-1962».a13, «lei-4109-1962».a14, «lei-4109-1962».a15, «lei-4109-1962».a16, «lei-4109-1962».a17, «lei-4109-1962».a18, «lei-4109-1962».a19]⟩
+
+noncomputable def «lei-4110-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4110-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4110-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4110-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4110-1962».act : Act := ⟨"lei-4110-1962", .inForce, 1962, [«lei-4110-1962».a0, «lei-4110-1962».a1, «lei-4110-1962».a2, «lei-4110-1962».a3]⟩
+
+noncomputable def «lei-4111-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4111-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4111-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4111-1962».act : Act := ⟨"lei-4111-1962", .inForce, 1962, [«lei-4111-1962».a0, «lei-4111-1962».a1, «lei-4111-1962».a2]⟩
+
+noncomputable def «lei-4112-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4112-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4112-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4112-1962».act : Act := ⟨"lei-4112-1962", .inForce, 1962, [«lei-4112-1962».a0, «lei-4112-1962».a1, «lei-4112-1962».a2]⟩
+
+noncomputable def «lei-4113-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4113-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4113-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4113-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4113-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4113-1962».act : Act := ⟨"lei-4113-1962", .inForce, 1962, [«lei-4113-1962».a0, «lei-4113-1962».a1, «lei-4113-1962».a2, «lei-4113-1962».a3, «lei-4113-1962».a4]⟩
+
+noncomputable def «lei-4114-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4114-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4114-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4114-1962».a3 : Art := ⟨"4", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4114-1962».a4 : Art := ⟨"5", .expired, []⟩
+noncomputable def «lei-4114-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4114-1962».act : Act := ⟨"lei-4114-1962", .inForce, 1962, [«lei-4114-1962».a0, «lei-4114-1962».a1, «lei-4114-1962».a2, «lei-4114-1962».a3, «lei-4114-1962».a4, «lei-4114-1962».a5]⟩
+
+noncomputable def «lei-4115-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4115-1962».a1 : Art := ⟨"2", .inForce, [("I", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("I/c", .inForce), ("I/d", .inForce), ("I/e", .inForce), ("I/f", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/b", .inForce), ("II/c", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4115-1962».a2 : Art := ⟨"3", .inForce, [("I", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/a", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4115-1962».a3 : Art := ⟨"4", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4115-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4115-1962».a5 : Art := ⟨"6", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VI/a", .inForce), ("VI/b", .inForce), ("VI/c", .inForce), ("VI/d", .inForce), ("VII", .inForce), ("VII/a", .inForce), ("VII/b", .inForce), ("VII/c", .inForce)]⟩
+noncomputable def «lei-4115-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4115-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4115-1962».a8 : Art := ⟨"9", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4115-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4115-1962».a10 : Art := ⟨"11", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce), ("p8", .inForce), ("p9", .inForce), ("p10", .inForce), ("p11", .inForce), ("p12", .inForce), ("p13", .inForce), ("p14", .inForce), ("p15", .inForce)]⟩
+noncomputable def «lei-4115-1962».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4115-1962».a12 : Art := ⟨"13", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4115-1962».a13 : Art := ⟨"14", .expired, []⟩
+noncomputable def «lei-4115-1962».a14 : Art := ⟨"15", .inForce, []⟩
+noncomputable def «lei-4115-1962».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4115-1962».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4115-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4115-1962».a18 : Art := ⟨"19", .inForce, []⟩
+noncomputable def «lei-4115-1962».a19 : Art := ⟨"20", .inForce, []⟩
+noncomputable def «lei-4115-1962».a20 : Art := ⟨"21", .inForce, []⟩
+noncomputable def «lei-4115-1962».act : Act := ⟨"lei-4115-1962", .inForce, 1962, [«lei-4115-1962».a0, «lei-4115-1962».a1, «lei-4115-1962».a2, «lei-4115-1962».a3, «lei-4115-1962».a4, «lei-4115-1962».a5, «lei-4115-1962».a6, «lei-4115-1962».a7, «lei-4115-1962».a8, «lei-4115-1962».a9, «lei-4115-1962».a10, «lei-4115-1962».a11, «lei-4115-1962».a12, «lei-4115-1962».a13, «lei-4115-1962».a14, «lei-4115-1962».a15, «lei-4115-1962».a16, «lei-4115-1962».a17, «lei-4115-1962».a18, «lei-4115-1962».a19, «lei-4115-1962».a20]⟩
+
+noncomputable def «lei-4116-1962».act : Act := ⟨"lei-4116-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4117-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4117-1962».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4117-1962».a3 : Art := ⟨"4", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a4 : Art := ⟨"5", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4117-1962».a5 : Art := ⟨"6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("c/4", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("f/1", .inForce), ("f/2", .inForce), ("f/3", .inForce), ("f/4", .inForce), ("f/5", .inForce), ("f/6", .inForce)]⟩
+noncomputable def «lei-4117-1962».a6 : Art := ⟨"7", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a7 : Art := ⟨"8", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4117-1962».a8 : Art := ⟨"9", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a9 : Art := ⟨"9-A", .vetoed, []⟩
+noncomputable def «lei-4117-1962».a10 : Art := ⟨"10", .inForce, [("I", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("II", .inForce)]⟩
+noncomputable def «lei-4117-1962».a11 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4117-1962».a12 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4117-1962».a13 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4117-1962».a14 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4117-1962».a15 : Art := ⟨"15", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a16 : Art := ⟨"16", .inForce, [("pu", .expired)]⟩
+noncomputable def «lei-4117-1962».a17 : Art := ⟨"17", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a18 : Art := ⟨"18", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a19 : Art := ⟨"19", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a20 : Art := ⟨"20", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a21 : Art := ⟨"21", .revoked, []⟩
+noncomputable def «lei-4117-1962».a22 : Art := ⟨"22", .revoked, []⟩
+noncomputable def «lei-4117-1962».a23 : Art := ⟨"23", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a24 : Art := ⟨"24", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4117-1962».a25 : Art := ⟨"25", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce)]⟩
+noncomputable def «lei-4117-1962».a26 : Art := ⟨"26", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a27 : Art := ⟨"27", .inForce, []⟩
+noncomputable def «lei-4117-1962».a28 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4117-1962».a29 : Art := ⟨"29", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("l", .inForce), ("m", .inForce), ("n", .inForce), ("o", .inForce), ("p", .inForce), ("q", .inForce), ("r", .inForce), ("s", .inForce), ("t", .inForce), ("u", .inForce), ("v", .inForce), ("x", .inForce), ("z", .inForce), ("aa", .inForce)]⟩
+noncomputable def «lei-4117-1962».a30 : Art := ⟨"30", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a31 : Art := ⟨"31", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a32 : Art := ⟨"32", .inForce, []⟩
+noncomputable def «lei-4117-1962».a33 : Art := ⟨"33", .inForce, [("p1", .inForce), ("p1/a", .inForce), ("p1/b", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .revoked), ("p5", .revoked), ("p6/a", .revoked), ("p6/b", .revoked), ("p6/c", .revoked), ("p6/d", .revoked), ("p6", .revoked)]⟩
+noncomputable def «lei-4117-1962».a34 : Art := ⟨"34", .inForce, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4117-1962».a35 : Art := ⟨"35", .inForce, []⟩
+noncomputable def «lei-4117-1962».a36 : Art := ⟨"36", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4117-1962».a37 : Art := ⟨"37", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a38 : Art := ⟨"38", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce), ("l", .inForce), ("m", .inForce), ("pu", .inForce), ("p1", .revoked), ("p2", .revoked), ("p3", .inForce), ("p4", .inForce), ("p4/I", .inForce), ("p4/II", .inForce), ("p5", .inForce), ("p6", .inForce)]⟩
+noncomputable def «lei-4117-1962».a39 : Art := ⟨"39", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4117-1962».a40 : Art := ⟨"40", .inForce, []⟩
+noncomputable def «lei-4117-1962».a41 : Art := ⟨"41", .inForce, []⟩
+noncomputable def «lei-4117-1962».a42 : Art := ⟨"42", .inForce, [("p1", .inForce), ("p1/a", .inForce), ("p1/b", .inForce), ("p1/c", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p5/a", .inForce), ("p5/b", .inForce), ("p5/c", .inForce), ("p5/d", .inForce), ("p6", .inForce)]⟩
+noncomputable def «lei-4117-1962».a43 : Art := ⟨"43", .inForce, []⟩
+noncomputable def «lei-4117-1962».a44 : Art := ⟨"44", .inForce, []⟩
+noncomputable def «lei-4117-1962».a45 : Art := ⟨"45", .inForce, []⟩
+noncomputable def «lei-4117-1962».a46 : Art := ⟨"46", .inForce, []⟩
+noncomputable def «lei-4117-1962».a47 : Art := ⟨"47", .inForce, []⟩
+noncomputable def «lei-4117-1962».a48 : Art := ⟨"48", .inForce, []⟩
+noncomputable def «lei-4117-1962».a49 : Art := ⟨"49", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a50 : Art := ⟨"50", .inForce, []⟩
+noncomputable def «lei-4117-1962».a51 : Art := ⟨"50-A", .vetoed, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a52 : Art := ⟨"51", .revoked, []⟩
+noncomputable def «lei-4117-1962».a53 : Art := ⟨"51", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked)]⟩
+noncomputable def «lei-4117-1962».a54 : Art := ⟨"52", .inForce, []⟩
+noncomputable def «lei-4117-1962».a55 : Art := ⟨"53", .inForce, [("pu", .revoked), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("l", .inForce)]⟩
+noncomputable def «lei-4117-1962».a56 : Art := ⟨"54", .inForce, []⟩
+noncomputable def «lei-4117-1962».a57 : Art := ⟨"55", .inForce, []⟩
+noncomputable def «lei-4117-1962».a58 : Art := ⟨"56", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a59 : Art := ⟨"57", .inForce, [("I", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/b", .inForce), ("II/c", .inForce), ("II/d", .inForce), ("II/e", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a60 : Art := ⟨"58", .inForce, [("I/a", .revoked), ("I/b", .revoked), ("pu", .revoked), ("I", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/b", .inForce), ("II/c", .inForce)]⟩
+noncomputable def «lei-4117-1962».a61 : Art := ⟨"59", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4117-1962».a62 : Art := ⟨"60", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4117-1962».a63 : Art := ⟨"61", .inForce, [("d", .revoked), ("pu", .revoked), ("a", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «lei-4117-1962».a64 : Art := ⟨"62", .inForce, [("a", .revoked), ("b", .revoked), ("c", .revoked)]⟩
+noncomputable def «lei-4117-1962».a65 : Art := ⟨"63", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a66 : Art := ⟨"64", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce)]⟩
+noncomputable def «lei-4117-1962».a67 : Art := ⟨"65", .inForce, []⟩
+noncomputable def «lei-4117-1962».a68 : Art := ⟨"65-A", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4117-1962».a69 : Art := ⟨"66", .inForce, [("p1", .inForce), ("p2", .inForce), ("p2/I", .inForce), ("p2/I/a", .inForce), ("p2/I/b", .inForce), ("p2/I/c", .inForce), ("p2/I/d", .inForce), ("p2/I/e", .inForce), ("p2/I/f", .inForce), ("p2/II", .inForce), ("p2/II/a", .inForce), ("p2/II/b", .inForce), ("p2/II/c", .inForce), ("p2/II/d", .inForce), ("p2/III", .inForce), ("p2/III/a", .inForce), ("p2/III/b", .inForce)]⟩
+noncomputable def «lei-4117-1962».a70 : Art := ⟨"67", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a71 : Art := ⟨"68", .inForce, [("I", .revoked), ("I/a", .revoked), ("I/b", .revoked), ("I/c", .revoked), ("I/d", .revoked), ("I/e", .revoked), ("I/f", .revoked), ("II", .revoked), ("II/a", .revoked), ("II/b", .revoked), ("II/c", .revoked), ("II/d", .revoked), ("II/e", .revoked), ("III", .revoked), ("III/a", .revoked), ("III/b", .revoked), ("a", .inForce), ("b", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a72 : Art := ⟨"69", .inForce, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a73 : Art := ⟨"70", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a74 : Art := ⟨"71", .inForce, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("d", .revoked), ("e", .revoked), ("f", .revoked), ("g", .revoked), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4117-1962».a75 : Art := ⟨"72", .inForce, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("d", .revoked), ("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a76 : Art := ⟨"73", .revoked, []⟩
+noncomputable def «lei-4117-1962».a77 : Art := ⟨"73", .revoked, []⟩
+noncomputable def «lei-4117-1962».a78 : Art := ⟨"74", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("d", .revoked), ("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4117-1962».a79 : Art := ⟨"75", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a80 : Art := ⟨"75", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a81 : Art := ⟨"76", .revoked, [("a", .revoked), ("b", .revoked), ("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a82 : Art := ⟨"77", .revoked, []⟩
+noncomputable def «lei-4117-1962».a83 : Art := ⟨"77", .revoked, []⟩
+noncomputable def «lei-4117-1962».a84 : Art := ⟨"78", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a85 : Art := ⟨"79", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4117-1962».a86 : Art := ⟨"80", .revoked, []⟩
+noncomputable def «lei-4117-1962».a87 : Art := ⟨"81", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked)]⟩
+noncomputable def «lei-4117-1962».a88 : Art := ⟨"82", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a89 : Art := ⟨"83", .revoked, []⟩
+noncomputable def «lei-4117-1962».a90 : Art := ⟨"83", .revoked, []⟩
+noncomputable def «lei-4117-1962».a91 : Art := ⟨"84", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4117-1962».a92 : Art := ⟨"85", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a93 : Art := ⟨"86", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a94 : Art := ⟨"87", .revoked, []⟩
+noncomputable def «lei-4117-1962».a95 : Art := ⟨"88", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a96 : Art := ⟨"89", .revoked, []⟩
+noncomputable def «lei-4117-1962».a97 : Art := ⟨"90", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked)]⟩
+noncomputable def «lei-4117-1962».a98 : Art := ⟨"91", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a99 : Art := ⟨"92", .revoked, []⟩
+noncomputable def «lei-4117-1962».a100 : Art := ⟨"93", .revoked, [("pu", .revoked), ("pu/a", .revoked), ("pu/b", .revoked), ("pu/c", .revoked), ("pu/I", .revoked), ("pu/II", .revoked), ("pu/III", .revoked)]⟩
+noncomputable def «lei-4117-1962».a101 : Art := ⟨"94", .revoked, []⟩
+noncomputable def «lei-4117-1962».a102 : Art := ⟨"95", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("d", .revoked), ("e", .revoked)]⟩
+noncomputable def «lei-4117-1962».a103 : Art := ⟨"96", .revoked, []⟩
+noncomputable def «lei-4117-1962».a104 : Art := ⟨"97", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4117-1962».a105 : Art := ⟨"98", .revoked, []⟩
+noncomputable def «lei-4117-1962».a106 : Art := ⟨"98", .revoked, []⟩
+noncomputable def «lei-4117-1962».a107 : Art := ⟨"99", .revoked, []⟩
+noncomputable def «lei-4117-1962».a108 : Art := ⟨"99", .revoked, []⟩
+noncomputable def «lei-4117-1962».a109 : Art := ⟨"100", .inForce, []⟩
+noncomputable def «lei-4117-1962».a110 : Art := ⟨"101", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a111 : Art := ⟨"102", .inForce, []⟩
+noncomputable def «lei-4117-1962».a112 : Art := ⟨"103", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a113 : Art := ⟨"104", .inForce, []⟩
+noncomputable def «lei-4117-1962».a114 : Art := ⟨"105", .inForce, []⟩
+noncomputable def «lei-4117-1962».a115 : Art := ⟨"106", .inForce, []⟩
+noncomputable def «lei-4117-1962».a116 : Art := ⟨"107", .inForce, []⟩
+noncomputable def «lei-4117-1962».a117 : Art := ⟨"108", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «lei-4117-1962».a118 : Art := ⟨"109", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a119 : Art := ⟨"110", .inForce, []⟩
+noncomputable def «lei-4117-1962».a120 : Art := ⟨"111", .inForce, []⟩
+noncomputable def «lei-4117-1962».a121 : Art := ⟨"112", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4117-1962».a122 : Art := ⟨"113", .inForce, []⟩
+noncomputable def «lei-4117-1962».a123 : Art := ⟨"114", .inForce, []⟩
+noncomputable def «lei-4117-1962».a124 : Art := ⟨"115", .inForce, []⟩
+noncomputable def «lei-4117-1962».a125 : Art := ⟨"116", .inForce, []⟩
+noncomputable def «lei-4117-1962».a126 : Art := ⟨"117", .inForce, []⟩
+noncomputable def «lei-4117-1962».a127 : Art := ⟨"118", .inForce, []⟩
+noncomputable def «lei-4117-1962».a128 : Art := ⟨"119", .inForce, []⟩
+noncomputable def «lei-4117-1962».a129 : Art := ⟨"120", .inForce, []⟩
+noncomputable def «lei-4117-1962».a130 : Art := ⟨"121", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4117-1962».a131 : Art := ⟨"122", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4117-1962».a132 : Art := ⟨"123", .inForce, []⟩
+noncomputable def «lei-4117-1962».a133 : Art := ⟨"124", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4117-1962».a134 : Art := ⟨"125", .inForce, []⟩
+noncomputable def «lei-4117-1962».a135 : Art := ⟨"126", .inForce, []⟩
+noncomputable def «lei-4117-1962».a136 : Art := ⟨"127", .inForce, []⟩
+noncomputable def «lei-4117-1962».a137 : Art := ⟨"128", .inForce, []⟩
+noncomputable def «lei-4117-1962».a138 : Art := ⟨"129", .inForce, []⟩
+noncomputable def «lei-4117-1962».act : Act := ⟨"lei-4117-1962", .inForce, 1962, [«lei-4117-1962».a0, «lei-4117-1962».a1, «lei-4117-1962».a2, «lei-4117-1962».a3, «lei-4117-1962».a4, «lei-4117-1962».a5, «lei-4117-1962».a6, «lei-4117-1962».a7, «lei-4117-1962».a8, «lei-4117-1962».a9, «lei-4117-1962».a10, «lei-4117-1962».a11, «lei-4117-1962».a12, «lei-4117-1962».a13, «lei-4117-1962».a14, «lei-4117-1962».a15, «lei-4117-1962».a16, «lei-4117-1962».a17, «lei-4117-1962».a18, «lei-4117-1962».a19, «lei-4117-1962».a20, «lei-4117-1962».a21, «lei-4117-1962».a22, «lei-4117-1962».a23, «lei-4117-1962».a24, «lei-4117-1962».a25, «lei-4117-1962».a26, «lei-4117-1962».a27, «lei-4117-1962».a28, «lei-4117-1962».a29, «lei-4117-1962».a30, «lei-4117-1962».a31, «lei-4117-1962».a32, «lei-4117-1962».a33, «lei-4117-1962».a34, «lei-4117-1962».a35, «lei-4117-1962».a36, «lei-4117-1962».a37, «lei-4117-1962».a38, «lei-4117-1962».a39, «lei-4117-1962».a40, «lei-4117-1962».a41, «lei-4117-1962».a42, «lei-4117-1962».a43, «lei-4117-1962».a44, «lei-4117-1962».a45, «lei-4117-1962».a46, «lei-4117-1962».a47, «lei-4117-1962».a48, «lei-4117-1962».a49, «lei-4117-1962».a50, «lei-4117-1962».a51, «lei-4117-1962».a52, «lei-4117-1962».a53, «lei-4117-1962».a54, «lei-4117-1962».a55, «lei-4117-1962».a56, «lei-4117-1962».a57, «lei-4117-1962».a58, «lei-4117-1962».a59, «lei-4117-1962».a60, «lei-4117-1962».a61, «lei-4117-1962».a62, «lei-4117-1962».a63, «lei-4117-1962».a64, «lei-4117-1962».a65, «lei-4117-1962».a66, «lei-4117-1962».a67, «lei-4117-1962».a68, «lei-4117-1962».a69, «lei-4117-1962».a70, «lei-4117-1962».a71, «lei-4117-1962».a72, «lei-4117-1962».a73, «lei-4117-1962».a74, «lei-4117-1962».a75, «lei-4117-1962».a76, «lei-4117-1962».a77, «lei-4117-1962».a78, «lei-4117-1962».a79, «lei-4117-1962».a80, «lei-4117-1962».a81, «lei-4117-1962».a82, «lei-4117-1962».a83, «lei-4117-1962».a84, «lei-4117-1962».a85, «lei-4117-1962».a86, «lei-4117-1962».a87, «lei-4117-1962».a88, «lei-4117-1962».a89, «lei-4117-1962».a90, «lei-4117-1962».a91, «lei-4117-1962».a92, «lei-4117-1962».a93, «lei-4117-1962».a94, «lei-4117-1962».a95, «lei-4117-1962».a96, «lei-4117-1962».a97, «lei-4117-1962».a98, «lei-4117-1962».a99, «lei-4117-1962».a100, «lei-4117-1962».a101, «lei-4117-1962».a102, «lei-4117-1962».a103, «lei-4117-1962».a104, «lei-4117-1962».a105, «lei-4117-1962».a106, «lei-4117-1962».a107, «lei-4117-1962».a108, «lei-4117-1962».a109, «lei-4117-1962».a110, «lei-4117-1962».a111, «lei-4117-1962».a112, «lei-4117-1962».a113, «lei-4117-1962».a114, «lei-4117-1962».a115, «lei-4117-1962».a116, «lei-4117-1962».a117, «lei-4117-1962».a118, «lei-4117-1962».a119, «lei-4117-1962».a120, «lei-4117-1962».a121, «lei-4117-1962».a122, «lei-4117-1962».a123, «lei-4117-1962».a124, «lei-4117-1962».a125, «lei-4117-1962».a126, «lei-4117-1962».a127, «lei-4117-1962».a128, «lei-4117-1962».a129, «lei-4117-1962».a130, «lei-4117-1962».a131, «lei-4117-1962».a132, «lei-4117-1962».a133, «lei-4117-1962».a134, «lei-4117-1962».a135, «lei-4117-1962».a136, «lei-4117-1962».a137, «lei-4117-1962».a138]⟩
+
+noncomputable def «lei-4118-1962».a0 : Art := ⟨"1", .inForce, [("I", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/b", .inForce), ("II/c", .inForce), ("II/d", .inForce), ("II/e", .inForce), ("III/a", .revoked), ("III/b", .revoked), ("III", .revoked), ("IV", .inForce), ("IV/a", .inForce), ("IV/b", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a1 : Art := ⟨"2", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VI/a", .inForce), ("VI/b", .inForce), ("VI/c", .inForce), ("VI/d", .inForce), ("VI/e", .inForce), ("VI/f", .inForce), ("VII", .inForce), ("VII/a", .inForce), ("VII/b", .inForce), ("VII/c", .inForce), ("VII/d", .inForce), ("VII/e", .inForce), ("VIII", .inForce), ("VIII/a", .inForce), ("VIII/b", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4118-1962».a3 : Art := ⟨"4", .revoked, [("I", .revoked), ("II", .revoked), ("II/a", .revoked), ("II/b", .revoked), ("II/c", .revoked), ("II/d", .revoked), ("II/e", .revoked), ("II/f", .revoked), ("III", .revoked), ("IV", .revoked), ("V", .revoked), ("VI", .revoked), ("VII", .revoked), ("VIII", .revoked)]⟩
+noncomputable def «lei-4118-1962».a4 : Art := ⟨"5", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4118-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4118-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4118-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4118-1962».a8 : Art := ⟨"9", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a9 : Art := ⟨"10", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4118-1962».a10 : Art := ⟨"11", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «lei-4118-1962».a11 : Art := ⟨"12", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a12 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4118-1962».a13 : Art := ⟨"14", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a14 : Art := ⟨"15", .inForce, []⟩
+noncomputable def «lei-4118-1962».a15 : Art := ⟨"16", .inForce, [("pu", .vetoed)]⟩
+noncomputable def «lei-4118-1962».a16 : Art := ⟨"17", .inForce, [("a", .inForce), ("b", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4118-1962».a18 : Art := ⟨"19", .inForce, []⟩
+noncomputable def «lei-4118-1962».a19 : Art := ⟨"20", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("p1", .inForce)]⟩
+noncomputable def «lei-4118-1962».a20 : Art := ⟨"21", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce)]⟩
+noncomputable def «lei-4118-1962».a21 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4118-1962».a22 : Art := ⟨"23", .inForce, []⟩
+noncomputable def «lei-4118-1962».a23 : Art := ⟨"24", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a24 : Art := ⟨"25", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4118-1962».a25 : Art := ⟨"26", .revoked, [("a", .revoked), ("b", .revoked), ("pu", .revoked)]⟩
+noncomputable def «lei-4118-1962».a26 : Art := ⟨"27", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a27 : Art := ⟨"28", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a28 : Art := ⟨"29", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a29 : Art := ⟨"30", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «lei-4118-1962».a30 : Art := ⟨"31", .revoked, []⟩
+noncomputable def «lei-4118-1962».a31 : Art := ⟨"32", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4118-1962».a32 : Art := ⟨"33", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4118-1962».a33 : Art := ⟨"34", .revoked, []⟩
+noncomputable def «lei-4118-1962».a34 : Art := ⟨"35", .revoked, []⟩
+noncomputable def «lei-4118-1962».a35 : Art := ⟨"36", .revoked, []⟩
+noncomputable def «lei-4118-1962».a36 : Art := ⟨"37", .revoked, []⟩
+noncomputable def «lei-4118-1962».a37 : Art := ⟨"38", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4118-1962».a38 : Art := ⟨"39", .inForce, []⟩
+noncomputable def «lei-4118-1962».a39 : Art := ⟨"40", .inForce, []⟩
+noncomputable def «lei-4118-1962».a40 : Art := ⟨"41", .inForce, []⟩
+noncomputable def «lei-4118-1962».a41 : Art := ⟨"42", .inForce, []⟩
+noncomputable def «lei-4118-1962».a42 : Art := ⟨"43", .expired, []⟩
+noncomputable def «lei-4118-1962».a43 : Art := ⟨"44", .inForce, []⟩
+noncomputable def «lei-4118-1962».act : Act := ⟨"lei-4118-1962", .inForce, 1962, [«lei-4118-1962».a0, «lei-4118-1962».a1, «lei-4118-1962».a2, «lei-4118-1962».a3, «lei-4118-1962».a4, «lei-4118-1962».a5, «lei-4118-1962».a6, «lei-4118-1962».a7, «lei-4118-1962».a8, «lei-4118-1962».a9, «lei-4118-1962».a10, «lei-4118-1962».a11, «lei-4118-1962».a12, «lei-4118-1962».a13, «lei-4118-1962».a14, «lei-4118-1962».a15, «lei-4118-1962».a16, «lei-4118-1962».a17, «lei-4118-1962».a18, «lei-4118-1962».a19, «lei-4118-1962».a20, «lei-4118-1962».a21, «lei-4118-1962».a22, «lei-4118-1962».a23, «lei-4118-1962».a24, «lei-4118-1962».a25, «lei-4118-1962».a26, «lei-4118-1962».a27, «lei-4118-1962».a28, «lei-4118-1962».a29, «lei-4118-1962».a30, «lei-4118-1962».a31, «lei-4118-1962».a32, «lei-4118-1962».a33, «lei-4118-1962».a34, «lei-4118-1962».a35, «lei-4118-1962».a36, «lei-4118-1962».a37, «lei-4118-1962».a38, «lei-4118-1962».a39, «lei-4118-1962».a40, «lei-4118-1962».a41, «lei-4118-1962».a42, «lei-4118-1962».a43]⟩
+
+noncomputable def «lei-4119-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4119-1962».a1 : Art := ⟨"2", .vetoed, []⟩
+noncomputable def «lei-4119-1962».a2 : Art := ⟨"3", .vetoed, [("pu", .vetoed)]⟩
+noncomputable def «lei-4119-1962».a3 : Art := ⟨"4", .vetoed, [("p1", .vetoed), ("p2", .vetoed), ("p3", .vetoed), ("p4", .vetoed), ("p5", .vetoed), ("p6", .vetoed), ("p7", .vetoed)]⟩
+noncomputable def «lei-4119-1962».a4 : Art := ⟨"5", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4119-1962».a5 : Art := ⟨"6", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4119-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4119-1962».a7 : Art := ⟨"8", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4119-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4119-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4119-1962».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4119-1962».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4119-1962».a12 : Art := ⟨"13", .inForce, [("p1", .inForce), ("p1/a", .inForce), ("p1/b", .inForce), ("p1/c", .inForce), ("p1/d", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4119-1962».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4119-1962».a14 : Art := ⟨"15", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4119-1962».a15 : Art := ⟨"16", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4119-1962».a16 : Art := ⟨"17", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4119-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4119-1962».a18 : Art := ⟨"19", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4119-1962».a19 : Art := ⟨"20", .inForce, []⟩
+noncomputable def «lei-4119-1962».a20 : Art := ⟨"21", .inForce, []⟩
+noncomputable def «lei-4119-1962».a21 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4119-1962».a22 : Art := ⟨"23", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4119-1962».a23 : Art := ⟨"24", .inForce, []⟩
+noncomputable def «lei-4119-1962».a24 : Art := ⟨"25", .inForce, []⟩
+noncomputable def «lei-4119-1962».act : Act := ⟨"lei-4119-1962", .inForce, 1962, [«lei-4119-1962».a0, «lei-4119-1962».a1, «lei-4119-1962».a2, «lei-4119-1962».a3, «lei-4119-1962».a4, «lei-4119-1962».a5, «lei-4119-1962».a6, «lei-4119-1962».a7, «lei-4119-1962».a8, «lei-4119-1962».a9, «lei-4119-1962».a10, «lei-4119-1962».a11, «lei-4119-1962».a12, «lei-4119-1962».a13, «lei-4119-1962».a14, «lei-4119-1962».a15, «lei-4119-1962».a16, «lei-4119-1962».a17, «lei-4119-1962».a18, «lei-4119-1962».a19, «lei-4119-1962».a20, «lei-4119-1962».a21, «lei-4119-1962».a22, «lei-4119-1962».a23, «lei-4119-1962».a24]⟩
+
+noncomputable def «lei-4120-1962».a0 : Art := ⟨"1", .expired, [("pu", .expired)]⟩
+noncomputable def «lei-4120-1962».a1 : Art := ⟨"2", .expired, [("pu", .expired)]⟩
+noncomputable def «lei-4120-1962».a2 : Art := ⟨"3", .expired, [("pu", .expired)]⟩
+noncomputable def «lei-4120-1962».a3 : Art := ⟨"4", .expired, []⟩
+noncomputable def «lei-4120-1962».a4 : Art := ⟨"5", .expired, []⟩
+noncomputable def «lei-4120-1962».a5 : Art := ⟨"6", .expired, []⟩
+noncomputable def «lei-4120-1962».a6 : Art := ⟨"7", .expired, []⟩
+noncomputable def «lei-4120-1962».a7 : Art := ⟨"8", .expired, []⟩
+noncomputable def «lei-4120-1962».a8 : Art := ⟨"9", .expired, []⟩
+noncomputable def «lei-4120-1962».a9 : Art := ⟨"10", .expired, []⟩
+noncomputable def «lei-4120-1962».a10 : Art := ⟨"11", .expired, []⟩
+noncomputable def «lei-4120-1962».a11 : Art := ⟨"12", .expired, []⟩
+noncomputable def «lei-4120-1962».a12 : Art := ⟨"13", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4120-1962».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4120-1962».a14 : Art := ⟨"15", .expired, []⟩
+noncomputable def «lei-4120-1962».a15 : Art := ⟨"16", .expired, [("pu", .expired)]⟩
+noncomputable def «lei-4120-1962».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4120-1962».act : Act := ⟨"lei-4120-1962", .inForce, 1962, [«lei-4120-1962».a0, «lei-4120-1962».a1, «lei-4120-1962».a2, «lei-4120-1962».a3, «lei-4120-1962».a4, «lei-4120-1962».a5, «lei-4120-1962».a6, «lei-4120-1962».a7, «lei-4120-1962».a8, «lei-4120-1962».a9, «lei-4120-1962».a10, «lei-4120-1962».a11, «lei-4120-1962».a12, «lei-4120-1962».a13, «lei-4120-1962».a14, «lei-4120-1962».a15, «lei-4120-1962».a16]⟩
+
+noncomputable def «lei-4121-1962».a0 : Art := ⟨"1", .inForce, [("p2", .inForce), ("p2/II", .inForce)]⟩
+noncomputable def «lei-4121-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4121-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4121-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4121-1962».act : Act := ⟨"lei-4121-1962", .inForce, 1962, [«lei-4121-1962».a0, «lei-4121-1962».a1, «lei-4121-1962».a2, «lei-4121-1962».a3]⟩
+
+noncomputable def «lei-4122-1962».act : Act := ⟨"lei-4122-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4123-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4123-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4123-1962».a2 : Art := ⟨"3", .inForce, [("I", .inForce), ("II", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4123-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4123-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4123-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4123-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4123-1962».act : Act := ⟨"lei-4123-1962", .inForce, 1962, [«lei-4123-1962».a0, «lei-4123-1962».a1, «lei-4123-1962».a2, «lei-4123-1962».a3, «lei-4123-1962».a4, «lei-4123-1962».a5, «lei-4123-1962».a6]⟩
+
+noncomputable def «lei-4124-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce), ("pu/I", .inForce), ("pu/II", .inForce), ("pu/III", .inForce), ("pu/IV", .inForce), ("pu/V", .inForce), ("pu/VI", .inForce), ("pu/VII", .inForce), ("pu/VIII", .inForce), ("pu/IX", .inForce), ("pu/X", .inForce), ("pu/XI", .revoked)]⟩
+noncomputable def «lei-4124-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4124-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4124-1962».a3 : Art := ⟨"4", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4124-1962».a4 : Art := ⟨"5", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4124-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4124-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4124-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4124-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4124-1962».act : Act := ⟨"lei-4124-1962", .inForce, 1962, [«lei-4124-1962».a0, «lei-4124-1962».a1, «lei-4124-1962».a2, «lei-4124-1962».a3, «lei-4124-1962».a4, «lei-4124-1962».a5, «lei-4124-1962».a6, «lei-4124-1962».a7, «lei-4124-1962».a8]⟩
+
+noncomputable def «lei-4125-1962».a0 : Art := ⟨"1", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4125-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4125-1962».act : Act := ⟨"lei-4125-1962", .inForce, 1962, [«lei-4125-1962».a0, «lei-4125-1962».a1]⟩
+
+noncomputable def «lei-4126-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4126-1962».act : Act := ⟨"lei-4126-1962", .inForce, 1962, [«lei-4126-1962».a0]⟩
+
+noncomputable def «lei-4127-1962».act : Act := ⟨"lei-4127-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4128-1962».act : Act := ⟨"lei-4128-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4129-1962».act : Act := ⟨"lei-4129-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4130-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4130-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4130-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4130-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4130-1962».act : Act := ⟨"lei-4130-1962", .inForce, 1962, [«lei-4130-1962».a0, «lei-4130-1962».a1, «lei-4130-1962».a2, «lei-4130-1962».a3]⟩
+
+noncomputable def «lei-4131-1962».a0 : Art := ⟨"1", .revoked, []⟩
+noncomputable def «lei-4131-1962».a1 : Art := ⟨"2", .revoked, []⟩
+noncomputable def «lei-4131-1962».a2 : Art := ⟨"3", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("d", .revoked), ("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a3 : Art := ⟨"4", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a4 : Art := ⟨"4", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a5 : Art := ⟨"5", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a6 : Art := ⟨"5", .revoked, [("p2", .revoked)]⟩
+noncomputable def «lei-4131-1962».a7 : Art := ⟨"6", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a8 : Art := ⟨"7", .revoked, []⟩
+noncomputable def «lei-4131-1962».a9 : Art := ⟨"7", .revoked, []⟩
+noncomputable def «lei-4131-1962».a10 : Art := ⟨"8", .revoked, []⟩
+noncomputable def «lei-4131-1962».a11 : Art := ⟨"9", .inForce, [("pu", .revoked), ("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4131-1962».a12 : Art := ⟨"10", .revoked, []⟩
+noncomputable def «lei-4131-1962».a13 : Art := ⟨"10", .revoked, []⟩
+noncomputable def «lei-4131-1962».a14 : Art := ⟨"11", .revoked, []⟩
+noncomputable def «lei-4131-1962».a15 : Art := ⟨"11", .revoked, []⟩
+noncomputable def «lei-4131-1962».a16 : Art := ⟨"12", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4131-1962».a17 : Art := ⟨"13", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a18 : Art := ⟨"14", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4131-1962».a19 : Art := ⟨"15", .revoked, []⟩
+noncomputable def «lei-4131-1962».a20 : Art := ⟨"16", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4131-1962».a21 : Art := ⟨"17", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a22 : Art := ⟨"18", .revoked, []⟩
+noncomputable def «lei-4131-1962».a23 : Art := ⟨"19", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a24 : Art := ⟨"20", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a25 : Art := ⟨"21", .revoked, []⟩
+noncomputable def «lei-4131-1962».a26 : Art := ⟨"22", .revoked, []⟩
+noncomputable def «lei-4131-1962».a27 : Art := ⟨"23", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked), ("p5", .revoked), ("p6", .revoked), ("p7", .revoked)]⟩
+noncomputable def «lei-4131-1962».a28 : Art := ⟨"24", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a29 : Art := ⟨"25", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a30 : Art := ⟨"25", .revoked, []⟩
+noncomputable def «lei-4131-1962».a31 : Art := ⟨"25", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a32 : Art := ⟨"25", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a33 : Art := ⟨"26", .revoked, []⟩
+noncomputable def «lei-4131-1962».a34 : Art := ⟨"27", .revoked, []⟩
+noncomputable def «lei-4131-1962».a35 : Art := ⟨"28", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked), ("p5", .revoked)]⟩
+noncomputable def «lei-4131-1962».a36 : Art := ⟨"28", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked), ("p4", .revoked), ("p5", .revoked)]⟩
+noncomputable def «lei-4131-1962».a37 : Art := ⟨"29", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a38 : Art := ⟨"30", .revoked, []⟩
+noncomputable def «lei-4131-1962».a39 : Art := ⟨"31", .revoked, []⟩
+noncomputable def «lei-4131-1962».a40 : Art := ⟨"32", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a41 : Art := ⟨"33", .revoked, []⟩
+noncomputable def «lei-4131-1962».a42 : Art := ⟨"34", .revoked, []⟩
+noncomputable def «lei-4131-1962».a43 : Art := ⟨"35", .revoked, []⟩
+noncomputable def «lei-4131-1962».a44 : Art := ⟨"36", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a45 : Art := ⟨"37", .revoked, []⟩
+noncomputable def «lei-4131-1962».a46 : Art := ⟨"38", .revoked, []⟩
+noncomputable def «lei-4131-1962».a47 : Art := ⟨"39", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a48 : Art := ⟨"40", .revoked, []⟩
+noncomputable def «lei-4131-1962».a49 : Art := ⟨"41", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked)]⟩
+noncomputable def «lei-4131-1962».a50 : Art := ⟨"42", .inForce, []⟩
+noncomputable def «lei-4131-1962».a51 : Art := ⟨"43", .revoked, []⟩
+noncomputable def «lei-4131-1962».a52 : Art := ⟨"43", .revoked, []⟩
+noncomputable def «lei-4131-1962».a53 : Art := ⟨"43", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4131-1962».a54 : Art := ⟨"44", .revoked, []⟩
+noncomputable def «lei-4131-1962».a55 : Art := ⟨"45", .revoked, []⟩
+noncomputable def «lei-4131-1962».a56 : Art := ⟨"45", .revoked, []⟩
+noncomputable def «lei-4131-1962».a57 : Art := ⟨"46", .revoked, []⟩
+noncomputable def «lei-4131-1962».a58 : Art := ⟨"47", .inForce, []⟩
+noncomputable def «lei-4131-1962».a59 : Art := ⟨"48", .inForce, []⟩
+noncomputable def «lei-4131-1962».a60 : Art := ⟨"49", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4131-1962».a61 : Art := ⟨"50", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a62 : Art := ⟨"51", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a63 : Art := ⟨"53", .revoked, [("I", .revoked), ("II", .revoked), ("III", .revoked)]⟩
+noncomputable def «lei-4131-1962».a64 : Art := ⟨"54", .revoked, []⟩
+noncomputable def «lei-4131-1962».a65 : Art := ⟨"55", .revoked, []⟩
+noncomputable def «lei-4131-1962».a66 : Art := ⟨"56", .revoked, []⟩
+noncomputable def «lei-4131-1962».a67 : Art := ⟨"57", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4131-1962».a68 : Art := ⟨"58", .revoked, []⟩
+noncomputable def «lei-4131-1962».a69 : Art := ⟨"58", .revoked, []⟩
+noncomputable def «lei-4131-1962».a70 : Art := ⟨"58", .revoked, []⟩
+noncomputable def «lei-4131-1962».a71 : Art := ⟨"58", .revoked, []⟩
+noncomputable def «lei-4131-1962».a72 : Art := ⟨"59", .inForce, []⟩
+noncomputable def «lei-4131-1962».act : Act := ⟨"lei-4131-1962", .inForce, 1962, [«lei-4131-1962».a0, «lei-4131-1962».a1, «lei-4131-1962».a2, «lei-4131-1962».a3, «lei-4131-1962».a4, «lei-4131-1962».a5, «lei-4131-1962».a6, «lei-4131-1962».a7, «lei-4131-1962».a8, «lei-4131-1962».a9, «lei-4131-1962».a10, «lei-4131-1962».a11, «lei-4131-1962».a12, «lei-4131-1962».a13, «lei-4131-1962».a14, «lei-4131-1962».a15, «lei-4131-1962».a16, «lei-4131-1962».a17, «lei-4131-1962».a18, «lei-4131-1962».a19, «lei-4131-1962».a20, «lei-4131-1962».a21, «lei-4131-1962».a22, «lei-4131-1962».a23, «lei-4131-1962».a24, «lei-4131-1962».a25, «lei-4131-1962».a26, «lei-4131-1962».a27, «lei-4131-1962».a28, «lei-4131-1962».a29, «lei-4131-1962».a30, «lei-4131-1962».a31, «lei-4131-1962».a32, «lei-4131-1962».a33, «lei-4131-1962».a34, «lei-4131-1962».a35, «lei-4131-1962».a36, «lei-4131-1962».a37, «lei-4131-1962».a38, «lei-4131-1962».a39, «lei-4131-1962».a40, «lei-4131-1962».a41, «lei-4131-1962».a42, «lei-4131-1962».a43, «lei-4131-1962».a44, «lei-4131-1962».a45, «lei-4131-1962».a46, «lei-4131-1962».a47, «lei-4131-1962».a48, «lei-4131-1962».a49, «lei-4131-1962».a50, «lei-4131-1962».a51, «lei-4131-1962».a52, «lei-4131-1962».a53, «lei-4131-1962».a54, «lei-4131-1962».a55, «lei-4131-1962».a56, «lei-4131-1962».a57, «lei-4131-1962».a58, «lei-4131-1962».a59, «lei-4131-1962».a60, «lei-4131-1962».a61, «lei-4131-1962».a62, «lei-4131-1962».a63, «lei-4131-1962».a64, «lei-4131-1962».a65, «lei-4131-1962».a66, «lei-4131-1962».a67, «lei-4131-1962».a68, «lei-4131-1962».a69, «lei-4131-1962».a70, «lei-4131-1962».a71, «lei-4131-1962».a72]⟩
+
+noncomputable def «lei-4132-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4132-1962».a1 : Art := ⟨"2", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VII", .inForce), ("VIII", .inForce), ("IX", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4132-1962».a2 : Art := ⟨"3", .inForce, [("pu", .vetoed)]⟩
+noncomputable def «lei-4132-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4132-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4132-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4132-1962».act : Act := ⟨"lei-4132-1962", .inForce, 1962, [«lei-4132-1962».a0, «lei-4132-1962».a1, «lei-4132-1962».a2, «lei-4132-1962».a3, «lei-4132-1962».a4, «lei-4132-1962».a5]⟩
+
+noncomputable def «lei-4133-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4133-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4133-1962».act : Act := ⟨"lei-4133-1962", .inForce, 1962, [«lei-4133-1962».a0, «lei-4133-1962».a1]⟩
+
+noncomputable def «lei-4134-1962».act : Act := ⟨"lei-4134-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4135-1962».act : Act := ⟨"lei-4135-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4136-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4136-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4136-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4136-1962».act : Act := ⟨"lei-4136-1962", .inForce, 1962, [«lei-4136-1962».a0, «lei-4136-1962».a1, «lei-4136-1962».a2]⟩
+
+noncomputable def «lei-4137-1962».act : Act := ⟨"lei-4137-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4138-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4138-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4138-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4138-1962».act : Act := ⟨"lei-4138-1962", .inForce, 1962, [«lei-4138-1962».a0, «lei-4138-1962».a1, «lei-4138-1962».a2]⟩
+
+noncomputable def «lei-4139-1962».a0 : Art := ⟨"1", .expired, []⟩
+noncomputable def «lei-4139-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4139-1962».act : Act := ⟨"lei-4139-1962", .inForce, 1962, [«lei-4139-1962».a0, «lei-4139-1962».a1]⟩
+
+noncomputable def «lei-4140-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4140-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4140-1962».a2 : Art := ⟨"3", .expired, []⟩
+noncomputable def «lei-4140-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4140-1962».act : Act := ⟨"lei-4140-1962", .inForce, 1962, [«lei-4140-1962».a0, «lei-4140-1962».a1, «lei-4140-1962».a2, «lei-4140-1962».a3]⟩
+
+noncomputable def «lei-4141-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4141-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4141-1962».act : Act := ⟨"lei-4141-1962", .inForce, 1962, [«lei-4141-1962».a0, «lei-4141-1962».a1]⟩
+
+noncomputable def «lei-4142-1962».act : Act := ⟨"lei-4142-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4143-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4143-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4143-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4143-1962».act : Act := ⟨"lei-4143-1962", .inForce, 1962, [«lei-4143-1962».a0, «lei-4143-1962».a1, «lei-4143-1962».a2]⟩
+
+noncomputable def «lei-4144-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4144-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4144-1962».act : Act := ⟨"lei-4144-1962", .inForce, 1962, [«lei-4144-1962».a0, «lei-4144-1962».a1]⟩
+
+noncomputable def «lei-4145-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4145-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4145-1962».act : Act := ⟨"lei-4145-1962", .inForce, 1962, [«lei-4145-1962».a0, «lei-4145-1962».a1]⟩
+
+noncomputable def «lei-4146-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4146-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4146-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4146-1962».act : Act := ⟨"lei-4146-1962", .inForce, 1962, [«lei-4146-1962».a0, «lei-4146-1962».a1, «lei-4146-1962».a2]⟩
+
+noncomputable def «lei-4147-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4147-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4147-1962».act : Act := ⟨"lei-4147-1962", .inForce, 1962, [«lei-4147-1962».a0, «lei-4147-1962».a1]⟩
+
+noncomputable def «lei-4148-1962».act : Act := ⟨"lei-4148-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4149-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4149-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4149-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4149-1962».act : Act := ⟨"lei-4149-1962", .inForce, 1962, [«lei-4149-1962».a0, «lei-4149-1962».a1, «lei-4149-1962».a2]⟩
+
+noncomputable def «lei-4150-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4150-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4150-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4150-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4150-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4150-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4150-1962».act : Act := ⟨"lei-4150-1962", .inForce, 1962, [«lei-4150-1962».a0, «lei-4150-1962».a1, «lei-4150-1962».a2, «lei-4150-1962».a3, «lei-4150-1962».a4, «lei-4150-1962».a5]⟩
+
+noncomputable def «lei-4151-1962».a0 : Art := ⟨"1", .inForce, [("I", .inForce), ("II", .inForce)]⟩
+noncomputable def «lei-4151-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4151-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4151-1962».act : Act := ⟨"lei-4151-1962", .inForce, 1962, [«lei-4151-1962».a0, «lei-4151-1962».a1, «lei-4151-1962».a2]⟩
+
+noncomputable def «lei-4152-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4152-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4152-1962».act : Act := ⟨"lei-4152-1962", .inForce, 1962, [«lei-4152-1962».a0, «lei-4152-1962».a1]⟩
+
+noncomputable def «lei-4153-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4153-1962».a1 : Art := ⟨"2", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("l", .inForce)]⟩
+noncomputable def «lei-4153-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4153-1962».a3 : Art := ⟨"4", .inForce, [("VII", .inForce)]⟩
+noncomputable def «lei-4153-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4153-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4153-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4153-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4153-1962».a8 : Art := ⟨"9", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4153-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4153-1962».a10 : Art := ⟨"11", .inForce, []⟩
+noncomputable def «lei-4153-1962».a11 : Art := ⟨"12", .inForce, [("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «lei-4153-1962».a12 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4153-1962».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4153-1962».a14 : Art := ⟨"15", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("b/4", .inForce), ("b/5", .inForce)]⟩
+noncomputable def «lei-4153-1962».a15 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4153-1962».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4153-1962».a17 : Art := ⟨"18", .inForce, []⟩
+noncomputable def «lei-4153-1962».a18 : Art := ⟨"19", .inForce, []⟩
+noncomputable def «lei-4153-1962».a19 : Art := ⟨"20", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4153-1962».a20 : Art := ⟨"21", .inForce, []⟩
+noncomputable def «lei-4153-1962».a21 : Art := ⟨"22", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4153-1962».a22 : Art := ⟨"23", .inForce, []⟩
+noncomputable def «lei-4153-1962».a23 : Art := ⟨"24", .inForce, []⟩
+noncomputable def «lei-4153-1962».a24 : Art := ⟨"25", .inForce, []⟩
+noncomputable def «lei-4153-1962».a25 : Art := ⟨"26", .inForce, []⟩
+noncomputable def «lei-4153-1962».a26 : Art := ⟨"27", .inForce, []⟩
+noncomputable def «lei-4153-1962».a27 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4153-1962».a28 : Art := ⟨"29", .inForce, []⟩
+noncomputable def «lei-4153-1962».a29 : Art := ⟨"30", .inForce, []⟩
+noncomputable def «lei-4153-1962».a30 : Art := ⟨"31", .inForce, []⟩
+noncomputable def «lei-4153-1962».a31 : Art := ⟨"32", .inForce, []⟩
+noncomputable def «lei-4153-1962».a32 : Art := ⟨"33", .inForce, []⟩
+noncomputable def «lei-4153-1962».a33 : Art := ⟨"34", .inForce, []⟩
+noncomputable def «lei-4153-1962».a34 : Art := ⟨"35", .inForce, []⟩
+noncomputable def «lei-4153-1962».a35 : Art := ⟨"36", .inForce, []⟩
+noncomputable def «lei-4153-1962».a36 : Art := ⟨"37", .inForce, []⟩
+noncomputable def «lei-4153-1962».a37 : Art := ⟨"38", .inForce, []⟩
+noncomputable def «lei-4153-1962».a38 : Art := ⟨"39", .inForce, []⟩
+noncomputable def «lei-4153-1962».a39 : Art := ⟨"40", .inForce, []⟩
+noncomputable def «lei-4153-1962».a40 : Art := ⟨"41", .inForce, []⟩
+noncomputable def «lei-4153-1962».a41 : Art := ⟨"42", .inForce, []⟩
+noncomputable def «lei-4153-1962».a42 : Art := ⟨"43", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4153-1962».a43 : Art := ⟨"44", .revoked, []⟩
+noncomputable def «lei-4153-1962».act : Act := ⟨"lei-4153-1962", .inForce, 1962, [«lei-4153-1962».a0, «lei-4153-1962».a1, «lei-4153-1962».a2, «lei-4153-1962».a3, «lei-4153-1962».a4, «lei-4153-1962».a5, «lei-4153-1962».a6, «lei-4153-1962».a7, «lei-4153-1962».a8, «lei-4153-1962».a9, «lei-4153-1962».a10, «lei-4153-1962».a11, «lei-4153-1962».a12, «lei-4153-1962».a13, «lei-4153-1962».a14, «lei-4153-1962».a15, «lei-4153-1962».a16, «lei-4153-1962».a17, «lei-4153-1962».a18, «lei-4153-1962».a19, «lei-4153-1962».a20, «lei-4153-1962».a21, «lei-4153-1962».a22, «lei-4153-1962».a23, «lei-4153-1962».a24, «lei-4153-1962».a25, «lei-4153-1962».a26, «lei-4153-1962».a27, «lei-4153-1962».a28, «lei-4153-1962».a29, «lei-4153-1962».a30, «lei-4153-1962».a31, «lei-4153-1962».a32, «lei-4153-1962».a33, «lei-4153-1962».a34, «lei-4153-1962».a35, «lei-4153-1962».a36, «lei-4153-1962».a37, «lei-4153-1962».a38, «lei-4153-1962».a39, «lei-4153-1962».a40, «lei-4153-1962».a41, «lei-4153-1962».a42, «lei-4153-1962».a43]⟩
+
+noncomputable def «lei-4154-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4154-1962».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4154-1962».a2 : Art := ⟨"3", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «lei-4154-1962».a3 : Art := ⟨"4", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4154-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4154-1962».a5 : Art := ⟨"6", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4154-1962».a6 : Art := ⟨"7", .inForce, [("pu", .revoked)]⟩
+noncomputable def «lei-4154-1962».a7 : Art := ⟨"8", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("I", .inForce), ("II", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .revoked), ("p6", .inForce), ("p7", .inForce), ("p8", .inForce), ("p9", .inForce), ("p10", .inForce), ("p11", .inForce)]⟩
+noncomputable def «lei-4154-1962».a8 : Art := ⟨"9", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4154-1962».a9 : Art := ⟨"10", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «lei-4154-1962».a10 : Art := ⟨"11", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4154-1962».a11 : Art := ⟨"12", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4154-1962».a12 : Art := ⟨"13", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4154-1962».a13 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4154-1962».a14 : Art := ⟨"15", .revoked, []⟩
+noncomputable def «lei-4154-1962».a15 : Art := ⟨"142", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4154-1962».a16 : Art := ⟨"16", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4154-1962».a17 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4154-1962».a18 : Art := ⟨"18", .inForce, [("p1", .inForce), ("p1/a", .inForce), ("p1/b", .revoked), ("p2", .inForce), ("p3", .inForce), ("p4", .expired), ("p5", .inForce), ("p6", .inForce)]⟩
+noncomputable def «lei-4154-1962».a19 : Art := ⟨"19", .inForce, [("p1", .inForce), ("p2", .expired), ("p3", .expired)]⟩
+noncomputable def «lei-4154-1962».a20 : Art := ⟨"20", .expired, [("pu", .expired)]⟩
+noncomputable def «lei-4154-1962».a21 : Art := ⟨"21", .expired, [("p1", .expired), ("p2", .expired), ("p3", .expired), ("p4", .expired), ("p5", .expired)]⟩
+noncomputable def «lei-4154-1962».a22 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4154-1962».a23 : Art := ⟨"23", .inForce, []⟩
+noncomputable def «lei-4154-1962».a24 : Art := ⟨"24", .inForce, []⟩
+noncomputable def «lei-4154-1962».a25 : Art := ⟨"25", .inForce, []⟩
+noncomputable def «lei-4154-1962».a26 : Art := ⟨"26", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4154-1962».a27 : Art := ⟨"27", .inForce, []⟩
+noncomputable def «lei-4154-1962».a28 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4154-1962».a29 : Art := ⟨"29", .inForce, []⟩
+noncomputable def «lei-4154-1962».a30 : Art := ⟨"30", .inForce, []⟩
+noncomputable def «lei-4154-1962».a31 : Art := ⟨"31", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4154-1962».a32 : Art := ⟨"32", .revoked, [("a", .revoked), ("b", .revoked), ("c", .revoked), ("d", .revoked)]⟩
+noncomputable def «lei-4154-1962».a33 : Art := ⟨"33", .inForce, []⟩
+noncomputable def «lei-4154-1962».a34 : Art := ⟨"34", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4154-1962».a35 : Art := ⟨"35", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4154-1962».a36 : Art := ⟨"36", .inForce, []⟩
+noncomputable def «lei-4154-1962».act : Act := ⟨"lei-4154-1962", .inForce, 1962, [«lei-4154-1962».a0, «lei-4154-1962».a1, «lei-4154-1962».a2, «lei-4154-1962».a3, «lei-4154-1962».a4, «lei-4154-1962».a5, «lei-4154-1962».a6, «lei-4154-1962».a7, «lei-4154-1962».a8, «lei-4154-1962».a9, «lei-4154-1962».a10, «lei-4154-1962».a11, «lei-4154-1962».a12, «lei-4154-1962».a13, «lei-4154-1962».a14, «lei-4154-1962».a15, «lei-4154-1962».a16, «lei-4154-1962».a17, «lei-4154-1962».a18, «lei-4154-1962».a19, «lei-4154-1962».a20, «lei-4154-1962».a21, «lei-4154-1962».a22, «lei-4154-1962».a23, «lei-4154-1962».a24, «lei-4154-1962».a25, «lei-4154-1962».a26, «lei-4154-1962».a27, «lei-4154-1962».a28, «lei-4154-1962».a29, «lei-4154-1962».a30, «lei-4154-1962».a31, «lei-4154-1962».a32, «lei-4154-1962».a33, «lei-4154-1962».a34, «lei-4154-1962».a35, «lei-4154-1962».a36]⟩
+
+noncomputable def «lei-4155-1962».a0 : Art := ⟨"1", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4155-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4155-1962».a2 : Art := ⟨"3", .revoked, [("p1", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4155-1962».a3 : Art := ⟨"4", .inForce, [("p1", .inForce), ("p1/a", .inForce), ("p1/b", .inForce), ("p1/d", .inForce), ("p2", .expired), ("p3", .inForce)]⟩
+noncomputable def «lei-4155-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4155-1962».a5 : Art := ⟨"6", .revoked, []⟩
+noncomputable def «lei-4155-1962».a6 : Art := ⟨"7", .vetoed, []⟩
+noncomputable def «lei-4155-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4155-1962».act : Act := ⟨"lei-4155-1962", .inForce, 1962, [«lei-4155-1962».a0, «lei-4155-1962».a1, «lei-4155-1962».a2, «lei-4155-1962».a3, «lei-4155-1962».a4, «lei-4155-1962».a5, «lei-4155-1962».a6, «lei-4155-1962».a7]⟩
+
+noncomputable def «lei-4156-1962».a0 : Art := ⟨"1", .inForce, [("I", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("I/c", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/b", .inForce), ("II/c", .inForce), ("II/b", .inForce), ("II/c", .inForce), ("p1", .inForce), ("p2", .revoked), ("p3", .revoked), ("p3/V", .revoked), ("p4", .revoked), ("p5", .revoked), ("p6", .revoked), ("p7", .revoked)]⟩
+noncomputable def «lei-4156-1962».a1 : Art := ⟨"2", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4156-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4156-1962».a3 : Art := ⟨"4", .expired, [("p1", .expired), ("p2", .expired), ("p3", .expired), ("p4", .expired), ("p5", .revoked), ("p5/I", .revoked), ("p5/II", .revoked), ("p5/III", .revoked), ("p6", .revoked), ("p7", .expired), ("p8", .expired), ("p9", .expired), ("p10", .expired), ("p11", .expired)]⟩
+noncomputable def «lei-4156-1962».a4 : Art := ⟨"5", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4156-1962».a5 : Art := ⟨"6", .revoked, [("p1", .revoked), ("p1/a", .revoked), ("p1/b", .revoked), ("p2", .revoked), ("p3", .revoked)]⟩
+noncomputable def «lei-4156-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4156-1962».a7 : Art := ⟨"9", .revoked, []⟩
+noncomputable def «lei-4156-1962».a8 : Art := ⟨"10", .revoked, []⟩
+noncomputable def «lei-4156-1962».a9 : Art := ⟨"10", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4156-1962».a10 : Art := ⟨"11", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4156-1962».a11 : Art := ⟨"11", .revoked, [("p1", .revoked), ("p2", .revoked)]⟩
+noncomputable def «lei-4156-1962».a12 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4156-1962».a13 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4156-1962».a14 : Art := ⟨"14", .inForce, []⟩
+noncomputable def «lei-4156-1962».a15 : Art := ⟨"15", .revoked, []⟩
+noncomputable def «lei-4156-1962».a16 : Art := ⟨"16", .inForce, []⟩
+noncomputable def «lei-4156-1962».a17 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4156-1962».a18 : Art := ⟨"18", .inForce, [("p1/a", .revoked), ("p1/b", .revoked), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce), ("p8", .inForce)]⟩
+noncomputable def «lei-4156-1962».a19 : Art := ⟨"19", .inForce, []⟩
+noncomputable def «lei-4156-1962».a20 : Art := ⟨"20", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce), ("p8", .inForce), ("p9", .inForce), ("p10", .inForce), ("p11", .inForce)]⟩
+noncomputable def «lei-4156-1962».a21 : Art := ⟨"21", .inForce, []⟩
+noncomputable def «lei-4156-1962».a22 : Art := ⟨"22", .revoked, [("pu", .revoked)]⟩
+noncomputable def «lei-4156-1962».a23 : Art := ⟨"23", .inForce, []⟩
+noncomputable def «lei-4156-1962».act : Act := ⟨"lei-4156-1962", .inForce, 1962, [«lei-4156-1962».a0, «lei-4156-1962».a1, «lei-4156-1962».a2, «lei-4156-1962».a3, «lei-4156-1962».a4, «lei-4156-1962».a5, «lei-4156-1962».a6, «lei-4156-1962».a7, «lei-4156-1962».a8, «lei-4156-1962».a9, «lei-4156-1962».a10, «lei-4156-1962».a11, «lei-4156-1962».a12, «lei-4156-1962».a13, «lei-4156-1962».a14, «lei-4156-1962».a15, «lei-4156-1962».a16, «lei-4156-1962».a17, «lei-4156-1962».a18, «lei-4156-1962».a19, «lei-4156-1962».a20, «lei-4156-1962».a21, «lei-4156-1962».a22, «lei-4156-1962».a23]⟩
+
+noncomputable def «lei-4157-1962».act : Act := ⟨"lei-4157-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4158-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4158-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4158-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4158-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4158-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4158-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4158-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4158-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4158-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4158-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4158-1962».a10 : Art := ⟨"11", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4158-1962».a11 : Art := ⟨"12", .inForce, []⟩
+noncomputable def «lei-4158-1962».a12 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4158-1962».act : Act := ⟨"lei-4158-1962", .inForce, 1962, [«lei-4158-1962».a0, «lei-4158-1962».a1, «lei-4158-1962».a2, «lei-4158-1962».a3, «lei-4158-1962».a4, «lei-4158-1962».a5, «lei-4158-1962».a6, «lei-4158-1962».a7, «lei-4158-1962».a8, «lei-4158-1962».a9, «lei-4158-1962».a10, «lei-4158-1962».a11, «lei-4158-1962».a12]⟩
+
+noncomputable def «lei-4159-1962».act : Act := ⟨"lei-4159-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4160-1962».act : Act := ⟨"lei-4160-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4161-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4161-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4161-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4161-1962».act : Act := ⟨"lei-4161-1962", .inForce, 1962, [«lei-4161-1962».a0, «lei-4161-1962».a1, «lei-4161-1962».a2]⟩
+
+noncomputable def «lei-4162-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4162-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4162-1962».act : Act := ⟨"lei-4162-1962", .inForce, 1962, [«lei-4162-1962».a0, «lei-4162-1962».a1]⟩
+
+noncomputable def «lei-4163-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4163-1962».a1 : Art := ⟨"2", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4163-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4163-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4163-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4163-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4163-1962».act : Act := ⟨"lei-4163-1962", .inForce, 1962, [«lei-4163-1962».a0, «lei-4163-1962».a1, «lei-4163-1962».a2, «lei-4163-1962».a3, «lei-4163-1962».a4, «lei-4163-1962».a5]⟩
+
+noncomputable def «lei-4164-1962».act : Act := ⟨"lei-4164-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4165-1962».act : Act := ⟨"lei-4165-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4166-1962».act : Act := ⟨"lei-4166-1962", .revoked, 1962, []⟩
+
+noncomputable def «lei-4167-1962».act : Act := ⟨"lei-4167-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4168-1962».act : Act := ⟨"lei-4168-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4169-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4169-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4169-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4169-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4169-1962».act : Act := ⟨"lei-4169-1962", .inForce, 1962, [«lei-4169-1962».a0, «lei-4169-1962».a1, «lei-4169-1962».a2, «lei-4169-1962».a3]⟩
+
+noncomputable def «lei-4170-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4170-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4170-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4170-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4170-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4170-1962».a5 : Art := ⟨"6", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4170-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4170-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4170-1962».act : Act := ⟨"lei-4170-1962", .inForce, 1962, [«lei-4170-1962».a0, «lei-4170-1962».a1, «lei-4170-1962».a2, «lei-4170-1962».a3, «lei-4170-1962».a4, «lei-4170-1962».a5, «lei-4170-1962».a6, «lei-4170-1962».a7]⟩
+
+noncomputable def «lei-4171-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4171-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4171-1962».act : Act := ⟨"lei-4171-1962", .inForce, 1962, [«lei-4171-1962».a0, «lei-4171-1962».a1]⟩
+
+noncomputable def «lei-4172-1962».act : Act := ⟨"lei-4172-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4173-1962».act : Act := ⟨"lei-4173-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4174-1962».act : Act := ⟨"lei-4174-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4175-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4175-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4175-1962».act : Act := ⟨"lei-4175-1962", .inForce, 1962, [«lei-4175-1962».a0, «lei-4175-1962».a1]⟩
+
+noncomputable def «lei-4176-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4176-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4176-1962».a2 : Art := ⟨"3", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4176-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4176-1962».a4 : Art := ⟨"5", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce)]⟩
+noncomputable def «lei-4176-1962».a5 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4176-1962».a6 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4176-1962».a7 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4176-1962».a8 : Art := ⟨"10", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «lei-4176-1962».a9 : Art := ⟨"11", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «lei-4176-1962».a10 : Art := ⟨"12", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4176-1962».a11 : Art := ⟨"13", .inForce, []⟩
+noncomputable def «lei-4176-1962».a12 : Art := ⟨"14", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «lei-4176-1962».a13 : Art := ⟨"15", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «lei-4176-1962».a14 : Art := ⟨"16", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «lei-4176-1962».a15 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4176-1962».a16 : Art := ⟨"18", .inForce, [("pu", .expired)]⟩
+noncomputable def «lei-4176-1962».a17 : Art := ⟨"19", .inForce, []⟩
+noncomputable def «lei-4176-1962».a18 : Art := ⟨"20", .inForce, []⟩
+noncomputable def «lei-4176-1962».a19 : Art := ⟨"21", .inForce, []⟩
+noncomputable def «lei-4176-1962».act : Act := ⟨"lei-4176-1962", .inForce, 1962, [«lei-4176-1962».a0, «lei-4176-1962».a1, «lei-4176-1962».a2, «lei-4176-1962».a3, «lei-4176-1962».a4, «lei-4176-1962».a5, «lei-4176-1962».a6, «lei-4176-1962».a7, «lei-4176-1962».a8, «lei-4176-1962».a9, «lei-4176-1962».a10, «lei-4176-1962».a11, «lei-4176-1962».a12, «lei-4176-1962».a13, «lei-4176-1962».a14, «lei-4176-1962».a15, «lei-4176-1962».a16, «lei-4176-1962».a17, «lei-4176-1962».a18, «lei-4176-1962».a19]⟩
+
+noncomputable def «lei-4177-1962».act : Act := ⟨"lei-4177-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4178-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4178-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4178-1962».a2 : Art := ⟨"3", .inForce, []⟩
+noncomputable def «lei-4178-1962».act : Act := ⟨"lei-4178-1962", .inForce, 1962, [«lei-4178-1962».a0, «lei-4178-1962».a1, «lei-4178-1962».a2]⟩
+
+noncomputable def «lei-4179-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4179-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4179-1962».act : Act := ⟨"lei-4179-1962", .inForce, 1962, [«lei-4179-1962».a0, «lei-4179-1962».a1]⟩
+
+noncomputable def «lei-4180-1962».act : Act := ⟨"lei-4180-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4181-1962».act : Act := ⟨"lei-4181-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4182-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4182-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4182-1962».act : Act := ⟨"lei-4182-1962", .inForce, 1962, [«lei-4182-1962».a0, «lei-4182-1962».a1]⟩
+
+noncomputable def «lei-4183-1962».a0 : Art := ⟨"1", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «lei-4183-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4183-1962».act : Act := ⟨"lei-4183-1962", .inForce, 1962, [«lei-4183-1962».a0, «lei-4183-1962».a1]⟩
+
+noncomputable def «lei-4184-1962».a0 : Art := ⟨"1", .expired, []⟩
+noncomputable def «lei-4184-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4184-1962».act : Act := ⟨"lei-4184-1962", .inForce, 1962, [«lei-4184-1962».a0, «lei-4184-1962».a1]⟩
+
+noncomputable def «lei-4185-1962».act : Act := ⟨"lei-4185-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4186-1962».act : Act := ⟨"lei-4186-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4187-1962».act : Act := ⟨"lei-4187-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4188-1962».act : Act := ⟨"lei-4188-1962", .expired, 1962, []⟩
+
+noncomputable def «lei-4189-1962».a0 : Art := ⟨"1", .expired, []⟩
+noncomputable def «lei-4189-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4189-1962».act : Act := ⟨"lei-4189-1962", .inForce, 1962, [«lei-4189-1962».a0, «lei-4189-1962».a1]⟩
+
+noncomputable def «lei-4190-1962».a0 : Art := ⟨"1", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4190-1962».a1 : Art := ⟨"2", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4190-1962».a2 : Art := ⟨"3", .inForce, [("p1", .inForce), ("p2", .inForce), ("p2/a", .inForce), ("p2/b", .inForce), ("p2/c", .inForce)]⟩
+noncomputable def «lei-4190-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4190-1962».a4 : Art := ⟨"5", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4190-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4190-1962».a6 : Art := ⟨"7", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4190-1962».a7 : Art := ⟨"8", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4190-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4190-1962».a9 : Art := ⟨"10", .inForce, []⟩
+noncomputable def «lei-4190-1962».act : Act := ⟨"lei-4190-1962", .inForce, 1962, [«lei-4190-1962».a0, «lei-4190-1962».a1, «lei-4190-1962».a2, «lei-4190-1962».a3, «lei-4190-1962».a4, «lei-4190-1962».a5, «lei-4190-1962».a6, «lei-4190-1962».a7, «lei-4190-1962».a8, «lei-4190-1962».a9]⟩
+
+noncomputable def «lei-4191-1962».a0 : Art := ⟨"1", .inForce, []⟩
+noncomputable def «lei-4191-1962».a1 : Art := ⟨"2", .inForce, []⟩
+noncomputable def «lei-4191-1962».a2 : Art := ⟨"3", .inForce, [("I", .inForce), ("II", .inForce)]⟩
+noncomputable def «lei-4191-1962».a3 : Art := ⟨"4", .inForce, []⟩
+noncomputable def «lei-4191-1962».a4 : Art := ⟨"5", .inForce, []⟩
+noncomputable def «lei-4191-1962».a5 : Art := ⟨"6", .inForce, []⟩
+noncomputable def «lei-4191-1962».a6 : Art := ⟨"7", .inForce, []⟩
+noncomputable def «lei-4191-1962».a7 : Art := ⟨"8", .inForce, []⟩
+noncomputable def «lei-4191-1962».a8 : Art := ⟨"9", .inForce, []⟩
+noncomputable def «lei-4191-1962».a9 : Art := ⟨"10", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a10 : Art := ⟨"11", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a11 : Art := ⟨"12", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a12 : Art := ⟨"13", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a13 : Art := ⟨"14", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a14 : Art := ⟨"15", .inForce, [("I", .inForce), ("II", .inForce)]⟩
+noncomputable def «lei-4191-1962».a15 : Art := ⟨"16", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce)]⟩
+noncomputable def «lei-4191-1962».a16 : Art := ⟨"17", .inForce, []⟩
+noncomputable def «lei-4191-1962».a17 : Art := ⟨"18", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a18 : Art := ⟨"19", .inForce, []⟩
+noncomputable def «lei-4191-1962».a19 : Art := ⟨"20", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a20 : Art := ⟨"21", .inForce, []⟩
+noncomputable def «lei-4191-1962».a21 : Art := ⟨"22", .inForce, []⟩
+noncomputable def «lei-4191-1962».a22 : Art := ⟨"23", .inForce, []⟩
+noncomputable def «lei-4191-1962».a23 : Art := ⟨"24", .inForce, []⟩
+noncomputable def «lei-4191-1962».a24 : Art := ⟨"25", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a25 : Art := ⟨"26", .inForce, []⟩
+noncomputable def «lei-4191-1962».a26 : Art := ⟨"27", .inForce, []⟩
+noncomputable def «lei-4191-1962».a27 : Art := ⟨"28", .inForce, []⟩
+noncomputable def «lei-4191-1962».a28 : Art := ⟨"29", .inForce, []⟩
+noncomputable def «lei-4191-1962».a29 : Art := ⟨"30", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a30 : Art := ⟨"31", .inForce, []⟩
+noncomputable def «lei-4191-1962».a31 : Art := ⟨"32", .inForce, [("I", .inForce)]⟩
+noncomputable def «lei-4191-1962».a32 : Art := ⟨"33", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a33 : Art := ⟨"34", .inForce, []⟩
+noncomputable def «lei-4191-1962».a34 : Art := ⟨"35", .inForce, []⟩
+noncomputable def «lei-4191-1962».a35 : Art := ⟨"36", .inForce, []⟩
+noncomputable def «lei-4191-1962».a36 : Art := ⟨"37", .inForce, [("I", .inForce), ("II", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a37 : Art := ⟨"38", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a38 : Art := ⟨"39", .inForce, []⟩
+noncomputable def «lei-4191-1962».a39 : Art := ⟨"40", .inForce, []⟩
+noncomputable def «lei-4191-1962».a40 : Art := ⟨"41", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a41 : Art := ⟨"42", .inForce, []⟩
+noncomputable def «lei-4191-1962».a42 : Art := ⟨"43", .inForce, []⟩
+noncomputable def «lei-4191-1962».a43 : Art := ⟨"44", .inForce, []⟩
+noncomputable def «lei-4191-1962».a44 : Art := ⟨"45", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a45 : Art := ⟨"46", .inForce, []⟩
+noncomputable def «lei-4191-1962».a46 : Art := ⟨"47", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4191-1962».a47 : Art := ⟨"48", .inForce, []⟩
+noncomputable def «lei-4191-1962».a48 : Art := ⟨"49", .inForce, []⟩
+noncomputable def «lei-4191-1962».a49 : Art := ⟨"50", .inForce, []⟩
+noncomputable def «lei-4191-1962».a50 : Art := ⟨"51", .inForce, []⟩
+noncomputable def «lei-4191-1962».a51 : Art := ⟨"52", .inForce, []⟩
+noncomputable def «lei-4191-1962».a52 : Art := ⟨"53", .inForce, []⟩
+noncomputable def «lei-4191-1962».a53 : Art := ⟨"54", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a54 : Art := ⟨"55", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a55 : Art := ⟨"56", .inForce, []⟩
+noncomputable def «lei-4191-1962».a56 : Art := ⟨"57", .inForce, []⟩
+noncomputable def «lei-4191-1962».a57 : Art := ⟨"58", .inForce, []⟩
+noncomputable def «lei-4191-1962».a58 : Art := ⟨"59", .inForce, [("pu", .inForce), ("pu/I", .inForce), ("pu/II", .inForce), ("pu/III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a59 : Art := ⟨"60", .inForce, [("I", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a60 : Art := ⟨"61", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4191-1962».a61 : Art := ⟨"62", .inForce, [("I", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("I/c", .inForce), ("I/d", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a62 : Art := ⟨"63", .inForce, []⟩
+noncomputable def «lei-4191-1962».a63 : Art := ⟨"64", .inForce, [("I", .vetoed), ("I/a", .vetoed), ("I/b", .vetoed), ("III", .inForce), ("III/a", .inForce), ("III/b", .inForce)]⟩
+noncomputable def «lei-4191-1962».a64 : Art := ⟨"65", .inForce, []⟩
+noncomputable def «lei-4191-1962».a65 : Art := ⟨"66", .inForce, [("I", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("I/c", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("I/c", .inForce), ("IV", .inForce), ("IV/a", .inForce), ("IV/b", .inForce), ("V", .inForce)]⟩
+noncomputable def «lei-4191-1962».a66 : Art := ⟨"67", .inForce, []⟩
+noncomputable def «lei-4191-1962».a67 : Art := ⟨"68", .inForce, []⟩
+noncomputable def «lei-4191-1962».a68 : Art := ⟨"69", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a69 : Art := ⟨"70", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VII", .inForce), ("VIII", .inForce), ("IX", .inForce), ("X", .inForce), ("XI", .inForce), ("XII", .inForce), ("XIII", .inForce)]⟩
+noncomputable def «lei-4191-1962».a70 : Art := ⟨"71", .inForce, [("p1", .inForce), ("p1/I", .inForce), ("p1/II", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a71 : Art := ⟨"72", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a72 : Art := ⟨"73", .inForce, [("I", .inForce), ("II", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a73 : Art := ⟨"74", .inForce, [("I", .inForce), ("II", .inForce), ("IV", .inForce), ("V", .inForce), ("V/a", .inForce), ("V/b", .inForce), ("VI", .inForce), ("VII", .inForce), ("VIII", .inForce)]⟩
+noncomputable def «lei-4191-1962».a74 : Art := ⟨"75", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a75 : Art := ⟨"76", .inForce, []⟩
+noncomputable def «lei-4191-1962».a76 : Art := ⟨"77", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a77 : Art := ⟨"78", .inForce, []⟩
+noncomputable def «lei-4191-1962».a78 : Art := ⟨"79", .inForce, []⟩
+noncomputable def «lei-4191-1962».a79 : Art := ⟨"80", .inForce, []⟩
+noncomputable def «lei-4191-1962».a80 : Art := ⟨"81", .inForce, []⟩
+noncomputable def «lei-4191-1962».a81 : Art := ⟨"82", .inForce, []⟩
+noncomputable def «lei-4191-1962».a82 : Art := ⟨"83", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a83 : Art := ⟨"84", .inForce, []⟩
+noncomputable def «lei-4191-1962».a84 : Art := ⟨"85", .inForce, []⟩
+noncomputable def «lei-4191-1962».a85 : Art := ⟨"86", .inForce, []⟩
+noncomputable def «lei-4191-1962».a86 : Art := ⟨"87", .inForce, [("I", .inForce), ("II", .inForce), ("II/a", .inForce), ("II/b", .inForce), ("II/c", .inForce), ("II/d", .inForce)]⟩
+noncomputable def «lei-4191-1962».a87 : Art := ⟨"88", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a88 : Art := ⟨"89", .inForce, []⟩
+noncomputable def «lei-4191-1962».a89 : Art := ⟨"90", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a90 : Art := ⟨"91", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a91 : Art := ⟨"92", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a92 : Art := ⟨"93", .inForce, [("I", .inForce), ("I/a", .inForce), ("I/b", .inForce), ("I/c", .inForce), ("I/d", .inForce), ("I/e", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4191-1962».a93 : Art := ⟨"94", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «lei-4191-1962».a94 : Art := ⟨"95", .inForce, []⟩
+noncomputable def «lei-4191-1962».a95 : Art := ⟨"96", .inForce, []⟩
+noncomputable def «lei-4191-1962».a96 : Art := ⟨"97", .inForce, []⟩
+noncomputable def «lei-4191-1962».a97 : Art := ⟨"98", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a98 : Art := ⟨"99", .inForce, []⟩
+noncomputable def «lei-4191-1962».a99 : Art := ⟨"100", .inForce, []⟩
+noncomputable def «lei-4191-1962».a100 : Art := ⟨"101", .inForce, []⟩
+noncomputable def «lei-4191-1962».a101 : Art := ⟨"102", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a102 : Art := ⟨"103", .inForce, []⟩
+noncomputable def «lei-4191-1962».a103 : Art := ⟨"104", .inForce, []⟩
+noncomputable def «lei-4191-1962».a104 : Art := ⟨"105", .inForce, []⟩
+noncomputable def «lei-4191-1962».a105 : Art := ⟨"106", .inForce, []⟩
+noncomputable def «lei-4191-1962».a106 : Art := ⟨"107", .inForce, []⟩
+noncomputable def «lei-4191-1962».a107 : Art := ⟨"108", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a108 : Art := ⟨"109", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a109 : Art := ⟨"110", .inForce, []⟩
+noncomputable def «lei-4191-1962».a110 : Art := ⟨"111", .inForce, []⟩
+noncomputable def «lei-4191-1962».a111 : Art := ⟨"112", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VII", .inForce), ("VIII", .inForce)]⟩
+noncomputable def «lei-4191-1962».a112 : Art := ⟨"113", .inForce, []⟩
+noncomputable def «lei-4191-1962».a113 : Art := ⟨"114", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a114 : Art := ⟨"115", .inForce, []⟩
+noncomputable def «lei-4191-1962».a115 : Art := ⟨"116", .inForce, []⟩
+noncomputable def «lei-4191-1962».a116 : Art := ⟨"117", .inForce, []⟩
+noncomputable def «lei-4191-1962».a117 : Art := ⟨"118", .inForce, []⟩
+noncomputable def «lei-4191-1962».a118 : Art := ⟨"119", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a119 : Art := ⟨"120", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a120 : Art := ⟨"121", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a121 : Art := ⟨"122", .inForce, [("I", .inForce), ("II", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a122 : Art := ⟨"123", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VII", .inForce), ("VIII", .inForce), ("IX", .inForce)]⟩
+noncomputable def «lei-4191-1962».a123 : Art := ⟨"124", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a124 : Art := ⟨"125", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a125 : Art := ⟨"126", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VII", .inForce), ("VIII", .inForce), ("IX", .inForce), ("X", .inForce)]⟩
+noncomputable def «lei-4191-1962».a126 : Art := ⟨"127", .inForce, []⟩
+noncomputable def «lei-4191-1962».a127 : Art := ⟨"128", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a128 : Art := ⟨"129", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("IX", .inForce), ("X", .inForce), ("XI", .inForce)]⟩
+noncomputable def «lei-4191-1962».a129 : Art := ⟨"130", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a130 : Art := ⟨"131", .inForce, []⟩
+noncomputable def «lei-4191-1962».a131 : Art := ⟨"132", .inForce, []⟩
+noncomputable def «lei-4191-1962».a132 : Art := ⟨"133", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a133 : Art := ⟨"134", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce)]⟩
+noncomputable def «lei-4191-1962».a134 : Art := ⟨"135", .inForce, []⟩
+noncomputable def «lei-4191-1962».a135 : Art := ⟨"136", .inForce, []⟩
+noncomputable def «lei-4191-1962».a136 : Art := ⟨"137", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4191-1962».a137 : Art := ⟨"138", .inForce, []⟩
+noncomputable def «lei-4191-1962».a138 : Art := ⟨"139", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «lei-4191-1962».a139 : Art := ⟨"140", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a140 : Art := ⟨"141", .inForce, []⟩
+noncomputable def «lei-4191-1962».a141 : Art := ⟨"142", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a142 : Art := ⟨"143", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a143 : Art := ⟨"144", .inForce, [("I", .inForce), ("II", .inForce)]⟩
+noncomputable def «lei-4191-1962».a144 : Art := ⟨"145", .inForce, []⟩
+noncomputable def «lei-4191-1962».a145 : Art := ⟨"146", .inForce, []⟩
+noncomputable def «lei-4191-1962».a146 : Art := ⟨"147", .inForce, [("I", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a147 : Art := ⟨"148", .inForce, []⟩
+noncomputable def «lei-4191-1962».a148 : Art := ⟨"149", .inForce, [("pu", .inForce), ("pu/I", .inForce), ("pu/II", .inForce), ("pu/III", .inForce), ("pu/IV", .inForce), ("pu/V", .inForce), ("pu/VI", .inForce), ("pu/VII", .inForce), ("pu/VIII", .inForce), ("pu/IX", .inForce), ("pu/X", .inForce), ("pu/XI", .inForce), ("pu/XII", .inForce), ("pu/XIII", .inForce), ("pu/XIV", .inForce)]⟩
+noncomputable def «lei-4191-1962».a149 : Art := ⟨"150", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a150 : Art := ⟨"151", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a151 : Art := ⟨"152", .inForce, []⟩
+noncomputable def «lei-4191-1962».a152 : Art := ⟨"153", .inForce, [("I", .inForce), ("II", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a153 : Art := ⟨"154", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a154 : Art := ⟨"155", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a155 : Art := ⟨"156", .inForce, []⟩
+noncomputable def «lei-4191-1962».a156 : Art := ⟨"157", .inForce, []⟩
+noncomputable def «lei-4191-1962».a157 : Art := ⟨"158", .inForce, []⟩
+noncomputable def «lei-4191-1962».a158 : Art := ⟨"159", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a159 : Art := ⟨"160", .inForce, []⟩
+noncomputable def «lei-4191-1962».a160 : Art := ⟨"161", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a161 : Art := ⟨"162", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a162 : Art := ⟨"163", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a163 : Art := ⟨"164", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a164 : Art := ⟨"165", .inForce, []⟩
+noncomputable def «lei-4191-1962».a165 : Art := ⟨"166", .inForce, []⟩
+noncomputable def «lei-4191-1962».a166 : Art := ⟨"167", .inForce, []⟩
+noncomputable def «lei-4191-1962».a167 : Art := ⟨"168", .inForce, []⟩
+noncomputable def «lei-4191-1962».a168 : Art := ⟨"169", .inForce, []⟩
+noncomputable def «lei-4191-1962».a169 : Art := ⟨"170", .inForce, []⟩
+noncomputable def «lei-4191-1962».a170 : Art := ⟨"171", .inForce, []⟩
+noncomputable def «lei-4191-1962».a171 : Art := ⟨"172", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a172 : Art := ⟨"173", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a173 : Art := ⟨"174", .inForce, []⟩
+noncomputable def «lei-4191-1962».a174 : Art := ⟨"175", .inForce, [("I", .inForce), ("II", .inForce), ("IV", .inForce), ("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a175 : Art := ⟨"176", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a176 : Art := ⟨"177", .inForce, []⟩
+noncomputable def «lei-4191-1962».a177 : Art := ⟨"178", .inForce, []⟩
+noncomputable def «lei-4191-1962».a178 : Art := ⟨"179", .inForce, []⟩
+noncomputable def «lei-4191-1962».a179 : Art := ⟨"180", .inForce, []⟩
+noncomputable def «lei-4191-1962».a180 : Art := ⟨"181", .inForce, []⟩
+noncomputable def «lei-4191-1962».a181 : Art := ⟨"182", .inForce, []⟩
+noncomputable def «lei-4191-1962».a182 : Art := ⟨"183", .inForce, []⟩
+noncomputable def «lei-4191-1962».a183 : Art := ⟨"184", .inForce, []⟩
+noncomputable def «lei-4191-1962».a184 : Art := ⟨"185", .inForce, []⟩
+noncomputable def «lei-4191-1962».a185 : Art := ⟨"186", .inForce, [("I", .inForce), ("IV", .inForce), ("V", .inForce)]⟩
+noncomputable def «lei-4191-1962».a186 : Art := ⟨"187", .inForce, []⟩
+noncomputable def «lei-4191-1962».a187 : Art := ⟨"188", .inForce, []⟩
+noncomputable def «lei-4191-1962».a188 : Art := ⟨"189", .inForce, []⟩
+noncomputable def «lei-4191-1962».a189 : Art := ⟨"190", .inForce, [("p1", .inForce), ("p1/I", .inForce), ("p1/II", .inForce), ("p1/III", .inForce), ("p1/IV", .inForce), ("p1/V", .inForce), ("p1/VI", .inForce), ("p1/VII", .inForce), ("p1/VIII", .inForce), ("p1/IX", .inForce), ("p1/X", .inForce), ("p1/X", .inForce), ("p1/XII", .inForce), ("p1/XIII", .inForce), ("p1/XIV", .inForce), ("p1/XV", .inForce), ("p1/XVI", .inForce), ("p1/XVII", .inForce), ("p1/XVIII", .inForce), ("p1/XIX", .inForce), ("p1/XX", .inForce), ("p1/XXI", .vetoed), ("p1/XXII", .inForce), ("p1/XXIII", .inForce), ("p1/XXIV", .inForce), ("p1/XXV", .inForce), ("p1/XXVI", .inForce), ("p1/XXVII", .inForce), ("p1/XXVIII", .inForce), ("p1/XXIX", .inForce), ("p1/XXX", .vetoed), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a190 : Art := ⟨"191", .inForce, [("pu", .inForce), ("pu/I", .inForce), ("pu/II", .inForce)]⟩
+noncomputable def «lei-4191-1962».a191 : Art := ⟨"192", .inForce, [("I", .inForce), ("IV", .inForce), ("V", .inForce), ("VI", .inForce), ("VIII", .inForce), ("IX", .inForce), ("X", .inForce)]⟩
+noncomputable def «lei-4191-1962».a192 : Art := ⟨"193", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p3/I", .inForce), ("p3/II", .inForce)]⟩
+noncomputable def «lei-4191-1962».a193 : Art := ⟨"194", .inForce, []⟩
+noncomputable def «lei-4191-1962».a194 : Art := ⟨"195", .inForce, []⟩
+noncomputable def «lei-4191-1962».a195 : Art := ⟨"196", .inForce, []⟩
+noncomputable def «lei-4191-1962».a196 : Art := ⟨"197", .inForce, []⟩
+noncomputable def «lei-4191-1962».a197 : Art := ⟨"198", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4191-1962».a198 : Art := ⟨"199", .inForce, []⟩
+noncomputable def «lei-4191-1962».a199 : Art := ⟨"200", .inForce, []⟩
+noncomputable def «lei-4191-1962».a200 : Art := ⟨"201", .inForce, []⟩
+noncomputable def «lei-4191-1962».a201 : Art := ⟨"202", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a202 : Art := ⟨"203", .inForce, []⟩
+noncomputable def «lei-4191-1962».a203 : Art := ⟨"204", .inForce, [("I", .inForce), ("II", .inForce)]⟩
+noncomputable def «lei-4191-1962».a204 : Art := ⟨"205", .inForce, []⟩
+noncomputable def «lei-4191-1962».a205 : Art := ⟨"206", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a206 : Art := ⟨"207", .inForce, []⟩
+noncomputable def «lei-4191-1962».a207 : Art := ⟨"208", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a208 : Art := ⟨"209", .inForce, []⟩
+noncomputable def «lei-4191-1962».a209 : Art := ⟨"210", .inForce, []⟩
+noncomputable def «lei-4191-1962».a210 : Art := ⟨"211", .inForce, [("I", .inForce), ("III", .inForce), ("IV", .vetoed), ("V", .inForce), ("VI", .inForce), ("VII", .inForce)]⟩
+noncomputable def «lei-4191-1962».a211 : Art := ⟨"212", .inForce, []⟩
+noncomputable def «lei-4191-1962».a212 : Art := ⟨"213", .inForce, []⟩
+noncomputable def «lei-4191-1962».a213 : Art := ⟨"214", .inForce, []⟩
+noncomputable def «lei-4191-1962».a214 : Art := ⟨"215", .inForce, []⟩
+noncomputable def «lei-4191-1962».a215 : Art := ⟨"216", .inForce, [("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce)]⟩
+noncomputable def «lei-4191-1962».a216 : Art := ⟨"217", .inForce, []⟩
+noncomputable def «lei-4191-1962».a217 : Art := ⟨"218", .inForce, []⟩
+noncomputable def «lei-4191-1962».a218 : Art := ⟨"219", .inForce, [("I", .inForce), ("II", .inForce)]⟩
+noncomputable def «lei-4191-1962».a219 : Art := ⟨"220", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a220 : Art := ⟨"221", .inForce, []⟩
+noncomputable def «lei-4191-1962».a221 : Art := ⟨"222", .inForce, []⟩
+noncomputable def «lei-4191-1962».a222 : Art := ⟨"223", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a223 : Art := ⟨"224", .inForce, []⟩
+noncomputable def «lei-4191-1962».a224 : Art := ⟨"225", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a225 : Art := ⟨"226", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «lei-4191-1962».a226 : Art := ⟨"227", .inForce, []⟩
+noncomputable def «lei-4191-1962».a227 : Art := ⟨"228", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a228 : Art := ⟨"229", .inForce, []⟩
+noncomputable def «lei-4191-1962».a229 : Art := ⟨"230", .inForce, []⟩
+noncomputable def «lei-4191-1962».a230 : Art := ⟨"231", .inForce, []⟩
+noncomputable def «lei-4191-1962».a231 : Art := ⟨"232", .inForce, []⟩
+noncomputable def «lei-4191-1962».a232 : Art := ⟨"233", .inForce, [("I", .inForce), ("II", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a233 : Art := ⟨"234", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a234 : Art := ⟨"235", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a235 : Art := ⟨"236", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a236 : Art := ⟨"237", .inForce, []⟩
+noncomputable def «lei-4191-1962».a237 : Art := ⟨"238", .inForce, []⟩
+noncomputable def «lei-4191-1962».a238 : Art := ⟨"239", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a239 : Art := ⟨"240", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a240 : Art := ⟨"241", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce)]⟩
+noncomputable def «lei-4191-1962».a241 : Art := ⟨"242", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a242 : Art := ⟨"243", .inForce, []⟩
+noncomputable def «lei-4191-1962».a243 : Art := ⟨"244", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a244 : Art := ⟨"245", .inForce, []⟩
+noncomputable def «lei-4191-1962».a245 : Art := ⟨"246", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a246 : Art := ⟨"247", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce)]⟩
+noncomputable def «lei-4191-1962».a247 : Art := ⟨"248", .inForce, []⟩
+noncomputable def «lei-4191-1962».a248 : Art := ⟨"249", .inForce, []⟩
+noncomputable def «lei-4191-1962».a249 : Art := ⟨"250", .inForce, []⟩
+noncomputable def «lei-4191-1962».a250 : Art := ⟨"251", .inForce, []⟩
+noncomputable def «lei-4191-1962».a251 : Art := ⟨"252", .inForce, []⟩
+noncomputable def «lei-4191-1962».a252 : Art := ⟨"253", .inForce, []⟩
+noncomputable def «lei-4191-1962».a253 : Art := ⟨"254", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a254 : Art := ⟨"255", .inForce, []⟩
+noncomputable def «lei-4191-1962».a255 : Art := ⟨"256", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a256 : Art := ⟨"257", .inForce, []⟩
+noncomputable def «lei-4191-1962».a257 : Art := ⟨"258", .inForce, []⟩
+noncomputable def «lei-4191-1962».a258 : Art := ⟨"259", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
+noncomputable def «lei-4191-1962».a259 : Art := ⟨"260", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a260 : Art := ⟨"261", .inForce, []⟩
+noncomputable def «lei-4191-1962».a261 : Art := ⟨"262", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a262 : Art := ⟨"263", .inForce, []⟩
+noncomputable def «lei-4191-1962».a263 : Art := ⟨"264", .inForce, []⟩
+noncomputable def «lei-4191-1962».a264 : Art := ⟨"265", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a265 : Art := ⟨"266", .inForce, []⟩
+noncomputable def «lei-4191-1962».a266 : Art := ⟨"267", .inForce, []⟩
+noncomputable def «lei-4191-1962».a267 : Art := ⟨"268", .inForce, []⟩
+noncomputable def «lei-4191-1962».a268 : Art := ⟨"269", .inForce, []⟩
+noncomputable def «lei-4191-1962».a269 : Art := ⟨"270", .inForce, []⟩
+noncomputable def «lei-4191-1962».a270 : Art := ⟨"271", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «lei-4191-1962».a271 : Art := ⟨"272", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p3/I", .inForce), ("p3/II", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce)]⟩
+noncomputable def «lei-4191-1962».a272 : Art := ⟨"273", .inForce, []⟩
+noncomputable def «lei-4191-1962».a273 : Art := ⟨"274", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «lei-4191-1962».a274 : Art := ⟨"275", .inForce, [("pu", .inForce)]⟩
+noncomputable def «lei-4191-1962».a275 : Art := ⟨"276", .inForce, []⟩
+noncomputable def «lei-4191-1962».a276 : Art := ⟨"277", .inForce, []⟩
+noncomputable def «lei-4191-1962».a277 : Art := ⟨"278", .inForce, [("I", .inForce), ("II", .inForce), ("III", .inForce), ("IV", .inForce), ("V", .inForce)]⟩
+noncomputable def «lei-4191-1962».a278 : Art := ⟨"279", .inForce, []⟩
+noncomputable def «lei-4191-1962».a279 : Art := ⟨"280", .inForce, []⟩
+noncomputable def «lei-4191-1962».a280 : Art := ⟨"281", .inForce, []⟩
+noncomputable def «lei-4191-1962».a281 : Art := ⟨"282", .inForce, []⟩
+noncomputable def «lei-4191-1962».a282 : Art := ⟨"283", .inForce, []⟩
+noncomputable def «lei-4191-1962».a283 : Art := ⟨"284", .inForce, []⟩
+noncomputable def «lei-4191-1962».a284 : Art := ⟨"285", .inForce, []⟩
+noncomputable def «lei-4191-1962».a285 : Art := ⟨"286", .inForce, []⟩
+noncomputable def «lei-4191-1962».a286 : Art := ⟨"287", .inForce, []⟩
+noncomputable def «lei-4191-1962».a287 : Art := ⟨"288", .vetoed, [("I", .vetoed), ("II", .vetoed), ("pu", .vetoed)]⟩
+noncomputable def «lei-4191-1962».a288 : Art := ⟨"289", .inForce, []⟩
+noncomputable def «lei-4191-1962».act : Act := ⟨"lei-4191-1962", .inForce, 1962, [«lei-4191-1962».a0, «lei-4191-1962».a1, «lei-4191-1962».a2, «lei-4191-1962».a3, «lei-4191-1962».a4, «lei-4191-1962».a5, «lei-4191-1962».a6, «lei-4191-1962».a7, «lei-4191-1962».a8, «lei-4191-1962».a9, «lei-4191-1962».a10, «lei-4191-1962».a11, «lei-4191-1962».a12, «lei-4191-1962».a13, «lei-4191-1962».a14, «lei-4191-1962».a15, «lei-4191-1962».a16, «lei-4191-1962».a17, «lei-4191-1962».a18, «lei-4191-1962».a19, «lei-4191-1962».a20, «lei-4191-1962».a21, «lei-4191-1962».a22, «lei-4191-1962».a23, «lei-4191-1962».a24, «lei-4191-1962».a25, «lei-4191-1962».a26, «lei-4191-1962».a27, «lei-4191-1962».a28, «lei-4191-1962».a29, «lei-4191-1962».a30, «lei-4191-1962».a31, «lei-4191-1962».a32, «lei-4191-1962».a33, «lei-4191-1962».a34, «lei-4191-1962».a35, «lei-4191-1962».a36, «lei-4191-1962».a37, «lei-4191-1962».a38, «lei-4191-1962».a39, «lei-4191-1962».a40, «lei-4191-1962».a41, «lei-4191-1962».a42, «lei-4191-1962».a43, «lei-4191-1962».a44, «lei-4191-1962».a45, «lei-4191-1962».a46, «lei-4191-1962».a47, «lei-4191-1962».a48, «lei-4191-1962».a49, «lei-4191-1962».a50, «lei-4191-1962».a51, «lei-4191-1962».a52, «lei-4191-1962».a53, «lei-4191-1962».a54, «lei-4191-1962».a55, «lei-4191-1962».a56, «lei-4191-1962».a57, «lei-4191-1962».a58, «lei-4191-1962».a59, «lei-4191-1962».a60, «lei-4191-1962».a61, «lei-4191-1962».a62, «lei-4191-1962».a63, «lei-4191-1962».a64, «lei-4191-1962».a65, «lei-4191-1962».a66, «lei-4191-1962».a67, «lei-4191-1962».a68, «lei-4191-1962».a69, «lei-4191-1962».a70, «lei-4191-1962».a71, «lei-4191-1962».a72, «lei-4191-1962».a73, «lei-4191-1962».a74, «lei-4191-1962».a75, «lei-4191-1962».a76, «lei-4191-1962».a77, «lei-4191-1962».a78, «lei-4191-1962».a79, «lei-4191-1962».a80, «lei-4191-1962».a81, «lei-4191-1962».a82, «lei-4191-1962».a83, «lei-4191-1962».a84, «lei-4191-1962».a85, «lei-4191-1962».a86, «lei-4191-1962».a87, «lei-4191-1962».a88, «lei-4191-1962».a89, «lei-4191-1962».a90, «lei-4191-1962».a91, «lei-4191-1962».a92, «lei-4191-1962».a93, «lei-4191-1962».a94, «lei-4191-1962».a95, «lei-4191-1962».a96, «lei-4191-1962».a97, «lei-4191-1962».a98, «lei-4191-1962».a99, «lei-4191-1962».a100, «lei-4191-1962».a101, «lei-4191-1962».a102, «lei-4191-1962».a103, «lei-4191-1962».a104, «lei-4191-1962».a105, «lei-4191-1962».a106, «lei-4191-1962».a107, «lei-4191-1962».a108, «lei-4191-1962».a109, «lei-4191-1962».a110, «lei-4191-1962».a111, «lei-4191-1962».a112, «lei-4191-1962».a113, «lei-4191-1962».a114, «lei-4191-1962».a115, «lei-4191-1962».a116, «lei-4191-1962».a117, «lei-4191-1962».a118, «lei-4191-1962».a119, «lei-4191-1962».a120, «lei-4191-1962».a121, «lei-4191-1962».a122, «lei-4191-1962».a123, «lei-4191-1962».a124, «lei-4191-1962».a125, «lei-4191-1962».a126, «lei-4191-1962».a127, «lei-4191-1962».a128, «lei-4191-1962».a129, «lei-4191-1962».a130, «lei-4191-1962».a131, «lei-4191-1962».a132, «lei-4191-1962».a133, «lei-4191-1962».a134, «lei-4191-1962».a135, «lei-4191-1962».a136, «lei-4191-1962».a137, «lei-4191-1962».a138, «lei-4191-1962».a139, «lei-4191-1962».a140, «lei-4191-1962».a141, «lei-4191-1962».a142, «lei-4191-1962».a143, «lei-4191-1962».a144, «lei-4191-1962».a145, «lei-4191-1962».a146, «lei-4191-1962».a147, «lei-4191-1962».a148, «lei-4191-1962».a149, «lei-4191-1962».a150, «lei-4191-1962».a151, «lei-4191-1962».a152, «lei-4191-1962».a153, «lei-4191-1962».a154, «lei-4191-1962».a155, «lei-4191-1962».a156, «lei-4191-1962».a157, «lei-4191-1962».a158, «lei-4191-1962».a159, «lei-4191-1962».a160, «lei-4191-1962».a161, «lei-4191-1962».a162, «lei-4191-1962».a163, «lei-4191-1962».a164, «lei-4191-1962».a165, «lei-4191-1962».a166, «lei-4191-1962».a167, «lei-4191-1962».a168, «lei-4191-1962».a169, «lei-4191-1962».a170, «lei-4191-1962».a171, «lei-4191-1962».a172, «lei-4191-1962».a173, «lei-4191-1962».a174, «lei-4191-1962».a175, «lei-4191-1962».a176, «lei-4191-1962».a177, «lei-4191-1962».a178, «lei-4191-1962».a179, «lei-4191-1962».a180, «lei-4191-1962».a181, «lei-4191-1962».a182, «lei-4191-1962».a183, «lei-4191-1962».a184, «lei-4191-1962».a185, «lei-4191-1962».a186, «lei-4191-1962».a187, «lei-4191-1962».a188, «lei-4191-1962».a189, «lei-4191-1962».a190, «lei-4191-1962».a191, «lei-4191-1962».a192, «lei-4191-1962».a193, «lei-4191-1962».a194, «lei-4191-1962».a195, «lei-4191-1962».a196, «lei-4191-1962».a197, «lei-4191-1962».a198, «lei-4191-1962».a199, «lei-4191-1962».a200, «lei-4191-1962».a201, «lei-4191-1962».a202, «lei-4191-1962».a203, «lei-4191-1962».a204, «lei-4191-1962».a205, «lei-4191-1962».a206, «lei-4191-1962».a207, «lei-4191-1962».a208, «lei-4191-1962».a209, «lei-4191-1962».a210, «lei-4191-1962».a211, «lei-4191-1962».a212, «lei-4191-1962».a213, «lei-4191-1962».a214, «lei-4191-1962».a215, «lei-4191-1962».a216, «lei-4191-1962».a217, «lei-4191-1962».a218, «lei-4191-1962».a219, «lei-4191-1962».a220, «lei-4191-1962».a221, «lei-4191-1962».a222, «lei-4191-1962».a223, «lei-4191-1962».a224, «lei-4191-1962».a225, «lei-4191-1962».a226, «lei-4191-1962».a227, «lei-4191-1962».a228, «lei-4191-1962».a229, «lei-4191-1962».a230, «lei-4191-1962».a231, «lei-4191-1962».a232, «lei-4191-1962».a233, «lei-4191-1962».a234, «lei-4191-1962».a235, «lei-4191-1962».a236, «lei-4191-1962».a237, «lei-4191-1962».a238, «lei-4191-1962».a239, «lei-4191-1962».a240, «lei-4191-1962».a241, «lei-4191-1962».a242, «lei-4191-1962».a243, «lei-4191-1962».a244, «lei-4191-1962».a245, «lei-4191-1962».a246, «lei-4191-1962».a247, «lei-4191-1962».a248, «lei-4191-1962».a249, «lei-4191-1962».a250, «lei-4191-1962».a251, «lei-4191-1962».a252, «lei-4191-1962».a253, «lei-4191-1962».a254, «lei-4191-1962».a255, «lei-4191-1962».a256, «lei-4191-1962».a257, «lei-4191-1962».a258, «lei-4191-1962».a259, «lei-4191-1962».a260, «lei-4191-1962».a261, «lei-4191-1962».a262, «lei-4191-1962».a263, «lei-4191-1962».a264, «lei-4191-1962».a265, «lei-4191-1962».a266, «lei-4191-1962».a267, «lei-4191-1962».a268, «lei-4191-1962».a269, «lei-4191-1962».a270, «lei-4191-1962».a271, «lei-4191-1962».a272, «lei-4191-1962».a273, «lei-4191-1962».a274, «lei-4191-1962».a275, «lei-4191-1962».a276, «lei-4191-1962».a277, «lei-4191-1962».a278, «lei-4191-1962».a279, «lei-4191-1962».a280, «lei-4191-1962».a281, «lei-4191-1962».a282, «lei-4191-1962».a283, «lei-4191-1962».a284, «lei-4191-1962».a285, «lei-4191-1962».a286, «lei-4191-1962».a287, «lei-4191-1962».a288]⟩
+
+end BrLaw.S.lei_4

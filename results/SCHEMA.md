@@ -1,0 +1,55 @@
+# results/ schema
+
+Every file holds one row per fault with these columns (the splits hold a subset of the rows).
+
+| column | meaning |
+|---|---|
+| `id` | stable id of the fault (hash of kind, place and words) |
+| `family` | reference, structure, text, logic or currency |
+| `kind` | the fault's kind (FaultKind in BrLaw/Kernel/Fault.lean) |
+| `basis` | proved: the Lean kernel checks the evidence against the structure; mechanical: found by a fixed check of the words, recorded but not proved; reading: found by one reading and confirmed by a second, independent one |
+| `citation` | the dispositivo that holds the faulty words, as a reader cites it |
+| `provision_id` | the same place as <act key>#<article>/<path> (path empty for the caput) |
+| `act` | act key: lei-8078-1990, lc-123-2006, dl-5452-1943, mp-2158-35-2001, cf-1988, adct-1988 |
+| `article` | article designation |
+| `path` | dispositivo path below the caput: p1 is § 1º, pu the parágrafo único, I an inciso, I/a an alínea |
+| `official_url` | the act's compiled text on planalto.gov.br |
+| `words` | the exact words the fault is about, from the official text |
+| `context` | the dispositivo's own words (for reading faults) |
+| `target_citation` | for reference faults: the place the words cite |
+| `target_id` | the same as <act key>#<article>/<path> |
+| `other` | for logic faults: the other dispositivo involved, when there is one |
+| `explanation` | one line on what is wrong |
+| `severity` | for reading faults: high, medium or low |
+| `end_date` | for expired or sunset faults: when the term ended |
+| `in_force` | whether the dispositivo holding the words is in force (false only for a provision whose own term ran out) |
+| `evidence_form` | the Evidence constructor used in Lean (noArt, noSub, inactive, actInactive, yearSlip, duplicate, uniqueAnd, loneFirst, parens, mentions, reading) |
+| `lean_decl` | where the fault is stated in Lean: the list and the position in it |
+| `lean_file` | the Lean file |
+| `screen_note` | note from the hand check of a sample of logic faults |
+| `featured` | true for the faults shown in the film Logical errors in Brazilian law |
+
+## Files
+
+| file | rows |
+|---|---|
+| `by-family/currency.csv` | 5984 |
+| `by-family/currency.jsonl` | 5984 |
+| `by-family/logic.csv` | 50 |
+| `by-family/logic.jsonl` | 50 |
+| `by-family/reference.csv` | 1891 |
+| `by-family/reference.jsonl` | 1891 |
+| `by-family/structure.csv` | 183 |
+| `by-family/structure.jsonl` | 183 |
+| `by-family/text.csv` | 2022 |
+| `by-family/text.jsonl` | 2022 |
+| `faults.csv` | 10130 |
+| `faults.jsonl` | 10130 |
+| `logical.csv` | 50 |
+| `logical.jsonl` | 50 |
+| `mechanical.csv` | 2276 |
+| `mechanical.jsonl` | 2276 |
+| `proved.csv` | 1887 |
+| `proved.jsonl` | 1887 |
+
+`summary.json` / `summary.csv`: counts by family, kind and basis. `faults.sqlite`: tables `faults` and `summary`.
