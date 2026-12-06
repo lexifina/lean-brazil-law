@@ -156,6 +156,15 @@ the words it rests on. A fault found in reading saw one article at a time. The `
 check of a random sample of logic faults (`data/screen.jsonl`); those that did not hold were removed. Planalto's compiled text does not replace the
 text published in the Diário Oficial da União; where they differ, the published text prevails.
 
+## Mais / More
+
+- [Blog post](https://lexifina.com/blog/logical-errors-in-brazilian-law): the logic faults found while writing Brazilian federal law in Lean, and a bill on the BPC benefit linted in Lean and fixed step by step
+- [Visualisations](visualisations/): charts of the faults found
+
+## Vídeo / Video
+
+https://github.com/user-attachments/assets/86113348-f04e-47ec-948a-e320cc4ea442
+
 ## Licença / Licence
 
 CC0 1.0 Universal (dedicação ao domínio público); ver `LICENSE`. Os textos legais citados são atos oficiais, que a lei
