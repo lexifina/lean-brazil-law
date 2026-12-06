@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faults in Brazilian federal law: where they are and what kind</title>
+<style>
+:root{color-scheme:light;--bg:#f9f9f9;--surf:#ffffff;--ink:#191919;--ink2:#666666;--grid:#e7e7e7;--axis:#c2c2c2;--ring:rgba(11,11,11,.10);
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--sgray:#b4b4b4;--link:#1b64be;--ok:#006c10;--bad:#b42318;--warn:#8a5a00}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0b0b0b;--surf:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--ring:rgba(255,255,255,.10);
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--sgray:#5c5c5c;--link:#84b9f3;--ok:#53c556;--bad:#f0887f;--warn:#f2b84b}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1100px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:26px;line-height:1.25;margin:0 0 6px;font-weight:650}
+h2{font-size:20px;margin:44px 0 8px;font-weight:650}
+h3{font-size:16px;margin:26px 0 6px;font-weight:600}
+p{margin:8px 0;max-width:78ch}ul,ol{max-width:80ch;padding-left:22px}li{margin:4px 0}
+a{color:var(--link)}.muted{color:var(--ink2)}.meta{color:var(--ink2);margin:0 0 18px}
+.card{background:var(--surf);border:1px solid var(--ring);border-radius:10px;padding:14px 16px 12px;margin:14px 0;min-width:0}
+.card-head{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.card-head h3{margin:0 0 2px}.take{margin:0 0 8px;color:var(--ink)}.note{font-size:13px;color:var(--ink2);margin:6px 0 0}
+.tools{display:flex;gap:6px;flex:none;flex-wrap:wrap;justify-content:flex-end}
+.tbtn,.mswitch button{flex:none;font:inherit;font-size:13px;border:1px solid var(--axis);background:transparent;color:var(--ink);border-radius:999px;padding:3px 12px;cursor:pointer}
+.mswitch{display:inline-flex;gap:0}.mswitch button{border-radius:0;margin-left:-1px}.mswitch button:first-child{border-radius:999px 0 0 999px;margin-left:0}
+.mswitch button:last-child{border-radius:0 999px 999px 0}.mswitch button[aria-pressed=true]{background:var(--ink);color:var(--surf);border-color:var(--ink)}
+.tbtn:focus-visible,.row:focus-visible,.mswitch button:focus-visible,td.cell:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.plot{width:100%;min-width:0;overflow:hidden}
+.plot svg{display:block;font:12px system-ui,-apple-system,"Segoe UI",sans-serif}
+.grid{stroke:var(--grid);stroke-width:1}.axis{stroke:var(--axis);stroke-width:1}
+.tick{fill:var(--ink2);font-variant-numeric:tabular-nums}.rlab{fill:var(--ink)}.rmain{font-weight:600}.rsub{fill:var(--ink2)}
+.endlab{fill:var(--ink);font-variant-numeric:tabular-nums}
+.hit{fill:transparent}.row:hover .hit{fill:var(--grid);fill-opacity:.45}.row{outline:none}
+.link{fill-opacity:.42}.link:hover{fill-opacity:.7}.node{fill:var(--ink2)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 10px;font-size:13px;color:var(--ink2);padding:0;list-style:none}
+.legend li{display:inline-flex;align-items:center;gap:6px;margin:0}.sw{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 4px;font-size:14px}
+.filters label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--axis);border-radius:999px;padding:4px 12px;cursor:pointer}
+.filters input{margin:0;accent-color:var(--s1)}
+.tip{position:fixed;z-index:10;display:none;pointer-events:none;background:var(--surf);color:var(--ink);border:1px solid var(--ring);border-radius:8px;
+box-shadow:0 4px 18px rgba(0,0,0,.14);padding:8px 10px;font-size:12px;max-width:340px}
+.tip-title{font-weight:600;margin-bottom:4px;line-height:1.35}.tip-row{display:flex;gap:8px;align-items:center;line-height:1.6;color:var(--ink2)}
+.tip-row.on{color:var(--ink)}.tip-key{width:12px;height:2px;flex:none}.tip-val{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tablewrap{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;font-size:13px;width:100%}th,td{padding:5px 8px;border-bottom:1px solid var(--grid);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--ink2);font-size:12px}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.kind{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;white-space:nowrap}
+td.fam{font-weight:600}tr.famstart td{border-top:1px solid var(--axis)}td.what{color:var(--ink2);min-width:220px}
+td.cell{min-width:64px}.heat td.cell{border-bottom:2px solid var(--surf);border-left:2px solid var(--surf)}
+td.strong{font-weight:600}.sub{color:var(--ink2);font-family:system-ui,sans-serif;font-size:12px;white-space:normal}
+.pill{display:inline-flex;align-items:center;height:20px;line-height:20px;padding:0 8px;border-radius:999px;font-size:12px;white-space:nowrap;border:1px solid currentColor}
+.pill.ok{color:var(--ok)}.pill.bad{color:var(--bad)}.pill.warn{color:var(--warn)}.pill.muted{color:var(--ink2)}
+.findings li{margin:7px 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media (max-width:760px){.cols{grid-template-columns:1fr}}
+dl.defs{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:14px;max-width:90ch}dl.defs dt{font-weight:600}dl.defs dd{margin:0}
+@media (max-width:560px){main{padding:18px 12px 60px}h1{font-size:22px}dl.defs{grid-template-columns:1fr}dl.defs dd{margin-bottom:6px}td.what{min-width:160px}.card-head{flex-wrap:wrap}}
+.scroll{max-height:560px;overflow:auto;border:1px solid var(--grid);border-radius:8px}
+.scroll thead th{position:sticky;top:0;background:var(--surf)}
+</style></head><body><main>
+<h1>Faults in Brazilian federal law: where they are and what kind</h1>
+<p class="meta">The results in this repository: the 1988 Constitution with the ADCT and the federal laws, decree-laws and provisional measures in force, from Planalto&#x27;s compiled texts read on 5 December 2026. 10,130 faults on 307,757 provisions in force. Analysis of 6 December 2026.</p>
+
+<h2>Main findings</h2>
+<ul class="findings">
+<li>10,130 faults on 307,757 provisions in force: 32.9 per 1,000.</li>
+<li>Decree-laws (decretos-leis) have the highest rate, 52.3 per 1,000; codes and the CLT (códigos) the lowest, 7.4.</li>
+<li>Currency faults are 59% of the whole: expired 2,491, sunset 2,005, staleName 1,099, staleCurrency 389.</li>
+<li>19% of faults are proved in Lean, all of them reference or structure faults. Text, logic and currency faults rest on reading, apart from amounts in a former currency, found by a fixed check.</li>
+<li>50 logic faults: numericInconsistency 32, contradiction 18. Ordinary laws hold 36 of them.</li>
+<li>The Constitution&#x27;s 275 articles were read; the first reading flagged nothing in them and none of their checked references fails.</li>
+</ul>
+
+<h2>1. Where the faults are</h2>
+<p>A provision is an article or one of its subdivisions in force, from the structure files (<code>BrLaw/S</code>): 114,375 articles and 193,382 subdivisions below them in 12,786 acts. Rates divide each part's faults by its provisions.</p>
+<p class="note">Proved: a theorem Lean's kernel checks from the official structure. Check: a fixed check of the words, recorded but not proved. Reading: a reading confirmed by a second, independent reading (reference, text and currency families). Logic: the logic family, all from reading.</p>
+<div class="card chart" id="c-part" data-m="rate"><div class="card-head"><div><h3>Faults by part of the law</h3><p class="take" data-show="rate">Decree-laws (decretos-leis) have the highest rate, 52.3 per 1,000; codes and the CLT (códigos) the lowest, 7.4.</p><p class="take" data-show="count" hidden>Ordinary laws hold 67% of all faults.</p></div><div class="tools"><div class="mswitch" role="group" aria-label="Measure"><button type="button" data-m="rate" aria-pressed="true">Per 1,000</button><button type="button" data-m="count" aria-pressed="false">Faults</button></div><button class="tbtn" type="button" aria-pressed="false">Table</button></div></div><ul class="legend"><li><span class="sw" style="background:var(--s1)"></span>Proved in Lean</li><li><span class="sw" style="background:var(--s2)"></span>Check, not proved</li><li><span class="sw" style="background:var(--s3)"></span>Reading (other families)</li><li><span class="sw" style="background:var(--s4)"></span>Logic (reading)</li></ul><div class="plot"></div><p class="note">* fewer than 2,000 provisions: rates are unstable. Codes: the 14 codes in force and the CLT, listed in section 4. 2,005 sunset faults sit on provisions whose own term has ended, outside the provisions in force; they are counted in the rates all the same.</p></div>
+<div class="card chart" id="c-fampart" data-m="rate"><div class="card-head"><div><h3>Faults by family and part of the law</h3><p class="take" data-show="rate">Currency faults set the rate: 27.0 per 1,000 in decree-laws. Reference faults are densest in provisional measures (10.4); logic faults are rare everywhere.</p><p class="take" data-show="count" hidden>5,984 of the 10,130 faults are currency faults, 59%; 1,891 are reference faults.</p></div><div class="tools"><div class="mswitch" role="group" aria-label="Measure"><button type="button" data-m="rate" aria-pressed="true">Per 1,000</button><button type="button" data-m="count" aria-pressed="false">Faults</button></div><button class="tbtn" type="button" aria-pressed="false">Table</button></div></div><div class="plot"></div><p class="note">* fewer than 2,000 provisions. Shading is logarithmic, by the measure shown. Last column: all parts together.</p></div>
+
+<h2>2. What kind of fault</h2>
+<div class="card chart" id="c-matrix"><div class="card-head"><div><h3>Family × kind, by how the fault is known</h3><p class="take">Only reference and structure faults are proved. expired is the largest kind (2,491); every text, logic and currency fault but former-currency amounts rests on reading.</p></div><div class="tools"></div></div><div class="plot"></div><p class="note">All 10,130 faults. What it is: from README.md (English section and the Portuguese family table). Shading is logarithmic.</p></div>
+<div class="card chart" id="c-logic"><div class="card-head"><div><h3>Logic faults by kind and part of the law</h3><p class="take">50 logic faults in 2 kinds; ordinary laws hold 36 of them.</p></div><div class="tools"></div></div><div class="plot"></div><p class="note">Parts with at least one logic fault. Shading is logarithmic.</p></div>
+<div class="card chart" id="c-proof"><div class="card-head"><div><h3>Where proofs are possible</h3><p class="take">19% of faults are proved: 90% of reference faults and every structure fault, and no text, logic or currency fault.</p></div><div class="tools"><button class="tbtn" type="button" aria-pressed="false">Table</button></div></div><ul class="legend"><li><span class="sw" style="background:var(--s1)"></span>Proved in Lean</li><li><span class="sw" style="background:var(--s2)"></span>Check, not proved</li><li><span class="sw" style="background:var(--s3)"></span>Reading (other families)</li><li><span class="sw" style="background:var(--s4)"></span>Logic (reading)</li></ul><div class="plot"></div><p class="note">First five rows: families; the rest: parts of the law. End label: share proved. A proof needs the evidence in the structure (a missing article, a repealed provision, a duplicate designation, parentheses that do not close). A wrong word, a spent deadline or two clashing rules can only be read.</p></div>
+
+<h2>3. How the faults were checked</h2>
+<p>No new hand check was made for this page. The repository records these checks:</p>
+<ul>
+<li>Logic faults: 30 of the 53 found were drawn at random (seed 2026) and read by hand against the official text; 27 held, a precision of 90%. The 3 that did not were removed, leaving 50. Notes are in <code>data/screen.jsonl</code> and the <code>screen_note</code> column.</li>
+<li>Proved faults: 800, in 8 random samples, were re-checked against Planalto's pages with separate code (<code>tools/recheck.py</code>); 797 were confirmed, and the other 3 hold when read by hand.</li>
+<li>Text and currency faults were confirmed by a second, independent reading, not by hand.</li>
+</ul>
+
+<h2>4. Method</h2>
+<ul>
+<li>Faults: <code>results/faults.parquet</code> (10,130 rows), every fault counted, including those on words no longer in effect.</li>
+<li>Provisions in force: articles and the subdivisions below them with status in force, counted from the generated structure files. Acts with no article in force add nothing.</li>
+<li>Parts of the law: from each act's key and the catalogue (<code>data/catalogue.jsonl</code>). Codes: the 14 codes in force and the Consolidação das Leis do Trabalho: Código Penal Militar (dl-1001-1969), Código de Processo Penal Militar (dl-1002-1969), Código de Mineração (dl-227-1967), Código Penal (dl-2848-1940), Código de Processo Penal (dl-3689-1941), Consolidação das Leis do Trabalho (dl-5452-1943), Código Civil (lei-10406-2002), Código Florestal (lei-12651-2012), Código de Processo Civil (lei-13105-2015), Código Brasileiro de Telecomunicações (lei-4117-1962), Código Eleitoral (lei-4737-1965), Código Tributário Nacional (lei-5172-1966), Código Brasileiro de Aeronáutica (lei-7565-1986), Código de Defesa do Consumidor (lei-8078-1990), Código de Trânsito Brasileiro (lei-9503-1997). They are counted here, not among the ordinary laws or decree-laws that enacted them.</li>
+<li>Bases: proved, check and reading as in <code>results/SCHEMA.md</code>; logic faults are shown apart from the other reading faults.</li>
+</ul>
+</main>
+<script>window.DATA={"country": "brazil", "total": 10130, "parts": [{"id": "cf", "name": "Constitution", "native": "Constituição", "prov": 2680, "articles": 275, "acts": 1, "proved": 0, "mechanical": 0, "reading": 0, "logic": 0, "reference": 0, "structure": 0, "text": 0, "currency": 0, "notinforce": 0}, {"id": "adct", "name": "Transitional provisions", "native": "ADCT", "prov": 649, "articles": 132, "acts": 1, "proved": 2, "mechanical": 0, "reading": 61, "logic": 0, "reference": 2, "structure": 0, "text": 3, "currency": 58, "notinforce": 23}, {"id": "code", "name": "Codes and the CLT", "native": "códigos", "prov": 22541, "articles": 7880, "acts": 15, "proved": 20, "mechanical": 1, "reading": 144, "logic": 2, "reference": 19, "structure": 5, "text": 67, "currency": 74, "notinforce": 5}, {"id": "lc", "name": "Complementary laws", "native": "leis complementares", "prov": 16728, "articles": 3739, "acts": 216, "proved": 43, "mechanical": 0, "reading": 257, "logic": 0, "reference": 49, "structure": 8, "text": 52, "currency": 191, "notinforce": 77}, {"id": "lei", "name": "Ordinary laws", "native": "leis ordinárias", "prov": 209694, "articles": 76502, "acts": 9476, "proved": 1379, "mechanical": 230, "reading": 5109, "logic": 36, "reference": 1406, "structure": 102, "text": 1031, "currency": 4179, "notinforce": 1401}, {"id": "ldl", "name": "Delegated laws", "native": "leis delegadas", "prov": 360, "articles": 150, "acts": 8, "proved": 5, "mechanical": 0, "reading": 16, "logic": 0, "reference": 6, "structure": 0, "text": 2, "currency": 13, "notinforce": 2}, {"id": "dl", "name": "Decree-laws", "native": "decretos-leis", "prov": 52122, "articles": 24703, "acts": 2995, "proved": 408, "mechanical": 158, "reading": 2150, "logic": 12, "reference": 378, "structure": 68, "text": 864, "currency": 1406, "notinforce": 470}, {"id": "mp", "name": "Provisional measures", "native": "medidas provisórias", "prov": 2983, "articles": 994, "acts": 74, "proved": 30, "mechanical": 0, "reading": 67, "logic": 0, "reference": 31, "structure": 0, "text": 3, "currency": 63, "notinforce": 27}], "matrix": [{"family": "reference", "kind": "refToInactive", "what": "cites a provision that is revoked, vetoed or past its term", "proved": 1641, "mechanical": 0, "reading": 0, "total": 1641}, {"family": "reference", "kind": "wrongReference", "what": "a reference that exists but cannot be the one meant", "proved": 0, "mechanical": 0, "reading": 187, "total": 187}, {"family": "reference", "kind": "danglingRef", "what": "cites a provision, article or act that does not exist", "proved": 46, "mechanical": 0, "reading": 0, "total": 46}, {"family": "reference", "kind": "wrongYear", "what": "a citation with the wrong year", "proved": 17, "mechanical": 0, "reading": 0, "total": 17}, {"family": "structure", "kind": "unbalancedParens", "what": "parentheses that do not close", "proved": 105, "mechanical": 0, "reading": 0, "total": 105}, {"family": "structure", "kind": "duplicateDesignation", "what": "two provisions with one designation", "proved": 56, "mechanical": 0, "reading": 0, "total": 56}, {"family": "structure", "kind": "uniqueWithNumbered", "what": "a parágrafo único beside numbered paragraphs", "proved": 16, "mechanical": 0, "reading": 0, "total": 16}, {"family": "structure", "kind": "loneFirstParagraph", "what": "a § 1º standing alone", "proved": 6, "mechanical": 0, "reading": 0, "total": 6}, {"family": "text", "kind": "draftingError", "what": "a drafting error: wrong word, missing word, agreement", "proved": 0, "mechanical": 0, "reading": 2022, "total": 2022}, {"family": "logic", "kind": "numericInconsistency", "what": "numbers that do not agree", "proved": 0, "mechanical": 0, "reading": 32, "total": 32}, {"family": "logic", "kind": "contradiction", "what": "a contradiction", "proved": 0, "mechanical": 0, "reading": 18, "total": 18}, {"family": "currency", "kind": "expired", "what": "a deadline already passed, read as a current duty", "proved": 0, "mechanical": 0, "reading": 2491, "total": 2491}, {"family": "currency", "kind": "sunset", "what": "a provision whose own term has ended", "proved": 0, "mechanical": 0, "reading": 2005, "total": 2005}, {"family": "currency", "kind": "staleName", "what": "a body named by a name that no longer exists", "proved": 0, "mechanical": 0, "reading": 1099, "total": 1099}, {"family": "currency", "kind": "staleCurrency", "what": "an amount in a former currency", "proved": 0, "mechanical": 389, "reading": 0, "total": 389}], "logic": [{"kind": "numericInconsistency", "cf": 0, "adct": 0, "code": 0, "lc": 0, "lei": 23, "ldl": 0, "dl": 9, "mp": 0, "n": 32}, {"kind": "contradiction", "cf": 0, "adct": 0, "code": 2, "lc": 0, "lei": 13, "ldl": 0, "dl": 3, "mp": 0, "n": 18}], "logic_kinds": ["numericInconsistency", "contradiction"], "basis_family": [{"name": "reference", "proved": 1704, "mechanical": 0, "reading": 187, "logic": 0}, {"name": "structure", "proved": 183, "mechanical": 0, "reading": 0, "logic": 0}, {"name": "text", "proved": 0, "mechanical": 0, "reading": 2022, "logic": 0}, {"name": "logic", "proved": 0, "mechanical": 0, "reading": 0, "logic": 50}, {"name": "currency", "proved": 0, "mechanical": 389, "reading": 5595, "logic": 0}], "by_group": {"proved": 1887, "mechanical": 389, "reading": 7804, "logic": 50}, "prov_total": 307757, "articles_total": 114375, "acts_total": 12786, "notinforce": {"sunset": 2005}, "codes": [["dl-1001-1969", "Código Penal Militar"], ["dl-1002-1969", "Código de Processo Penal Militar"], ["dl-227-1967", "Código de Mineração"], ["dl-2848-1940", "Código Penal"], ["dl-3689-1941", "Código de Processo Penal"], ["dl-5452-1943", "Consolidação das Leis do Trabalho"], ["lei-10406-2002", "Código Civil"], ["lei-12651-2012", "Código Florestal"], ["lei-13105-2015", "Código de Processo Civil"], ["lei-4117-1962", "Código Brasileiro de Telecomunicações"], ["lei-4737-1965", "Código Eleitoral"], ["lei-5172-1966", "Código Tributário Nacional"], ["lei-7565-1986", "Código Brasileiro de Aeronáutica"], ["lei-8078-1990", "Código de Defesa do Consumidor"], ["lei-9503-1997", "Código de Trânsito Brasileiro"]], "severity_none": 2276};</script>
+<script>// Shared chart helpers: plain SVG and HTML, no libraries. Exposes window.VZ.
+(function () {
+  'use strict';
+  const SVGNS = 'http://www.w3.org/2000/svg';
+  const fmt = (v) => Math.round(v).toLocaleString('en-US');
+  const fmt1 = (v) => (v === 0 ? '0' : v < 0.05 ? '<0.1' : v >= 100 ? v.toFixed(0) : v.toFixed(1));
+  const pct = (v) => (v * 100).toFixed(v < 0.1 && v > 0 ? 1 : 0) + '%';
+  const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const dark = () => matchMedia('(prefers-color-scheme: dark)').matches;
+  const el = (tag, attrs, parent) => {
+    const e = document.createElementNS(SVGNS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+  const h = (tag, cls, text, parent) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  };
+
+  // ---- tooltip ----
+  const tip = h('div', 'tip', null, document.body);
+  tip.setAttribute('role', 'tooltip');
+  function showTip(evt, title, lines, active) {
+    tip.replaceChildren();
+    h('div', 'tip-title', title, tip);
+    for (const [key, color, label, value] of lines || []) {
+      const row = h('div', 'tip-row' + (key === active ? ' on' : ''), null, tip);
+      const k = h('span', 'tip-key', null, row); k.style.background = color;
+      h('span', 'tip-val', value, row);
+      h('span', 'tip-lab', label, row);
+    }
+    tip.style.display = 'block';
+    let x, y;
+    if (evt.clientX != null && evt.type !== 'focus') { x = evt.clientX + 14; y = evt.clientY + 14; }
+    else { const r = evt.target.getBoundingClientRect(); x = r.left + 20; y = r.bottom + 6; }
+    const w = tip.offsetWidth, hh = tip.offsetHeight;
+    if (x + w > innerWidth - 8) x = Math.max(8, innerWidth - w - 8);
+    if (y + hh > innerHeight - 8) y = Math.max(8, y - hh - 28);
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  }
+  const hideTip = () => { tip.style.display = 'none'; };
+  addEventListener('scroll', hideTip, { passive: true });
+  function bindTip(node, title, lines, active) {
+    node.addEventListener('pointermove', (e) => showTip(e, title, lines, active));
+    node.addEventListener('pointerleave', hideTip);
+  }
+
+  // ---- text measuring ----
+  const cv = document.createElement('canvas').getContext('2d');
+  const FONT = '12px system-ui, -apple-system, "Segoe UI", sans-serif';
+  const FONTB = '600 12px system-ui, -apple-system, "Segoe UI", sans-serif';
+  function fit(text, px, font) {
+    cv.font = font || FONT;
+    if (cv.measureText(text).width <= px) return text;
+    let lo = 0, hi = text.length;
+    while (lo < hi) { const m = (lo + hi + 1) >> 1; if (cv.measureText(text.slice(0, m) + '…').width <= px) lo = m; else hi = m - 1; }
+    return text.slice(0, lo).trimEnd() + '…';
+  }
+  const textW = (t, font) => { cv.font = font || FONT; return cv.measureText(t).width; };
+
+  function segPath(x, y, w, hgt, roundEnd) {
+    const r = roundEnd ? Math.min(4, w / 2, hgt / 2) : 0;
+    if (!r) return `M${x},${y}h${w}v${hgt}h${-w}z`;
+    return `M${x},${y}h${w - r}a${r},${r} 0 0 1 ${r},${r}v${hgt - 2 * r}a${r},${r} 0 0 1 ${-r},${r}h${-(w - r)}z`;
+  }
+  function compact(v) {
+    if (v >= 1e6) return (v / 1e6).toFixed(1).replace(/\.0$/, '') + 'M';
+    if (v >= 10000) return Math.round(v / 1000) + 'K';
+    if (v >= 1000) return fmt(v);
+    return Number.isInteger(v) ? String(v) : fmt1(v);
+  }
+  function niceTicks(max, n, normalize) {
+    if (normalize) return n <= 3 ? [0, 0.5, 1] : [0, 0.25, 0.5, 0.75, 1];
+    const raw = max / n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw);
+    const out = []; for (let t = 0; t <= max + 1e-9; t += step) out.push(+t.toFixed(6));
+    return out;
+  }
+
+  // ---- horizontal stacked bars ----
+  // spec: rows, keys, colors, names, val(row,key), label(row)->[main, sub], title(row,total), normalize, fmtVal, endLabel, labelW, rowH, gapAfter
+  function hbar(box, spec) {
+    box.replaceChildren();
+    const W = Math.max(280, box.clientWidth);
+    const narrow = W < 560;
+    const labelW = Math.min(spec.labelW || 270, Math.round(W * (narrow ? 0.44 : 0.36)));
+    const right = spec.normalize ? 46 : 62;
+    const plotW = W - labelW - right - 10;
+    const rowH = spec.rowH || 24, barH = 14, top = 6, axisH = 24;
+    const gaps = [].concat(spec.gapAfter == null ? [] : spec.gapAfter);
+    const yOf = (i) => top + i * rowH + gaps.filter((g) => i > g).length * 14;
+    const plotH = spec.rows.length * rowH + gaps.length * 14;
+    const H = top + plotH + axisH;
+    const svg = el('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': spec.aria || '' }, box);
+    const totals = spec.rows.map((r) => spec.keys.reduce((s, k) => s + spec.val(r, k), 0));
+    const max = spec.normalize ? 1 : Math.max(1e-9, ...totals);
+    const ticks = niceTicks(max, narrow ? 3 : 5, spec.normalize);
+    const x0 = labelW + 8;
+    for (const t of ticks) {
+      const x = x0 + (t / max) * plotW;
+      el('line', { x1: x, x2: x, y1: top - 2, y2: top + plotH, class: t === 0 ? 'axis' : 'grid' }, svg);
+      const tx = el('text', { x, y: H - 7, 'text-anchor': 'middle', class: 'tick' }, svg);
+      tx.textContent = spec.normalize ? Math.round(t * 100) + '%' : compact(t);
+    }
+    spec.rows.forEach((r, i) => {
+      const y = yOf(i);
+      const g = el('g', { tabindex: 0, class: 'row' }, svg);
+      const total = totals[i];
+      const lines = spec.keys.filter((k) => !spec.hideZero || spec.val(r, k)).map((k) => [k, spec.colors[k], spec.names[k], spec.fmtVal ? spec.fmtVal(spec.val(r, k), total, r) : fmt(spec.val(r, k))]);
+      const tt = spec.title(r, total);
+      g.setAttribute('aria-label', tt + '. ' + lines.map((l) => `${l[2]}: ${l[3]}`).join('; '));
+      el('rect', { x: 0, y, width: W, height: rowH, class: 'hit' }, g);
+      const [main, sub] = spec.label(r);
+      const lt = el('text', { x: 0, y: y + rowH / 2 + 4, class: 'rlab' }, g);
+      const mainFit = fit(main, labelW, FONTB);
+      const ts1 = el('tspan', { class: 'rmain' }, lt); ts1.textContent = mainFit;
+      const mw = textW(mainFit + ' ', FONTB);
+      if (sub && labelW - mw > 30) { const ts2 = el('tspan', { class: 'rsub' }, lt); ts2.textContent = ' ' + fit(sub, labelW - mw, FONT); }
+      let x = x0;
+      const segs = spec.keys.map((k) => [k, spec.val(r, k) / (spec.normalize ? (total || 1) : 1)]).filter((s) => s[1] > 0);
+      segs.forEach(([k, v], j) => {
+        const w = (v / max) * plotW;
+        const last = j === segs.length - 1;
+        const drawW = last ? w : Math.max(0.6, w - 2);
+        if (w > 0) {
+          const p = el('path', { d: segPath(x, y + (rowH - barH) / 2, Math.max(0.6, drawW), barH, last), fill: spec.colors[k], class: 'seg' }, g);
+          p.addEventListener('pointermove', (e) => showTip(e, tt, lines, k));
+        }
+        x += w;
+      });
+      if (spec.endLabel !== false) {
+        const et = el('text', { x: x0 + (spec.normalize ? plotW : (total / max) * plotW) + 6, y: y + rowH / 2 + 4, class: 'endlab' }, g);
+        et.textContent = spec.endLabel ? spec.endLabel(r, total) : compact(total);
+      }
+      g.addEventListener('pointermove', (e) => { if (!e.target.classList.contains('seg')) showTip(e, tt, lines, null); });
+      g.addEventListener('pointerleave', hideTip);
+      g.addEventListener('focus', (e) => showTip(e, tt, lines, null));
+      g.addEventListener('blur', hideTip);
+    });
+  }
+
+  // ---- table view ----
+  function tableView(box, head, rows) {
+    box.replaceChildren();
+    const wrap = h('div', 'tablewrap', null, box);
+    const t = h('table', 'data', null, wrap);
+    const tr = h('tr', null, null, h('thead', null, null, t));
+    head.forEach((c, i) => h('th', i ? 'num' : '', c, tr));
+    const tb = h('tbody', null, null, t);
+    for (const r of rows) { const row = h('tr', null, null, tb); r.forEach((c, i) => h('td', i ? 'num' : '', c, row)); }
+  }
+
+  // ---- sequential cell colour (log scale) ----
+  function ramp() {
+    return dark() ? ['#0f2a52', '#0e3d7e', '#1757ac', '#2370cd', '#338ced', '#6aabf1', '#9dc8f7']
+      : ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e'];
+  }
+  function cellColour(v, max) {
+    if (!v) return null;
+    const R = ramp();
+    const i = Math.max(0, Math.min(R.length - 1, Math.floor((Math.log(1 + v) / Math.log(1 + max)) * R.length)));
+    const ink = dark() ? (i >= 5 ? '#0b0b0b' : '#efefef') : (i >= 3 ? '#ffffff' : '#191919');
+    return [R[i], ink];
+  }
+  // heat grid: rows x cols, spec: rows, cols, rowLabel(r)->[main, sub], colLabel(c), val(r,c), cell(v,r,c)->text, title(r,c,v), extra: [{head, val(r)}]
+  function heat(box, spec) {
+    box.replaceChildren();
+    const wrap = h('div', 'tablewrap', null, box);
+    const t = h('table', 'heat', null, wrap);
+    const hr = h('tr', null, null, h('thead', null, null, t));
+    h('th', '', spec.corner || '', hr);
+    spec.cols.forEach((c) => h('th', 'num', spec.colLabel(c), hr));
+    (spec.extra || []).forEach((x) => h('th', 'num', x.head, hr));
+    const tb = h('tbody', null, null, t);
+    let max = 0;
+    for (const r of spec.rows) for (const c of spec.cols) max = Math.max(max, spec.val(r, c));
+    for (const r of spec.rows) {
+      const tr = h('tr', null, null, tb);
+      const [main, sub] = spec.rowLabel(r);
+      const td0 = h('td', spec.rowClass || 'kind', main, tr); if (sub) h('span', 'sub', ' ' + sub, td0);
+      for (const c of spec.cols) {
+        const v = spec.val(r, c);
+        const td = h('td', 'num cell', v ? spec.cell(v, r, c) : '', tr);
+        const col = cellColour(v, max); if (col) { td.style.background = col[0]; td.style.color = col[1]; }
+        td.tabIndex = v ? 0 : -1;
+        const tt = spec.title(r, c, v);
+        td.setAttribute('aria-label', tt);
+        bindTip(td, tt, null, null);
+        td.addEventListener('focus', (e) => showTip(e, tt, null, null)); td.addEventListener('blur', hideTip);
+      }
+      (spec.extra || []).forEach((x) => h('td', 'num' + (x.muted ? ' muted' : ''), x.val(r), tr));
+    }
+  }
+
+  // ---- two-column flow (sankey) ----
+  // spec: left [{k, n, sub}], right [{k, n, color}], links [{s, t, n}], colorOf(rightNode)
+  function flow(box, spec) {
+    box.replaceChildren();
+    const wrap = h('div', 'tablewrap', null, box);
+    const W = Math.max(620, box.clientWidth);
+    const total = spec.left.reduce((s, n) => s + n.n, 0);
+    const nodeW = 10, slot = 15, pad = 3;
+    const lW = Math.min(230, Math.round(W * 0.27)), rW = Math.min(290, Math.round(W * 0.34));
+    const xL = lW, xR = W - rW - nodeW;
+    const target = spec.height || 620;
+    const k = target / total;
+    const hgt = (n) => Math.max(2, n * k);
+    const place = (nodes) => { let y = 8; for (const n of nodes) { n.h = hgt(n.n); n.y = y; y += Math.max(n.h, slot) + pad; } return y; };
+    const L = spec.left.map((n) => ({ ...n })), R = spec.right.map((n) => ({ ...n }));
+    const HL = place(L), HR = place(R);
+    const H = Math.max(HL, HR) + 8;
+    const off = (HL - HR) / 2;
+    if (off > 0) R.forEach((n) => (n.y += off)); else L.forEach((n) => (n.y -= off));
+    const svg = el('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': spec.aria || '' }, wrap);
+    const byL = Object.fromEntries(L.map((n) => [n.k, n])), byR = Object.fromEntries(R.map((n) => [n.k, n]));
+    const outY = {}, inY = {};
+    L.forEach((n) => (outY[n.k] = n.y)); R.forEach((n) => (inY[n.k] = n.y));
+    const gl = el('g', {}, svg);
+    for (const l of spec.links) {
+      const a = byL[l.s], b = byR[l.t];
+      const th = Math.max(1, (l.n / a.n) * a.h), tr = Math.max(1, (l.n / b.n) * b.h);
+      const y0 = outY[l.s], y1 = inY[l.t];
+      outY[l.s] += (l.n / a.n) * a.h; inY[l.t] += (l.n / b.n) * b.h;
+      const x0 = xL + nodeW, x1 = xR, xm = (x0 + x1) / 2;
+      const d = `M${x0},${y0}C${xm},${y0} ${xm},${y1} ${x1},${y1}L${x1},${y1 + tr}C${xm},${y1 + tr} ${xm},${y0 + th} ${x0},${y0 + th}Z`;
+      const p = el('path', { d, fill: spec.colorOf(b), class: 'link' }, gl);
+      const tt = `${l.s} → ${l.t}`;
+      bindTip(p, tt, [[l.t, spec.colorOf(b), 'faults', fmt(l.n)]], null);
+    }
+    const lab = (x, y, anchor, main, sub, cls) => {
+      const t = el('text', { x, y, 'text-anchor': anchor, class: 'rlab' }, svg);
+      const a = el('tspan', { class: cls || 'rmain' }, t); a.textContent = main;
+      if (sub) { const b = el('tspan', { class: 'rsub' }, t); b.textContent = ' ' + sub; }
+    };
+    for (const n of L) {
+      const r = el('rect', { x: xL, y: n.y, width: nodeW, height: n.h, rx: 2, class: 'node' }, svg);
+      bindTip(r, `${n.k}: ${fmt(n.n)} faults`, null, null);
+      lab(xL - 6, n.y + Math.max(n.h, 10) / 2 + 4, 'end', fit(n.k, lW - 70, FONTB), fmt(n.n));
+    }
+    for (const n of R) {
+      const r = el('rect', { x: xR, y: n.y, width: nodeW, height: n.h, rx: 2, fill: spec.colorOf(n) }, svg);
+      bindTip(r, `${n.k}: ${fmt(n.n)} faults`, null, null);
+      lab(xR + nodeW + 6, n.y + Math.max(n.h, 10) / 2 + 4, 'start', fit(n.k, rW - 60, FONTB), fmt(n.n));
+    }
+  }
+
+  // ---- cards: a chart, an optional table view, an optional measure switch ----
+  const cards = [];
+  function card(id, render, table) {
+    const root = document.getElementById(id);
+    if (!root) return;
+    const box = root.querySelector('.plot');
+    const btn = root.querySelector('.tbtn');
+    let asTable = false;
+    const draw = () => (asTable && table ? table(box, root.dataset.m) : render(box, root.dataset.m));
+    if (btn) btn.addEventListener('click', () => { asTable = !asTable; btn.textContent = asTable ? 'Chart' : 'Table'; btn.setAttribute('aria-pressed', asTable); draw(); });
+    root.querySelectorAll('.mswitch button').forEach((b) => b.addEventListener('click', () => {
+      root.dataset.m = b.dataset.m;
+      root.querySelectorAll('.mswitch button').forEach((x) => x.setAttribute('aria-pressed', x === b));
+      root.querySelectorAll('[data-show]').forEach((x) => (x.hidden = x.dataset.show !== b.dataset.m));
+      draw();
+    }));
+    cards.push(draw);
+    draw();
+  }
+  const redraw = () => cards.forEach((f) => f());
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(redraw, 120); });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', redraw);
+
+  window.VZ = { fmt, fmt1, pct, css, dark, el, h, showTip, hideTip, bindTip, fit, segPath, hbar, compact, tableView, heat, cellColour, ramp, flow, card, redraw };
+})();
+
+// Cards of the Brazil and Romania pages. Data: window.DATA (country_<c>.json).
+(function () {
+  'use strict';
+  const { fmt, fmt1, pct, css, hbar, tableView, heat, card, h, cellColour, bindTip } = window.VZ;
+  const D = window.DATA;
+  const G = ['proved', 'mechanical', 'reading', 'logic'];
+  const GL = { proved: 'Proved in Lean', mechanical: 'Check, not proved', reading: 'Reading', logic: 'Logic (reading)' };
+  const FAMS = ['reference', 'structure', 'text', 'logic', 'currency'];
+  const COL = () => ({ proved: css('--s1'), mechanical: css('--s2'), reading: css('--s3'), logic: css('--s4') });
+  const sumG = (r) => G.reduce((s, k) => s + r[k], 0);
+  const share = (v, t) => `${fmt(v)} (${pct(v / (t || 1))})`;
+  const small = (r) => r.prov < 2000;
+  const lab = (r) => r.name + (small(r) ? '*' : '');
+
+  card('c-part', (box, m) => {
+    const rate = m === 'rate';
+    hbar(box, {
+      rows: D.parts, keys: G, colors: COL(), names: GL, labelW: 260,
+      val: (r, k) => (rate ? (r.prov ? (1000 * r[k]) / r.prov : 0) : r[k]),
+      fmtVal: (v) => (rate ? fmt1(v) + ' per 1,000' : fmt(v)),
+      label: (r) => [lab(r), r.native],
+      title: (r) => `${r.name} (${r.native}): ${fmt(sumG(r))} faults, ${fmt1((1000 * sumG(r)) / r.prov)} per 1,000 of ${fmt(r.prov)} provisions in ${fmt(r.acts)} acts`,
+      endLabel: (r, t) => (rate ? fmt1(t) : fmt(t)), aria: 'Faults by part of the law',
+    });
+  }, (box) => tableView(box, ['Part of the law', 'Acts', 'Provisions in force', 'Faults', 'Per 1,000', ...G.map((k) => GL[k])],
+    D.parts.map((r) => [`${r.name} (${r.native})`, fmt(r.acts), fmt(r.prov), fmt(sumG(r)), fmt1((1000 * sumG(r)) / r.prov), ...G.map((k) => fmt(r[k]))])));
+
+  card('c-fampart', (box, m) => {
+    const rate = m === 'rate';
+    const tot = (f) => D.parts.reduce((s, c) => s + c[f], 0);
+    heat(box, { rows: FAMS, cols: D.parts, corner: 'Family', rowClass: 'fam', colLabel: (c) => c.native + (small(c) ? '*' : ''), rowLabel: (f) => [f, ''],
+      val: (f, c) => (rate ? (1000 * c[f]) / c.prov : c[f]), cell: (v) => (rate ? fmt1(v) : fmt(v)),
+      title: (f, c) => `${c.name} (${c.native}), ${f}: ${fmt(c[f])} faults, ${fmt1((1000 * c[f]) / c.prov)} per 1,000 of ${fmt(c.prov)} provisions`,
+      extra: [{ head: 'All', val: (f) => (rate ? fmt1((1000 * tot(f)) / D.prov_total) : fmt(tot(f))) }] });
+  }, (box) => tableView(box, ['Part of the law', 'Provisions', ...FAMS], D.parts.map((c) => [`${c.name} (${c.native})`, fmt(c.prov), ...FAMS.map((f) => fmt(c[f]))])));
+
+  card('c-matrix', (box) => {
+    box.replaceChildren();
+    const wrap = h('div', 'tablewrap', null, box);
+    const t = h('table', 'heat', null, wrap);
+    const hr = h('tr', null, null, h('thead', null, null, t));
+    ['Family', 'Kind', 'What it is', 'Proved', 'Check', 'Reading', 'All'].forEach((c, i) => h('th', i > 2 ? 'num' : '', c, hr));
+    const tb = h('tbody', null, null, t);
+    const max = Math.max(...D.matrix.map((r) => Math.max(r.proved, r.mechanical, r.reading)));
+    let lastF = '';
+    for (const r of D.matrix) {
+      const tr = h('tr', r.family !== lastF ? 'famstart' : '', null, tb);
+      h('td', 'fam', r.family !== lastF ? r.family : '', tr); lastF = r.family;
+      h('td', 'kind', r.kind, tr);
+      h('td', 'what', r.what, tr);
+      for (const k of ['proved', 'mechanical', 'reading']) {
+        const td = h('td', 'num cell', r[k] ? fmt(r[k]) : '', tr);
+        const c = cellColour(r[k], max);
+        if (c) { td.style.background = c[0]; td.style.color = c[1]; }
+        bindTip(td, `${r.kind}, ${k === 'mechanical' ? 'check' : k}: ${fmt(r[k])}`);
+      }
+      h('td', 'num', fmt(r.total), tr);
+    }
+  }, null);
+
+  card('c-logic', (box) => {
+    const cols = D.parts.filter((p) => D.logic.some((k) => k[p.id]));
+    heat(box, { rows: D.logic, cols, corner: 'Kind', colLabel: (c) => c.native, rowLabel: (r) => [r.kind, ''],
+      val: (r, c) => r[c.id], cell: (v) => String(v), title: (r, c, v) => `${r.kind} in ${c.name} (${c.native}): ${v}`,
+      extra: [{ head: 'All', val: (r) => String(r.n) }] });
+  }, null);
+
+  const proofRows = () => [...D.basis_family.map((r) => ({ ...r, lab: r.name, grp: 'Family' })),
+    ...D.parts.filter((r) => sumG(r) > 0).map((r) => ({ ...r, lab: r.name, grp: 'Part of the law' }))];
+  card('c-proof', (box) => hbar(box, {
+    rows: proofRows(), keys: G, colors: COL(), names: GL, normalize: true, val: (r, k) => r[k], labelW: 220, gapAfter: D.basis_family.length - 1,
+    fmtVal: share, label: (r) => [r.lab, ''], title: (r) => `${r.grp}: ${r.lab}, ${fmt(sumG(r))} faults`,
+    endLabel: (r, t) => pct(r.proved / (t || 1)), aria: 'Share of faults proved, by family and part of the law',
+  }), (box) => tableView(box, ['Row', 'Faults', ...G.map((k) => GL[k]), 'Share proved'],
+    proofRows().map((r) => [r.lab, fmt(sumG(r)), ...G.map((k) => fmt(r[k])), pct(r.proved / sumG(r))])));
+})();
+</script>
+</body></html>
