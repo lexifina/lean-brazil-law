@@ -1,6 +1,7 @@
 # Reproduzir / Reproduce
 
-Everything here is rebuilt from official pages by the programs in `tools/`. Python 3.11 or later; Lean 4.35 (core only).
+Everything here is rebuilt from the official pages and the inputs in `data/` by `lake build` and the programs in
+`tools/`. Python 3.11 or later; Lean 4.35 (core only).
 
 ## 1. Sources
 
@@ -33,13 +34,15 @@ provisória, the financial year of a budget act), reads every reference in the w
 checks (two dispositivos with one designation, a parágrafo único beside numbered paragraphs, amounts in a former
 currency, parentheses).
 
-## 3. Rules and logic faults
+## 3. Rules and reading faults (inputs)
 
-Each article in force is read once into typed rules (`Norm`: who, what, conditions, exceptions, quoting the words) and
-any faults the reading finds; every fault is then read again, independently, against the article's words, and kept
-only if that second reading confirms it. The programs that run these readings are not part of this repository; their
-outputs are (`data/rules/*.jsonl.zst`, read from the sections in `data/sections.jsonl.zst`). A provision whose own
-term has passed, confirmed in the second reading, is marked expired before the structure is rebuilt:
+Each article in force was read into typed rules (`Norm`: who, what, conditions, exceptions, quoting the words) and any
+faults the reading found; every fault was then read again, independently, against the article's words, and kept only
+if that second reading confirmed it. These readings are inputs of the build, in `data/rules/*.jsonl.zst`: `read` and
+`fill` hold the rules and faults of each article of `data/sections.jsonl.zst`, `verify` the second reading of each
+fault. `data/screen.jsonl` holds the hand check of a random sample of logic faults. From the official pages and these
+inputs, the programs below and `lake build` reproduce everything else. A provision whose own term has passed,
+confirmed in the second reading, is marked expired before the structure is rebuilt:
 
 ```
 python tools/make_sunset.py data/rules/verify.jsonl data/sections.jsonl out/sunset.jsonl 2026-12-06
@@ -54,7 +57,7 @@ python tools/gen_lean.py . . --rules data/rules/read.jsonl,data/rules/fill.jsonl
 lake build BrLaw.Structure BrLaw.Refs BrLaw.Faults BrLaw.Rules
 ```
 
-The build wants about 30 GB of memory with ten workers (`tools/run_lake.sh` bounds it). It can be run in parts
+The build wants about 30 GB of memory with ten workers (`tools/run_lake.sh` retries it until it passes). It can be run in parts
 (`tools/build_all.sh` does): a module of references, faults or rules needs only the kernel and the catalogue buckets
 it imports. `data/screen.jsonl` holds the hand check of a random sample of logic faults; a fault found not to hold is
 left out.

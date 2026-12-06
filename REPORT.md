@@ -14,7 +14,7 @@ Lean 4 formalisation of Brazilian federal law in force, from Planalto's compiled
 | Decree-laws | 12,345 | 3,007 | 9,338 |
 | Provisional measures | 4,516 | 74 | 4,442 |
 
-In force: 0 articles and 0 dispositivos (caput, paragraphs, incisos, alíneas, items) in 0 acts, in 0 catalogue buckets, 1,305 Lean modules.
+In force: 114,375 articles and 307,757 dispositivos (caput, paragraphs, incisos, alíneas, items) in 12,797 acts, in 33 catalogue buckets, 1,305 Lean modules.
 
 Left out, with the reason (`data/excluded.jsonl`):
 
@@ -37,7 +37,7 @@ Left out, with the reason (`data/excluded.jsonl`):
 
 - Structure: every article and dispositivo with its status; each bucket's index is proved by the kernel (`#index_complete`) to list exactly the acts declared in it.
 - References: 60,576 cross-references, each proved by `decide +kernel` to name a dispositivo that exists and is in force.
-- Rules: 0 typed `Norm` rules, each quoting its words exactly; coverage of 0 dispositivos in force is proved; 0 of them have no reading (their reading failed its checks twice) and are marked `read := false`.
+- Rules: 273,621 typed `Norm` rules, each quoting its words exactly; coverage of 307,757 dispositivos in force is proved; 7,327 of them have no reading (their reading failed its checks twice) and are marked `read := false`.
 - Faults: 10,130, of which 1,887 are proved in Lean.
 
 ## Faults
@@ -75,5 +75,5 @@ Left out, with the reason (`data/excluded.jsonl`):
 - A reference is checked only when its target can be read without doubt (act, article and dispositivo named in the words); references to an act by name alone, or to "the previous article", are left unchecked.
 - A revocation by a provisional measure that was not converted into law is treated as having lost its effect.
 - A provision whose own term has ended is left out only when the second reading confirmed the end date; a reference to it is not counted as a fault.
-- 0 dispositivos in force have no rules: their reading did not pass the checks (exact quotes, known places) in two tries.
+- 7,327 dispositivos in force have no rules: their reading did not pass the checks (exact quotes, known places) in two tries.
 - Logic, text and currency faults come from reading one article at a time; a term defined elsewhere can make one of them wrong. The hand check above measures this.

@@ -75,7 +75,7 @@ lake build
 
 Lean 4.35, só o core. Sem `sorry`, sem axiomas além dos padrão do Lean, sem `native_decide`. O build completo compila
 1.305 módulos e pede cerca de 30 GB de memória com dez processos em paralelo. Como refazer as camadas geradas a
-partir das fontes oficiais: [REPRODUCE.md](REPRODUCE.md).
+partir das fontes oficiais e dos insumos em `data/`: [REPRODUCE.md](REPRODUCE.md).
 
 ## Limites
 
@@ -146,7 +146,8 @@ How each fault is known (column `basis`). **proved**: the Lean kernel checks the
 ### Build
 
 `lake build` (Lean 4.35, core only; no `sorry`, no axioms beyond Lean's standard ones, no `native_decide`; about 30 GB
-of memory with ten workers). Rebuilding the generated layers from the official sources: [REPRODUCE.md](REPRODUCE.md).
+of memory with ten workers). Rebuilding the generated layers from the official sources and the inputs in `data/`:
+[REPRODUCE.md](REPRODUCE.md).
 
 ### Limits
 
@@ -154,3 +155,11 @@ A theorem proves a statement about the text as it was read, not that the reading
 the words it rests on. A fault found in reading saw one article at a time. The `screen_note` column holds the hand
 check of a random sample of logic faults (`data/screen.jsonl`); those that did not hold were removed. Planalto's compiled text does not replace the
 text published in the Diário Oficial da União; where they differ, the published text prevails.
+
+## Licença / Licence
+
+CC0 1.0 Universal (dedicação ao domínio público); ver `LICENSE`. Os textos legais citados são atos oficiais, que a lei
+brasileira exclui da proteção do direito autoral (Lei nº 9.610/1998, art. 8º, IV).
+
+CC0 1.0 Universal (public domain dedication); see `LICENSE`. The legal texts quoted are official acts, which Brazilian
+law excludes from copyright protection (Lei nº 9.610/1998, art. 8º, IV).
