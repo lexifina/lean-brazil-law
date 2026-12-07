@@ -1,16 +1,16 @@
 {
- "faults": 10130,
+ "faults": 10126,
  "by_family": {
-  "reference": 1891,
-  "structure": 183,
-  "currency": 5984,
-  "text": 2022,
-  "logic": 50
+  "reference": 1961,
+  "numbering": 86,
+  "wording": 2046,
+  "outdated": 5984,
+  "logic": 49
  },
  "by_basis": {
   "proved": 1887,
   "mechanical": 389,
-  "reading": 7854
+  "reading": 7850
  },
  "featured": 5,
  "rows": [
@@ -19,8 +19,8 @@
    "kind": "danglingRef",
    "proved": 46,
    "mechanical": 0,
-   "reading": 0,
-   "all": 46
+   "reading": 12,
+   "all": 58
   },
   {
    "family": "reference",
@@ -33,106 +33,114 @@
   {
    "family": "reference",
    "kind": "wrongReference",
-   "proved": 0,
-   "mechanical": 0,
-   "reading": 187,
-   "all": 187
-  },
-  {
-   "family": "reference",
-   "kind": "wrongYear",
    "proved": 17,
    "mechanical": 0,
-   "reading": 0,
-   "all": 17
+   "reading": 245,
+   "all": 262
   },
   {
-   "family": "structure",
-   "kind": "duplicateDesignation",
-   "proved": 56,
-   "mechanical": 0,
-   "reading": 0,
-   "all": 56
-  },
-  {
-   "family": "structure",
-   "kind": "loneFirstParagraph",
+   "family": "numbering",
+   "kind": "designationGap",
    "proved": 6,
    "mechanical": 0,
-   "reading": 0,
-   "all": 6
+   "reading": 6,
+   "all": 12
   },
   {
-   "family": "structure",
-   "kind": "unbalancedParens",
-   "proved": 105,
+   "family": "numbering",
+   "kind": "duplicateDesignation",
+   "proved": 72,
    "mechanical": 0,
-   "reading": 0,
-   "all": 105
+   "reading": 2,
+   "all": 74
   },
   {
-   "family": "structure",
-   "kind": "uniqueWithNumbered",
-   "proved": 16,
-   "mechanical": 0,
-   "reading": 0,
-   "all": 16
-  },
-  {
-   "family": "text",
-   "kind": "draftingError",
+   "family": "wording",
+   "kind": "extraWord",
    "proved": 0,
    "mechanical": 0,
-   "reading": 2022,
-   "all": 2022
+   "reading": 133,
+   "all": 133
+  },
+  {
+   "family": "wording",
+   "kind": "figureSlip",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 57,
+   "all": 57
+  },
+  {
+   "family": "wording",
+   "kind": "missingWord",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 315,
+   "all": 315
+  },
+  {
+   "family": "wording",
+   "kind": "punctuation",
+   "proved": 105,
+   "mechanical": 0,
+   "reading": 102,
+   "all": 207
+  },
+  {
+   "family": "wording",
+   "kind": "wrongWord",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 1334,
+   "all": 1334
   },
   {
    "family": "logic",
    "kind": "contradiction",
    "proved": 0,
    "mechanical": 0,
-   "reading": 18,
-   "all": 18
+   "reading": 22,
+   "all": 22
   },
   {
    "family": "logic",
-   "kind": "numericInconsistency",
+   "kind": "gap",
    "proved": 0,
    "mechanical": 0,
-   "reading": 32,
-   "all": 32
+   "reading": 1,
+   "all": 1
   },
   {
-   "family": "currency",
+   "family": "logic",
+   "kind": "impossibleRule",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 13,
+   "all": 13
+  },
+  {
+   "family": "logic",
+   "kind": "invertedRule",
+   "proved": 0,
+   "mechanical": 0,
+   "reading": 13,
+   "all": 13
+  },
+  {
+   "family": "outdated",
    "kind": "expired",
    "proved": 0,
    "mechanical": 0,
-   "reading": 2491,
-   "all": 2491
+   "reading": 4496,
+   "all": 4496
   },
   {
-   "family": "currency",
-   "kind": "staleCurrency",
-   "proved": 0,
-   "mechanical": 389,
-   "reading": 0,
-   "all": 389
-  },
-  {
-   "family": "currency",
+   "family": "outdated",
    "kind": "staleName",
    "proved": 0,
-   "mechanical": 0,
+   "mechanical": 389,
    "reading": 1099,
-   "all": 1099
-  },
-  {
-   "family": "currency",
-   "kind": "sunset",
-   "proved": 0,
-   "mechanical": 0,
-   "reading": 2005,
-   "all": 2005
+   "all": 1488
   }
  ]
 }

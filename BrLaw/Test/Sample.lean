@@ -27,11 +27,11 @@ theorem refs_ok : refs.all Ref.ok = true := by decide +kernel
 noncomputable def faults : List Fault := [
   ⟨"f1", .refToInactive, ⟨cat, 0, "lei-1-2000", some 0, "1", "I", some 0⟩, "inciso II", .inactive ⟨cat, 0, "lei-1-2000", some 0, "1", "II", some 1⟩, ""⟩,
   ⟨"f2", .refToInactive, ⟨cat, 0, "lei-1-2000", some 0, "1", "", none⟩, "Lei 2", .actInactive cat 1 "lei-2-2000", ""⟩,
-  ⟨"f3", .noSuchAct, ⟨cat, 0, "lei-1-2000", some 0, "1", "", none⟩, "Lei 3", .noAct cat "lei-3-2000", ""⟩,
+  ⟨"f3", .danglingRef, ⟨cat, 0, "lei-1-2000", some 0, "1", "", none⟩, "Lei 3", .noAct cat "lei-3-2000", ""⟩,
   ⟨"f4", .danglingRef, ⟨cat, 0, "lei-1-2000", some 0, "1", "", none⟩, "art. 9", .noArt cat 0 "lei-1-2000" "9", ""⟩,
-  ⟨"f5", .loneFirstParagraph, ⟨cat, 0, "lei-1-2000", some 1, "2", "", none⟩, "§ 1º", .loneFirst ⟨cat, 0, "lei-1-2000", some 1, "2", "", none⟩, ""⟩,
-  ⟨"f7", .wrongYear, ⟨cat, 0, "lei-1-2000", some 0, "1", "", none⟩, "Lei nº 2, de 1999", .yearSlip cat 1 "lei-2-2000" 1999, ""⟩,
-  ⟨"f6", .staleCurrency, ⟨cat, 0, "lei-1-2000", some 0, "1", "", none⟩, "Cr$ 5,00", .mentions "multa de Cr$ 5,00".toList "Cr$".toList "Real since 1994", ""⟩]
+  ⟨"f5", .designationGap, ⟨cat, 0, "lei-1-2000", some 1, "2", "", none⟩, "§ 1º", .loneFirst ⟨cat, 0, "lei-1-2000", some 1, "2", "", none⟩, ""⟩,
+  ⟨"f7", .wrongReference, ⟨cat, 0, "lei-1-2000", some 0, "1", "", none⟩, "Lei nº 2, de 1999", .yearSlip cat 1 "lei-2-2000" 1999, ""⟩,
+  ⟨"f6", .staleName, ⟨cat, 0, "lei-1-2000", some 0, "1", "", none⟩, "Cr$ 5,00", .mentions "multa de Cr$ 5,00".toList "Cr$".toList "Real since 1994", ""⟩]
 theorem faults_ok : faults.all Fault.ok = true := by decide +kernel
 
 noncomputable def cov : List Coverage := [

@@ -54,6 +54,8 @@ python tools/br_build.py .
 ```
 zstd -d data/rules/*.zst data/sections.jsonl.zst
 python tools/gen_lean.py . . --rules data/rules/read.jsonl,data/rules/fill.jsonl --verify data/rules/verify.jsonl     --read-sections data/sections.jsonl --screen data/screen.jsonl
+cp out/faults.jsonl data/faults.jsonl
+python tools/apply_layout.py .      # each fault's family and kind (data/layout.jsonl)
 lake build BrLaw.Structure BrLaw.Refs BrLaw.Faults BrLaw.Rules
 ```
 
@@ -61,6 +63,10 @@ The build wants about 30 GB of memory with ten workers (`tools/run_lake.sh` retr
 (`tools/build_all.sh` does): a module of references, faults or rules needs only the kernel and the catalogue buckets
 it imports. `data/screen.jsonl` holds the hand check of a random sample of logic faults; a fault found not to hold is
 left out.
+
+`gen_lean.py` writes each fault under the kind it was found under, which its `id` hashes; `apply_layout.py` then gives
+it its family and kind from `data/layout.jsonl` (the kinds of lean-us-law), drops the faults withdrawn there and
+renumbers `lean_decl`. Running it twice changes nothing.
 
 ## 5. Checks
 

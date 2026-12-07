@@ -7,9 +7,10 @@ confira o que o texto diz de si mesmo e encontre onde ele falha.
 Todas as falhas encontradas: [results/](results/index.html). Números e cobertura: [REPORT.md](REPORT.md).
 [English below](#english).
 
-**Por espécie de norma.** As leis ordinárias reúnem o maior número de falhas (6.754), seguidas dos decretos-leis
-(2.728); as falhas de vigência predominam em todas as espécies que têm falhas. Há 50 falhas de lógica, 36 delas nas
-leis ordinárias.
+**Por espécie de norma.** As leis ordinárias reúnem o maior número de falhas (6.750), seguidas dos decretos-leis
+(2.728); as falhas de desatualização predominam em todas as espécies que têm falhas. Há 49 falhas de lógica, 28 delas
+nas leis ordinárias. Os códigos são os 14 em vigor e a CLT; 2.005 falhas estão em dispositivos cujo próprio prazo
+terminou.
 
 ![Falhas por espécie de norma](visualisations/01-part.png)
 
@@ -35,7 +36,7 @@ vigor, para que as remissões a ele possam ser verificadas. Cada exclusão está
 2. **Remissões** (`BrLaw/R`, gerada): cada remissão lida nas palavras, como valor Lean, com um teorema, verificado pelo
    kernel, de que cada uma nomeia um dispositivo que existe e está em vigor.
 3. **Falhas** (`BrLaw/F`, gerada): cada remissão que falha, cada designação quebrada, cada valor em moeda extinta e as
-   falhas de lógica, de texto e de vigência achadas na leitura. Onde a evidência é a própria estrutura oficial, um
+   falhas de redação, de lógica e de desatualização achadas na leitura. Onde a evidência é a própria estrutura oficial, um
    teorema prova a falha: que o artigo citado não existe é provado pela busca no índice da norma; que os parênteses não
    fecham é contado em Lean a partir das próprias palavras citadas.
 4. **Regras** (`BrLaw/N`, gerada): cada regra que um artigo enuncia, como `Norm` tipada (dever, proibição, permissão,
@@ -47,11 +48,18 @@ Cada falha pertence a uma de cinco famílias:
 
 | Família | Tipos |
 |---|---|
-| remissão (reference) | remete a dispositivo, artigo ou norma que não existe; remete a dispositivo revogado, vetado ou sem vigência; ano errado na citação; remissão que existe mas não pode ser a pretendida |
-| estrutura (structure) | dois dispositivos com a mesma designação; parágrafo único ao lado de parágrafos numerados; § 1º sozinho; parênteses que não fecham |
-| texto (text) | erro de redação: palavra errada, palavra faltando, concordância |
-| lógica (logic) | contradição; definição circular; termo não definido; condição impossível; números que não conferem; definição conflitante |
-| vigência (currency) | prazo já vencido lido como dever atual; dispositivo cujo próprio prazo terminou; órgão com nome extinto; valor em moeda extinta |
+| remissão (reference) | remete ao que não existe (`danglingRef`); a dispositivo revogado, vetado ou sem vigência (`refToInactive`); ao que existe mas não pode ser o pretendido, ano errado incluído (`wrongReference`) |
+| numeração (numbering) | dois dispositivos com a mesma designação, ou parágrafo único ao lado de parágrafos numerados (`duplicateDesignation`); designação que salta na sequência, ou § 1º sozinho (`designationGap`) |
+| redação (wording) | palavra errada (`wrongWord`), faltando (`missingWord`) ou a mais (`extraWord`); pontuação, parênteses que não fecham incluídos (`punctuation`); número que não confere com a sua conversão, soma, contagem ou extenso (`figureSlip`) |
+| lógica (logic) | duas regras que não podem ser cumpridas juntas (`contradiction`); caso que a regra quer cobrir e nenhum ramo alcança (`gap`); regra ou condição que nunca se aplica (`impossibleRule`); definição circular (`circular`); definições conflitantes (`conflictingDefinition`); palavras que dizem o contrário do que o dispositivo quer dizer (`invertedRule`) |
+| desatualização (outdated) | prazo ou termo vencido, ainda escrito como vigente (`expired`); órgão, lei ou moeda extintos citados como atuais (`staleName`); dispositivo declarado inconstitucional pelo STF e ainda impresso (`heldUnconstitutional`) |
+
+As famílias e os tipos são os do [lean-us-law](https://github.com/lexifina/lean-us-law) desde 7 de dezembro de 2026;
+o parágrafo único ao lado de parágrafos numerados, o § 1º sozinho, os parênteses e a moeda extinta ficam como forma
+(`shape`) de um tipo comum. Cada falha mantém o seu `id`. Os 2.022 erros de redação (`draftingError`) e as 32 falhas de números
+(`numericInconsistency`) foram postos num tipo por duas leituras independentes, e por uma terceira quando divergiram; a segunda revisão das falhas de
+lógica prevalece sobre uma leitura. Saíram 4: 3 que não são falhas e 1 listada duas vezes
+([`data/layout.jsonl`](data/layout.jsonl), aplicado por `tools/apply_layout.py`).
 
 O kernel (`BrLaw/Kernel`) e o seu teste (`BrLaw/Test`) foram escritos à mão; todo o resto é gerado por `tools/` a
 partir das fontes oficiais e dos insumos em `data/`.
@@ -59,26 +67,26 @@ partir das fontes oficiais e dos insumos em `data/`.
 ## Resultados
 
 Cada falha, com o modo como é conhecida: [`results/index.html`](results/index.html) (os totais, cada falha de lógica
-com as suas palavras destacadas e tabelas pesquisáveis das 10.130 falhas). As cinco falhas de lógica mostradas no filme
+com as suas palavras destacadas e tabelas pesquisáveis das 10.126 falhas). As cinco falhas de lógica mostradas no filme
 *Logical errors in Brazilian law* estão marcadas `featured`.
 
 | Arquivo | Conteúdo | Linhas |
 |---|---|---:|
-| [`faults.csv`](results/faults.csv) (.jsonl · .json · .parquet · .xlsx · .sqlite) | todas as falhas | 10.130 |
-| [`by-family/reference.csv`](results/by-family/reference.csv) (.jsonl) | falhas de remissão | 1.891 |
-| [`by-family/structure.csv`](results/by-family/structure.csv) (.jsonl) | falhas de estrutura | 183 |
-| [`by-family/text.csv`](results/by-family/text.csv) (.jsonl) | falhas de texto | 2.022 |
-| [`by-family/logic.csv`](results/by-family/logic.csv) (.jsonl) | falhas de lógica | 50 |
-| [`by-family/currency.csv`](results/by-family/currency.csv) (.jsonl) | falhas de vigência | 5.984 |
+| [`faults.csv`](results/faults.csv) (.jsonl · .json · .parquet · .xlsx · .sqlite) | todas as falhas | 10.126 |
+| [`by-family/reference.csv`](results/by-family/reference.csv) (.jsonl) | falhas de remissão | 1.961 |
+| [`by-family/numbering.csv`](results/by-family/numbering.csv) (.jsonl) | falhas de numeração | 86 |
+| [`by-family/wording.csv`](results/by-family/wording.csv) (.jsonl) | falhas de redação | 2.046 |
+| [`by-family/logic.csv`](results/by-family/logic.csv) (.jsonl) | falhas de lógica | 49 |
+| [`by-family/outdated.csv`](results/by-family/outdated.csv) (.jsonl) | falhas de desatualização | 5.984 |
 | [`mechanical.csv`](results/mechanical.csv) (.jsonl) | provadas ou achadas por verificação fixa | 2.276 |
-| [`logical.csv`](results/logical.csv) (.jsonl) | falhas de lógica (leitura confirmada) | 50 |
+| [`logical.csv`](results/logical.csv) (.jsonl) | falhas de lógica (leitura confirmada) | 49 |
 | [`proved.csv`](results/proved.csv) (.jsonl) | provadas em Lean | 1.887 |
-| [`summary.csv`](results/summary.csv) (.json) | contagens por família, tipo e base | 15 |
+| [`summary.csv`](results/summary.csv) (.json) | contagens por família, tipo e base | 16 |
 
 Cada falha é conhecida de um de três modos (coluna `basis`). **Provada** (`proved`, 1.887): o kernel do Lean confere a evidência
 contra a estrutura (o artigo citado não está no índice da norma, o dispositivo citado está revogado, dois dispositivos
 têm a mesma designação, os parênteses não fecham). **Mecânica** (`mechanical`, 389): achada por uma verificação fixa das palavras e
-registrada em Lean sem prova (valores em moeda extinta). **Leitura** (`reading`, 7.854): achada numa leitura do artigo e mantida só
+registrada em Lean sem prova (valores em moeda extinta). **Leitura** (`reading`, 7.850): achada numa leitura do artigo e mantida só
 quando uma segunda leitura, independente, a confirmou; uma falha de leitura nunca é marcada como provada. Colunas:
 [results/SCHEMA.md](results/SCHEMA.md); para gerar tudo de novo, `python3 tools/export_results.py`.
 
@@ -102,7 +110,7 @@ Uma falha achada na leitura viu um artigo de cada vez: um termo pode estar defin
 pode valer para um âmbito mais estreito do que parece. A coluna `screen_note` traz a conferência manual de uma amostra
 aleatória das falhas de lógica (`data/screen.jsonl`); as que não se sustentaram foram retiradas. Depois, uma segunda
 revisão das 50 falhas de lógica no texto oficial ([`data/secondary-review/`](data/secondary-review/)) confirmou 45,
-achou 3 que não são falhas e 2 duvidosas; as 50 continuam em `results/`.
+achou 3 que não são falhas e 2 duvidosas; as 3 saíram de `results/` em 7 de dezembro de 2026.
 
 O texto compilado do Planalto não substitui o publicado no Diário Oficial da União; quando os dois divergem, vale o
 publicado.
@@ -117,8 +125,9 @@ proof checker can check what the text says about itself and find where it fails.
 
 Every fault found: [results/](results/index.html). Figures and coverage: [REPORT.md](REPORT.md).
 
-**By part of the law.** Ordinary laws hold the most faults (6,754), then decree-laws (2,728); currency is the largest
-family in every part with faults. 50 are logic faults, 36 of them in ordinary laws.
+**By part of the law.** Ordinary laws hold the most faults (6,750), then decree-laws (2,728); outdated is the largest
+family in every part with faults. 49 are logic faults, 28 of them in ordinary laws. Codes: the 14 codes in force and
+the CLT; 2,005 faults sit on provisions whose own term has ended.
 
 ![Faults by part of the law](visualisations/01-part.png)
 
@@ -144,7 +153,7 @@ can be checked. Every exclusion is in `data/excluded.jsonl`, with its reason.
 2. **References** (`BrLaw/R`, generated): every cross-reference read from the words, as Lean values, with a theorem,
    checked by the kernel, that each names a provision that exists and is in force.
 3. **Faults** (`BrLaw/F`, generated): every reference that fails, every broken designation, every amount in a former
-   currency, and the logic, text and currency faults found in reading. Where the evidence is the official structure, a
+   currency, and the wording, logic and outdated faults found in reading. Where the evidence is the official structure, a
    theorem proves the fault: that a cited article does not exist is proved by searching the act's index; that
    parentheses do not close is counted in Lean from the quoted words themselves.
 4. **Rules** (`BrLaw/N`, generated): every rule each article states, as a typed `Norm` (duty, prohibition, permission,
@@ -156,11 +165,18 @@ Each fault is typed in one of five families:
 
 | Family | Kinds |
 |---|---|
-| reference | cites a provision, article or act that does not exist; cites a revoked, vetoed or expired provision; the wrong year in a citation; a reference that exists but cannot be the one meant |
-| structure | two provisions with one designation; a parágrafo único beside numbered paragraphs; a § 1º standing alone; parentheses that do not close |
-| text | a drafting error: wrong word, missing word, agreement |
-| logic | contradiction; circular definition; undefined term; impossible condition; figures that disagree; conflicting definition |
-| currency | a deadline long passed, read as a current duty; a provision whose own term has ended; a body named by a name that no longer exists; an amount in a former currency |
+| reference | cites something that does not exist (`danglingRef`); law that is revoked, vetoed or no longer in force (`refToInactive`); something that exists but cannot be the one meant, a wrong year included (`wrongReference`) |
+| numbering | two provisions under one parent with one designation, or a parágrafo único beside numbered paragraphs (`duplicateDesignation`); a designation skipped in a sequence, or a § 1º with no § 2º (`designationGap`) |
+| wording | a wrong word or word form (`wrongWord`), a word missing (`missingWord`) or extra (`extraWord`); wrong or missing punctuation, parentheses that do not close included (`punctuation`); a figure that disagrees with its own conversion, sum, count, range or words (`figureSlip`) |
+| logic | two rules that cannot both be followed (`contradiction`); a case the rule plainly means to cover that none of its branches reaches (`gap`); a rule or condition that can never apply (`impossibleRule`); a circular definition (`circular`); one term given two meanings (`conflictingDefinition`); words that say the opposite of what the provision plainly means (`invertedRule`) |
+| outdated | a deadline or term long passed, still worded as live (`expired`); a body, law or currency named as current that no longer exists (`staleName`); a provision held unconstitutional by the STF, still printed in force (`heldUnconstitutional`) |
+
+The families and kinds are those of [lean-us-law](https://github.com/lexifina/lean-us-law) since 7 December 2026; a
+parágrafo único beside numbered paragraphs, a lone § 1º, parentheses and a former currency are kept as the `shape` of a
+shared kind. Every fault keeps its `id`. The 2,022 drafting errors (`draftingError`) and the 32 faults in figures
+(`numericInconsistency`) were placed in a kind by two independent readings, and by a third where they differed; the secondary review of the logic faults overrules a
+reading. 4 left: 3 that are not faults and 1 listed twice ([`data/layout.jsonl`](data/layout.jsonl), applied by
+`tools/apply_layout.py`).
 
 The kernel (`BrLaw/Kernel`) and its test (`BrLaw/Test`) are hand-written; everything else is generated by `tools/`
 from the official sources and the inputs in `data/`.
@@ -168,26 +184,26 @@ from the official sources and the inputs in `data/`.
 ### Results
 
 Every fault, with how it is known: [`results/index.html`](results/index.html) (totals, every logic fault with its words
-highlighted, and searchable tables of all 10,130). The five logic faults shown in the film *Logical errors in Brazilian
+highlighted, and searchable tables of all 10,126). The five logic faults shown in the film *Logical errors in Brazilian
 law* are marked `featured`.
 
 | File | Holds | Rows |
 |---|---|---:|
-| [`faults.csv`](results/faults.csv) (.jsonl · .json · .parquet · .xlsx · .sqlite) | every fault | 10,130 |
-| [`by-family/reference.csv`](results/by-family/reference.csv) (.jsonl) | reference faults | 1,891 |
-| [`by-family/structure.csv`](results/by-family/structure.csv) (.jsonl) | structure faults | 183 |
-| [`by-family/text.csv`](results/by-family/text.csv) (.jsonl) | text faults | 2,022 |
-| [`by-family/logic.csv`](results/by-family/logic.csv) (.jsonl) | logic faults | 50 |
-| [`by-family/currency.csv`](results/by-family/currency.csv) (.jsonl) | currency faults | 5,984 |
+| [`faults.csv`](results/faults.csv) (.jsonl · .json · .parquet · .xlsx · .sqlite) | every fault | 10,126 |
+| [`by-family/reference.csv`](results/by-family/reference.csv) (.jsonl) | reference faults | 1,961 |
+| [`by-family/numbering.csv`](results/by-family/numbering.csv) (.jsonl) | numbering faults | 86 |
+| [`by-family/wording.csv`](results/by-family/wording.csv) (.jsonl) | wording faults | 2,046 |
+| [`by-family/logic.csv`](results/by-family/logic.csv) (.jsonl) | logic faults | 49 |
+| [`by-family/outdated.csv`](results/by-family/outdated.csv) (.jsonl) | outdated faults | 5,984 |
 | [`mechanical.csv`](results/mechanical.csv) (.jsonl) | proved, or found by a fixed check | 2,276 |
-| [`logical.csv`](results/logical.csv) (.jsonl) | logic faults (confirmed readings) | 50 |
+| [`logical.csv`](results/logical.csv) (.jsonl) | logic faults (confirmed readings) | 49 |
 | [`proved.csv`](results/proved.csv) (.jsonl) | proved in Lean | 1,887 |
-| [`summary.csv`](results/summary.csv) (.json) | counts by family, kind and basis | 15 |
+| [`summary.csv`](results/summary.csv) (.json) | counts by family, kind and basis | 16 |
 
 Each fault is known in one of three ways (column `basis`). **Proved** (1,887): the Lean kernel checks the evidence
 against the structure (the cited article is not in the act's index, the cited provision is revoked, two provisions share
 one designation, the parentheses do not close). **Mechanical** (389): found by a fixed check of the words and recorded
-in Lean without a proof (amounts in a former currency). **Reading** (7,854): found in a reading of the article and kept
+in Lean without a proof (amounts in a former currency). **Reading** (7,850): found in a reading of the article and kept
 only when a second, independent reading confirmed it; a reading fault is never marked proved. Columns:
 [results/SCHEMA.md](results/SCHEMA.md); regenerate with `python3 tools/export_results.py`.
 
@@ -211,7 +227,7 @@ A fault found in reading saw one article at a time: a term may be defined in ano
 apply to a narrower scope than it seems. The `screen_note` column holds the hand check of a random sample of logic
 faults (`data/screen.jsonl`); those that did not hold were removed. A secondary review of the 50 logic faults against
 the official text ([`data/secondary-review/`](data/secondary-review/)) then confirmed 45, found 3 that are not faults
-and 2 doubtful; all 50 remain in `results/`.
+and 2 doubtful; the 3 left `results/` on 7 December 2026.
 
 Planalto's compiled text does not replace the text published in the Diário Oficial da União; where they differ, the
 published text prevails.
@@ -238,12 +254,12 @@ published text prevails.
 
 ## Visualizações principais / Key visualisations
 
-**Por família e espécie de norma.** As falhas de vigência são 5.984 das 10.130 (59%), e as de remissão, 1.891; as leis
-ordinárias reúnem o maior número de falhas de vigência (4.179), mas, em proporção, elas são mais densas nos
-decretos-leis, com 27,0 por mil dispositivos.
+**Por família e espécie de norma.** As falhas de desatualização são 5.984 das 10.126 (59%), e as de remissão, 1.961;
+as leis ordinárias reúnem o maior número de falhas de desatualização (4.179), mas, em proporção, elas são mais densas
+nos decretos-leis, com 27,0 por mil dispositivos.
 
-**By family and part of the law.** Currency faults are 5,984 of the 10,130 (59%) and reference faults 1,891; ordinary
-laws hold the most currency faults (4,179), but by rate they are densest in decree-laws, at 27.0 per 1,000 provisions.
+**By family and part of the law.** Outdated faults are 5,984 of the 10,126 (59%) and reference faults 1,961; ordinary
+laws hold the most outdated faults (4,179), but by rate they are densest in decree-laws, at 27.0 per 1,000 provisions.
 
 ![Faults by family and part of the law](visualisations/02-fampart.png)
 

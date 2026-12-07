@@ -15,30 +15,37 @@ from pathlib import Path
 
 R = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 D, OUT = R / "data", R / "results"
-FAMILIES = ["reference", "structure", "text", "logic", "currency"]
+FAMILIES = ["reference", "numbering", "wording", "logic", "outdated"]
 TYPE = {"lei": "Lei", "lc": "Lei Complementar", "ldl": "Lei Delegada", "dl": "Decreto-Lei", "mp": "Medida Provisória"}
-FAMDESC = {"reference": "a reference that cannot be followed", "structure": "the numbering or nesting of the text",
-           "text": "the words as written", "logic": "rules that cannot all hold", "currency": "words that describe a world that is gone"}
+# the layout of lean-us-law: each family answers one question a reader asks of a fault
+FAMDESC = {"reference": "does the remissão lead where it should?", "numbering": "is the law's own numbering sound?",
+           "wording": "are the words as meant? (a slip: the meaning is still clear)", "logic": "read as meant, does the law work?",
+           "outdated": "has the law been overtaken?"}
 KDESC = {
-    "refToInactive": "cites a provision that is revoked, vetoed or past its term",
-    "wrongReference": "a reference that exists but cannot be the one meant",
-    "danglingRef": "cites a provision, article or act that does not exist",
-    "wrongYear": "a citation with the wrong year",
-    "unbalancedParens": "parentheses that do not close",
-    "duplicateDesignation": "two provisions with one designation",
-    "uniqueWithNumbered": "a parágrafo único beside numbered paragraphs",
-    "loneFirstParagraph": "a § 1º standing alone",
-    "draftingError": "a drafting error: wrong word, missing word, agreement",
-    "numericInconsistency": "numbers that do not agree",
-    "contradiction": "a contradiction",
-    "expired": "a deadline already passed, read as a current duty",
-    "sunset": "a provision whose own term has ended",
-    "staleName": "a body named by a name that no longer exists",
-    "staleCurrency": "an amount in a former currency",
+    "danglingRef": "cites something that does not exist", "refToInactive": "cites law that is revoked, vetoed or no longer in force",
+    "wrongReference": "cites something that exists but cannot be the one meant",
+    "duplicateDesignation": "two dispositivos under one parent with one designation, or a parágrafo único beside numbered parágrafos",
+    "designationGap": "a designation skipped in a sequence, or a § 1º with no § 2º",
+    "wrongWord": "a wrong word or word form", "missingWord": "a word missing", "extraWord": "a word extra or repeated",
+    "punctuation": "wrong or missing punctuation, capitals or parentheses",
+    "figureSlip": "a figure that disagrees with its own conversion, sum, count, range or words",
+    "contradiction": "two rules that cannot both be followed, nothing deciding which wins",
+    "gap": "a case the rule plainly means to cover that none of its branches reaches",
+    "impossibleRule": "a rule, condition or exception that can never apply or never be met",
+    "circular": "a definition that depends on itself, so its meaning cannot be settled",
+    "conflictingDefinition": "one term given two meanings where both apply",
+    "invertedRule": "words that say the opposite of what the provision plainly means",
+    "expired": "a deadline or term long passed, still worded as live",
+    "staleName": "a body, law or currency named as current that no longer exists",
+    "heldUnconstitutional": "held unconstitutional by the STF, still printed in force",
 }
+# how each fault was found, by its evidence
+SOURCE = {"reading": "reading, confirmed by a second reading", "overlap": "definitions compared, conflict confirmed by a second reading",
+          "mentions": "check of the words"}
+ACTKEY = re.compile(r"\b(?:(?:lei|lc|ldl|dl|mp)-\d+(?:-\d+)?-\d{4}|cf-1988|adct-1988)\b")
 COLUMNS = OrderedDict([
-    ("id", "stable id of the fault (hash of kind, place and words)"),
-    ("family", "reference, structure, text, logic or currency"),
+    ("id", "stable id of the fault (hash of the kind it was first found under, its place and words)"),
+    ("family", "reference, numbering, wording, logic or outdated (the layout of lean-us-law)"),
     ("kind", "the fault's kind (FaultKind in BrLaw/Kernel/Fault.lean)"),
     ("basis", "proved: the Lean kernel checks the evidence against the structure; mechanical: found by a fixed check of "
               "the words, recorded but not proved; reading: found by one reading and confirmed by a second, independent one"),
@@ -55,7 +62,11 @@ COLUMNS = OrderedDict([
     ("other", "for logic faults: the other dispositivo involved, when there is one"),
     ("explanation", "one line on what is wrong"),
     ("severity", "for reading faults: high, medium or low"),
-    ("end_date", "for expired or sunset faults: when the term ended"),
+    ("source", "how the fault was found: check of the official structure, check of the words, or reading, confirmed by a second reading"),
+    ("where", "where the words sit, when that is not the body of a dispositivo (empty otherwise)"),
+    ("cause", "why a reference fails: the cited law is revoked, vetoed, expired or suspended; the year is wrong"),
+    ("shape", "the form a fault takes: parentheses, lone § 1º, its own term has ended, old currency, the class of a figure slip"),
+    ("end_date", "for expired faults whose own term ended: when it ended"),
     ("in_force", "whether the dispositivo holding the words is in force (false only for a provision whose own term ran out)"),
     ("evidence_form", "the Evidence constructor used in Lean (noArt, noSub, inactive, actInactive, yearSlip, duplicate, "
                       "uniqueAnd, loneFirst, parens, mentions, reading)"),
@@ -145,6 +156,16 @@ def clip(text, words="", room=3000):
     return ("…" if k > 0 else "") + text[k:k + room] + ("…" if k + room < len(text) else "")
 
 
+def tidy_note(note):
+    """A note written by the build, in a reader's words: act keys as citations, dispositivo paths as designations."""
+    note = re.sub(r"cites (\S+) of art\. (\S+) of (\S+), which has no such dispositivo",
+                  lambda m: f"cites {path_name(m.group(1))} of {art_name(m.group(2))} of {m.group(3)}, which has no such dispositivo", note)
+    note = re.sub(r"(both designated|has a parágrafo único and also) (\S+)$", lambda m: f"{m.group(1)} {path_name(m.group(2))}", note)
+    note = re.sub(r"^(two dispositivos of |)art\. (\S+?)( are| has)", lambda m: f"{m.group(1)}{art_name(m.group(2))}{m.group(3)}", note)
+    note = re.sub(r"\bart\. (\d+)\b(?! ?º)", lambda m: art_name(m.group(1)), note)
+    return ACTKEY.sub(lambda m: act_name(m.group(0)), note)
+
+
 def rows():
     featured = set(json.loads((D / "featured.json").read_text(encoding="utf-8"))) if (D / "featured.json").exists() else set()
     screen = {}
@@ -165,7 +186,9 @@ def rows():
             ("act", f["act"]), ("article", f["art"]), ("path", f["path"]), ("official_url", f.get("url", "")),
             ("words", clip(f["words"])), ("context", clip(f.get("context") or "", f["words"][:200])),
             ("target_citation", cite_id(f.get("target_id", ""))), ("target_id", f.get("target_id", "")),
-            ("other", tidy_other(f.get("other") or "")), ("explanation", f["note"]), ("severity", f.get("sev") or ""),
+            ("other", tidy_other(f.get("other") or "")), ("explanation", tidy_note(f["note"]) if form != "reading" else f["note"]), ("severity", f.get("sev") or ""),
+            ("source", "check of the official structure" if f["proved"] else SOURCE.get(form, SOURCE["reading"])),
+            ("where", f.get("where", "")), ("cause", f.get("cause", "")), ("shape", f.get("shape", "")),
             ("end_date", f.get("end") or ""), ("in_force", bool(f.get("in_force", True))),
             ("evidence_form", form), ("lean_decl", f.get("lean_decl", "")), ("lean_file", f.get("lean_file", "")),
             ("screen_note", (sc.get("verdict", "") + (": " if sc.get("note") else "") + sc.get("note", "")).strip(": ")),

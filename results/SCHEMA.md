@@ -4,8 +4,8 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 
 | column | meaning |
 |---|---|
-| `id` | stable id of the fault (hash of kind, place and words) |
-| `family` | reference, structure, text, logic or currency |
+| `id` | stable id of the fault (hash of the kind it was first found under, its place and words) |
+| `family` | reference, numbering, wording, logic or outdated (the layout of lean-us-law) |
 | `kind` | the fault's kind (FaultKind in BrLaw/Kernel/Fault.lean) |
 | `basis` | proved: the Lean kernel checks the evidence against the structure; mechanical: found by a fixed check of the words, recorded but not proved; reading: found by one reading and confirmed by a second, independent one |
 | `citation` | the dispositivo that holds the faulty words, as a reader cites it |
@@ -21,7 +21,11 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 | `other` | for logic faults: the other dispositivo involved, when there is one |
 | `explanation` | one line on what is wrong |
 | `severity` | for reading faults: high, medium or low |
-| `end_date` | for expired or sunset faults: when the term ended |
+| `source` | how the fault was found: check of the official structure, check of the words, or reading, confirmed by a second reading |
+| `where` | where the words sit, when that is not the body of a dispositivo (empty otherwise) |
+| `cause` | why a reference fails: the cited law is revoked, vetoed, expired or suspended; the year is wrong |
+| `shape` | the form a fault takes: parentheses, lone § 1º, its own term has ended, old currency, the class of a figure slip |
+| `end_date` | for expired faults whose own term ended: when it ended |
 | `in_force` | whether the dispositivo holding the words is in force (false only for a provision whose own term ran out) |
 | `evidence_form` | the Evidence constructor used in Lean (noArt, noSub, inactive, actInactive, yearSlip, duplicate, uniqueAnd, loneFirst, parens, mentions, reading) |
 | `lean_decl` | where the fault is stated in Lean: the list and the position in it |
@@ -33,20 +37,20 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 
 | file | rows |
 |---|---|
-| `by-family/currency.csv` | 5984 |
-| `by-family/currency.jsonl` | 5984 |
-| `by-family/logic.csv` | 50 |
-| `by-family/logic.jsonl` | 50 |
-| `by-family/reference.csv` | 1891 |
-| `by-family/reference.jsonl` | 1891 |
-| `by-family/structure.csv` | 183 |
-| `by-family/structure.jsonl` | 183 |
-| `by-family/text.csv` | 2022 |
-| `by-family/text.jsonl` | 2022 |
-| `faults.csv` | 10130 |
-| `faults.jsonl` | 10130 |
-| `logical.csv` | 50 |
-| `logical.jsonl` | 50 |
+| `by-family/logic.csv` | 49 |
+| `by-family/logic.jsonl` | 49 |
+| `by-family/numbering.csv` | 86 |
+| `by-family/numbering.jsonl` | 86 |
+| `by-family/outdated.csv` | 5984 |
+| `by-family/outdated.jsonl` | 5984 |
+| `by-family/reference.csv` | 1961 |
+| `by-family/reference.jsonl` | 1961 |
+| `by-family/wording.csv` | 2046 |
+| `by-family/wording.jsonl` | 2046 |
+| `faults.csv` | 10126 |
+| `faults.jsonl` | 10126 |
+| `logical.csv` | 49 |
+| `logical.jsonl` | 49 |
 | `mechanical.csv` | 2276 |
 | `mechanical.jsonl` | 2276 |
 | `proved.csv` | 1887 |

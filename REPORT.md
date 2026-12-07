@@ -38,27 +38,32 @@ Left out, with the reason (`data/excluded.jsonl`):
 - Structure: every article and dispositivo with its status; each bucket's index is proved by the kernel (`#index_complete`) to list exactly the acts declared in it.
 - References: 60,576 cross-references, each proved by `decide +kernel` to name a dispositivo that exists and is in force.
 - Rules: 273,621 typed `Norm` rules, each quoting its words exactly; coverage of 307,757 dispositivos in force is proved; 7,327 of them have no reading (their reading failed its checks twice) and are marked `read := false`.
-- Faults: 10,130, of which 1,887 are proved in Lean.
+- Faults: 10,126, of which 1,887 are proved in Lean.
 
 ## Faults
 
 | Family | Kind | Proved | Mechanical | Reading | Total |
 |---|---|---:|---:|---:|---:|
 | reference | refToInactive | 1,641 | 0 | 0 | 1,641 |
-| reference | wrongReference | 0 | 0 | 187 | 187 |
-| reference | danglingRef | 46 | 0 | 0 | 46 |
-| reference | wrongYear | 17 | 0 | 0 | 17 |
-| structure | unbalancedParens | 105 | 0 | 0 | 105 |
-| structure | duplicateDesignation | 56 | 0 | 0 | 56 |
-| structure | uniqueWithNumbered | 16 | 0 | 0 | 16 |
-| structure | loneFirstParagraph | 6 | 0 | 0 | 6 |
-| text | draftingError | 0 | 0 | 2,022 | 2,022 |
-| logic | numericInconsistency | 0 | 0 | 32 | 32 |
-| logic | contradiction | 0 | 0 | 18 | 18 |
-| currency | expired | 0 | 0 | 2,491 | 2,491 |
-| currency | sunset | 0 | 0 | 2,005 | 2,005 |
-| currency | staleName | 0 | 0 | 1,099 | 1,099 |
-| currency | staleCurrency | 0 | 389 | 0 | 389 |
+| reference | wrongReference | 17 | 0 | 245 | 262 |
+| reference | danglingRef | 46 | 0 | 12 | 58 |
+| numbering | duplicateDesignation | 72 | 0 | 2 | 74 |
+| numbering | designationGap | 6 | 0 | 6 | 12 |
+| wording | wrongWord | 0 | 0 | 1,334 | 1,334 |
+| wording | missingWord | 0 | 0 | 315 | 315 |
+| wording | punctuation | 105 | 0 | 102 | 207 |
+| wording | extraWord | 0 | 0 | 133 | 133 |
+| wording | figureSlip | 0 | 0 | 57 | 57 |
+| logic | contradiction | 0 | 0 | 22 | 22 |
+| logic | invertedRule | 0 | 0 | 13 | 13 |
+| logic | impossibleRule | 0 | 0 | 13 | 13 |
+| logic | gap | 0 | 0 | 1 | 1 |
+| outdated | expired | 0 | 0 | 4,496 | 4,496 |
+| outdated | staleName | 0 | 389 | 1,099 | 1,488 |
+
+Families and kinds as in lean-us-law. Attributes in `results/`: `cause` (why a reference fails: revoked 1,566, vetoed
+57, lapsed 18, wrong year 17) and `shape` (the form a fault takes: its own term has ended 2,005, old currency 389,
+parentheses 105, parágrafo único beside numbered parágrafos 16, lone § 1º 6, and the class of a slip in figures).
 
 ## Lean
 
@@ -83,7 +88,7 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 - Fresh-code re-check of proved faults: 797 of 800 confirmed from the official pages by separate code (`tools/recheck.py`, 8 random samples). The 3 others were read by hand against the official pages and hold: each cites a provision Planalto prints only as "(Revogado)" or that was renumbered (CF art. 105, parágrafo único, now § 1º; Lei 11.101/2005, art. 6º, § 7º, replaced by §§ 7º-A and 7º-B), which the re-check code does not read as a label.
 - Hand check of logic faults: 30 drawn at random and read against the official text; 27 hold, a precision of 90%. Notes in `data/screen.jsonl` and the `screen_note` column.
 - Secondary review of all 50 logic faults against the official text: 45 hold, 3 are not faults, 2 are doubtful;
-  `data/secondary-review/`.
+  `data/secondary-review/`. The 3 left the lists on 7 December 2026.
 - The mutation tests, the re-check and the broken references, tab by tab: `tests/mechanical-test-results.html`.
 
 ## Narrowings
@@ -96,10 +101,20 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 - A revocation by a provisional measure that was not converted into law is treated as having lost its effect.
 - A provision whose own term has ended is left out only when the second reading confirmed the end date; a reference to it is not counted as a fault.
 - 7,327 dispositivos in force have no rules: their reading did not pass the checks (exact quotes, known places) in two tries.
-- Logic, text and currency faults come from reading one article at a time; a term defined elsewhere can make one of them wrong. The hand check above measures this.
+- Wording, logic and outdated faults come from reading one article at a time; a term defined elsewhere can make one of them wrong. The hand check above measures this.
 
 ## Changes
 
+- **Families and kinds of lean-us-law** (7 December 2026). The five families are now reference, numbering, wording,
+  logic and outdated, with the kinds of lean-us-law (`BrLaw/Kernel/Fault.lean`). Kinds that follow from the evidence
+  were renamed (`noSuchAct` to `danglingRef`; `wrongYear` to `wrongReference`; `uniqueWithNumbered` to
+  `duplicateDesignation`; `loneFirstParagraph` to `designationGap`; `unbalancedParens` to `punctuation`; `sunset` to
+  `expired`; `staleCurrency` to `staleName`), keeping the old kind as `cause` or `shape`. The 2,022 drafting errors and
+  the 32 faults in figures were each placed in a kind by two independent readings, which agreed on 2,006 of the 2,054, and by
+  a third where they differed; the secondary review of the logic faults overrules a reading. 4 faults left: 3 the
+  secondary review found are not faults (Lei nº 2.036/1953, art. 1º; Lei nº 13.464/2017, arts. 44 and 58) and 1 listed
+  twice. Every fault keeps its `id` and its evidence; no proof changed (1,887 proved). `data/layout.jsonl` holds the
+  placement of every fault; `tools/apply_layout.py` applies it.
 - **Secondary review of the logic faults; mechanical tests** (6 December 2026). Every logic fault was read again against
   Planalto: 45 of the 50 hold, 3 are not faults (Lei nº 2.036/1953, art. 1º; Lei nº 13.464/2017, arts. 44 and 58) and 2
   are doubtful (Lei nº 8.538/1992, art. 1º, § 3º; Lei nº 13.105/2015, art. 1.048, § 4º). The verdicts are in

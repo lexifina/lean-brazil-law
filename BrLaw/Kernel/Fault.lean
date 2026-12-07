@@ -1,49 +1,56 @@
 import BrLaw.Kernel.Basic
 
 /-!
-# Falhas, por tipo lógico
+# Falhas, por tipo
 
-Every fault found has a kind, which places it in one of five families:
+Every fault found has a kind, which places it in one of five families, the layout lean-us-law uses. Each family answers
+one question a reader asks of a fault, and each kind is a different answer that calls for a different fix:
 
-* **reference**: a remissão that cannot be followed (it names an article or dispositivo that does not exist in an act in
-  force, names an act that was never enacted, names something revoked, vetoed or no longer in force, or uses the wrong
-  level word: "inciso" where the designation is an alínea);
-* **structure**: the numbering itself is broken (two dispositivos or articles with one designation, a skipped
-  designation, a "parágrafo único" beside numbered parágrafos, a lone "§ 1º", parentheses never closed);
-* **text**: the words are wrong as written (a typo, a missing or doubled word, a wrong word);
-* **logic**: the rules, read together, cannot all hold (a contradiction, a circular definition, a term used as
-  defined but never defined, a condition that can never be met, numbers that disagree, one term defined twice for the
-  same scope);
-* **currency**: the words still read as live but describe a world that is gone (a deadline long passed, a body that no
-  longer exists under that name, an amount in a currency Brazil no longer has).
+* **reference**: does the remissão lead where it should? It cites something that does not exist: an act never enacted,
+  an article or dispositivo the act does not have, a term never defined (`danglingRef`); something revoked, vetoed or no
+  longer in force (`refToInactive`); or something that exists but cannot be the one meant, such as the right act with
+  the wrong year (`wrongReference`);
+* **numbering**: is the law's own numbering sound? Two dispositivos or articles with one designation, or a "parágrafo
+  único" beside numbered parágrafos (`duplicateDesignation`); a designation skipped, or a lone "§ 1º" with no § 2º
+  (`designationGap`) (LC 95/1998, art. 10);
+* **wording**: are the words as meant? A slip whose meaning is still clear: a wrong word or word form (`wrongWord`), a
+  word missing (`missingWord`) or extra (`extraWord`), punctuation or parentheses (`punctuation`), or a figure that
+  disagrees with its own conversion, sum, count, range or words (`figureSlip`);
+* **logic**: read as meant, does the law work? Two rules that cannot both be followed (`contradiction`), a case the rule
+  plainly means to cover that none of its branches reaches (`gap`), a rule, condition or exception that can never apply
+  or never be met (`impossibleRule`), a definition that depends on itself (`circular`), one term with two meanings where
+  both apply (`conflictingDefinition`), words that say the opposite of what the text shows is meant (`invertedRule`);
+* **outdated**: has the law been overtaken? A deadline or term long passed, still worded as live (`expired`), a body,
+  law or currency named as current that no longer exists (`staleName`), a provision the STF held unconstitutional that
+  the compiled text still prints in force (`heldUnconstitutional`).
 
-Each fault carries `Evidence`. For the reference and structure families the evidence is the official structure
-itself and `Evidence.check` proves the fault (`decide +kernel`); for the others it is a quoted reading that a second,
-independent reading confirmed, or the words themselves, which `check` only records.
+How a fault is known is its `Evidence`, not its kind. Where the evidence is the official structure, `Evidence.check`
+proves the fault (`decide +kernel`); a fixed check of the words (`mentions`) and a quoted reading that a second,
+independent reading confirmed are recorded, not proved. Finer distinctions (why a reference fails, the shape of a slip)
+are attributes in results/, not kinds. A fault's id is the hash of the kind it was found under, its place and its words,
+so it stays the same when the layout changes.
 -/
 
 namespace BrLaw
 
 inductive Family where
-  | reference | structure | text | logic | currency
+  | reference | numbering | wording | logic | outdated
   deriving DecidableEq, Repr, Inhabited
 
 inductive FaultKind where
-  | danglingRef | noSuchAct | refToInactive | wrongLevelWord | wrongReference | wrongYear
-  | duplicateDesignation | duplicateArticle | designationGap | uniqueWithNumbered | loneFirstParagraph | unbalancedParens
-  | typo | missingWord | wrongWord | draftingError
-  | contradiction | circular | undefinedTerm | impossibleCondition | numericInconsistency | conflictingDefinition
-  | expired | sunset | staleName | staleCurrency
+  | danglingRef | refToInactive | wrongReference
+  | duplicateDesignation | designationGap
+  | wrongWord | missingWord | extraWord | punctuation | figureSlip
+  | contradiction | gap | impossibleRule | circular | conflictingDefinition | invertedRule
+  | expired | staleName | heldUnconstitutional
   deriving DecidableEq, Repr, Inhabited
 
 def FaultKind.family : FaultKind → Family
-  | .danglingRef | .noSuchAct | .refToInactive | .wrongLevelWord | .wrongReference | .wrongYear => .reference
-  | .duplicateDesignation | .duplicateArticle | .designationGap | .uniqueWithNumbered | .loneFirstParagraph
-  | .unbalancedParens => .structure
-  | .typo | .missingWord | .wrongWord | .draftingError => .text
-  | .contradiction | .circular | .undefinedTerm | .impossibleCondition | .numericInconsistency
-  | .conflictingDefinition => .logic
-  | .expired | .sunset | .staleName | .staleCurrency => .currency
+  | .danglingRef | .refToInactive | .wrongReference => .reference
+  | .duplicateDesignation | .designationGap => .numbering
+  | .wrongWord | .missingWord | .extraWord | .punctuation | .figureSlip => .wording
+  | .contradiction | .gap | .impossibleRule | .circular | .conflictingDefinition | .invertedRule => .logic
+  | .expired | .staleName | .heldUnconstitutional => .outdated
 
 /-- Whether the parentheses of some words, as characters, fail to balance: a parenthesis closes that was never
 opened, or one is left open at the end. One pass; `d` is the depth. -/

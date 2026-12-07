@@ -9,7 +9,7 @@ undetermined), a scope (within a provision, across provisions, across acts) and 
 **45 hold, 3 are not faults, 2 are doubtful.** The 45 that hold are 44 distinct defects: the faults on Lei nº
 9.782/1999, art. 15, VIII and art. 16, VIII are one defect seen from each article (`same_defect_as`).
 
-`results/` still lists all 50 logic faults and the totals are unchanged; the verdicts are here, by fault `id`.
+The verdicts are here, by fault `id`. Since 7 December 2026 `results/` follows them: the 3 that are not faults left the lists and the 2 doubtful stay.
 
 ## Results
 
@@ -23,7 +23,7 @@ undetermined), a scope (within a provision, across provisions, across acts) and 
 Of the 45 that hold, 16 change what the law does (operative) and 29 are editorial; 39 lie within one provision and 6
 across provisions.
 
-The repository's kinds map to the classes as follows: `numericInconsistency` to conflicting figures (31 hold, 1 not a
+The repository's kinds before 7 December 2026 map to the classes as follows: `numericInconsistency` to conflicting figures (31 hold, 1 not a
 fault); `contradiction` to conflicting rules (11 hold, 2 not a fault, 2 doubtful), conflicting figures (2 hold) and no
 antecedent (1 holds).
 
