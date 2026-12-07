@@ -103,7 +103,6 @@
 {"id": "02b41db767cc", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "02b77c584b44", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "02c8e7c5c8d7", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "02cbc93f8cd5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "02d2fb2ee280", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "02d8376ea35f", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "02db3d189a12", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -243,7 +242,6 @@
 {"id": "05b3c90e038a", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "05b5416a7622", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "05c8a17c429e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "05c8d23ec839", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "05dbb0f6bbdf", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "05e700d3532d", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "05ea02edaa01", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -339,7 +337,6 @@
 {"id": "085abe857c8c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "0861725a1217", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "086ef5964c47", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "087802a212ab", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "08792c5755a2", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "087e29ed5958", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "088363c1383e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -356,7 +353,6 @@
 {"id": "08f6db29be68", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "08f94087eb3f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "090306b6dcd8", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "090752ca0ce5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "090926f4ca9c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "0910b7040bb7", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "0910ede37b14", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -453,7 +449,6 @@
 {"id": "0b9b802f7fa1", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "0b9c278d82e0", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "0ba7daa4dd38", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "0ba928e44f75", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "0baf4165ec8c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "0bd0d6c13602", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "0bdee9847a72", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -658,7 +653,6 @@
 {"id": "10b513fe57f4", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "10bb421f0733", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "10c22d21a071", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
-{"id": "10c5d7a8e817", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "10c6b7b2ebc8", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "10c743cd4908", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "10cd3f108b70", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -928,7 +922,6 @@
 {"id": "16cd9d9b5221", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "16d214963aec", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "16d4b614bd98", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "16dc7a3753a4", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "16dcb29a5d02", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "16e1cf9e8dc7", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "16ed1b902439", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -981,8 +974,6 @@
 {"id": "1810d9312858", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "181284bb5067", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "1815257a3c16", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "1819f2ebb370", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "181efd115277", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "183676879e67", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "183c8d33f748", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "184d77d5d530", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
@@ -1035,7 +1026,6 @@
 {"id": "1974bf23188a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "1979bd097120", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "1987df408c65", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "19894532a52b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "198efcb7dc38", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "199933b3e6e9", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "199a9fff76fb", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
@@ -1120,7 +1110,6 @@
 {"id": "1b89692cfc93", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "1b9375d3b290", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "1b9cb3522850", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
-{"id": "1ba4c2788cdf", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "1ba8a3c46a47", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "1bae064cbc13", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "1bb187d5ca82", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -1282,7 +1271,6 @@
 {"id": "2036bc2d4211", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "2043839f75e1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "2047bfec4455", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
-{"id": "2054af8731d7", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "205ea247f17c", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "206062637585", "from": "draftingError", "op": "kind", "family": "reference", "kind": "danglingRef"}
 {"id": "2066e304d40c", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -1519,7 +1507,6 @@
 {"id": "2679c18f345c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "26876f885d1b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "268d08cdd79b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "268d5e9a2de3", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "2695cde45314", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "269c9e60773c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "26af95961bf0", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -1555,7 +1542,6 @@
 {"id": "275c32a5ad9e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "275c5c7edda2", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "275ff2fb8655", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "2764536282f8", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "276533e15947", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "2766f36dba5f", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "27680c55053e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -1585,7 +1571,6 @@
 {"id": "2802343fadb3", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "2803daeedb0b", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "280d96d9646e", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "28195cad82af", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "281ef7589b79", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "2821961ddb71", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "2821f9ec5178", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -1685,7 +1670,6 @@
 {"id": "2a897e4ef438", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "2a8a7cf8381a", "from": "duplicateDesignation", "op": "kind", "family": "numbering", "kind": "duplicateDesignation"}
 {"id": "2a980118eb4b", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "2a9f167824cc", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "2a9ff0b8ce46", "from": "danglingRef", "op": "kind", "family": "reference", "kind": "danglingRef"}
 {"id": "2aa290866b4f", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "2aa4ec956a8e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -1778,7 +1762,6 @@
 {"id": "2cd0a25e34a4", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "2cd1f21a8a8d", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "2cd24dfb4168", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "2cdba267f26c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "2cdef5fc0fe8", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "2cdfabc4711a", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "2ce35bd76df5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -1983,7 +1966,6 @@
 {"id": "31677c31f99a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "316c08e7abe2", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "3179124d8ef8", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "3191ef90b118", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "319999609ce3", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "31a806b24ae5", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "31b489723192", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "vetoed"}
@@ -2059,7 +2041,6 @@
 {"id": "337cb19e32de", "from": "duplicateDesignation", "op": "kind", "family": "numbering", "kind": "duplicateDesignation"}
 {"id": "338505596d87", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3388369eea97", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "3389513cec9b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "338e7e485af8", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "3391f4076979", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "339707e2db4c", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -2076,7 +2057,6 @@
 {"id": "33f253cf40e4", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "33f4c184a562", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "33f69c38b5a4", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "340331876854", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "340679914a2c", "from": "draftingError", "op": "kind", "family": "logic", "kind": "invertedRule"}
 {"id": "34133fb24013", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "341fe38859cd", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -2089,7 +2069,6 @@
 {"id": "346fec9486a8", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "3471562b4c5a", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "3475a60343a6", "from": "duplicateDesignation", "op": "kind", "family": "numbering", "kind": "duplicateDesignation"}
-{"id": "348033c50ec4", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "34807eb42565", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "34807f9456d9", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "3482e748de7d", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
@@ -2231,7 +2210,6 @@
 {"id": "376d6f298bb6", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "376de80d0da2", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "3773abca9db9", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "3775905663ac", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "377903a055fc", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "377eccdaab02", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "378118928059", "from": "danglingRef", "op": "kind", "family": "reference", "kind": "danglingRef"}
@@ -2318,7 +2296,6 @@
 {"id": "39d8e03a96ff", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "39db143f3b91", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "39e0d5323f98", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "39e2d964b6ac", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "39f425ff9456", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "39f76acf61e4", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3a0ca965f030", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -2443,7 +2420,6 @@
 {"id": "3d049f2307f3", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "3d090eeb7146", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "3d1b4cfa3b1e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "3d1eed5939fe", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3d1f98761583", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "3d20031a988a", "from": "danglingRef", "op": "kind", "family": "reference", "kind": "danglingRef"}
 {"id": "3d25a162eea1", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -2452,7 +2428,6 @@
 {"id": "3d4a4593c4f7", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "3d4d5512302f", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "3d4f2ccd2638", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "3d54cfc15c26", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3d5c2ba2c6d9", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "3d5ddc03c423", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "3d63b684d641", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -2489,7 +2464,6 @@
 {"id": "3e3bfd071a34", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3e3c2688be1a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "3e4b69072d99", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "3e50ee292282", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3e53e8bf4977", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "3e6b9333e9b8", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3e7a9a0a41aa", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -2744,7 +2718,6 @@
 {"id": "447afc333a15", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "4482845607c2", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "44846c809862", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "4487160f9881", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "448bd41e99bb", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "44a8e471c314", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "44a97fbb0453", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -2854,7 +2827,6 @@
 {"id": "4763aaf3cb27", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "476949177e5b", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "476cbb4841ad", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "4775e70b69e3", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "477c6ec60ca2", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "477d10d1b30d", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "4780574aae69", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
@@ -2946,7 +2918,6 @@
 {"id": "49968c8ebc68", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "499e5936de82", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "49a7d9ed5251", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "49a9a7130432", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "49aa6b644e19", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "49b96951b30c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "49bbc42d2ffb", "from": "draftingError", "op": "kind", "family": "reference", "kind": "danglingRef"}
@@ -3129,7 +3100,6 @@
 {"id": "4e5ef136233d", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "4e6858837482", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "4e6994e85342", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "4e6b4a0a9410", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "4e764b4ed605", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "4e766ac387d5", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "4e813811907e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -3181,7 +3151,6 @@
 {"id": "501b20994e8a", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
 {"id": "5022243990f5", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "5024292e14da", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "504a43138752", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "504a6d46d318", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "505661eb9a1a", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "506614544186", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
@@ -3496,7 +3465,6 @@
 {"id": "58ac14043172", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "58b22a40de13", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "58b2bda32104", "from": "danglingRef", "op": "kind", "family": "reference", "kind": "danglingRef"}
-{"id": "58b6795e4979", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "58b8114efa31", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "vetoed"}
 {"id": "58bc403733cf", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "58c2036d420f", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -3531,7 +3499,6 @@
 {"id": "59a08a13deef", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "59a6857b9300", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "59ac741ef572", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "59adf3351c92", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "59b204ed4252", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "59b898682343", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "59c10153ee3a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -3598,12 +3565,10 @@
 {"id": "5b29be6e833a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "5b2b058ae9f0", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "5b2d687f4caf", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
-{"id": "5b30e643a6ff", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "5b31bc43daf7", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "lapsed"}
 {"id": "5b34ae55788f", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "5b395ab05e69", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "5b44c995889d", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
-{"id": "5b558e1b1a49", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "5b58669f374b", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "5b5dbb424565", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "5b65f2405e6c", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -3631,11 +3596,9 @@
 {"id": "5bed3f87e074", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "5befb691dbf9", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "5bf3754753be", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "5bf858d4b2db", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "5bf8b4260e90", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "5bf9038618eb", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "5bfaa0386000", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "5c011a66151f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "5c0442100f84", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "5c067ef714cf", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "5c0ea7bd0210", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -3855,7 +3818,6 @@
 {"id": "6198ca58e4be", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "61a05d172fec", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "61a0e1d8796d", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "61a1053ace56", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "61a41d2454d3", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "61a652d120ba", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "61a784eb2bb4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -3963,7 +3925,6 @@
 {"id": "64215fe54e8a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "642a41909bee", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "6439ed2adc5b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "64448739c59d", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "6455827924a1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "645b82f74f60", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "6462ed27fbf2", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -4289,7 +4250,6 @@
 {"id": "6b6393f95042", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "6b67af1ee1fb", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "6b78e01767d8", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "6b7c95975568", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "6b8614a7e72a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "6b8f90698d2e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "6b913271835d", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -4460,7 +4420,6 @@
 {"id": "6f7de3999f46", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
 {"id": "6f7df023c98d", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "6f82d73f8bed", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "6f87b69469d8", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "6f8a09f43b0c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "6f94dd2c8b7d", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "6fa4a6bfa16b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -4515,7 +4474,6 @@
 {"id": "70a52cf2890b", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "70a52f688248", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "70a9d5fa15ee", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "70c21277a0a8", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "70c3e86b966f", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "70ced0e8b5c2", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "70d0c03e537f", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -4566,7 +4524,6 @@
 {"id": "7211eb7d6346", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "72137ecc2456", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "7215300dc7ed", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "7216dc335b78", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "72170e802517", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "7217d64e20aa", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "7226ab32024c", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -4584,7 +4541,6 @@
 {"id": "727493bb838c", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "72754170cb0e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "727978509d68", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "728314344e18", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "728cb3fa2cca", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "728ef9470a55", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "72924c937cec", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -4611,7 +4567,6 @@
 {"id": "72f88e46286b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "730188d90250", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
 {"id": "730977cf9016", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "730ca671c86a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "73183f5f5f43", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "732592337038", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "732cabab1b04", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -4624,7 +4579,6 @@
 {"id": "73792b4d8619", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "737bc6f92af1", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "7383211afd9f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "73846c3885e0", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "738d48c2d570", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
 {"id": "738fb2f39402", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "7396f89a95bf", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -4674,7 +4628,6 @@
 {"id": "74968047b01e", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "74993a8ec707", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "749db75d5850", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "74a640e9e0fe", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "74a75d235fe1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "74aee54387e7", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "74b8b40cc7b6", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
@@ -4752,7 +4705,6 @@
 {"id": "76917bb1bd03", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "76930730816b", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "76992e093bc3", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "769f8da6a63f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "76b1cadc2d1b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "76beebdc0552", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "76c333550542", "from": "draftingError", "op": "kind", "family": "reference", "kind": "wrongReference"}
@@ -4773,7 +4725,6 @@
 {"id": "772f40ed591e", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "773197704d77", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "773b358f7f4e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "77463f4ca993", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "7754e9bc03b7", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "775a17dbf276", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "775dbc26539c", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -4796,9 +4747,7 @@
 {"id": "77aab8e1869d", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "77aaea0a6a25", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "77ad912b6326", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
-{"id": "77b23adc2bb7", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "77b296b5c08d", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "77b7c94d714e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "77bdc1fb1e6d", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "77c447ffdd00", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "77c540fccb35", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -5015,7 +4964,6 @@
 {"id": "7dc48217517f", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "7dd073cfb592", "from": "uniqueWithNumbered", "op": "kind", "family": "numbering", "kind": "duplicateDesignation", "shape": "parágrafo único beside numbered parágrafos"}
 {"id": "7dd15d08493e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "7dd41022ab40", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "7df13dc07f9e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "7e064f084d71", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "7e146b79976c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -5163,7 +5111,6 @@
 {"id": "82121d709f32", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "821c54e35a13", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "82235e290456", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "8229b7e3d157", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "8229ddb80115", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "8234df3e8d55", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "82355ba40cbb", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -5173,13 +5120,11 @@
 {"id": "82434a7d06aa", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "82459417b6a4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "824893a76e27", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "824bcdbb3e07", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "825a22111189", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "825ecf0de0a7", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "82679d34f85f", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "8272fa321c7b", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "8276b5442ad3", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "828b55aa4195", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "828ef95c06bf", "from": "duplicateDesignation", "op": "kind", "family": "numbering", "kind": "duplicateDesignation"}
 {"id": "828ff2afcd16", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "8298d004b0b0", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -5379,7 +5324,6 @@
 {"id": "87bea1b141fb", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "87c2740725f6", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "87c29ef8ced4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "87c77859b85c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "87ce4af83320", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "87cff0ffecd5", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "87d21971460d", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -5390,7 +5334,6 @@
 {"id": "87e6f14aab02", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "87ea33a4fb70", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "87eaee54d4e1", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
-{"id": "87f4b4db530f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "87fbb18c5355", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "88079f6f7fb7", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "881fa8618f66", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -5477,7 +5420,6 @@
 {"id": "89eb50803a19", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "89ef1a1edf84", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "89f14db43308", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "89f8c368a71a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "89fe637dc199", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "8a03051c87b3", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "8a04f7eb0064", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -5611,7 +5553,6 @@
 {"id": "8cc8d182b3cc", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "8cd44043aa75", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "8cdfee614015", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "8ce9520b6789", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "8cf32c47442f", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "8cf83f818851", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "8cf89d715d84", "from": "duplicateDesignation", "op": "kind", "family": "numbering", "kind": "duplicateDesignation"}
@@ -5621,7 +5562,6 @@
 {"id": "8d0bfef82407", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "8d0f2ab25f97", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "8d111b244a18", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "8d2ccbfb5a31", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "8d3016862031", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "8d320eff1c00", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "8d32f75da4fa", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -5769,7 +5709,6 @@
 {"id": "910b2c2e982a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "910e727d5145", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "9113edd77c9e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "9114a8b8c6fb", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "911c99ec5eb5", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "911f1155cdd1", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "912ddf60b73f", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -5836,7 +5775,6 @@
 {"id": "9275bc9fb0cf", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "927d639291cc", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "927f7e68c4da", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "927f8c1f73f4", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "9291ebc7fc97", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "92926be5f6f8", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "92953f116557", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -5891,7 +5829,6 @@
 {"id": "93aaf2f606e9", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "93b0eab89e4c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "vetoed"}
 {"id": "93b1365b4502", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "93bc7e56f2ae", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "93bf32cf6f0d", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "93c112213d0c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "93c577ef5cb1", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -6209,7 +6146,6 @@
 {"id": "9bdffba99362", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "9beaa60b1072", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "9bee6604d5ec", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "9bf17bca6972", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "9c0e6c754d3f", "from": "wrongYear", "op": "kind", "family": "reference", "kind": "wrongReference", "cause": "wrong year"}
 {"id": "9c12542c807f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "9c1ddcff4a4d", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -6291,7 +6227,6 @@
 {"id": "9dc713a2f7e2", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "9dcf78b689a2", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "9dd6e9b1fdf1", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "9ddac5d70ce8", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "9ddeb5c6a21a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "9de23b4ee258", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "9de7fb8c3395", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
@@ -6533,7 +6468,6 @@
 {"id": "a423dc444e31", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "a423dd2bbba4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "a42699e38720", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "a42d0fd1fa70", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "a4377384b8f6", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "a447a1230e56", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "a4531973e373", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -6581,7 +6515,6 @@
 {"id": "a57f9aca483a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "a5804519038e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "a589023ed113", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "a589b6dcde4e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "a58f2ceec521", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "a58f611eb377", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "a58fea182111", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -6762,7 +6695,6 @@
 {"id": "aa2ca4c7371d", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "aa2cf4f7353c", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "aa3661015fa9", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "aa36d228bc08", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "aa373d649deb", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "aa4a8f2bb03c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "aa5313697aee", "from": "draftingError", "op": "kind", "family": "logic", "kind": "contradiction"}
@@ -6810,12 +6742,10 @@
 {"id": "ab79b9610a0b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "ab8559bedc28", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ab9a240235ea", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "ab9b5aff5ef3", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ab9be4691fef", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "abb0a097cdc1", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "abb308fca08b", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "abb508c2bfdc", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "abc768ff856a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "abc8e64f590f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "figureSlip"}
 {"id": "abcef1d24dfc", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "abd163c19057", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -6867,7 +6797,6 @@
 {"id": "ad3567c34b2a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "ad44d750a46b", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "ad48e1986fa3", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "ad4e1114f875", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ad5234f5b26f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ad58b3c727ff", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "ad5aa69b1458", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -6888,7 +6817,6 @@
 {"id": "ad8f1071940d", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "ad925e12d13e", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "adacd95fa054", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "adae317d8940", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "adc6de699e65", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "adc969a69053", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "adc97b9433e0", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -6958,7 +6886,6 @@
 {"id": "afb211c243d1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "afb5812474ca", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
 {"id": "afb7aeb99cf8", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
-{"id": "afbe53e280fe", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "afc7b9b2e2fc", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "afd94edc65a5", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "afe2f5eda31e", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -7090,7 +7017,6 @@
 {"id": "b2f429c32f15", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "b2f81dbe22a7", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "b2fabcf89960", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "b319abab201d", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b31d6c333191", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "b31faef3bb80", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "b3290a42c181", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -7138,7 +7064,6 @@
 {"id": "b4391e530c64", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "b43e376f01de", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b43f784c39b9", "from": "danglingRef", "op": "kind", "family": "reference", "kind": "danglingRef"}
-{"id": "b44909929783", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b44a8d79130b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b44b24696203", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "b44b4126739c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -7266,7 +7191,6 @@
 {"id": "b7b1ecdc4e62", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "b7b3499bb11a", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "b7b44db55d06", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "b7c04af0f0e4", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b7ced7dd4a0e", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "b7d9c899cd39", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b7dbbb449f91", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -7288,7 +7212,6 @@
 {"id": "b8479ba215ff", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "b848415cb1fd", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "b853b4022205", "from": "duplicateDesignation", "op": "kind", "family": "numbering", "kind": "duplicateDesignation"}
-{"id": "b870cdded54d", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b878a5d0b432", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "b8797131b0ec", "from": "duplicateDesignation", "op": "kind", "family": "numbering", "kind": "duplicateDesignation"}
 {"id": "b87b0953b575", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -7319,7 +7242,6 @@
 {"id": "b92cb1c6d30b", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "b92db72ea99b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "b92e81dd865a", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "b9302e4eff0e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b934c39f89bf", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "vetoed"}
 {"id": "b93649b9ab75", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b94282d7e703", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -7359,7 +7281,6 @@
 {"id": "ba47e46fd7db", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "ba4b268db7f1", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "ba51db7c493e", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "ba5a4c019e36", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ba5ce35a2742", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ba62ad169d73", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ba67ee1e3114", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -7582,7 +7503,6 @@
 {"id": "c003efd97396", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "c02b097ac905", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "c0309397130d", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "c035274e2322", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "c036cb4fb2ca", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "c041db7ac5a0", "from": "draftingError", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "c0496df012db", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -7606,7 +7526,6 @@
 {"id": "c0c0a1c7eb18", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "c0c28bd05541", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "c0c732128230", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "c0d05ee25c5f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "c0d08efcf40b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "c0d1f3df18b3", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "c0d83aa6d99f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -7711,10 +7630,8 @@
 {"id": "c34296cef456", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "c345b5a58648", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "c348ec09c651", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "c34c56628e48", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "c34ea346a005", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "c34f1682a95a", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "c359a99bad35", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "c35c3a2ae4b0", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "c35e6ff8d01b", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "c3622b20cb6a", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -7948,7 +7865,6 @@
 {"id": "c92dc800a2b6", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "c935f85f9b04", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "c93664c5fb87", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
-{"id": "c93a98da7392", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "c93e987b1099", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "c9463b95d439", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "c949930381ad", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
@@ -8217,7 +8133,6 @@
 {"id": "d009ebbea806", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d01125cc935a", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "d0156fe3dec8", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "d01ea968d9c5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d02752ddfc89", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "d0287728b696", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d02d8182c389", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -8252,7 +8167,6 @@
 {"id": "d0ea84dc9450", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "d0f092e18da1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "d0f8c41cd8b8", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
-{"id": "d0ff29fe7b64", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d106d549bb28", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "d10c13bbc478", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "d10d970d350f", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -8284,7 +8198,6 @@
 {"id": "d1c92dae3308", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "d1ccbe083532", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "d1e3a1f258aa", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "d1e6ca86b19c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d1e736ef82ac", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "d1e93848e7dd", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "d1eb72e74fd1", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -8373,7 +8286,6 @@
 {"id": "d42344f5ceb0", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "d4242f3eac38", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "d4267f9e92d8", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "d4292827acfb", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d42ffe0d5972", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "d431f3a2e1ce", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "d43baa49cd40", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -8425,7 +8337,6 @@
 {"id": "d55cffa21462", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "d56c6f447b4e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d56efae6bb6a", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "d578b3054b8f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d57c138cbf3b", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "d587a677623c", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "d592dd561f17", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -8546,7 +8457,6 @@
 {"id": "d88601c570a4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "d886c9a4ab67", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "d88759bf0143", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "d88faa3dcc33", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "d8ad8d827b22", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "d8be9688540b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "d8c186859d23", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -8585,7 +8495,6 @@
 {"id": "d9e2960dc61d", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "d9e8e0f62fc2", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "d9eec7411735", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "d9ff1cc74812", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "da0ac2bee205", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "da13933e95a9", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "da160fd6ff1a", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
@@ -8595,7 +8504,6 @@
 {"id": "da25c9224ac5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "da44854825f0", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "da45bfa4e913", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "da480757cba4", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "da4a6e0688f9", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "da4b80eecf79", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "da4d1b3d3a7c", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
@@ -8614,7 +8522,6 @@
 {"id": "daa040a3bfc0", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "daa4638ad2ae", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "daa514eb71b3", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "daa57945d60b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "daa7a98c4270", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "daa825005679", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "dab430163a9d", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -8633,7 +8540,6 @@
 {"id": "db112c11cda6", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "db187425e2e0", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "db19360e663e", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "db1d855ac6cd", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "db35a53dd0a3", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "db37c98a3612", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "db38aee07961", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -8804,7 +8710,6 @@
 {"id": "df60a9c75c6f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "df6344981c55", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "df677f4d3460", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "df8289d73966", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "df8669095696", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "df9df4ecc53c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "dfabcdc5d992", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -8873,7 +8778,6 @@
 {"id": "e189ba42c726", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "e18b6b41bcdd", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e1951cc88d94", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "e19863479707", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e199098de876", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e19a34f1ee46", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e19e7faa77a7", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
@@ -8938,7 +8842,6 @@
 {"id": "e346b92b848e", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "e34d92d41349", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e34e51b1e286", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "e35426bb27f9", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e36692ae4b37", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "e368aa4db932", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e36b50d11139", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -9070,7 +8973,6 @@
 {"id": "e6ab532c54d5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "vetoed"}
 {"id": "e6b11dc0e141", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e6ba29f2585f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "e6be1c3f93b9", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e6c205a23896", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e6c23ff68b1b", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "e6c565b76c37", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -9085,7 +8987,6 @@
 {"id": "e6efe290cfac", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e6f22f0125b2", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e6fd0d7d7748", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "e6ff14e479d2", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e7006973e42b", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
 {"id": "e712b74820af", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e7155f77e545", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -9163,7 +9064,6 @@
 {"id": "e8c4b3a608f1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e8c663c5f49d", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "e8cd19516514", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "e8d10f54fc0b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e8d23aafb31d", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e8d37e810e9c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e8d39e3f3e09", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -9175,7 +9075,6 @@
 {"id": "e90062fe647f", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e901e8175df9", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "e90465e52185", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "e9091e73621d", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e91443445e25", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "e9258a7e32f5", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "e9343b6c913f", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
@@ -9259,7 +9158,6 @@
 {"id": "ead4293063e1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "ead4f5660d41", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "ead593b2b0ef", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "ead8e6baab28", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "eadc00b1719a", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "eadeaa96071c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "eadfd640de36", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -9308,7 +9206,6 @@
 {"id": "ebdd72a4856d", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ebeab1d25292", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "ebec9cf77b85", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "ebed2866e737", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ebef9bdaa482", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ebf103d4e6c7", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ebf295834be7", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -9443,7 +9340,6 @@
 {"id": "ef2a8050e7dd", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ef31045b4796", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "ef3225875442", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "ef39141a8865", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ef3ada2392ba", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "ef434670b41a", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "ef435b3a6dc9", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -9496,7 +9392,6 @@
 {"id": "f0a8eead4b8b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f0a9d5dba43b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "f0b21151fe88", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "f0b5adecd4fa", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f0bf3b0d33a1", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "f0c41027a18a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "f0c7997e8a81", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -9578,7 +9473,6 @@
 {"id": "f2887b48369c", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "f288daedd5e5", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "f28d5d9e4572", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "f28e090ac342", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f2a4e3e95e33", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "f2a8c66f1d13", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
 {"id": "f2b0efb02790", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -9596,7 +9490,6 @@
 {"id": "f2e521b72aa4", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f2e62f2c7898", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f2e94d22f0da", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "f2eb4a96889b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f2ec5513a305", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "f2ec8771ba4f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "f2fa67f1ceac", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -9617,7 +9510,6 @@
 {"id": "f33510387743", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "f33bd6d2f80a", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "f356343d56ac", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
-{"id": "f36b577b151a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f36db8f1bf3e", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "f37acefd1a4e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "f381a51474b6", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -9646,7 +9538,6 @@
 {"id": "f3ee61ae35cd", "from": "numericInconsistency", "op": "kind", "family": "wording", "kind": "figureSlip"}
 {"id": "f3eedfbbe060", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "f3f30a12d6a3", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "f3f3f2b1b31f", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f3f9d693aa67", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f3fabc884b8a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f400e7b95eac", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -9787,7 +9678,6 @@
 {"id": "f719fd025582", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "f71caa2b5a0d", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "f727fb479d12", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
-{"id": "f7352d3e5fa1", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f75115be1cf5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "f755782fdfd8", "from": "draftingError", "op": "kind", "family": "reference", "kind": "danglingRef"}
 {"id": "f75839679131", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -9892,7 +9782,6 @@
 {"id": "fa42a674121c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "fa4cdf5fa1fe", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "fa5b461cf3d6", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "fa5e3e9faacb", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "fa606bd2126c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "fa67868b2dc6", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "fa67c82dcf55", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -9942,7 +9831,6 @@
 {"id": "fb99ddfecff2", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "fb9c7c046841", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
 {"id": "fba1c026c6f2", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "fbb735c837f4", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "fbb8a04ccf67", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "fbbc0db74362", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "fbc8a24a0a56", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -9951,7 +9839,6 @@
 {"id": "fbdd0799798e", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "fbe363aa59f4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "fbe67742783d", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
-{"id": "fbe8fd8740eb", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "fbec76cdebeb", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "fbeca76546c2", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "fbf5131cd803", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -10047,7 +9934,6 @@
 {"id": "fe14e239e0e3", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "fe1549ca0d62", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "fe1e770d3572", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "fe2b20931200", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "fe2ce73cfe88", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "fe32158d314e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "fe3881b3f44e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}

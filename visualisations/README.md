@@ -6,13 +6,13 @@ Every chart of [error-analysis.html](error-analysis.html), "Faults in Brazilian 
 
 ### Faults by part of the law and family
 
-Ordinary laws (leis ordinárias) hold the most faults (6,750), then decree-laws (2,728); outdated is the largest family in every part with faults. 49 are logic faults, 28 of them in ordinary laws.
+Ordinary laws (leis ordinárias) hold the most faults (6,674), then decree-laws (2,695); outdated is the largest family in every part with faults. 49 are logic faults, 28 of them in ordinary laws.
 
 ![Faults by part of the law and family](01-part.png)
 
 ### Faults by family and part of the law
 
-5,984 of the 10,126 faults are outdated faults (59%) and 1,961 reference faults; ordinary laws hold the most outdated faults (4,179). By rate, outdated faults are densest in decree-laws (27.0 per 1,000).
+5,984 of the 10,012 faults are outdated faults (60%) and 1,847 reference faults; ordinary laws hold the most outdated faults (4,179). By rate, outdated faults are densest in decree-laws (27.0 per 1,000).
 
 ![Faults by family and part of the law](02-fampart.png)
 
@@ -32,6 +32,6 @@ Only reference, numbering and wording faults are proved. expired is the largest 
 
 ### Where proofs are possible
 
-19% of faults are proved: 87% of reference faults, 91% of numbering faults and 5% of wording faults; no logic or outdated fault is.
+18% of faults are proved: 86% of reference faults, 91% of numbering faults and 5% of wording faults; no logic or outdated fault is.
 
 ![Where proofs are possible](05-proof.png)

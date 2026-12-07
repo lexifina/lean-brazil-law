@@ -1,14 +1,14 @@
 {
- "faults": 10126,
+ "faults": 10012,
  "by_family": {
-  "reference": 1961,
+  "reference": 1847,
   "numbering": 86,
   "wording": 2046,
   "outdated": 5984,
   "logic": 49
  },
  "by_basis": {
-  "proved": 1887,
+  "proved": 1773,
   "mechanical": 389,
   "reading": 7850
  },
@@ -25,10 +25,10 @@
   {
    "family": "reference",
    "kind": "refToInactive",
-   "proved": 1641,
+   "proved": 1527,
    "mechanical": 0,
    "reading": 0,
-   "all": 1641
+   "all": 1527
   },
   {
    "family": "reference",

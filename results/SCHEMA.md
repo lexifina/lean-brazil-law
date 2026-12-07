@@ -27,6 +27,11 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 | `shape` | the form a fault takes: parentheses, lone § 1º, its own term has ended, old currency, the class of a figure slip |
 | `end_date` | for expired faults whose own term ended: when it ended |
 | `in_force` | whether the dispositivo holding the words is in force (false only for a provision whose own term ran out) |
+| `words_by` | the act that wrote the words as they stand, from Planalto's note beside the dispositivo: the last act that rewrote it, else the act that inserted it; the act itself when there is no such note (data/attribution.jsonl) |
+| `words_how` | rewritten or inserted by that act, or original (the act's own words) |
+| `words_year` | the year of that act |
+| `target_ended_by` | for a reference to something no longer in force: the act that ended it, from Planalto's note or the act's record (empty when the note names none) |
+| `target_ended_year` | the year it ended |
 | `evidence_form` | the Evidence constructor used in Lean (noArt, noSub, inactive, actInactive, yearSlip, duplicate, uniqueAnd, loneFirst, parens, mentions, reading) |
 | `lean_decl` | where the fault is stated in Lean: the list and the position in it |
 | `lean_file` | the Lean file |
@@ -43,18 +48,18 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 | `by-family/numbering.jsonl` | 86 |
 | `by-family/outdated.csv` | 5984 |
 | `by-family/outdated.jsonl` | 5984 |
-| `by-family/reference.csv` | 1961 |
-| `by-family/reference.jsonl` | 1961 |
+| `by-family/reference.csv` | 1847 |
+| `by-family/reference.jsonl` | 1847 |
 | `by-family/wording.csv` | 2046 |
 | `by-family/wording.jsonl` | 2046 |
-| `faults.csv` | 10126 |
-| `faults.jsonl` | 10126 |
+| `faults.csv` | 10012 |
+| `faults.jsonl` | 10012 |
 | `logical.csv` | 49 |
 | `logical.jsonl` | 49 |
-| `mechanical.csv` | 2276 |
-| `mechanical.jsonl` | 2276 |
-| `proved.csv` | 1887 |
-| `proved.jsonl` | 1887 |
+| `mechanical.csv` | 2162 |
+| `mechanical.jsonl` | 2162 |
+| `proved.csv` | 1773 |
+| `proved.jsonl` | 1773 |
 
 `summary.json` / `summary.csv`: counts by family, kind and basis. `faults.sqlite`: tables `faults` and `summary`.
 

@@ -56,6 +56,7 @@ zstd -d data/rules/*.zst data/sections.jsonl.zst
 python tools/gen_lean.py . . --rules data/rules/read.jsonl,data/rules/fill.jsonl --verify data/rules/verify.jsonl     --read-sections data/sections.jsonl --screen data/screen.jsonl
 cp out/faults.jsonl data/faults.jsonl
 python tools/apply_layout.py .      # each fault's family and kind (data/layout.jsonl)
+python tools/attribute.py .         # the act that wrote each fault's words (data/attribution.jsonl)
 lake build BrLaw.Structure BrLaw.Refs BrLaw.Faults BrLaw.Rules
 ```
 
@@ -67,6 +68,10 @@ left out.
 `gen_lean.py` writes each fault under the kind it was found under, which its `id` hashes; `apply_layout.py` then gives
 it its family and kind from `data/layout.jsonl` (the kinds of lean-us-law), drops the faults withdrawn there and
 renumbers `lean_decl`. Running it twice changes nothing.
+
+A reference to something no longer in force is left out when Planalto's note on its target names the citing act as the
+one that ended it (the act's own revocation clause names what it revokes); `tools/notes.py` reads the notes, for
+`gen_lean.py` and for `attribute.py`, which records who wrote each fault's words.
 
 ## 5. Checks
 

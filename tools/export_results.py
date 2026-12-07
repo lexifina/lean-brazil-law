@@ -68,6 +68,13 @@ COLUMNS = OrderedDict([
     ("shape", "the form a fault takes: parentheses, lone § 1º, its own term has ended, old currency, the class of a figure slip"),
     ("end_date", "for expired faults whose own term ended: when it ended"),
     ("in_force", "whether the dispositivo holding the words is in force (false only for a provision whose own term ran out)"),
+    ("words_by", "the act that wrote the words as they stand, from Planalto's note beside the dispositivo: the last act that "
+                 "rewrote it, else the act that inserted it; the act itself when there is no such note (data/attribution.jsonl)"),
+    ("words_how", "rewritten or inserted by that act, or original (the act's own words)"),
+    ("words_year", "the year of that act"),
+    ("target_ended_by", "for a reference to something no longer in force: the act that ended it, from Planalto's note or the "
+                        "act's record (empty when the note names none)"),
+    ("target_ended_year", "the year it ended"),
     ("evidence_form", "the Evidence constructor used in Lean (noArt, noSub, inactive, actInactive, yearSlip, duplicate, "
                       "uniqueAnd, loneFirst, parens, mentions, reading)"),
     ("lean_decl", "where the fault is stated in Lean: the list and the position in it"),
@@ -173,9 +180,15 @@ def rows():
         for ln in open(D / "screen.jsonl", encoding="utf-8"):
             x = json.loads(ln)
             screen[x["id"]] = x
+    attr = {}
+    if (D / "attribution.jsonl").exists():
+        for ln in open(D / "attribution.jsonl", encoding="utf-8"):
+            x = json.loads(ln)
+            attr[x["id"]] = x
     out = []
     for ln in open(D / "faults.jsonl", encoding="utf-8"):
         f = json.loads(ln)
+        at = attr.get(f["id"], {})
         form = f.get("form", "")
         basis = "proved" if f["proved"] else ("reading" if form == "reading" else "mechanical")
         sc = screen.get(f["id"], {})
@@ -190,6 +203,9 @@ def rows():
             ("source", "check of the official structure" if f["proved"] else SOURCE.get(form, SOURCE["reading"])),
             ("where", f.get("where", "")), ("cause", f.get("cause", "")), ("shape", f.get("shape", "")),
             ("end_date", f.get("end") or ""), ("in_force", bool(f.get("in_force", True))),
+            ("words_by", at.get("words_by") or (act_name(at.get("words_by_id") or f["act"]) if at else "")),
+            ("words_how", at.get("words_how", "")), ("words_year", str(at.get("words_year") or "")),
+            ("target_ended_by", at.get("target_ended_by", "")), ("target_ended_year", str(at.get("target_ended_year") or "")),
             ("evidence_form", form), ("lean_decl", f.get("lean_decl", "")), ("lean_file", f.get("lean_file", "")),
             ("screen_note", (sc.get("verdict", "") + (": " if sc.get("note") else "") + sc.get("note", "")).strip(": ")),
             ("featured", f["id"] in featured),

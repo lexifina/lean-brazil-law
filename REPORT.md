@@ -38,13 +38,13 @@ Left out, with the reason (`data/excluded.jsonl`):
 - Structure: every article and dispositivo with its status; each bucket's index is proved by the kernel (`#index_complete`) to list exactly the acts declared in it.
 - References: 60,576 cross-references, each proved by `decide +kernel` to name a dispositivo that exists and is in force.
 - Rules: 273,621 typed `Norm` rules, each quoting its words exactly; coverage of 307,757 dispositivos in force is proved; 7,327 of them have no reading (their reading failed its checks twice) and are marked `read := false`.
-- Faults: 10,126, of which 1,887 are proved in Lean.
+- Faults: 10,012, of which 1,773 are proved in Lean.
 
 ## Faults
 
 | Family | Kind | Proved | Mechanical | Reading | Total |
 |---|---|---:|---:|---:|---:|
-| reference | refToInactive | 1,641 | 0 | 0 | 1,641 |
+| reference | refToInactive | 1,527 | 0 | 0 | 1,527 |
 | reference | wrongReference | 17 | 0 | 245 | 262 |
 | reference | danglingRef | 46 | 0 | 12 | 58 |
 | numbering | duplicateDesignation | 72 | 0 | 2 | 74 |
@@ -61,9 +61,15 @@ Left out, with the reason (`data/excluded.jsonl`):
 | outdated | expired | 0 | 0 | 4,496 | 4,496 |
 | outdated | staleName | 0 | 389 | 1,099 | 1,488 |
 
-Families and kinds as in lean-us-law. Attributes in `results/`: `cause` (why a reference fails: revoked 1,566, vetoed
+Families and kinds as in lean-us-law. Attributes in `results/`: `cause` (why a reference fails: revoked 1,452, vetoed
 57, lapsed 18, wrong year 17) and `shape` (the form a fault takes: its own term has ended 2,005, old currency 389,
 parentheses 105, parágrafo único beside numbered parágrafos 16, lone § 1º 6, and the class of a slip in figures).
+
+Who wrote the words (`words_by`, `words_how`, `words_year`; `data/attribution.jsonl`), from Planalto's notes beside each
+dispositivo ("Incluído pela …", "Redação dada pela …"): 8,915 faults sit in an act's own words, 573 in words a
+later act rewrote and 524 in words a later act inserted. Of the 1,527 references to something no longer in force,
+69 were written after their target had ended, so were broken when written, and 47 in the year it ended
+(`target_ended_by`, `target_ended_year`).
 
 ## Lean
 
@@ -73,10 +79,10 @@ parentheses 105, parágrafo único beside numbered parágrafos 16, lone § 1º 6
 | Structure | 147 | 33 index checks |
 | References | 152 | 152 |
 | Rules | 970 | 1,435 |
-| Faults | 26 | 559 |
+| Faults | 26 | 553 |
 | Test | 1 | 3 |
 | Imports (`BrLaw.lean` and one per layer) | 5 | 0 |
-| **all** | **1,305** | **2,156** |
+| **all** | **1,305** | **2,150** |
 
 Each catalogue bucket's index is checked by `#index_complete`, which fails the build if the index and the acts declared
 in the bucket differ. Every theorem is closed by `decide +kernel` (or a short proof in the kernel), save the one theorem
@@ -105,6 +111,14 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 
 ## Changes
 
+- **Who wrote the words; references an act makes to what it ends** (7 December 2026). `tools/attribute.py` reads
+  Planalto's notes on each fault's dispositivo and names the act that wrote its words, and for a reference to something
+  no longer in force the act that ended its target (`data/attribution.jsonl`; columns `words_by`, `words_how`,
+  `words_year`, `target_ended_by`, `target_ended_year` in `results/`). 114 references to a revoked provision are no
+  longer faults: each sits in the act that ended its target, as Planalto's note on the target says (its own revocation,
+  extinction or transfer clause, or the conversion law of the provisional measure that revoked it), or cites an article
+  the revocation expressly kept. `gen_lean.py` leaves them out by that note (`tools/notes.py`). Proved faults: 1,887 to
+  1,773; faults: 10,126 to 10,012.
 - **Families and kinds of lean-us-law** (7 December 2026). The five families are now reference, numbering, wording,
   logic and outdated, with the kinds of lean-us-law (`BrLaw/Kernel/Fault.lean`). Kinds that follow from the evidence
   were renamed (`noSuchAct` to `danglingRef`; `wrongYear` to `wrongReference`; `uniqueWithNumbered` to

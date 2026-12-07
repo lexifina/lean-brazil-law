@@ -36,6 +36,8 @@ for fp in sorted((R / "BrLaw/F").glob("F*.lean"), key=lambda p: int(p.stem[1:]))
             continue
         fid = m.group(1)
         if fid in gone:
+            if ln.endswith("]"):    # it closed its list: the entry before it closes it now (or the list is empty)
+                out[-1] = (out[-1][:-1] if LINE.match(out[-1]) and out[-1].endswith(",") else out[-1]) + "]"
             continue
         x = LAY[fid]
         ln = ln[:m.start(2)] + x["kind"] + ln[m.end(2):]

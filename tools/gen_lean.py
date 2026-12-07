@@ -16,6 +16,9 @@ Also writes <work_dir>/out/faults.jsonl and <work_dir>/out/lean_stats.json.
 import argparse, collections, hashlib, json, re, sys, unicodedata
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from notes import parse as parse_note, same_act  # noqa: E402
+
 STATUS = {"inForce", "revoked", "vetoed", "expired", "suspended", "converted", "lapsed", "unknown"}
 KIND = {"duty", "prohibition", "permission", "power", "right", "exemption", "definition", "penalty", "effect",
         "establishment", "appropriation", "procedure", "purpose", "amendment", "revocation", "commencement", "other"}
@@ -270,6 +273,28 @@ def main():
     # ---------------- faults
     faults = []         # dicts: id, kind, family, act, art, path, words, evidence (Lean), proved, note, site (Lean), imports
 
+    def ended_by_citer(r, dk, dai=None, dsi=None):
+        """Whether the act that ended the cited act or dispositivo, as Planalto's note or the catalogue names it, is the
+        citing act itself: its own revocation, extinction or transfer clause names what it ends."""
+        if dai is None:
+            why = cat[dk].get("why", "")
+            x = parse_note(why) or (parse_note("pela " + why.split(" by ", 1)[1]) if " by " in why else None)
+            return bool(x) and same_act(x["key"], r["act"], cat)
+        art = struct[dk]["arts"][dai]
+        path = art["subs"][dsi]["p"] if dsi is not None else ""
+        # Planalto sometimes prints an article twice (an old and a new text); the note may sit on either copy
+        for a in struct[dk]["arts"]:
+            if a["id"] != art["id"]:
+                continue
+            for sub in a["subs"]:
+                if sub["p"] != path:
+                    continue
+                for n in sub.get("n", []):
+                    x = parse_note(n)
+                    if x and x["end"] and same_act(x["key"], r["act"], cat):
+                        return True
+        return False
+
     def tid(r):
         return r.get("dst_act", "") + (f"#{r['dst_art']}" if r.get("dst_art") else "") + (f"/{r['dst_path']}" if r.get("dst_path") else "")
 
@@ -308,6 +333,9 @@ def main():
             continue
         b, ci = where[dk]
         if o == "act-inactive":
+            if ended_by_citer(r, dk):
+                stats["ref to inactive: ended by the citing act itself (left out)"] += 1
+                continue
             add("refToInactive", r["act"], ai, si, w, f".actInactive BrLaw.S.{b}.cat {ci} {lit(dk)}", True,
                 f"cites {dk}, which is {cat[dk]['status']}: {cat[dk].get('why', '')[:120]}", [b], {"target_id": tid(r)})
         elif o == "year-slip":
@@ -332,6 +360,9 @@ def main():
             dl, _ = loc(dk, dai, None if dsi is None else int(dsi))
             tart = struct[dk]["arts"][dai]
             st = tart["status"] if dsi is None or tart["status"] != "inForce" else tart["subs"][int(dsi)]["s"]
+            if ended_by_citer(r, dk, dai, None if dsi is None else int(dsi)):
+                stats["ref to inactive: ended by the citing act itself (left out)"] += 1
+                continue
             add("refToInactive", r["act"], ai, si, w, f".inactive {dl}", True,
                 f"cites art. {r['dst_art']}{(' ' + r['dst_path']) if r.get('dst_path') else ''} of {dk}, which is {st}", [b], {"target_id": tid(r)})
 
