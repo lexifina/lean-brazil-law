@@ -66,7 +66,7 @@ noncomputable def c_lei_13043_2014_42 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 42, "42", "p15/I", some 25⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 42, "42", "p15/II", some 26⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 42, "42", "p16", some 27⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "não computar descontos tributários na base IRPJ/CSLL/PIS/Cofins", quote := "Não será computado na base de" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 42, "42", "p17", some 28⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 42, "42", "p17", some 28⟩, rules := [{ kind := .power, who := "RFB e PGFN", what := "editar atos necessários à execução do parcelamento deste artigo", quote := "editarão os atos necessários à" }] }] }
 
 noncomputable def c_lei_13043_2014_43 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 43, "43", "", none⟩, lo := 0, hi := 0,
@@ -414,8 +414,8 @@ noncomputable def c_lei_13043_2014_113 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 113, "113", "II", some 1⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "vigência de dispositivos em primeiro de janeiro de 2015", when := "2015-01-01", refs := [⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 30, "30", "", none⟩, ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 32, "32", "", none⟩, ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 97, "97", "", none⟩, ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 106, "106", "", none⟩], quote := "vigor a partir de 1º de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 113, "113", "III", some 2⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "vigência dos arts 16-A a 16-C em 2015", when := "2015-01-01", refs := [⟨BrLaw.S.lei_12.cat, 431, "lei-12431-2011", some 16, "16-A", "", none⟩, ⟨BrLaw.S.lei_12.cat, 431, "lei-12431-2011", some 18, "16-C", "", none⟩, ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 86, "86", "", none⟩], quote := "vigor a partir de 1º de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 113, "113", "IV", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 113, "113", "IV/a", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 113, "113", "IV/b", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 113, "113", "IV/a", some 4⟩, rules := [{ kind := .commencement, who := "dispositivos da Lei nº 12.546/2011 e arts. 51 a 53", what := "entram em vigor no 1º dia do 4º mês subsequente", quote := "os incisos XII e XIII do" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 113, "113", "IV/b", some 5⟩, rules := [{ kind := .commencement, who := "art. 98 e artigos das Seções especificadas", what := "entram em vigor no 1º dia do 4º mês subsequente", quote := "o art. 98 e os artigos" }] }] }
 
 noncomputable def c_lei_13043_2014_114 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 43, "lei-13043-2014", some 114, "114", "", none⟩, lo := 0, hi := 12,

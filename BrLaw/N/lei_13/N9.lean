@@ -70,7 +70,7 @@ noncomputable def c_lei_13105_2015_323 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 323, "324", "", none⟩, rules := [{ kind := .duty, who := "autor", what := "formular pedido determinado", quote := "pedido deve ser determinado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 323, "324", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 323, "324", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 323, "324", "p1/I", some 1⟩, rules := [{ kind := .permission, who := "autor", what := "formular pedido genérico nas ações universais", cond := ["não puder individuar os bens demandados"], quote := "nas ações universais, se o autor" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 323, "324", "p1/II", some 2⟩, rules := [{ kind := .permission, who := "autor", what := "formular pedido genérico quando impossível determinar consequências imediatas", quote := "quando não for possível determinar, desde" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 323, "324", "p1/III", some 3⟩, rules := [{ kind := .permission, who := "autor", what := "formular pedido genérico quando quantificação depender de ato do réu", quote := "depender de ato que deva ser" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 323, "324", "p2", some 4⟩, rules := [{ kind := .effect, who := "reconvenção", what := "sujeitar-se às regras sobre pedido determinado e genérico", quote := "disposto neste artigo aplica-se à reconvenção" }] }] }
@@ -115,7 +115,7 @@ noncomputable def c_lei_13105_2015_329 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 329, "330", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 329, "330", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 329, "330", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 329, "330", "I", some 0⟩, rules := [{ kind := .effect, who := "petição inicial", what := "ser indeferida se inepta", quote := "for inepta" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 329, "330", "II", some 1⟩, rules := [{ kind := .duty, who := "juiz", what := "indeferir petição inicial por ilegitimidade manifesta da parte", quote := "parte for manifestamente ilegítima" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 329, "330", "III", some 2⟩, rules := [{ kind := .duty, who := "juiz", what := "indeferir petição inicial por carência de interesse processual", quote := "autor carecer de interesse processual" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 329, "330", "IV", some 3⟩, rules := [{ kind := .duty, who := "juiz", what := "indeferir petição inicial que desatenda aos arts 106 e 321", refs := [⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 105, "106", "", none⟩, ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 320, "321", "", none⟩], quote := "não atendidas as prescrições dos arts." }] },
@@ -139,7 +139,7 @@ noncomputable def c_lei_13105_2015_331 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 331, "332", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 331, "332", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 331, "332", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 331, "332", "I", some 0⟩, rules := [{ kind := .definition, who := "precedente vinculante", what := "enunciado de súmula do STF ou do STJ", quote := "enunciado de súmula do Supremo Tribunal" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 331, "332", "II", some 1⟩, rules := [{ kind := .power, who := "juiz", what := "julgar liminarmente improcedente pedido contrário a recursos repetitivos", cond := ["dispensa de fase instrutória"], quote := "julgamento de recursos repetitivos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 331, "332", "III", some 2⟩, rules := [{ kind := .power, who := "juiz", what := "julgar liminarmente improcedente pedido contrário a IRDR ou IAC", cond := ["dispensa de fase instrutória"], quote := "resolução de demandas repetitivas ou de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 331, "332", "IV", some 3⟩, rules := [{ kind := .power, who := "juiz", what := "julgar liminarmente improcedente pedido contrário a súmula sobre direito local", cond := ["dispensa de fase instrutória"], quote := "súmula de tribunal de justiça sobre" }] },

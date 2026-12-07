@@ -616,7 +616,7 @@ noncomputable def c_lei_7348_1985_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 348, "lei-7348-1985", some 1, "2", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 348, "lei-7348-1985", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 348, "lei-7348-1985", some 1, "2", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 348, "lei-7348-1985", some 1, "2", "a", some 0⟩, rules := [{ kind := .purpose, who := "recursos de ensino", what := "garantir amplas oportunidades educacionais e acesso e permanência na escola", quote := "as mais amplas oportunidades educacionais" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 348, "lei-7348-1985", some 1, "2", "b", some 1⟩, rules := [{ kind := .purpose, who := "recursos do ensino", what := "garantir melhoria crescente da qualidade do ensino", quote := "melhoria crescente da qualidade do ensino" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 348, "lei-7348-1985", some 1, "2", "c", some 2⟩, rules := [{ kind := .purpose, who := "recursos do ensino", what := "garantir desenvolvimento da pesquisa educacional", quote := "desenvolvimento da pesquisa educacional" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 348, "lei-7348-1985", some 1, "2", "d", some 3⟩, rules := [{ kind := .purpose, who := "recursos do ensino", what := "aperfeiçoar recursos humanos para manutenção do ensino", quote := "aperfeiçoamento dos recursos humanos necessários" }] },

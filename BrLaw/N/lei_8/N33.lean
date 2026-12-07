@@ -831,7 +831,7 @@ noncomputable def c_lei_8642_1993_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 642, "lei-8642-1993", some 2, "3", "", none⟩, rules := [{ kind := .duty, who := "Ministro da Educação e do Desporto", what := "coordenar as ações do Pronaica com outros órgãos", quote := "desenvolvidas sob a coordenação geral do" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 642, "lei-8642-1993", some 2, "3", "p1", some 0⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "regulamentar integração e planejamento do Pronaica", when := "no prazo de trinta dias", quote := "Poder Executivo regulamentará, no prazo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 642, "lei-8642-1993", some 2, "3", "p2", some 1⟩, rules := [{ kind := .power, who := "esfera federal", what := "formular normas gerais e dar apoio técnico e financeiro", quote := "cabendo à esfera federal a formulação" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 642, "lei-8642-1993", some 2, "3", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 642, "lei-8642-1993", some 2, "3", "p3", some 2⟩, rules := [{ kind := .purpose, who := "PRONAICA", what := "buscar integração com ONGs e agências internacionais cooperantes", quote := "buscará a integração com organismos não-governamentais" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 642, "lei-8642-1993", some 2, "3", "p4", some 3⟩, rules := [{ kind := .power, who := "Secretaria de Projetos Educacionais Especiais", what := "exercer atribuições de Secretaria Executiva do Pronaica", quote := "terá atribuições de Secretaria Executiva do" }] }] }
 
 noncomputable def c_lei_8642_1993_3 : Coverage :=

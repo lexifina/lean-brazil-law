@@ -539,7 +539,7 @@ noncomputable def c_dl_6141_1943_44 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 141, "dl-6141-1943", some 44, "46", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_6.cat, 141, "dl-6141-1943", some 44, "46", "", none⟩, rules := [{ kind := .power, who := "Governo Federal", what := "conceder equiparação ou reconhecimento após prévia verificação", quote := "Conceder-se-á a equiparação ou o" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 141, "dl-6141-1943", some 44, "46", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 141, "dl-6141-1943", some 44, "46", "p1", some 0⟩, rules := [{ kind := .other, who := "equiparação ou reconhecimento", what := "aplicação a cursos de formação determinados e extensíveis a outros", quote := "A equiparação ou o reconhecimento será" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 141, "dl-6141-1943", some 44, "46", "p2", some 1⟩, rules := [{ kind := .penalty, who := "estabelecimento deficiente ou irregular", what := "ter equiparação ou reconhecimento suspenso ou cassado", quote := "equiparação ou o reconhecimento será suspenso" }] }] }
 
 noncomputable def c_dl_6141_1943_45 : Coverage :=

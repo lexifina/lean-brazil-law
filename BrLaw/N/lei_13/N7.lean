@@ -96,7 +96,7 @@ noncomputable def c_lei_13105_2015_81 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 81, "82", "", none⟩, rules := [{ kind := .duty, who := "partes", what := "adiantar custos dos atos postulados ou promovidos no processo", exc := ["disposições sobre gratuidade da justiça"], quote := "incumbe às partes prover as despesas" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 81, "82", "p1", some 0⟩, rules := [{ kind := .duty, who := "autor", what := "adiantar despesas requeridas ex officio ou pelo Parquet fiscal", quote := "Incumbe ao autor adiantar as" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 81, "82", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 81, "82", "p2", some 1⟩, rules := [{ kind := .duty, who := "juiz", what := "condenar vencido a pagar despesas antecipadas ao vencedor", quote := "sentença condenará o vencido a pagar" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 81, "82", "p3", some 2⟩, rules := [{ kind := .exemption, who := "advogado", what := "dispensa de antecipação de custas em ação ou execução honorária", quote := "advogado ficará dispensado de adiantar" }] }] }
 
 noncomputable def c_lei_13105_2015_82 : Coverage :=
@@ -106,7 +106,7 @@ noncomputable def c_lei_13105_2015_82 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 82, "83", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 82, "83", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "autor domiciliado no exterior", what := "dispensa de caução por convenção ou tratado internacional", quote := "dispensa prevista em acordo ou tratado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 82, "83", "p1/II", some 2⟩, rules := [{ kind := .exemption, who := "exequente domiciliado no exterior", what := "dispensa de caução em título extrajudicial e cumprimento", quote := "execução fundada em título extrajudicial e" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 82, "83", "p1/III", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 82, "83", "p1/III", some 3⟩, rules := [{ kind := .exemption, who := "autor que residir fora do Brasil", what := "dispensado de caução", cond := ["na reconvenção"], quote := "na reconvenção" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 82, "83", "p2", some 4⟩, rules := [{ kind := .right, who := "interessado", what := "exigir reforço de caução perante depreciação comprovada da garantia", quote := "poderá o interessado exigir reforço da" }] }] }
 
 noncomputable def c_lei_13105_2015_83 : Coverage :=

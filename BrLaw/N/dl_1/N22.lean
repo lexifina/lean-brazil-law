@@ -93,13 +93,20 @@ noncomputable def c_dl_1252_1972_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "", none⟩, lo := 0, hi := 17,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "a", some 0⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas o produto das operações", quote := "do produto das operações realizadas de" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "b", some 1⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas o arrendamento ou venda", quote := "do produto resultante do arrendamento ou" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "c", some 2⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas a venda de bens", quote := "do produto da venda de aeronaves" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "d", some 3⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas recursos dos Encargos Gerais", quote := "de recursos específicos dos \"Encargos Gerais" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "e", some 4⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas indenizações relativas a dotações", quote := "das indenizações relativas a dotações" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "f", some 5⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas empréstimos ou financiamentos", quote := "dos recursos provenientes de empréstimos ou" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "g", some 6⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas de outras fontes", quote := "de outras fontes, com finalidade definida" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "a", some 0⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas o produto das operações", quote := "do produto das operações realizadas de" },
+        { kind := .definition, who := "receitas do Fundo Aeronáutico de aplicação limitada", what := "produto das operações conforme a Lei nº 5.658/1971", quote := "do produto das operações realizadas" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "b", some 1⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas o arrendamento ou venda", quote := "do produto resultante do arrendamento ou" },
+        { kind := .definition, who := "receitas do Fundo Aeronáutico de aplicação limitada", what := "arrendamento ou venda autorizada de bens do DL 496/1969", quote := "do produto resultante do arrendamento" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "c", some 2⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas a venda de bens", quote := "do produto da venda de aeronaves" },
+        { kind := .definition, who := "receitas do Fundo Aeronáutico de aplicação limitada", what := "produto da venda de bens incorporados ao Ministério", quote := "do produto da venda de aeronaves" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "d", some 3⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas recursos dos Encargos Gerais", quote := "de recursos específicos dos \"Encargos Gerais" },
+        { kind := .definition, who := "receitas do Fundo Aeronáutico de aplicação limitada", what := "recursos específicos dos Encargos Gerais da União aprovados", quote := "de recursos específicos dos \"Encargos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "e", some 4⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas indenizações relativas a dotações", quote := "das indenizações relativas a dotações" },
+        { kind := .definition, who := "receitas do Fundo Aeronáutico de aplicação limitada", what := "indenizações relativas a dotações orçamentárias de exercícios encerrados", quote := "das indenizações relativas a dotações" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "f", some 5⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas empréstimos ou financiamentos", quote := "dos recursos provenientes de empréstimos ou" },
+        { kind := .definition, who := "receitas do Fundo Aeronáutico de aplicação limitada", what := "recursos provenientes de empréstimos ou financiamentos", quote := "dos recursos provenientes de empréstimos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "g", some 6⟩, rules := [{ kind := .effect, who := "Fundo Aeronáutico", what := "constituem receitas de outras fontes", quote := "de outras fontes, com finalidade definida" },
+        { kind := .definition, who := "receitas do Fundo Aeronáutico de aplicação limitada", what := "outras fontes com finalidade definida e reserva para contingência", quote := "de outras fontes, com finalidade" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "a", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "b", some 8⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "c", some 9⟩, rules := [], read := false },
@@ -107,9 +114,9 @@ noncomputable def c_dl_1252_1972_1 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "e", some 11⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "f", some 12⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "g", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "h", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "i", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "j", some 16⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "h", some 14⟩, rules := [{ kind := .definition, who := "receitas do Fundo Aeronáutico para reserva de contingência", what := "subvenções, contribuições, doações e legados", quote := "subvenções, contribuições, doações e legados" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "i", some 15⟩, rules := [{ kind := .definition, who := "receitas do Fundo Aeronáutico para reserva de contingência", what := "quaisquer outros recursos expressamente atribuídos", quote := "quaisquer outros recursos que lhe forem" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 1, "2", "j", some 16⟩, rules := [{ kind := .definition, who := "receitas do Fundo Aeronáutico para reserva de contingência", what := "quaisquer outros recursos que lhe forem expressamente atribuídos", quote := "quaisquer outros recursos que lhe forem" }] }] }
 
 noncomputable def c_dl_1252_1972_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 501, "dl-1252-1972", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -189,7 +196,7 @@ noncomputable def c_dl_1254_1972_3 : Coverage :=
 noncomputable def c_dl_1255_1972_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 507, "dl-1255-1972", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 507, "dl-1255-1972", some 1, "2", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 507, "dl-1255-1972", some 1, "2", "", none⟩, rules := [{ kind := .procedure, who := "pessoa física interessada", what := "solicitar à RF guia de ressarcimento contra o BASA", cond := ["ocorrer restituição de imposto de renda", "recebida notificação específica"], quote := "dirigir-se-á à Delegacia da Receita Federal" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 507, "dl-1255-1972", some 1, "2", "pu", some 0⟩, rules := [{ kind := .effect, who := "interessado", what := "aplicação de valor depositado renuncia restituição", quote := "implica em renúncia do direito à" }] }] }
 
 noncomputable def c_dl_1255_1972_2 : Coverage :=
@@ -402,7 +409,7 @@ noncomputable def c_dl_1260_1973_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 517, "dl-1260-1973", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 517, "dl-1260-1973", some 1, "2", "", none⟩, rules := [{ kind := .duty, who := "empresa alienante", what := "capitalizar resultados de venda a prazo de imóveis compulsoriamente", when := "em até 6 meses do balanço posterior", amt := "até 6 meses", quote := "capitalização dos resultados deverá fazer-se, compulsoriamente," }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 517, "dl-1260-1973", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 517, "dl-1260-1973", some 1, "2", "pu", some 0⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "baixar normas sobre condições de pagamento em vendas a prazo", quote := "baixará normas sobre as condições" }] }] }
 
 noncomputable def c_dl_1260_1973_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 517, "dl-1260-1973", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -468,7 +475,7 @@ noncomputable def c_dl_1262_1973_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 521, "dl-1262-1973", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 521, "dl-1262-1973", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "ocupantes de cargos da Secretaria do STM e Auditorias", what := "majorar vencimentos em 15% concedida pelo Decreto-lei 1.256/1973", amt := "15%", quote := "aplica-se a majoração de 15% quinze" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 521, "dl-1262-1973", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 521, "dl-1262-1973", some 1, "2", "pu", some 0⟩, rules := [{ kind := .effect, who := "gratificações indicadas", what := "ter majoração de 15%", when := "a partir de 1 de março de 1973", amt := "15%", quote := "são igualmente majorados em 15%" }] }] }
 
 noncomputable def c_dl_1262_1973_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 521, "dl-1262-1973", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -498,7 +505,8 @@ noncomputable def c_dl_1262_1973_6 : Coverage :=
 noncomputable def c_dl_1262_1973_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 521, "dl-1262-1973", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 521, "dl-1262-1973", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 521, "dl-1262-1973", some 7, "8", "", none⟩, rules := [{ kind := .commencement, who := "este Decreto-lei", what := "entrar em vigor na data de sua publicação", quote := "entrara em vigor na data de sua publicação" },
+        { kind := .revocation, who := "disposições em contrário", what := "ficarem revogadas", quote := "revogadas as disposições em contrario" }] }] }
 
 noncomputable def c_dl_1263_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 523, "dl-1263-1973", some 0, "1", "", none⟩, lo := 0, hi := 1,
@@ -602,7 +610,7 @@ noncomputable def c_dl_1265_1973_3 : Coverage :=
 noncomputable def c_dl_1265_1973_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 527, "dl-1265-1973", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 527, "dl-1265-1973", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 527, "dl-1265-1973", some 4, "5", "", none⟩, rules := [{ kind := .power, who := "Ministério da Fazenda", what := "emitir e colocar Obrigações Reajustáveis do Tesouro Nacional", amt := "até Cr$ 209.600.000,00", quote := "autorizado a emitir e colocar Obrigações" }] }] }
 
 noncomputable def c_dl_1265_1973_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 527, "dl-1265-1973", some 5, "6", "", none⟩, lo := 0, hi := 0,

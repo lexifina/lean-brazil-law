@@ -33,7 +33,7 @@ noncomputable def c_lei_12023_2009_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 23, "lei-12023-2009", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 23, "lei-12023-2009", some 0, "1", "", none⟩, rules := [{ kind := .definition, who := "atividades de movimentação de mercadorias em geral", what := "executadas por trabalhadores avulsos sem vínculo mediante intermediação de sindicato", quote := "para os fins desta Lei, são aquelas" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 23, "lei-12023-2009", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 23, "lei-12023-2009", some 0, "1", "pu", some 0⟩, rules := [{ kind := .procedure, who := "entidades representativas dos trabalhadores e dos tomadores", what := "negociar remuneração, funções, equipes e condições de trabalho", quote := "serão objeto de negociação entre as entidades" }] }] }
 
 noncomputable def c_lei_12023_2009_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 23, "lei-12023-2009", some 1, "2", "", none⟩, lo := 0, hi := 4,
@@ -123,7 +123,8 @@ noncomputable def c_lei_12024_2009_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 24, "lei-12024-2009", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 24, "lei-12024-2009", some 1, "2", "", none⟩, rules := [{ kind := .permission, who := "empresa construtora contratada no PMCMV", what := "efetuar opcionalmente pagamento unificado de tributos de 1% da receita", cond := ["valor de até R$ 100.000,00"], amt := "1%; até R$ 100.000,00", quote := "fica autorizada, em caráter opcional, a" },
-        { kind := .permission, who := "empresa construtora com contrato ou obras até 31 de dezembro de 2018", what := "pagar tributos unificados de 1% da receita até a quitação", cond := ["valor de até R$ 100.000,00"], amt := "1%; até R$ 100.000,00", quote := "fica autorizada, em caráter opcional, a efetuar o pagamento" }] }] }
+        { kind := .permission, who := "empresa construtora com contrato ou obras até 31 de dezembro de 2018", what := "pagar tributos unificados de 1% da receita até a quitação", cond := ["valor de até R$ 100.000,00"], amt := "1%; até R$ 100.000,00", quote := "fica autorizada, em caráter opcional, a efetuar o pagamento" },
+        { kind := .permission, who := "empresa construtora", what := "efetuar pagamento unificado de tributos de 1% da receita", cond := ["contratada ou obras iniciadas até 31/12/2018", "unidades até R$ 100.000,00 no PMCMV"], amt := "1% da receita mensal", quote := "fica autorizada, em caráter opcional, a efetuar" }] }] }
 
 noncomputable def c_lei_12024_2009_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 24, "lei-12024-2009", some 2, "2", "", none⟩, lo := 0, hi := 15,
@@ -570,7 +571,7 @@ noncomputable def c_lei_12037_2009_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "V", some 4⟩, rules := [{ kind := .permission, who := "autoridade competente", what := "realizar identificação criminal", cond := ["constar uso de outros nomes"], quote := "constar de registros policiais o uso" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VI", some 5⟩, rules := [{ kind := .permission, who := "autoridade competente", what := "realizar identificação criminal", cond := ["conservação ou distância impossibilitar identificação"], quote := "impossibilite a completa identificação dos" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VII", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VII/a", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VII/a", some 7⟩, rules := [{ kind := .permission, who := "autoridade policial", what := "realizar identificação criminal", cond := ["recebida denúncia por crime praticado com grave violência"], quote := "crime praticado com grave violência contra" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VII/b", some 8⟩, rules := [{ kind := .permission, who := "autoridade competente", what := "realizar identificação criminal", cond := ["recebimento denúncia crime contra liberdade sexual"], quote := "crime contra a liberdade sexual" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VII/c", some 9⟩, rules := [{ kind := .permission, who := "autoridade competente", what := "realizar identificação criminal", cond := ["recebimento denúncia crimes contra criança adolescente"], refs := [⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 277, "240", "", none⟩, ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 278, "241", "", none⟩, ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 279, "241-A", "", none⟩, ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 280, "241-B", "", none⟩, ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 281, "241-C", "", none⟩], quote := "crimes contra criança ou adolescente" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VII/d", some 10⟩, rules := [{ kind := .permission, who := "autoridade competente", what := "realizar identificação criminal", cond := ["denúncia art. 2º Lei 12850 com armas"], refs := [⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 1, "2", "", none⟩], quote := "quando a organização criminosa utilizar" }] },
@@ -585,8 +586,8 @@ noncomputable def c_lei_12037_2009_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 4, "5", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 4, "5", "", none⟩, rules := [{ kind := .effect, who := "identificação criminal", what := "incluir processo datiloscópico e fotográfico juntados aos autos", quote := "incluirá o processo datiloscópico e" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 4, "5", "p1", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 4, "5", "p2", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 4, "5", "p1", some 1⟩, rules := [{ kind := .procedure, who := "autoridade policial", what := "incluir coleta de material biológico para perfil genético", refs := [⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "IV", some 3⟩, ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VII", some 6⟩], quote := "a identificação criminal incluirá a coleta" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 4, "5", "p2", some 2⟩, rules := [{ kind := .procedure, who := "autoridade policial", what := "realizar identificação criminal com coleta biológica em flagrante", refs := [⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 2, "3", "VII", some 6⟩], quote := "também será realizada a identificação criminal" }] }] }
 
 noncomputable def c_lei_12037_2009_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 37, "lei-12037-2009", some 5, "5-A", "", none⟩, lo := 0, hi := 3,

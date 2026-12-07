@@ -10,7 +10,7 @@ noncomputable def c_lei_13105_2015_795 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 795, "795", "", none⟩, rules := [{ kind := .effect, who := "bens particulares dos sócios", what := "não respondem por dívidas da sociedade senão nos casos legais", quote := "bens particulares dos sócios não" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 795, "795", "p1", some 0⟩, rules := [{ kind := .right, who := "sócio réu responsável pela dívida societária", what := "exigir que primeiro sejam excutidos os bens da sociedade", quote := "direito de exigir que primeiro" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 795, "795", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 795, "795", "p2", some 1⟩, rules := [{ kind := .duty, who := "sócio", what := "nomear bens da sociedade suficientes e desembargados", cond := ["alegar o benefício de ordem"], quote := "Incumbe ao sócio que alegar" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 795, "795", "p3", some 2⟩, rules := [{ kind := .power, who := "sócio que pagar a dívida", what := "executar a sociedade nos autos do mesmo processo", quote := "sócio que pagar a dívida" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 795, "795", "p4", some 3⟩, rules := [{ kind := .duty, who := "juiz", what := "observar incidente deste Código para desconsiderar a personalidade jurídica", quote := "desconsideração da personalidade jurídica é" }] }] }
 
@@ -83,7 +83,7 @@ noncomputable def c_lei_13105_2015_803 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 803, "803", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 803, "803", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 803, "803", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 803, "803", "I", some 0⟩, rules := [{ kind := .effect, who := "execução", what := "é nula", cond := ["título não corresponder a obrigação líquida"], quote := "o título executivo extrajudicial não corresponder" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 803, "803", "II", some 1⟩, rules := [{ kind := .effect, who := "execução", what := "é nula se executado não for regularmente citado", quote := "executado não for regularmente citado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 803, "803", "III", some 2⟩, rules := [{ kind := .effect, who := "execução", what := "é nula se instaurada antes de verificada condição ou termo", quote := "instaurada antes de se verificar" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 803, "803", "pu", some 3⟩, rules := [{ kind := .power, who := "juiz", what := "pronunciar de ofício nulidade independentemente de embargos", quote := "pronunciada pelo juiz, de ofício" }] }] }
@@ -358,7 +358,7 @@ noncomputable def c_lei_13105_2015_840 : Coverage :=
 noncomputable def c_lei_13105_2015_841 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 841, "841", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 841, "841", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 841, "841", "", none⟩, rules := [{ kind := .procedure, who := "executado", what := "ser intimado imediatamente da formalização da penhora", when := "formalizada a penhora", quote := "dela será imediatamente intimado o executado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 841, "841", "p1", some 0⟩, rules := [{ kind := .procedure, who := "juízo", what := "intimar advogado do executado ou sociedade sobre penhora", quote := "intimação da penhora será feita ao" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 841, "841", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juízo", what := "intimar executado pessoalmente sobre a penhora", cond := ["não houver advogado constituído nos autos"], quote := "não houver constituído advogado nos autos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 841, "841", "p3", some 2⟩, rules := [{ kind := .exemption, who := "intimação ao advogado", what := "inaplicabilidade se penhora realizada presente o executado", quote := "disposto no § 1º não se" }] },
@@ -476,7 +476,7 @@ noncomputable def c_lei_13105_2015_855 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 855, "855", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 855, "855", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 855, "855", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 855, "855", "II", some 1⟩, rules := [{ kind := .effect, who := "penhora", what := "considerar-se feita pela intimação ao executado para não dispor", exc := ["ocorrida hipótese do art. 856"], quote := "ao executado, credor do terceiro, para" }] }] }
 
 noncomputable def c_lei_13105_2015_856 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 856, "856", "", none⟩, lo := 0, hi := 4,
@@ -881,7 +881,7 @@ noncomputable def c_lei_13105_2015_905 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 905, "905", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 905, "905", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 905, "905", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 905, "905", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 905, "905", "II", some 1⟩, rules := [{ kind := .power, who := "juiz", what := "autorizar levantamento de valores pelo exequente", cond := ["sem privilégios anteriores sobre bens alienados"], quote := "não houver sobre os bens alienados" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 905, "905", "pu", some 2⟩, rules := [{ kind := .prohibition, who := "juiz", what := "conceder levantamento de valores ou liberação", when := "durante o plantão judiciário", quote := "veda-se a concessão de pedidos de" }] }] }
 

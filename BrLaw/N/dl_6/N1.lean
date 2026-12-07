@@ -528,7 +528,7 @@ noncomputable def c_dl_6227_1944_71 : Coverage :=
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 71, "72", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 71, "72", "I", some 0⟩, rules := [{ kind := .effect, who := "condenação", what := "tornar certa a obrigação de indenizar dano do crime", quote := "tornar certa a obrigação de indenizar" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 71, "72", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 71, "72", "II/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 71, "72", "II/a", some 2⟩, rules := [{ kind := .penalty, who := "condenado", what := "perder instrumentos ilícitos em favor da União", exc := ["direito do lesado ou terceiro de boa-fé"], quote := "dos instrumentos do crime, desde que" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 71, "72", "II/b", some 3⟩, rules := [{ kind := .effect, who := "condenação", what := "perda em favor da União do produto ou proveito do crime", exc := ["direito do lesado ou terceiro de boa-fé"], quote := "produto do crime ou de qualquer" }] }] }
 
 noncomputable def c_dl_6227_1944_72 : Coverage :=
@@ -680,7 +680,7 @@ noncomputable def c_dl_6227_1944_95 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 95, "96", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 95, "96", "", none⟩, rules := [{ kind := .duty, who := "internado", what := "ser submetido ao regime de reeducação, tratamento ou trabalho", quote := "O internado deve ser submetido ao" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 95, "96", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 95, "96", "pu", some 0⟩, rules := [{ kind := .right, who := "internado", what := "receber remuneração pelo trabalho prestado", quote := "O trabalho deve ser remunerado" }] }] }
 
 noncomputable def c_dl_6227_1944_96 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 96, "97", "", none⟩, lo := 0, hi := 7,

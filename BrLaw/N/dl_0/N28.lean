@@ -308,7 +308,7 @@ noncomputable def c_dl_311_1938_8 : Coverage :=
 noncomputable def c_dl_311_1938_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 614, "dl-311-1938", some 9, "10", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 614, "dl-311-1938", some 9, "10", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 614, "dl-311-1938", some 9, "10", "", none⟩, rules := [{ kind := .prohibition, who := "Estados", what := "vedada mais de uma cidade ou vila com mesma denominação", scope := "no mesmo Estado", quote := "Não haverá, no mesmo Estado" }] }] }
 
 noncomputable def c_dl_311_1938_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 614, "dl-311-1938", some 10, "11", "", none⟩, lo := 0, hi := 1,

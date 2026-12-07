@@ -43,7 +43,7 @@ noncomputable def c_lei_5250_1967_71 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 254, "lei-5250-1967", some 71, "72", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 254, "lei-5250-1967", some 71, "72", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 254, "lei-5250-1967", some 71, "72", "I", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 254, "lei-5250-1967", some 71, "72", "I", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_5250_1967_72 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 254, "lei-5250-1967", some 72, "73", "", none⟩, lo := 0, hi := 0,

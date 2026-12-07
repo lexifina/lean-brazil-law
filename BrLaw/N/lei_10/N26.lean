@@ -251,7 +251,7 @@ noncomputable def c_lei_10406_2002_2015 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2015, "1962", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2015, "1962", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2015, "1962", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2015, "1962", "I", some 0⟩, rules := [{ kind := .right, who := "ascendentes", what := "deserdação dos descendentes por ofensa física", quote := "ofensa física;" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2015, "1962", "II", some 1⟩, rules := [{ kind := .permission, who := "ascendente", what := "deserdar descendente por injúria grave", quote := "injúria grave" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2015, "1962", "III", some 2⟩, rules := [{ kind := .permission, who := "ascendente", what := "deserdar descendente por relações ilícitas com padrasto", quote := "relações ilícitas com a madrasta" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2015, "1962", "IV", some 3⟩, rules := [{ kind := .permission, who := "ascendente", what := "deserdar descendente por desamparo em enfermidade grave", quote := "desamparo do ascendente em alienação" }] }] }
@@ -260,7 +260,7 @@ noncomputable def c_lei_10406_2002_2016 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2016, "1963", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2016, "1963", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2016, "1963", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2016, "1963", "I", some 0⟩, rules := [{ kind := .right, who := "descendentes", what := "deserdação dos ascendentes por ofensa física", quote := "ofensa física;" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2016, "1963", "II", some 1⟩, rules := [{ kind := .permission, who := "descendente", what := "deserdar ascendente por injúria grave", quote := "injúria grave" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2016, "1963", "III", some 2⟩, rules := [{ kind := .permission, who := "descendente", what := "deserdar ascendente por relações ilícitas com cônjuges", quote := "relações ilícitas com a mulher" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2016, "1963", "IV", some 3⟩, rules := [{ kind := .permission, who := "descendente", what := "deserdar ascendente por desamparo de filho deficiente", quote := "desamparo do filho ou neto" }] }] }
@@ -292,7 +292,7 @@ noncomputable def c_lei_10406_2002_2021 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2021, "1968", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2021, "1968", "", none⟩, rules := [{ kind := .effect, who := "redução de prédio divisível legado", what := "realizar-se dividindo-o proporcionalmente", quote := "far-se-á esta dividindo-o proporcionalmente" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2021, "1968", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2021, "1968", "p1", some 0⟩, rules := [{ kind := .effect, who := "legatário e herdeiros", what := "partilha do prédio indivisível conforme o excesso", cond := ["não for possível a divisão"], quote := "Se não for possível a divisão" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 2021, "1968", "p2", some 1⟩, rules := [{ kind := .right, who := "legatário herdeiro necessário", what := "inteirar a legítima no mesmo imóvel preferencialmente", cond := ["legítima e legado absorverem o valor"], quote := "poderá inteirar sua legítima no" }] }] }
 
 noncomputable def c_lei_10406_2002_2022 : Coverage :=

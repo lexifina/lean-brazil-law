@@ -232,7 +232,7 @@ noncomputable def c_lei_9099_1995_66 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 66, "66", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 66, "66", "", none⟩, rules := [{ kind := .procedure, who := "juízo", what := "realizar citação pessoalmente no próprio Juizado ou por mandado", quote := "citação será pessoal e far-se-á no próprio" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 66, "66", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 66, "66", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Juiz", what := "encaminhar peças ao Juízo comum para procedimento legal", cond := ["não encontrado o acusado para citação"], quote := "encaminhará as peças existentes ao Juízo" }] }] }
 
 noncomputable def c_lei_9099_1995_67 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 67, "67", "", none⟩, lo := 0, hi := 1,
@@ -391,7 +391,7 @@ noncomputable def c_lei_9099_1995_89 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 89, "89", "p2", some 5⟩, rules := [{ kind := .power, who := "Juiz", what := "especificar outras condições adequadas à suspensão do processo", quote := "Juiz poderá especificar outras condições a que" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 89, "89", "p3", some 6⟩, rules := [{ kind := .effect, who := "suspensão condicional do processo", what := "revogada se beneficiário processado por outro crime ou inadimplente injustificado", quote := "suspensão será revogada se, no curso" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 89, "89", "p4", some 7⟩, rules := [{ kind := .power, who := "Juiz", what := "revogar suspensão se acusado processado por contravenção ou descumprir condição", quote := "suspensão poderá ser revogada se o acusado" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 89, "89", "p5", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 89, "89", "p5", some 8⟩, rules := [{ kind := .duty, who := "Juiz", what := "declarar extinta a punibilidade", when := "expirado o prazo sem revogação", quote := "Juiz declarará extinta a punibilidade" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 89, "89", "p6", some 9⟩, rules := [{ kind := .effect, who := "prescrição penal", what := "não correr durante prazo de suspensão do processo", quote := "Não correrá a prescrição durante o prazo" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 89, "89", "p7", some 10⟩, rules := [{ kind := .effect, who := "processo penal", what := "prosseguir se o acusado não aceitar a proposta formulada", quote := "Se o acusado não aceitar a proposta" }] }] }
 
@@ -423,18 +423,18 @@ noncomputable def c_lei_9099_1995_94 : Coverage :=
 noncomputable def c_lei_9099_1995_95 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 95, "94", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 95, "94", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 95, "94", "", none⟩, rules := [{ kind := .permission, who := "Poder Judiciário", what := "prestar serviços cartorários e realizar audiências fora da sede", quote := "Os serviços de cartório poderão ser prestados" }] }] }
 
 noncomputable def c_lei_9099_1995_96 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 96, "95", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 96, "95", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 96, "95", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 96, "95", "", none⟩, rules := [{ kind := .duty, who := "Estados, Distrito Federal e Territórios", what := "criar e instalar Juizados Especiais em seis meses", quote := "criarão e instalarão os Juizados Especiais" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 96, "95", "pu", some 0⟩, rules := [{ kind := .duty, who := "Poder Público", what := "criar e instalar Juizados Especiais Itinerantes em seis meses", quote := "serão criados e instalados os Juizados" }] }] }
 
 noncomputable def c_lei_9099_1995_97 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 97, "96", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 97, "96", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 97, "96", "", none⟩, rules := [{ kind := .commencement, who := "Lei nº 9.099/1995", what := "entrar em vigor sessenta dias após publicação", quote := "entra em vigor no prazo de sessenta" }] }] }
 
 noncomputable def c_lei_9099_1995_98 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 99, "lei-9099-1995", some 98, "97", "", none⟩, lo := 0, hi := 0,
@@ -476,7 +476,7 @@ noncomputable def c_lei_9112_1995_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 2, "3", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 2, "3", "II", some 1⟩, rules := [{ kind := .duty, who := "exportador", what := "obter prévia autorização para prestar serviço vinculado a bem sensível", quote := "serviço diretamente vinculado a bem constante" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 2, "3", "p1", some 2⟩, rules := [{ kind := .duty, who := "exportador", what := "apresentar documentos suficientes de garantia de destino final", refs := [⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 3, "4", "pu", some 0⟩], quote := "O exportador deverá apresentar ao órgão" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 2, "3", "p2", some 3⟩, rules := [{ kind := .power, who := "órgãos federais competentes", what := "exigir cópias de contratos ou outros documentos necessários", quote := "poderão exigir dos exportadores, por intermédio" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 2, "3", "p3", some 4⟩, rules := [{ kind := .power, who := "órgãos federais competentes", what := "aplicar exigência a outros bens e serviços relacionados", cond := ["destinados a armas de destruição em massa"], quote := "poderão aplicar o disposto neste artigo" }] }] }
@@ -502,7 +502,7 @@ noncomputable def c_lei_9112_1995_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 5, "6", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 5, "6", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 5, "6", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 5, "6", "I", some 0⟩, rules := [{ kind := .penalty, who := "infrator", what := "advertência", cond := ["violar lei ou normas reguladoras"], quote := "advertência" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 5, "6", "II", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa de até o dobro do valor da operação", cond := ["exportar bens ou serviços em violação"], amt := "até dobro do valor", quote := "multa de até o dobro do" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 5, "6", "III", some 2⟩, rules := [{ kind := .penalty, who := "infrator", what := "perda do bem objeto da operação", cond := ["exportar bens ou serviços em violação"], quote := "perda do bem objeto da operação" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 112, "lei-9112-1995", some 5, "6", "IV", some 3⟩, rules := [{ kind := .penalty, who := "infrator", what := "suspensão do direito de exportar de seis meses a cinco anos", cond := ["exportar bens ou serviços em violação"], when := "seis meses a cinco anos", quote := "suspensão do direito de exportar, pelo" }] },

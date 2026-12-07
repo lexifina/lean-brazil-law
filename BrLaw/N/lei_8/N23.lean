@@ -207,7 +207,7 @@ noncomputable def c_lei_8383_1991_64 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 64, "64", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 64, "64", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 64, "64", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 64, "64", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 64, "64", "II", some 1⟩, rules := [{ kind := .penalty, who := "gerente e administrador de instituição financeira", what := "responder como coautor de falsidade por pessoa inexistente", quote := "de pessoa física ou de pessoa" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 64, "64", "III", some 2⟩, rules := [{ kind := .penalty, who := "gerente e administrador de instituição financeira", what := "responder como coautor por pessoa sem representação regular", quote := "de pessoa jurídica liquidada de fato" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 64, "64", "pu", some 3⟩, rules := [{ kind := .permission, who := "instituições financeiras e assemelhadas", what := "solicitar à Receita Federal confirmação de CPF ou CGC", quote := "facultado às instituições financeiras e às" }] }] }
@@ -287,13 +287,13 @@ noncomputable def c_lei_8383_1991_74 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "I/a", some 1⟩, rules := [{ kind := .effect, who := "contraprestação, aluguel ou depreciação de veículo", what := "integrar remuneração dos beneficiários", quote := "de veículo utilizado no transporte de" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "I/b", some 2⟩, rules := [{ kind := .effect, who := "contraprestação, aluguel ou depreciação de imóvel", what := "integrar remuneração dos beneficiários", quote := "de imóvel cedido para uso de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II/a", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II/b", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II/c", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II/d", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II/a", some 4⟩, rules := [{ kind := .effect, who := "despesas de aquisição de alimentos ou outros bens", what := "integrar remuneração dos beneficiários", quote := "a aquisição de alimentos ou quaisquer" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II/b", some 5⟩, rules := [{ kind := .effect, who := "pagamentos relativos a clubes e assemelhados", what := "integrar remuneração dos beneficiários", quote := "os pagamentos relativos a clubes e" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II/c", some 6⟩, rules := [{ kind := .effect, who := "salário e encargos de empregados cedidos", what := "integrar remuneração dos beneficiários", quote := "o salário e respectivos encargos sociais" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "II/d", some 7⟩, rules := [{ kind := .effect, who := "despesas de conservação, custeio e manutenção", what := "integrar remuneração dos beneficiários", quote := "a conservação, o custeio e a" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "p1", some 8⟩, rules := [{ kind := .duty, who := "empresa", what := "identificar beneficiários e adicionar despesas aos salários", quote := "A empresa identificará os beneficiários das" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 74, "74", "p2", some 9⟩, rules := [{ kind := .effect, who := "contribuinte", what := "tributar valores exclusivamente na fonte a trinta e três", amt := "33%", quote := "implicará a tributação dos respectivos valores" }] }] }
 
@@ -437,7 +437,7 @@ noncomputable def c_lei_8383_1991_96 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 96, "96", "p6/a", some 8⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "converter pelo maior valor: aquisição corrigida monetariamente mais TRD", quote := "de aquisição, acrescido da correção monetária" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 96, "96", "p6/b", some 9⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "converter pelo maior valor: preço médio de mercado apurado", quote := "de mercado, assim entendido o preço" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 96, "96", "p7", some 10⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "excluir da regra geral direitos de renda fixa em cruzeiros", quote := "Excluem-se do disposto neste artigo" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 96, "96", "p8", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 96, "96", "p8", some 11⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 96, "96", "p8/a", some 12⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "excluir direitos de renda fixa da isenção do § 1º", quote := "os direitos ou créditos de que" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 96, "96", "p8/b", some 13⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "excluir bens adquiridos omitidos na declaração de 1991", quote := "os bens adquiridos até 31 de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 96, "96", "p9", some 14⟩, rules := [{ kind := .duty, who := "contribuinte", what := "declarar bens adquiridos em 1991 em moeda e Ufir", when := "ano-calendário de 1991", quote := "declarados em moeda corrente nacional, pelo" }] },
@@ -612,7 +612,7 @@ noncomputable def c_lei_8388_1991_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 13, "14", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 13, "14", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 13, "14", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 13, "14", "I", some 0⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "encaminhar ao Congresso Nacional cópias dos contratos de refinanciamento", when := "em até 90 dias da assinatura", refs := [⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 6, "7", "", none⟩, ⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 8, "9", "", none⟩, ⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 9, "10", "", none⟩], quote := "no prazo de noventa dias contados" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 388, "lei-8388-1991", some 13, "14", "II", some 1⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "encaminhar projeto de lei sobre compatibilização orçamentária", when := "até 15 de março de 1992", quote := "até 15 de março de 1992" }] }] }
 
 noncomputable def c_lei_8388_1991_15 : Coverage :=

@@ -231,7 +231,7 @@ noncomputable def c_lei_6088_1974_11 : Coverage :=
 noncomputable def c_lei_6088_1974_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 88, "lei-6088-1974", some 12, "13", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 88, "lei-6088-1974", some 12, "13", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 88, "lei-6088-1974", some 12, "13", "", none⟩, rules := [{ kind := .purpose, who := "CODEVASF", what := "atuar preferencialmente mediante entidades estaduais municipais privadas e execução indireta", quote := "atuará, preferencialmente, por intermédio de" }] }] }
 
 noncomputable def c_lei_6088_1974_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 88, "lei-6088-1974", some 13, "14", "", none⟩, lo := 0, hi := 0,
@@ -661,7 +661,7 @@ noncomputable def c_lei_6098_1974_11 : Coverage :=
 noncomputable def c_lei_6098_1974_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 98, "lei-6098-1974", some 12, "13", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 98, "lei-6098-1974", some 12, "13", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 98, "lei-6098-1974", some 12, "13", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "vigorar na data de sua publicação", quote := "entrará em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_6099_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 99, "lei-6099-1974", some 0, "1", "", none⟩, lo := 0, hi := 1,

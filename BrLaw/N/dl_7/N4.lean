@@ -370,7 +370,8 @@ noncomputable def c_dl_7841_1945_34 : Coverage :=
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 34, "35", "IV/b", some 5⟩, rules := [{ kind := .definition, who := "alcalino-terrosas magnesianas", what := "águas com no mínimo 0,30g de Mg por litro como bicarbonato", amt := "0,30 g por litro", quote := "alcalino-terrosas magnesianas, as que contiverem," }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 34, "35", "V", some 6⟩, rules := [{ kind := .definition, who := "Sulfatadas", what := "águas com no mínimo 0,100g de SO4 combinado por litro", amt := "0,100 g por litro", quote := "Sulfatadas, as que contiverem, por" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 34, "35", "VI", some 7⟩, rules := [{ kind := .definition, who := "Sulfurosas", what := "águas com no mínimo 0,001g de anionte S por litro", amt := "0,001 g por litro", quote := "Sulfurosas, as que contiverem, por" }] },
-      { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 34, "35", "VII", some 8⟩, rules := [{ kind := .definition, who := "Nitratadas", what := "águas com no mínimo 0,100g de NO3 de origem mineral por litro", amt := "0,100 g por litro", quote := "Nitratadas, as que contiverem, por" }] },
+      { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 34, "35", "VII", some 8⟩, rules := [{ kind := .definition, who := "Nitratadas", what := "águas com no mínimo 0,100g de NO3 de origem mineral por litro", amt := "0,100 g por litro", quote := "Nitratadas, as que contiverem, por" },
+        { kind := .definition, who := "águas nitratadas", what := "contiverem no mínimo 0,100g/l de NO de origem mineral", amt := "0,100 g/l", quote := "Nitratadas, as que contiverem, por" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 34, "35", "VII", some 9⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 34, "35", "IX", some 10⟩, rules := [{ kind := .definition, who := "Ferruginosas", what := "águas com no mínimo 0,500g de cationte Fe por litro", amt := "0,500 g por litro", quote := "Ferruginosas, as que contiverem, por" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 34, "35", "X", some 11⟩, rules := [{ kind := .definition, who := "Radioativas", what := "águas que contiverem radônio em dissolução", quote := "Radioativas, as que contiverem radônio" }] },
@@ -390,7 +391,8 @@ noncomputable def c_dl_7841_1945_35 : Coverage :=
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 35, "36", "I/a", some 1⟩, rules := [{ kind := .definition, who := "fontes fracamente radioativas", what := "fontes com vazão de 1 l.p.m. e radônio entre 5 e 10 Mache", amt := "1 l.p.m., 5 a 10 Mache", quote := "fracamente radioativas, as que apresentarem," }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 35, "36", "I/b", some 2⟩, rules := [{ kind := .definition, who := "fontes radioativas", what := "fontes com vazão de 1 l.p.m. e radônio entre 10 e 50 Mache", amt := "1 l.p.m., 10 a 50 Mache", quote := "radioativas, as que apresentarem no" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 35, "36", "I/c", some 3⟩, rules := [{ kind := .definition, who := "fontes fortemente radioativas", what := "fontes com vazão de 1 l.p.m. e radônio superior a 50 Mache", amt := "1 l.p.m., > 50 Mache", quote := "fortemente radioativas, as que apresentarem," }] },
-      { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 35, "36", "II", some 4⟩, rules := [{ kind := .definition, who := "Fontes toriativas", what := "fontes com vazão de 1 l.p.m. e torônio de 2 Mache", amt := "1 l.p.m., 2 Mache", quote := "Fontes toriativas as que apresentarem," }] },
+      { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 35, "36", "II", some 4⟩, rules := [{ kind := .definition, who := "Fontes toriativas", what := "fontes com vazão de 1 l.p.m. e torônio de 2 Mache", amt := "1 l.p.m., 2 Mache", quote := "Fontes toriativas as que apresentarem," },
+        { kind := .definition, who := "fontes toriativas", what := "fontes com vazão mínima de 1 l.p.m. e torônio equivalente a 2 Mache", quote := "Fontes toriativas as que apresentarem" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 35, "36", "III", some 5⟩, rules := [{ kind := .definition, who := "Fontes sulfurosas", what := "fontes que possuírem na emergência desprendimento de gás sulfídrico", quote := "Fontes sulfurosas as que possuírem" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 35, "36", "I", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_7.cat, 838, "dl-7841-1945", some 35, "36", "II", some 7⟩, rules := [], read := false },
@@ -554,7 +556,7 @@ noncomputable def c_dl_7858_1945_1 : Coverage :=
 noncomputable def c_dl_7858_1945_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_7.cat, 855, "dl-7858-1945", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_7.cat, 855, "dl-7858-1945", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_7.cat, 855, "dl-7858-1945", some 2, "3", "", none⟩, rules := [{ kind := .effect, who := "conferente", what := "considerar-se-á conferente como revisor", exc := ["houver a função correspondente ao revisor"], quote := "se considerará o conferente como" }] }] }
 
 noncomputable def c_dl_7858_1945_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_7.cat, 855, "dl-7858-1945", some 3, "4", "", none⟩, lo := 0, hi := 0,

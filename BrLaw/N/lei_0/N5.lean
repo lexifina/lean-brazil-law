@@ -154,7 +154,7 @@ noncomputable def c_lei_154_1947_25 : Coverage :=
 noncomputable def c_lei_154_1947_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 26, "89", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 26, "89", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 26, "89", "", none⟩, rules := [] }] }
 
 noncomputable def c_lei_154_1947_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 27, "89", "", none⟩, lo := 0, hi := 1,
@@ -170,7 +170,7 @@ noncomputable def c_lei_154_1947_28 : Coverage :=
 noncomputable def c_lei_154_1947_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 29, "93", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 29, "93", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 29, "93", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 29, "93", "I", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_154_1947_30 : Coverage :=
@@ -191,7 +191,7 @@ noncomputable def c_lei_154_1947_32 : Coverage :=
 noncomputable def c_lei_154_1947_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 33, "102", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 33, "102", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 33, "102", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 33, "102", "pu", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_154_1947_34 : Coverage :=
@@ -202,7 +202,7 @@ noncomputable def c_lei_154_1947_34 : Coverage :=
 noncomputable def c_lei_154_1947_35 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 35, "153", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 35, "153", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 35, "153", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 35, "153", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 35, "153", "b", some 1⟩, rules := [] }] }
 
@@ -234,7 +234,7 @@ noncomputable def c_lei_154_1947_39 : Coverage :=
 noncomputable def c_lei_154_1947_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 40, "170", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 40, "170", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 40, "170", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 40, "170", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 40, "170", "p2", some 1⟩, rules := [] }] }
 
@@ -248,7 +248,7 @@ noncomputable def c_lei_154_1947_41 : Coverage :=
 noncomputable def c_lei_154_1947_42 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 42, "180", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 42, "180", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 42, "180", "", none⟩, rules := [] }] }
 
 noncomputable def c_lei_154_1947_43 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 43, "180", "", none⟩, lo := 0, hi := 1,
@@ -259,7 +259,7 @@ noncomputable def c_lei_154_1947_43 : Coverage :=
 noncomputable def c_lei_154_1947_44 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 44, "181", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 44, "181", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 44, "181", "", none⟩, rules := [{ kind := .amendment, who := "autoridade aplicadora", what := "substituir o art. 181 § 2º", refs := [⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 44, "181", "p1", some 0⟩], quote := "Substituir pelo seguinte" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 294, "lei-154-1947", some 44, "181", "p1", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_154_1947_45 : Coverage :=

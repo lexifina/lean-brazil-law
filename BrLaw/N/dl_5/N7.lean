@@ -122,7 +122,7 @@ noncomputable def c_dl_5452_1943_978 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 978, "775", "", none⟩, rules := [{ kind := .procedure, who := "juízo e partes", what := "contar prazos em dias úteis excluído começo", quote := "prazos estabelecidos neste Título serão contados" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 978, "775", "p1", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 978, "775", "p1/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 978, "775", "p1/I", some 2⟩, rules := [{ kind := .permission, who := "juízo", what := "prorrogar prazos pelo tempo estritamente necessário", cond := ["entender necessário"], quote := "quando o juízo entender necessário" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 978, "775", "p1/II", some 3⟩, rules := [{ kind := .permission, who := "juízo", what := "prorrogar prazos pelo tempo estritamente necessário", when := "em virtude de força maior comprovada", quote := "em virtude de força maior, devidamente" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 978, "775", "p2", some 4⟩, rules := [{ kind := .power, who := "juízo", what := "dilatar prazos e alterar ordem das provas", quote := "Ao juízo incumbe dilatar os prazos" }] }] }
 
@@ -602,7 +602,7 @@ noncomputable def c_dl_5452_1943_1052 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1052, "839", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1052, "839", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1052, "839", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1052, "839", "a", some 0⟩, rules := [{ kind := .permission, who := "empregados, empregadores ou sindicatos", what := "apresentar reclamação trabalhista", quote := "pelos empregados e empregadores, pessoalmente" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1052, "839", "b", some 1⟩, rules := [{ kind := .permission, who := "Procuradorias Regionais da Justiça do Trabalho", what := "apresentar reclamação trabalhista", quote := "intermédio das Procuradorias Regionais" }] }] }
 
 noncomputable def c_dl_5452_1943_1053 : Coverage :=

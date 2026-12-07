@@ -349,7 +349,7 @@ noncomputable def c_lei_11171_2005_38 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 38, "16-E", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 38, "16-E", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 38, "16-E", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 38, "16-E", "II", some 1⟩, rules := [{ kind := .power, who := "Diretoria Colegiada do Dnit", what := "propor ao Ministro metas, quantificação e revisão", quote := "as metas, sua quantificação e sua" }] }] }
 
 noncomputable def c_lei_11171_2005_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 39, "16-F", "", none⟩, lo := 0, hi := 0,
@@ -409,8 +409,8 @@ noncomputable def c_lei_11171_2005_46 : Coverage :=
 noncomputable def c_lei_11171_2005_51 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 51, "21", "", none⟩, lo := 0, hi := 10,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 51, "21", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 51, "21", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 51, "21", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 51, "21", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 51, "21", "I/a", some 1⟩, rules := [{ kind := .effect, who := "aposentado", what := "gratificação corresponderá a cinquenta pontos se percebida por sob 60 meses", amt := "50 pontos", quote := "a cinquenta pontos, considerados o nível, a" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 51, "21", "I/b", some 2⟩, rules := [{ kind := .effect, who := "aposentado", what := "gratificação corresponderá à média dos pontos dos últimos 60 meses", quote := "à média dos pontos da gratificação de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 51, "21", "II", some 3⟩, rules := [{ kind := .effect, who := "aposentado", what := "observar art. 4º, § 8º, II da EC 103/2019", quote := "deverá ser observado o disposto no art." }] },
@@ -425,8 +425,8 @@ noncomputable def c_lei_11171_2005_52 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p1/I", some 1⟩, rules := [{ kind := .definition, who := "requisitos da GQ", what := "abrangem conhecimento das políticas, diretrizes e estratégias da organização", quote := "ao conhecimento das políticas, diretrizes e estratégias" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p1/II", some 2⟩, rules := [{ kind := .definition, who := "requisitos da GQ", what := "abrangem conhecimento dos serviços afetos, sua operacionalização e gestão", quote := "ao conhecimento dos serviços que lhe são" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p1/III", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p1/III/a", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p1/III/b", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p1/III/a", some 4⟩, rules := [{ kind := .definition, who := "formação acadêmica para fins de GQ", what := "curso de doutorado com aproveitamento", quote := "doutorado;" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p1/III/b", some 5⟩, rules := [{ kind := .definition, who := "formação acadêmica para fins de GQ", what := "curso de mestrado com aproveitamento", quote := "mestrado; ou" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p1/III/c", some 6⟩, rules := [{ kind := .definition, who := "requisitos da GQ", what := "compreende pós-graduação lato sensu mínima de 360 horas", quote := "pós-graduação em sentido amplo, com carga" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p2", some 7⟩, rules := [{ kind := .power, who := "comitê especial", what := "avaliar adequação da formação acadêmica às atividades no DNIT", quote := "será objeto de avaliação de comitê especial" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p3", some 8⟩, rules := [{ kind := .permission, who := "comitê especial", what := "equiparar especialização mínima de 360 horas a pós-graduação lato sensu", refs := [⟨BrLaw.S.lei_11.cat, 171, "lei-11171-2005", some 52, "22", "p2", some 7⟩], quote := "poderão ser equiparados a cursos de pós-graduação" }] },

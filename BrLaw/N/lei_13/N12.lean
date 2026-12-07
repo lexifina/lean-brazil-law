@@ -156,12 +156,12 @@ noncomputable def c_lei_13105_2015_700 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "I", some 0⟩, rules := [{ kind := .permission, who := "autor", what := "propor ação monitória para exigir pagamento de quantia em dinheiro", quote := "pagamento de quantia em dinheiro" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "II", some 1⟩, rules := [{ kind := .permission, who := "autor com prova escrita", what := "propor ação monitória para exigir entrega de coisa ou bem", quote := "entrega de coisa fungível ou infungível" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "III", some 2⟩, rules := [{ kind := .permission, who := "autor com prova escrita", what := "propor ação monitória para exigir adimplemento de obrigação", quote := "adimplemento de obrigação de fazer ou" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "p1", some 3⟩, rules := [{ kind := .definition, who := "prova escrita", what := "consistir em prova oral documentada produzida antecipadamente", refs := [⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 380, "381", "", none⟩], quote := "consistir em prova oral documentada, produzida" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "p2", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "p2/I", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "p2/I", some 5⟩, rules := [{ kind := .duty, who := "autor", what := "explicitar importância devida instruindo-a com memória de cálculo", quote := "a importância devida, instruindo-a com" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "p2/II", some 6⟩, rules := [{ kind := .duty, who := "autor", what := "explicitar o valor atual da coisa reclamada", scope := "petição inicial", quote := "o valor atual da coisa reclamada" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "p2/III", some 7⟩, rules := [{ kind := .duty, who := "autor", what := "explicitar conteúdo patrimonial ou proveito econômico perseguido", scope := "petição inicial", quote := "conteúdo patrimonial em discussão ou o" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 700, "700", "p3", some 8⟩, rules := [{ kind := .duty, who := "autor", what := "fazer valor da causa corresponder à importância do § 2º", quote := "O valor da causa deverá corresponder" }] },
@@ -200,7 +200,7 @@ noncomputable def c_lei_13105_2015_703 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 703, "703", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 703, "703", "", none⟩, rules := [{ kind := .duty, who := "credor", what := "requerer homologação judicial do penhor legal ato contínuo", cond := ["tomado o penhor legal"], quote := "requererá o credor, ato contínuo, a" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 703, "703", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 703, "703", "p1", some 0⟩, rules := [{ kind := .duty, who := "credor", what := "pedir a citação do devedor para pagar ou contestar", quote := "pedirá a citação do devedor para" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 703, "703", "p2", some 1⟩, rules := [{ kind := .permission, who := "credor", what := "promover homologação do penhor legal extrajudicialmente perante notário", refs := [⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 703, "703", "p1", some 0⟩], quote := "poderá ser promovida pela via extrajudicial" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 703, "703", "p3", some 2⟩, rules := [{ kind := .duty, who := "notário", what := "notificar extrajudicialmente o devedor para pagar ou impugnar cobrança", amt := "5 dias", refs := [⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "", none⟩], quote := "promoverá a notificação extrajudicial do devedor" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 703, "703", "p4", some 3⟩, rules := [{ kind := .duty, who := "notário", what := "formalizar homologação do penhor legal por escritura pública", when := "transcorrido prazo sem manifestação", quote := "formalizará a homologação do penhor legal" }] }] }
@@ -209,8 +209,8 @@ noncomputable def c_lei_13105_2015_704 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "I", some 0⟩, rules := [{ kind := .right, who := "devedor", what := "alegar nulidade do processo em defesa", quote := "nulidade do processo" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "II", some 1⟩, rules := [{ kind := .right, who := "devedor", what := "alegar extinção da obrigação em defesa", quote := "extinção da obrigação" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "III", some 2⟩, rules := [{ kind := .right, who := "devedor", what := "alegar dívida não prevista em lei ou bens não sujeitos a penhor", quote := "não estar a dívida compreendida entre" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 704, "704", "IV", some 3⟩, rules := [{ kind := .right, who := "devedor", what := "alegar haver ofertado caução idônea rejeitada pelo credor", quote := "alegação de haver sido ofertada caução" }] }] }
 
@@ -267,7 +267,7 @@ noncomputable def c_lei_13105_2015_713 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 713, "713", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 713, "713", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 713, "713", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 713, "713", "I", some 0⟩, rules := [{ kind := .duty, who := "parte", what := "oferecer certidões dos atos do protocolo de audiências", quote := "certidões dos atos constantes do protocolo" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 713, "713", "II", some 1⟩, rules := [{ kind := .duty, who := "requerente da restauração", what := "oferecer cópia das peças que tenha em seu poder", scope := "petição inicial", quote := "cópia das peças que tenha em" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 713, "713", "III", some 2⟩, rules := [{ kind := .duty, who := "requerente da restauração", what := "oferecer qualquer outro documento facilitador da restauração", scope := "petição inicial", quote := "qualquer outro documento que facilite a" }] }] }
 
@@ -304,7 +304,7 @@ noncomputable def c_lei_13105_2015_717 : Coverage :=
 noncomputable def c_lei_13105_2015_718 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 718, "718", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 718, "718", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 718, "718", "", none⟩, rules := [{ kind := .penalty, who := "causador do desaparecimento", what := "responder por custas da restauração e honorários de advogado", quote := "responderá pelas custas da restauração e" }] }] }
 
 noncomputable def c_lei_13105_2015_719 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 719, "719", "", none⟩, lo := 0, hi := 0,
@@ -342,7 +342,7 @@ noncomputable def c_lei_13105_2015_725 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 725, "725", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 725, "725", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 725, "725", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 725, "725", "II", some 1⟩, rules := [{ kind := .procedure, who := "pedido de sub-rogação", what := "processar-se na forma estabelecida nesta Seção", quote := "sub-rogação" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 725, "725", "III", some 2⟩, rules := [{ kind := .procedure, who := "pedido de alienação, arrendamento ou oneração de bens de incapazes", what := "processar-se na forma de jurisdição voluntária", quote := "alienação, arrendamento ou oneração de bens" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 725, "725", "IV", some 3⟩, rules := [{ kind := .procedure, who := "pedido de alienação, locação e administração de coisa comum", what := "processar-se na forma de jurisdição voluntária", quote := "alienação, locação e administração da coisa" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 725, "725", "V", some 4⟩, rules := [{ kind := .procedure, who := "pedido de alienação de quinhão em coisa comum", what := "processar-se na forma de jurisdição voluntária", quote := "alienação de quinhão em coisa comum" }] },
@@ -598,7 +598,7 @@ noncomputable def c_lei_13105_2015_757 : Coverage :=
 noncomputable def c_lei_13105_2015_758 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 758, "758", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 758, "758", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 758, "758", "", none⟩, rules := [{ kind := .duty, who := "curador", what := "buscar tratamento e apoio à autonomia do interdito", quote := "buscar tratamento e apoio apropriados à" }] }] }
 
 noncomputable def c_lei_13105_2015_759 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 759, "759", "", none⟩, lo := 0, hi := 4,
@@ -627,7 +627,7 @@ noncomputable def c_lei_13105_2015_761 : Coverage :=
 noncomputable def c_lei_13105_2015_762 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 762, "762", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 762, "762", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 762, "762", "", none⟩, rules := [{ kind := .power, who := "juiz", what := "suspender tutor ou curador e nomear substituto", cond := ["em caso de extrema gravidade"], quote := "poderá suspender o tutor ou o" }] }] }
 
 noncomputable def c_lei_13105_2015_763 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 763, "763", "", none⟩, lo := 0, hi := 2,
@@ -656,29 +656,29 @@ noncomputable def c_lei_13105_2015_765 : Coverage :=
 noncomputable def c_lei_13105_2015_766 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 766, "766", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 766, "766", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 766, "766", "", none⟩, rules := [{ kind := .duty, who := "comandante", what := "apresentar protestos e processos ao juiz de direito", when := "nas primeiras 24 horas de chegada", quote := "deverão ser apresentados pelo comandante ao" }] }] }
 
 noncomputable def c_lei_13105_2015_767 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 767, "767", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 767, "767", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 767, "767", "", none⟩, rules := [{ kind := .duty, who := "autor", what := "instruir petição inicial com termos e documentos", quote := "A petição inicial conterá a transcrição" }] }] }
 
 noncomputable def c_lei_13105_2015_768 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 768, "768", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 768, "768", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 768, "768", "", none⟩, rules := [{ kind := .duty, who := "juiz", what := "ouvir comandante e testemunhas sob compromisso", quote := "ouvirá, sob compromisso a ser prestado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 768, "768", "p1", some 0⟩, rules := [{ kind := .duty, who := "autor", what := "acompanhar-se de tradutor que prestará compromisso", cond := ["estrangeiro não dominar a língua portuguesa"], quote := "o autor deverá fazer-se acompanhar" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 768, "768", "p2", some 1⟩, rules := [{ kind := .duty, who := "juiz", what := "nomear tradutor para prestar compromisso em audiência", cond := ["autor não se acompanhar por tradutor"], quote := "o juiz deverá nomear outro" }] }] }
 
 noncomputable def c_lei_13105_2015_769 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 769, "769", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 769, "769", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 769, "769", "", none⟩, rules := [{ kind := .duty, who := "juiz", what := "apregoar interessados e nomear curador para ausentes", when := "aberta a audiência", quote := "mandará apregoar os consignatários das cargas" }] }] }
 
 noncomputable def c_lei_13105_2015_770 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 770, "770", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 770, "770", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 770, "770", "", none⟩, rules := [{ kind := .duty, who := "juiz", what := "ratificar por sentença protesto ou processo testemunhável", cond := ["convencido da veracidade dos termos"], when := "inquiridos comandante e testemunhas", quote := "ratificará por sentença o protesto ou" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 770, "770", "pu", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "entregar autos ao autor ou patrono com traslado", quote := "o juiz determinará a entrega" }] }] }
 
 noncomputable def c_lei_13105_2015_771 : Coverage :=
@@ -698,7 +698,7 @@ noncomputable def c_lei_13105_2015_772 : Coverage :=
 noncomputable def c_lei_13105_2015_773 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 773, "773", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 773, "773", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 773, "773", "", none⟩, rules := [{ kind := .power, who := "juiz", what := "determinar medidas ao cumprimento da ordem de entrega", quote := "poderá, de ofício ou a requerimento," }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 773, "773", "pu", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "assegurar a confidencialidade de dados sigilosos recebidos", when := "juízo receber dados sigilosos", quote := "o juiz adotará as medidas" }] }] }
 
 noncomputable def c_lei_13105_2015_774 : Coverage :=

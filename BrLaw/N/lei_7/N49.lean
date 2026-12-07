@@ -245,7 +245,7 @@ noncomputable def c_lei_7990_1989_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 990, "lei-7990-1989", some 7, "8", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 990, "lei-7990-1989", some 7, "8", "", none⟩, rules := [{ kind := .procedure, who := "pagador das compensações", what := "efetuar pagamento corrigido até o último dia útil do segundo mês subsequente", quote := "até o último dia útil do segundo" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 990, "lei-7990-1989", some 7, "8", "p1", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 990, "lei-7990-1989", some 7, "8", "p1", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 990, "lei-7990-1989", some 7, "8", "p1/I", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 990, "lei-7990-1989", some 7, "8", "p1/II", some 5⟩, rules := [{ kind := .exemption, who := "Estados, DF e Municípios", what := "vedações não se aplicam a despesas com manutenção e desenvolvimento do ensino", quote := "ao custeio de despesas com manutenção" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 990, "lei-7990-1989", some 7, "8", "p2", some 6⟩, rules := [{ kind := .permission, who := "Estados, Distrito Federal e Municípios", what := "utilizar recursos das compensações para capitalização de fundos de previdência", quote := "poderão ser utilizados também para capitalização" }] }] }

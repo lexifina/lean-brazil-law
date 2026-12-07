@@ -42,7 +42,7 @@ noncomputable def c_lei_5172_1966_49 : Coverage :=
 noncomputable def c_lei_5172_1966_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 50, "49", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 50, "49", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 50, "49", "", none⟩, rules := [{ kind := .effect, who := "impôsto sôbre produtos industrializados", what := "ser não-cumulativo compensando imposto devido na saída com o pago na entrada", quote := "impôsto é não-cumulativo, dispondo a lei" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 50, "49", "pu", some 0⟩, rules := [{ kind := .right, who := "contribuinte", what := "transferir saldo credor para períodos seguintes", quote := "transfere-se para o período ou" }] }] }
 
 noncomputable def c_lei_5172_1966_51 : Coverage :=
@@ -469,7 +469,7 @@ noncomputable def c_lei_5172_1966_130 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 130, "126", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 130, "126", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 130, "126", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 130, "126", "I", some 0⟩, rules := [{ kind := .effect, who := "capacidade tributária passiva", what := "independer da capacidade civil das pessoas naturais", quote := "da capacidade civil das pessoas naturais" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 130, "126", "II", some 1⟩, rules := [{ kind := .effect, who := "capacidade tributária passiva", what := "independe de sujeição a limitações ao exercício de atividades", quote := "achar-se a pessoa natural sujeita a" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 130, "126", "III", some 2⟩, rules := [{ kind := .effect, who := "capacidade tributária passiva", what := "independe de regular constituição bastando unidade econômica ou profissional", quote := "estar a pessoa jurídica regularmente constituída" }] }] }
 
@@ -507,7 +507,7 @@ noncomputable def c_lei_5172_1966_135 : Coverage :=
 noncomputable def c_lei_5172_1966_136 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 136, "131", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 136, "131", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 136, "131", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 136, "131", "I", some 0⟩, rules := [{ kind := .effect, who := "adquirente ou remitente", what := "pessoalmente responsável pelos tributos dos bens adquiridos ou remidos", quote := "adquirente ou remitente, pelos tributos relativos" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 136, "131", "II", some 1⟩, rules := [{ kind := .effect, who := "sucessor e cônjuge meeiro", what := "responsáveis até a partilha no limite do quinhão/meação", quote := "sucessor a qualquer título e o cônjuge" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 136, "131", "III", some 2⟩, rules := [{ kind := .effect, who := "espólio", what := "responsável pelos tributos do de cujus até sucessão", quote := "espólio, pelos tributos devidos pelo de" }] }] }
@@ -688,7 +688,7 @@ noncomputable def c_lei_5172_1966_156 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 156, "151", "", none⟩, lo := 0, hi := 16,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 156, "151", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 156, "151", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 156, "151", "I", some 0⟩, rules := [{ kind := .effect, who := "moratória", what := "suspende a exigibilidade do crédito tributário", quote := "moratória;" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 156, "151", "II", some 1⟩, rules := [{ kind := .effect, who := "depósito integral", what := "suspende a exigibilidade do crédito tributário", quote := "o depósito do seu montante" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 156, "151", "III", some 2⟩, rules := [{ kind := .effect, who := "impugnações, recursos e inconformidade", what := "suspendem a exigibilidade do crédito tributário", quote := "as impugnações, os recursos e" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 156, "151", "IV", some 3⟩, rules := [{ kind := .effect, who := "liminar em mandado de segurança", what := "suspende a exigibilidade do crédito tributário", quote := "a concessão de medida liminar" }] },

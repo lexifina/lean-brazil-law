@@ -443,7 +443,7 @@ noncomputable def c_lei_14353_2022_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 353, "lei-14353-2022", some 1, "2", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 353, "lei-14353-2022", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 353, "lei-14353-2022", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 353, "lei-14353-2022", some 1, "2", "I", some 0⟩, rules := [{ kind := .power, who := "Camex", what := "suspender concessões autorizadas pelo Órgão de Solução de Controvérsias", quote := "autorizada pelo Órgão de Solução de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 353, "lei-14353-2022", some 1, "2", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 353, "lei-14353-2022", some 1, "2", "II/a", some 2⟩, rules := [{ kind := .power, who := "Camex", what := "suspender concessões ou obrigações com apelação existente", cond := ["relatório confirmar alegações", "existir apelação"], quote := "exista apelação pelo membro da OMC" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 353, "lei-14353-2022", some 1, "2", "II/b", some 3⟩, rules := [{ kind := .power, who := "Camex", what := "suspender concessões ou obrigações sem apreciação recursal", cond := ["apelação não puder ser apreciada"], quote := "não possa a apelação ser apreciada" }] },
@@ -708,14 +708,14 @@ noncomputable def c_lei_14368_2022_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "VIII", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "II", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "III", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "IV", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "V", some 4⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "VI", some 5⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "VII", some 6⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 10, "11", "VIII", some 7⟩, rules := [] }] }
 
 noncomputable def c_lei_14368_2022_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 368, "lei-14368-2022", some 11, "12", "", none⟩, lo := 0, hi := 2,

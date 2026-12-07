@@ -48,7 +48,7 @@ noncomputable def c_dl_1402_1939_56 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 56, "57", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 56, "57", "", none⟩, rules := [{ kind := .effect, who := "associação mais representativa", what := "prevalecer reconhecimento na forma do art. 9º", cond := ["mais de uma associação constituída na profissão"], refs := [⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 8, "9", "", none⟩], quote := "prevalecerá o reconhecimento daquela que fôr" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 56, "57", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 56, "57", "pu", some 0⟩, rules := [{ kind := .right, who := "associação não reconhecida", what := "manter a personalidade jurídica", cond := ["efetuar o registro legal"], refs := [⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 47, "48", "", none⟩], quote := "não perderão a sua personalidade jurídica" }] }] }
 
 noncomputable def c_dl_1402_1939_57 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 57, "58", "", none⟩, lo := 0, hi := 0,
@@ -414,7 +414,7 @@ noncomputable def c_dl_1429_1975_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 854, "dl-1429-1975", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 854, "dl-1429-1975", some 1, "2", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 854, "dl-1429-1975", some 1, "2", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 854, "dl-1429-1975", some 1, "2", "I/a", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 854, "dl-1429-1975", some 1, "2", "I/b", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 854, "dl-1429-1975", some 1, "2", "II", some 3⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "elevar percentagem para cinquenta por cento", amt := "50%", refs := [⟨BrLaw.S.dl_0.cat, 1705, "dl-862-1969", some 8, "9", "", none⟩], quote := "Elevar de 40% (quarenta por" }] }] }
 
@@ -550,7 +550,7 @@ noncomputable def c_dl_1437_1975_5 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 870, "dl-1437-1975", some 5, "6", "", none⟩, rules := [{ kind := .establishment, who := "União", what := "cria o FUNDAF no Ministério da Fazenda", quote := "Fica instituído, no Ministério da Fazenda" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 870, "dl-1437-1975", some 5, "6", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 870, "dl-1437-1975", some 5, "6", "pu/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 870, "dl-1437-1975", some 5, "6", "pu/a", some 1⟩, rules := [{ kind := .purpose, who := "FUNDAF", what := "custear funcionamento de órgãos de julgamento administrativo fiscal", refs := [⟨BrLaw.S.lei_5.cat, 721, "lei-5708-1971", some 0, "1", "pu", some 0⟩], quote := "o funcionamento dos Conselhos de Contribuintes" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 870, "dl-1437-1975", some 5, "6", "pu/b", some 2⟩, rules := [{ kind := .purpose, who := "FUNDAF", what := "custear projetos e atividades da RFB", quote := "projetos e atividades de interesse ou" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 870, "dl-1437-1975", some 5, "6", "pu/c", some 3⟩, rules := [{ kind := .purpose, who := "FUNDAF", what := "custear Bônus de Eficiência e Produtividade", quote := "o Bônus de Eficiência e Produtividade" }] }] }
 
@@ -640,7 +640,7 @@ noncomputable def c_dl_1438_1975_5 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 872, "dl-1438-1975", some 5, "6", "XIII", some 12⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "isenção do ISTR para entrega do varejo", cond := ["realizado em veículo do vendedor"], quote := "transporte, para entrega de mercadorias" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 872, "dl-1438-1975", some 5, "6", "XIV", some 13⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "isenção do ISTR para venda ambulante", cond := ["mercadorias e veículo de propriedade do vendedor"], quote := "transporte, para venda ambulante de mercadorias" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 872, "dl-1438-1975", some 5, "6", "XV", some 14⟩, rules := [{ kind := .exemption, who := "ECT", what := "isenção do ISTR para transporte executado", cond := ["em veículos próprios para seus objetivos"], quote := "transporte executado pela Empresa Brasileira" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 872, "dl-1438-1975", some 5, "6", "XVI", some 15⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 872, "dl-1438-1975", some 5, "6", "XVI", some 15⟩, rules := [{ kind := .exemption, who := "prestadores de serviço", what := "são isentos do ISTR nos serviços de reboque", quote := "reboque." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 872, "dl-1438-1975", some 5, "6", "XVII", some 16⟩, rules := [{ kind := .exemption, who := "transportador individual autônomo", what := "isenção do ISTR em veículo próprio único", quote := "transporte de pessoas ou cargas, realizado" }] }] }
 
 noncomputable def c_dl_1438_1975_6 : Coverage :=

@@ -35,7 +35,7 @@ noncomputable def c_lei_13932_2019_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 932, "lei-13932-2019", some 13, "14", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 932, "lei-13932-2019", some 13, "14", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 932, "lei-13932-2019", some 13, "14", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 932, "lei-13932-2019", some 13, "14", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 932, "lei-13932-2019", some 13, "14", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 932, "lei-13932-2019", some 13, "14", "II/a", some 2⟩, rules := [{ kind := .revocation, who := "dispositivo revogado", what := "revoga incisos I a III e §§ do art. 7º", quote := "incisos I, II e III do" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 932, "lei-13932-2019", some 13, "14", "II/b", some 3⟩, rules := [{ kind := .revocation, who := "dispositivo revogado", what := "revoga incisos I e II do § 2º do art. 9º", quote := "incisos I e II do § 2º" }] },
@@ -490,9 +490,9 @@ noncomputable def c_lei_13958_2019_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 8, "9", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 8, "9", "", none⟩, rules := [{ kind := .establishment, who := "AGSUS", what := "compõe-se de Conselho Deliberativo Diretoria Executiva e Conselho Fiscal", quote := "AGSUS é composta de" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 8, "9", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 8, "9", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 8, "9", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 8, "9", "I", some 0⟩, rules := [{ kind := .establishment, who := "AGSUS", what := "compõe-se de Conselho Deliberativo", quote := "um Conselho Deliberativo;" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 8, "9", "II", some 1⟩, rules := [{ kind := .establishment, who := "AGSUS", what := "compõe-se de Diretoria Executiva", quote := "uma Diretoria Executiva; e" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 8, "9", "III", some 2⟩, rules := [{ kind := .establishment, who := "AGSUS", what := "compõe-se de Conselho Fiscal", quote := "um Conselho Fiscal." }] }] }
 
 noncomputable def c_lei_13958_2019_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 9, "10", "", none⟩, lo := 0, hi := 12,
@@ -677,7 +677,7 @@ noncomputable def c_lei_13958_2019_31 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "", none⟩, rules := [{ kind := .permission, who := "servidores federais", what := "serem cedidos à AGSUS com ônus para cessionário", quote := "poderão ser cedidos à AGSUS" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "p1-A", some 3⟩, rules := [{ kind := .permission, who := "administração pública", what := "realizar cessão ainda que haja lei especial contrária", refs := [⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "", none⟩], quote := "poderá ser realizada ainda que" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "p1-B", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "p1-B/I", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "p1-B/I", some 5⟩, rules := [{ kind := .right, who := "servidores cedidos", what := "direitos, vantagens e tempo como efetivo exercício na origem", when := "até 31 de dezembro de 2030", quote := "os direitos e as vantagens a que" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "p1-B/II", some 6⟩, rules := [{ kind := .right, who := "servidores cedidos", what := "optar pela remuneração do cargo efetivo", when := "até 31 de dezembro de 2030", refs := [⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "p1-C", some 7⟩], quote := "a opção pela remuneração do" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "p1-C", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 958, "lei-13958-2019", some 31, "31", "p1-C/I", some 8⟩, rules := [{ kind := .permission, who := "servidor cedido", what := "manter remuneração do cargo efetivo mais 60% da comissão", amt := "60%", quote := "manutenção da remuneração do cargo" }] },
@@ -789,7 +789,7 @@ noncomputable def c_lei_13964_2019_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 1, "2", "", none⟩, rules := [{ kind := .amendment, who := "destinatário da norma", what := "altera o Decreto-Lei 2848 de 1940", quote := "passa a vigorar com as seguintes" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 1, "2", "p2", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 1, "2", "p2", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_13964_2019_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -800,7 +800,7 @@ noncomputable def c_lei_13964_2019_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 3, "4", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 3, "4", "", none⟩, rules := [{ kind := .amendment, who := "destinatário da norma", what := "altera a Lei 7210 de 1984", quote := "passa a vigorar com as seguintes" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 3, "4", "p7", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 3, "4", "p7", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_13964_2019_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 964, "lei-13964-2019", some 4, "5", "", none⟩, lo := 0, hi := 0,
@@ -903,7 +903,7 @@ noncomputable def c_lei_13966_2019_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "VIII", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "VIII/a", some 8⟩, rules := [{ kind := .duty, who := "franqueador", what := "especificar total estimado do investimento inicial na Circular", quote := "total estimado do investimento inicial" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "VIII/b", some 9⟩, rules := [{ kind := .duty, who := "franqueador", what := "especificar valor da taxa inicial ou de franquia", quote := "valor da taxa inicial de" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "VIII/c", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "VIII/c", some 10⟩, rules := [{ kind := .duty, who := "franqueador", what := "especificar valor estimado de instalações equipamentos estoque e condições", quote := "valor estimado das instalações, dos equipamentos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "IX", some 11⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "IX/a", some 12⟩, rules := [{ kind := .duty, who := "franqueador", what := "detalhar remuneração periódica por propriedade intelectual ou serviços", quote := "remuneração periódica pelo uso do" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "IX/b", some 13⟩, rules := [{ kind := .duty, who := "franqueador", what := "detalhar taxas relativas a aluguel de equipamentos ou ponto", quote := "aluguel de equipamentos ou ponto" }] },
@@ -928,14 +928,14 @@ noncomputable def c_lei_13966_2019_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XV", some 32⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XV/a", some 33⟩, rules := [{ kind := .duty, who := "franqueador", what := "indicar situação pós-contratual sobre know-how segredos e informações confidenciais", quote := "know-how da tecnologia de produto" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XV/b", some 34⟩, rules := [{ kind := .duty, who := "franqueador", what := "indicar situação pós-contratual sobre implantação de atividade concorrente", quote := "implantação de atividade concorrente à" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XVI", some 35⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XVI", some 35⟩, rules := [{ kind := .duty, who := "franqueador", what := "fornecer modelo integral de contrato-padrão ou pré-contrato-padrão e anexos", quote := "modelo do contrato-padrão e, se" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XVII", some 36⟩, rules := [{ kind := .duty, who := "franqueador", what := "indicar existência e conteúdo de regras de sucessão", quote := "indicação da existência ou não" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XVIII", some 37⟩, rules := [{ kind := .duty, who := "franqueador", what := "indicar hipóteses de penalidades indenizações e seus valores", quote := "indicação das situações em que" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XIX", some 38⟩, rules := [{ kind := .duty, who := "franqueador", what := "informar cotas mínimas de compra e recusa permitida", quote := "informações sobre a existência de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XX", some 39⟩, rules := [{ kind := .duty, who := "franqueador", what := "indicar existência e regras de associação de franqueados", quote := "indicação de existência de conselho" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XXI", some 40⟩, rules := [{ kind := .duty, who := "franqueador", what := "especificar regras restrições e penalidades de limitação à concorrência", quote := "indicação das regras de limitação" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XXII", some 41⟩, rules := [{ kind := .duty, who := "franqueador", what := "especificar prazo contratual e condições de renovação existentes", quote := "especificação precisa do prazo contratual" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XXIII", some 42⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "XXIII", some 42⟩, rules := [{ kind := .duty, who := "órgão ou entidade pública", what := "indicar local dia e hora para documentação e envelopes", cond := ["tratar-se de órgão ou entidade pública"], quote := "local, dia e hora para recebimento" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "p1", some 43⟩, rules := [{ kind := .procedure, who := "franqueador", what := "entregar Circular pelo menos 10 dias antes de contrato", exc := ["licitação pública que divulgue no início"], quote := "deverá ser entregue ao candidato" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 966, "lei-13966-2019", some 1, "2", "p2", some 44⟩, rules := [{ kind := .right, who := "franqueado", what := "arguir nulidade e exigir restituição corrigida das quantias", cond := ["descumprido o § 1º"], quote := "poderá arguir anulabilidade ou nulidade" }] }] }
 

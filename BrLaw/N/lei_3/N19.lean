@@ -109,7 +109,7 @@ noncomputable def c_lei_3748_1960_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 765, "lei-3748-1960", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 765, "lei-3748-1960", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "Vinda Joana Nery", what := "pensão mensal de Cr$ 3.000,00", amt := "Cr$ 3.000,00 mensais", quote := "concedida a Vinda Joana Nery" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 765, "lei-3748-1960", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 765, "lei-3748-1960", some 0, "1", "pu", some 0⟩, rules := [{ kind := .appropriation, who := "despesa com a pensão", what := "Correr à conta da dotação orçamentária do Ministério da Fazenda", quote := "correrá, à conta da dotação orçamentária" }] }] }
 
 noncomputable def c_lei_3748_1960_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 765, "lei-3748-1960", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -120,7 +120,7 @@ noncomputable def c_lei_3749_1960_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 766, "lei-3749-1960", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 766, "lei-3749-1960", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "Aderaldo Ferreira de Araújo", what := "pensão especial de Cr$ 5.000,00 mensais", amt := "Cr$ 5.000,00 mensais", quote := "pensão especial de Cr$ 5.000,00" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 766, "lei-3749-1960", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 766, "lei-3749-1960", some 0, "1", "pu", some 0⟩, rules := [{ kind := .appropriation, who := "despesa com a pensão", what := "Correr à conta da verba orçamentária do Ministério da Fazenda", quote := "correrá à conta da verba orçamentária" }] }] }
 
 noncomputable def c_lei_3749_1960_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 766, "lei-3749-1960", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -189,13 +189,13 @@ noncomputable def c_lei_3750_1960_7 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "a", some 0⟩, rules := [{ kind := .effect, who := "Ministro de Estado dos Negócios da Saúde", what := "presidir Conselho Deliberativo", quote := "exercerá a função de Presidente;" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "b", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "III", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "IV", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "V", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "VI", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "VII", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "I", some 2⟩, rules := [{ kind := .power, who := "DASP", what := "organizar lista tríplice para escolha de membro do Conselho Deliberativo", quote := "DASP - Departamento Administrativo do Serviço Público" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "II", some 3⟩, rules := [{ kind := .power, who := "Banco Nacional do Desenvolvimento Econômico", what := "organizar lista tríplice para escolha de membro do Conselho Deliberativo", quote := "Banco Nacional do Desenvolvimento Econômico" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "III", some 4⟩, rules := [{ kind := .power, who := "Ministério da Justiça", what := "organizar lista tríplice para escolha de membro do Conselho Deliberativo", quote := "Ministério da Justiça" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "IV", some 5⟩, rules := [{ kind := .power, who := "Ministério do Trabalho, Indústria e Comércio", what := "organizar lista tríplice para escolha de membro do Conselho Deliberativo", quote := "Ministério do Trabalho, Indústria e Comércio" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "V", some 6⟩, rules := [{ kind := .power, who := "Ministério da Viação e Obras Públicas", what := "organizar lista tríplice para escolha de membro do Conselho Deliberativo", quote := "Ministério da Viação e Obras Públicas" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "VI", some 7⟩, rules := [{ kind := .power, who := "Ministério da Saúde", what := "organizar lista tríplice para escolha de membro do Conselho Deliberativo", quote := "Ministério da Saúde" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "VII", some 8⟩, rules := [{ kind := .power, who := "Confederação Rural Brasileira", what := "organizar lista tríplice para escolha de membro do Conselho Deliberativo", quote := "Confederação Rural Brasileira" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "p1", some 9⟩, rules := [{ kind := .effect, who := "membros do Conselho Deliberativo", what := "exercer mandato por 3 anos com recondução", quote := "exercerão o mandato por 3 (três)" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 767, "lei-3750-1960", some 7, "8", "p2", some 10⟩, rules := [{ kind := .penalty, who := "membros do Conselho Deliberativo", what := "perda do mandato por faltas injustificadas", quote := "Perderá o mandato o membro do" }] }] }
 
@@ -559,7 +559,8 @@ noncomputable def c_lei_3751_1960_35 : Coverage :=
 noncomputable def c_lei_3751_1960_36 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 36, "37", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 36, "37", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 36, "37", "", none⟩, rules := [{ kind := .procedure, who := "Fazenda do Distrito Federal", what := "fazer pagamentos judiciais por precatórios e conta de créditos", quote := "Os pagamentos devidos pela Fazenda" },
+        { kind := .prohibition, who := "Fazenda do Distrito Federal", what := "designar casos ou pessoas em dotações e créditos orçamentários", quote := "sendo proibida a designação especial" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 36, "37", "p1", some 0⟩, rules := [{ kind := .duty, who := "legislador orçamentário", what := "incluir dotação anual destinada ao adimplemento de precatórios", quote := "O orçamento, em cada ano, reservará" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 36, "37", "p2", some 1⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça do Distrito Federal", what := "expedir ordens de pagamento e deferir sequestro preterido", quote := "expedir as ordens de pagamento, segundo" }] }] }
 
@@ -606,7 +607,7 @@ noncomputable def c_lei_3751_1960_44 : Coverage :=
 noncomputable def c_lei_3751_1960_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 45, "46", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 45, "46", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 45, "46", "", none⟩, rules := [{ kind := .establishment, who := "Poder Executivo do Distrito Federal", what := "criar dois cargos de Secretário-Geral", amt := "2 cargos", quote := "criados dois cargos de Secretário-Geral" }] }] }
 
 noncomputable def c_lei_3751_1960_46 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 768, "lei-3751-1960", some 46, "47", "", none⟩, lo := 0, hi := 1,
@@ -815,7 +816,8 @@ noncomputable def c_lei_3754_1960_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 771, "lei-3754-1960", some 12, "13", "XV", some 14⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça", what := "conceder licença para casamento conforme art. 183 do Código Civil", quote := "Conceder licença para casamentos, nos" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 771, "lei-3754-1960", some 12, "13", "XVI", some 15⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça", what := "decidir sobre justificativa de faltas de magistrados e servidores", quote := "Justificar, ou não, a falta de" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 771, "lei-3754-1960", some 12, "13", "XVII", some 16⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça", what := "conceder licença aos juízes de primeira instância", quote := "Conceder licença aos juízes de" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 771, "lei-3754-1960", some 12, "13", "XVIII", some 17⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça", what := "informar recursos de indulto ou comutação em feitos originários", quote := "Informar recursos de indulto ou de" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 771, "lei-3754-1960", some 12, "13", "XVIII", some 17⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça", what := "informar recursos de indulto ou comutação em feitos originários", quote := "Informar recursos de indulto ou de" },
+        { kind := .duty, who := "Presidente do Tribunal", what := "informar recursos de indulto ou comutação de pena", cond := ["processo for de competência originária"], quote := "Informar recursos de indulto ou de" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 771, "lei-3754-1960", some 12, "13", "XIX", some 18⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça", what := "determinar desconto em vencimentos de magistrados e servidores", quote := "Determinar o desconto nos vencimentos dos" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 771, "lei-3754-1960", some 12, "13", "XX", some 19⟩, rules := [{ kind := .duty, who := "Presidente do Tribunal de Justiça", what := "comunicar à Ordem dos Advogados infrações de advogados e solicitadores", quote := "Comunicar à Ordem dos Advogados as" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 771, "lei-3754-1960", some 12, "13", "XXI", some 20⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça", what := "impor penas disciplinares a servidores da Secretaria", quote := "Impor penas disciplinares aos funcionários da" }] },

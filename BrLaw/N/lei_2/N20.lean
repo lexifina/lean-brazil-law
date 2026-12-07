@@ -438,9 +438,9 @@ noncomputable def c_lei_2862_1956_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 5, "6", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 5, "6", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 5, "6", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 5, "6", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 5, "6", "c", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 5, "6", "a", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 5, "6", "b", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 5, "6", "c", some 2⟩, rules := [] }] }
 
 noncomputable def c_lei_2862_1956_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 6, "7", "", none⟩, lo := 0, hi := 1,
@@ -483,7 +483,7 @@ noncomputable def c_lei_2862_1956_13 : Coverage :=
 noncomputable def c_lei_2862_1956_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 14, "15", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 14, "15", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 14, "15", "", none⟩, rules := [{ kind := .effect, who := "sujeito passivo", what := "pagar adicional de 15% sobre imposto devido por aumento de capital", amt := "15%", refs := [⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 4, "5", "", none⟩], quote := "incidirá, também, sôbre o impôsto" }] }] }
 
 noncomputable def c_lei_2862_1956_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 15, "16", "", none⟩, lo := 0, hi := 0,
@@ -502,7 +502,7 @@ noncomputable def c_lei_2862_1956_16 : Coverage :=
 noncomputable def c_lei_2862_1956_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 17, "18", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 17, "18", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 17, "18", "", none⟩, rules := [{ kind := .duty, who := "Fazenda Nacional", what := "ser representada por Procurador ou funcionário designado", quote := "Fazenda Nacional será representada junto ao" }] }] }
 
 noncomputable def c_lei_2862_1956_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 884, "lei-2862-1956", some 18, "19", "", none⟩, lo := 0, hi := 2,

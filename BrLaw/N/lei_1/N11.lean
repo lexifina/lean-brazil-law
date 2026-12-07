@@ -295,7 +295,7 @@ noncomputable def c_lei_1509_1951_0 : Coverage :=
 noncomputable def c_lei_1509_1951_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 526, "lei-1509-1951", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_1.cat, 526, "lei-1509-1951", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 526, "lei-1509-1951", some 1, "2", "", none⟩, rules := [{ kind := .right, who := "diplomados pelo Instituto de Óleos", what := "ter preferência em nomeações para cargos técnicos", cond := ["em igualdade de condições"], quote := "caber-lhes-á ainda a preferência nas" }] }] }
 
 noncomputable def c_lei_1509_1951_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 526, "lei-1509-1951", some 2, "3", "", none⟩, lo := 0, hi := 4,
@@ -455,7 +455,7 @@ noncomputable def c_lei_1512_1951_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_1.cat, 529, "lei-1512-1951", some 12, "13", "p2", some 5⟩, rules := [{ kind := .permission, who := "artistas brasileiros formados no exterior", what := "concorrer a prêmios de viagem no país qualificados", refs := [⟨BrLaw.S.lei_1.cat, 529, "lei-1512-1951", some 10, "11", "", none⟩], quote := "concorrer aos prêmios das letras c" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 529, "lei-1512-1951", some 12, "13", "p3", some 6⟩, rules := [{ kind := .prohibition, who := "Júris", what := "conceder viagem mais de dois anos seguidos à seção", quote := "não poderão ser concedidos em mais" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 529, "lei-1512-1951", some 12, "13", "p4", some 7⟩, rules := [{ kind := .permission, who := "artistas com medalha de prata", what := "concorrer a viagens no país no primeiro Salão", quote := "poderão concorrer aos prêmios referidos nas" }] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 529, "lei-1512-1951", some 12, "13", "p5", some 8⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 529, "lei-1512-1951", some 12, "13", "p5", some 8⟩, rules := [{ kind := .effect, who := "trabalhos premiados", what := "pertencer ao Museu Nacional de Belas Artes sem ônus", quote := "Os trabalhos a que se referem" }] }] }
 
 noncomputable def c_lei_1512_1951_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 529, "lei-1512-1951", some 13, "14", "", none⟩, lo := 0, hi := 0,
@@ -568,7 +568,7 @@ noncomputable def c_lei_1515_1951_2 : Coverage :=
 noncomputable def c_lei_1518_1951_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 535, "lei-1518-1951", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_1.cat, 535, "lei-1518-1951", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 535, "lei-1518-1951", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "contratar créditos ou dar garantia do Tesouro Nacional", amt := "até US$ 500.000.000,00", quote := "É o Poder Executivo autorizado a contratar" }] }] }
 
 noncomputable def c_lei_1518_1951_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 535, "lei-1518-1951", some 1, "2", "", none⟩, lo := 0, hi := 0,

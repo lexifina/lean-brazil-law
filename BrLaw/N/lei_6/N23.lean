@@ -560,7 +560,7 @@ noncomputable def c_lei_6404_1976_293 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 293, "285", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 293, "285", "", none⟩, rules := [{ kind := .effect, who := "ação para anular constituição da companhia", what := "prescrição em 1 ano da publicação dos atos constitutivos", amt := "1 ano", quote := "prescreve em 1 (um) ano, contado" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 293, "285", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 293, "285", "pu", some 0⟩, rules := [{ kind := .permission, who := "companhia", what := "sanar vício ou defeito por deliberação assemblear", when := "ainda depois de proposta a ação", quote := "é lícito à companhia, por deliberação" }] }] }
 
 noncomputable def c_lei_6404_1976_294 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 294, "286", "", none⟩, lo := 0, hi := 0,
@@ -658,7 +658,7 @@ noncomputable def c_lei_6404_1976_304 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "p1/I", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "p1/II", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "p1/III", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "p2", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "p2", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "p2/I", some 5⟩, rules := [{ kind := .power, who := "Comissão de Valores Mobiliários", what := "fixar atualização monetária de receita e critérios de manutenção", refs := [⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "", none⟩], quote := "estabelecer a forma de atualização do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "p2/II", some 6⟩, rules := [{ kind := .power, who := "Comissão de Valores Mobiliários", what := "disciplinar tratamento a companhias abertas de menor porte", refs := [⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 304, "294-B", "", none⟩], quote := "disciplinar o tratamento a ser empregado" }] }] }
 
@@ -676,7 +676,7 @@ noncomputable def c_lei_6404_1976_305 : Coverage :=
 noncomputable def c_lei_6404_1976_306 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 306, "296", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 306, "296", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 306, "296", "", none⟩, rules := [{ kind := .duty, who := "companhias existentes", what := "adaptar estatuto aos preceitos desta Lei mediante convocação de assembleia", when := "no prazo de 1 ano", quote := "companhias existentes deverão proceder à adaptação" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 306, "296", "p1", some 0⟩, rules := [{ kind := .penalty, who := "administradores e membros do Conselho Fiscal", what := "indenizar prejuízos causados pela omissão na adaptação estatutária", quote := "respondem pelos prejuízos que causarem" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 306, "296", "p2", some 1⟩, rules := [{ kind := .right, who := "titulares de partes beneficiárias e debêntures", what := "manutenção de direitos pecuniários vigentes à publicação da Lei", quote := "não prejudicará os direitos pecuniários" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 306, "296", "p3", some 2⟩, rules := [{ kind := .duty, who := "companhias existentes", what := "eliminar participações recíprocas vedadas em até 5 anos", amt := "5 anos", refs := [⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 251, "244", "", none⟩], quote := "eliminar, no prazo de 5 (cinco)" }] },

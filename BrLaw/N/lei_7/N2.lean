@@ -168,7 +168,7 @@ noncomputable def c_lei_7064_1982_6 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 64, "lei-7064-1982", some 6, "7", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 64, "lei-7064-1982", some 6, "7", "II", some 1⟩, rules := [{ kind := .power, who := "empresa", what := "determinar retorno do empregado ao Brasil", cond := ["empregado der justa causa para rescisão"], quote := "der o empregado justa causa para" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 64, "lei-7064-1982", some 6, "7", "pu", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 64, "lei-7064-1982", some 6, "7", "pu/a", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 64, "lei-7064-1982", some 6, "7", "pu/a", some 3⟩, rules := [{ kind := .right, who := "empregado", what := "ter assegurado o retorno ao Brasil", when := "término do prazo; após 3 anos de trabalho contínuo", amt := "3 anos", quote := "após 3 (três) anos de" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 64, "lei-7064-1982", some 6, "7", "pu/b", some 4⟩, rules := [{ kind := .right, who := "empregado", what := "retorno ao Brasil", cond := ["atender à necessidade grave familiar comprovada"], quote := "atender à necessidade grave de natureza familiar" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 64, "lei-7064-1982", some 6, "7", "pu/c", some 5⟩, rules := [{ kind := .right, who := "empregado", what := "retorno ao Brasil", cond := ["motivo de saúde conforme laudo médico"], quote := "por motivo de saúde, conforme recomendação" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 64, "lei-7064-1982", some 6, "7", "pu/d", some 6⟩, rules := [{ kind := .right, who := "empregado", what := "retorno ao Brasil", cond := ["empregador der justa causa para rescisão"], quote := "quando der o empregador justa causa" }] },
@@ -387,7 +387,7 @@ noncomputable def c_lei_7069_1982_4 : Coverage :=
 noncomputable def c_lei_7070_1982_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 70, "lei-7070-1982", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 70, "lei-7070-1982", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 70, "lei-7070-1982", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "conceder pensão especial aos portadores da Síndrome da Talidomida", when := "entrada do pedido", quote := "autorizado a conceder pensão especial" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 70, "lei-7070-1982", some 0, "1", "p1", some 0⟩, rules := [{ kind := .effect, who := "pensão especial", what := "calcular o valor em função dos pontos e reajustar anualmente", quote := "valor da pensão especial, reajustável" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 70, "lei-7070-1982", some 0, "1", "p2", some 1⟩, rules := [{ kind := .definition, who := "dependência decorrente da deformidade física", what := "incapacidades para trabalho, deambulação, higiene pessoal e alimentação", quote := "dependência compreenderá a incapacidade para" }] }] }
 

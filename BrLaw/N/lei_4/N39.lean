@@ -175,7 +175,7 @@ noncomputable def c_lei_4739_1965_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 752, "lei-4739-1965", some 10, "11", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 752, "lei-4739-1965", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 752, "lei-4739-1965", some 10, "11", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 752, "lei-4739-1965", some 10, "11", "a", some 0⟩, rules := [{ kind := .penalty, who := "estatístico", what := "suspensão de funções de um mês a um ano", cond := ["revelar improbidade, falso testemunho ou falsificação"], quote := "revelar improbidade profissional, dar falsos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 752, "lei-4739-1965", some 10, "11", "b", some 1⟩, rules := [{ kind := .penalty, who := "estatístico", what := "ser suspenso de funções por concorrer profissionalmente para delito", quote := "concorrer com seus conhecimentos profissionais para" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 752, "lei-4739-1965", some 10, "11", "c", some 2⟩, rules := [{ kind := .penalty, who := "estatístico", what := "ser suspenso de funções por falta de revalidação ou registro", quote := "deixar, no prazo marcado nesta Lei," }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 752, "lei-4739-1965", some 10, "11", "p1", some 3⟩, rules := [{ kind := .effect, who := "tempo de suspensão", what := "variar entre um mês e um ano", refs := [⟨BrLaw.S.lei_4.cat, 752, "lei-4739-1965", some 8, "9", "p2", some 1⟩], quote := "O tempo de suspensão a que" }] },

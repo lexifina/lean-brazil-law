@@ -34,9 +34,9 @@ noncomputable def c_lei_9443_1997_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "I", some 0⟩, rules := [{ kind := .establishment, who := "Poder Executivo", what := "manter o Fundo de Compensação e Variação Salariais", quote := "Fundo de Compensação e Variação Salariais" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "II", some 1⟩, rules := [{ kind := .establishment, who := "Poder Executivo", what := "manter o Fundo de Estabilidade do Seguro Rural", quote := "Fundo de Estabilidade do Seguro Rural -" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "III", some 2⟩, rules := [{ kind := .establishment, who := "Poder Executivo", what := "manter o Fundo Especial de Treinamento e Desenvolvimento", quote := "Fundo Especial de Treinamento e Desenvolvimento" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 443, "lei-9443-1997", some 0, "1", "pu", some 3⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "encaminhar projeto de lei para adequar funcionamento dos fundos", when := "em 120 dias da lei complementar", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 180, "165", "p9", some 14⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 180, "165", "p9", some 14⟩], quote := "encaminhará ao Congresso Nacional projeto de" }] }] }
 
 noncomputable def c_lei_9443_1997_1 : Coverage :=
@@ -62,7 +62,7 @@ noncomputable def c_lei_9443_1997_4 : Coverage :=
 noncomputable def c_lei_9445_1997_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 445, "lei-9445-1997", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 445, "lei-9445-1997", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 445, "lei-9445-1997", some 0, "1", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "conceder subvenção econômica ao preço do óleo diesel para embarcações pesqueiras", quote := "autorizado a conceder subvenção econômica" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 445, "lei-9445-1997", some 0, "1", "pu", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "disciplinar condições operacionais de pagamento e controle", quote := "disciplinará as condições operacionais para o" }] }] }
 
 noncomputable def c_lei_9445_1997_1 : Coverage :=
@@ -121,7 +121,7 @@ noncomputable def c_lei_9447_1997_6 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 447, "lei-9447-1997", some 6, "7", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 447, "lei-9447-1997", some 6, "7", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 447, "lei-9447-1997", some 6, "7", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 447, "lei-9447-1997", some 6, "7", "II", some 1⟩, rules := [{ kind := .right, who := "Ministério Público", what := "legitimidade para prosseguir ou propor ações não é prejudicada", refs := [⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 44, "45", "", none⟩, ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 45, "46", "", none⟩], quote := "legitimidade do Ministério Público para prosseguir" }] }] }
 
 noncomputable def c_lei_9447_1997_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 447, "lei-9447-1997", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -275,7 +275,7 @@ noncomputable def c_lei_9449_1997_5 : Coverage :=
 noncomputable def c_lei_9449_1997_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 449, "lei-9449-1997", some 6, "7", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 449, "lei-9449-1997", some 6, "7", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 449, "lei-9449-1997", some 6, "7", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "estabelecer índice médio de nacionalização para empresas montadoras e fabricantes", quote := "poderá estabelecer, para as empresas montadoras" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 449, "lei-9449-1997", some 6, "7", "p1", some 0⟩, rules := [{ kind := .effect, who := "índice médio de nacionalização", what := "cálculo conforme proporção anual de insumos", quote := "O índice médio de nacionalização anual" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 449, "lei-9449-1997", some 6, "7", "p2", some 1⟩, rules := [{ kind := .duty, who := "empresas novas", what := "atender índice nacionalização em até três anos", when := "até 3 anos do início", quote := "o índice de que trata este" }] }] }
 
@@ -536,7 +536,7 @@ noncomputable def c_lei_9456_1997_5 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 5, "6", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 5, "6", "I", some 0⟩, rules := [{ kind := .right, who := "titular domiciliado no exterior", what := "proteção se assegurada por tratado em vigor", quote := "depositados no País por quem tenha" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 5, "6", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 5, "6", "II", some 1⟩, rules := [{ kind := .effect, who := "nacionais ou domiciliados em país com reciprocidade", what := "sujeição ao disposto nesta Lei", quote := "aos nacionais ou pessoas domiciliadas em" }] }] }
 
 noncomputable def c_lei_9456_1997_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 6, "7", "", none⟩, lo := 0, hi := 0,
@@ -597,9 +597,9 @@ noncomputable def c_lei_9456_1997_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "I", some 0⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar a espécie botânica no pedido de proteção", quote := "a espécie botânica" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "II", some 1⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar o nome da cultivar no pedido de proteção", quote := "o nome da cultivar" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "III", some 2⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar a origem genética no pedido de proteção", quote := "a origem genética" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "IV", some 3⟩, rules := [{ kind := .duty, who := "requerente", what := "apresentar relatório descritivo no pedido", quote := "relatório descritivo mediante preenchimento de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "V", some 4⟩, rules := [{ kind := .duty, who := "requerente", what := "declarar existência de amostra viva e localização", quote := "declaração garantindo a existência de amostra" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 13, "14", "VI", some 5⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar nome e endereço do requerente e melhoristas", quote := "nome e o endereço do requerente" }] },

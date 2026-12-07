@@ -14,13 +14,13 @@ noncomputable def c_dl_147_1967_15 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "I/a", some 1⟩, rules := [{ kind := .power, who := "Procuradores da Fazenda Nacional", what := "promover medidas de apuração inscrição e cobrança da dívida", quote := "junto às repartições fazendárias, as medidas" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "I/b", some 2⟩, rules := [{ kind := .power, who := "Procuradores da Fazenda Nacional", what := "promover diligências para localização de devedores e apuração de bens", quote := "junto a qualquer órgão da administração" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "IV", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "V", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "VI", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "VII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "VIII", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "IX", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "III", some 3⟩, rules := [{ kind := .power, who := "procuradores da Fazenda Nacional", what := "prestar assistência jurídica aos órgãos fazendários", when := "quando designados", quote := "Prestar assistência jurídica aos órgãos" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "IV", some 4⟩, rules := [{ kind := .power, who := "procuradores da Fazenda Nacional", what := "formular pedido ou transmitir elementos para propositura de ações", quote := "Formular pedido, ou transmitir elementos" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "V", some 5⟩, rules := [{ kind := .power, who := "procuradores da Fazenda Nacional", what := "examinar títulos de propriedade imobiliária da União efetuando pesquisas", quote := "Examinar os títulos referentes à propriedade" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "VI", some 6⟩, rules := [{ kind := .power, who := "procuradores da Fazenda Nacional", what := "examinar matérias de que trata o art. 13, III", refs := [⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 12, "13", "", none⟩], quote := "Examinar as matérias de que trata" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "VII", some 7⟩, rules := [{ kind := .power, who := "procuradores da Fazenda Nacional", what := "minutar termos de responsabilidade", quote := "Minutar têrmos de responsabilidade" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "VIII", some 8⟩, rules := [{ kind := .duty, who := "procuradores da Fazenda Nacional", what := "zelar pela aplicação das leis e representar ao Procurador-Chefe", quote := "Zelar pela fiel observância e aplicação" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 15, "16", "IX", some 9⟩, rules := [{ kind := .power, who := "procuradores da Fazenda Nacional", what := "exercer outras atribuições previstas em lei ou regimento", quote := "Exercer outras atribuições previstas em lei" }] }] }
 
 noncomputable def c_dl_147_1967_16 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 16, "17", "", none⟩, lo := 0, hi := 0,

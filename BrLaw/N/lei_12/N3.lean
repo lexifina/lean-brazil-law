@@ -285,7 +285,7 @@ noncomputable def c_lei_12086_2009_38 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 38, "38", "p2", some 17⟩, rules := [{ kind := .power, who := "Governador do Distrito Federal", what := "estabelecer critérios para avaliação profissional e moral", quote := "estabelecerá critérios objetivos para a avaliação" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 38, "38", "p3", some 18⟩, rules := [{ kind := .effect, who := "teste de aptidão física", what := "considerado resultado anterior em motivo de força maior", quote := "será considerado o resultado alcançado no" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 38, "38", "p4", some 19⟩, rules := [{ kind := .power, who := "junta médica da Corporação", what := "realizar inspeção de saúde para ingresso em Quadro", refs := [⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 38, "38", "III", some 2⟩], quote := "inspeção de saúde a que se" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 38, "38", "p5", some 20⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 38, "38", "p5", some 20⟩, rules := [{ kind := .permission, who := "junta médica da Corporação", what := "convalidar inspeções de saúde realizadas fora da PMDF", cond := ["casos excepcionais"], quote := "poderão ser convalidadas pela junta médica" }] }] }
 
 noncomputable def c_lei_12086_2009_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 39, "39", "", none⟩, lo := 0, hi := 0,
@@ -352,11 +352,11 @@ noncomputable def c_lei_12086_2009_47 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "", none⟩, rules := [{ kind := .definition, who := "Comissão de Promoção de Oficiais e de Praças", what := "órgãos de processamento de promoções permanentes compostos por membros natos e efetivos", quote := "são órgãos de processamento das promoções" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p1/I", some 1⟩, rules := [{ kind := .definition, who := "membros natos da Comissão de Promoção de Oficiais", what := "Comandante-Geral presidente, Subcomandante, Corregedor-Geral e titular de pessoal", quote := "o Comandante-Geral, que a presidirá," }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p1/II", some 2⟩, rules := [{ kind := .definition, who := "membros efetivos da Comissão de Promoção de Oficiais", what := "3 coronéis designados pelo Comandante-Geral", quote := "3 (três) coronéis designados pelo Comandante-Geral," }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p2", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p2/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p2/II", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p2/I", some 4⟩, rules := [{ kind := .definition, who := "membros natos da Comissão de Promoção de Praças", what := "Subcomandante presidente, Corregedor Adjunto e titular de pessoal", quote := "o Subcomandante da Corporação, que a" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 47, "47", "p2/II", some 5⟩, rules := [{ kind := .definition, who := "membros efetivos da Comissão de Promoção de Praças", what := "2 coronéis designados pelo Comandante-Geral", quote := "2 (dois) coronéis designados pelo Comandante-Geral," }] }] }
 
 noncomputable def c_lei_12086_2009_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 48, "48", "", none⟩, lo := 0, hi := 0,
@@ -434,7 +434,7 @@ noncomputable def c_lei_12086_2009_65 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 65, "65", "", none⟩, rules := [{ kind := .effect, who := "Corpo de Bombeiros Militar do Distrito Federal", what := "efetivo fixado em 9.703 bombeiros militares de carreira", amt := "9.703 bombeiros", quote := "é fixado em 9.703 (nove" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 65, "65", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 65, "65", "pu/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 65, "65", "pu/I", some 1⟩, rules := [{ kind := .exemption, who := "bombeiros da reserva remunerada designados", what := "não considerados nos limites do efetivo fixado", quote := "os bombeiros militares da reserva remunerada" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 65, "65", "pu/II", some 2⟩, rules := [{ kind := .exemption, who := "militares da reserva ou reformados por tempo certo voluntário", what := "excluídos dos limites do efetivo fixado no caput", quote := "sujeitos à prestação de serviço por" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 65, "65", "pu/III", some 3⟩, rules := [{ kind := .exemption, who := "Aspirantes-a-Oficial BM", what := "excluídos dos limites do efetivo fixado no caput", quote := "os Aspirantes-a-Oficial BM;" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 86, "lei-12086-2009", some 65, "65", "pu/IV", some 4⟩, rules := [{ kind := .exemption, who := "alunos dos cursos de ingresso na carreira", what := "excluídos dos limites do efetivo fixado no caput", quote := "os alunos dos cursos de ingresso" }] },

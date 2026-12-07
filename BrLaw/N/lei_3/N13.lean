@@ -28,7 +28,7 @@ noncomputable def c_lei_3473_1958_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 487, "lei-3473-1958", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_3.cat, 487, "lei-3473-1958", some 3, "4", "a", some 0⟩, rules := [{ kind := .duty, who := "associado", what := "estar inscrito na Carteira Hipotecária e Imobiliária", quote := "estar inscrito na Carteira Hipotecária" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 487, "lei-3473-1958", some 3, "4", "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 487, "lei-3473-1958", some 3, "4", "b", some 1⟩, rules := [{ kind := .duty, who := "associado", what := "pagar jóia de um por cento sobre financiamento", amt := "1%", quote := "pagar a jóia de 1%" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 487, "lei-3473-1958", some 3, "4", "c", some 2⟩, rules := [{ kind := .duty, who := "associado", what := "recolher importância mínima de 5% do financiamento", cond := ["queira valer-se de preferência"], amt := "no mínimo 5% do financiamento pretendido", quote := "recolhido à Carteira Hipotecária e Imobiliária" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 487, "lei-3473-1958", some 3, "4", "pu", some 3⟩, rules := [{ kind := .effect, who := "depósitos da alínea c", what := "vencer juros de 4% capitalizados semestralmente", amt := "juros de 4% capitalizados semestralmente", quote := "vencerão a favor do associado juros" }] }] }
 

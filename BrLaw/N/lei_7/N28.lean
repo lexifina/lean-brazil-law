@@ -1,4 +1,5 @@
 import BrLaw.Kernel.Norm
+import BrLaw.S.dl_5
 import BrLaw.S.lei_7
 
 namespace BrLaw.N.lei_7.N28
@@ -217,7 +218,7 @@ noncomputable def c_lei_7533_1986_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 533, "lei-7533-1986", some 7, "8", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 533, "lei-7533-1986", some 7, "8", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 533, "lei-7533-1986", some 7, "8", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 533, "lei-7533-1986", some 7, "8", "I", some 0⟩, rules := [{ kind := .establishment, who := "Fundação", what := "Presidência na estrutura básica", quote := "a Presidência;" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 533, "lei-7533-1986", some 7, "8", "II", some 1⟩, rules := [{ kind := .establishment, who := "Fundação", what := "integrar Conselho Deliberativo em sua estrutura", quote := "o Conselho Deliberativo" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 533, "lei-7533-1986", some 7, "8", "III", some 2⟩, rules := [{ kind := .establishment, who := "Fundação", what := "integrar Conselho Fiscal em sua estrutura básica", quote := "o Conselho Fiscal" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 533, "lei-7533-1986", some 7, "8", "IV", some 3⟩, rules := [{ kind := .establishment, who := "Fundação", what := "integrar Diretoria Executiva em sua estrutura básica", quote := "a Diretoria Executiva" }] },
@@ -327,7 +328,7 @@ noncomputable def c_lei_7537_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 537, "lei-7537-1986", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 537, "lei-7537-1986", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "cidade de Cametá", what := "considerar Patrimônio Histórico Nacional", scope := "Cametá, PA", quote := "Fica considerada Patrimônio Histórico Nacional," }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 537, "lei-7537-1986", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 537, "lei-7537-1986", some 0, "1", "pu", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "integrar Cametá na programação de órgãos federais de patrimônio e turismo", scope := "Cametá, PA", quote := "fica o Poder Executivo autorizado a" }] }] }
 
 noncomputable def c_lei_7537_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 537, "lei-7537-1986", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -404,7 +405,7 @@ noncomputable def c_lei_7541_1986_0 : Coverage :=
 noncomputable def c_lei_7541_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 541, "lei-7541-1986", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 541, "lei-7541-1986", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 541, "lei-7541-1986", some 1, "2", "", none⟩, rules := [{ kind := .appropriation, who := "União", what := "despesa corre à conta de Encargos Previdenciários da União", quote := "despesa decorrente desta lei correrá à" }] }] }
 
 noncomputable def c_lei_7541_1986_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 541, "lei-7541-1986", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -509,7 +510,7 @@ noncomputable def c_lei_7542_1986_12 : Coverage :=
 noncomputable def c_lei_7542_1986_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 13, "14", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 13, "14", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 13, "14", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 13, "14", "I", some 0⟩, rules := [{ kind := .permission, who := "responsável por embarcação", what := "solicitar autorização para remoção ou recuperação de carga sem interesse declarado", quote := "não havendo manifestação de interesse por parte" },
         { kind := .power, who := "Autoridade Naval", what := "intimar responsável por embarcação a remover a carga", cond := ["ausente manifestação do responsável pela carga"], quote := "ser intimado pela Autoridade Naval a remover" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 13, "14", "p1", some 1⟩, rules := [{ kind := .power, who := "Autoridade Naval", what := "exigir remoção da carga intimando responsáveis conjunta ou separadamente", quote := "poderá, a seu critério, exigir a remoção" }] },
@@ -519,7 +520,7 @@ noncomputable def c_lei_7542_1986_13 : Coverage :=
 noncomputable def c_lei_7542_1986_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 14, "15", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 14, "15", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 14, "15", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 14, "15", "I", some 0⟩, rules := [{ kind := .duty, who := "responsável por coisas ou bens", what := "indicar meios disponíveis ou pretendidos para operações ao solicitar autorização", quote := "os meios de que dispõe, ou que" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 14, "15", "III", some 1⟩, rules := [{ kind := .duty, who := "responsável por coisas ou bens", what := "indicar o processo a ser empregado ao solicitar autorização", quote := "o processo a ser empregado" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 14, "15", "IV", some 2⟩, rules := [{ kind := .duty, who := "responsável por coisas ou bens", what := "indicar se recuperação será total ou parcial ao solicitar autorização", quote := "se a recuperação será total ou parcial" }] },
@@ -624,93 +625,94 @@ noncomputable def c_lei_7542_1986_27 : Coverage :=
 noncomputable def c_lei_7542_1986_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "", none⟩, rules := [{ kind := .effect, who := "coisas e bens arrecadados", what := "ficar sob custódia da Autoridade Naval", refs := [⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 0, "1", "", none⟩], quote := "serão arrecadados e ficarão sob a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "p1", some 0⟩, rules := [{ kind := .right, who := "responsáveis", what := "reclamar coisas e bens ainda não alienados", cond := ["pagas custas de guarda e conservação"], quote := "poderão ser reclamados e entregues aos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "p2", some 1⟩, rules := [{ kind := .power, who := "Autoridade Naval", what := "declarar perdidos coisas e bens não reclamados", when := "após 30 dias da arrecadação", quote := "poderá declará-los perdidos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 28, "29", "p3", some 2⟩, rules := [{ kind := .power, who := "Autoridade Naval", what := "alienar coisas de difícil guarda e conservação", quote := "poderão ser alienados em licitação ou" }] }] }
 
 noncomputable def c_lei_7542_1986_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 29, "30", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 29, "30", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 29, "30", "", none⟩, rules := [{ kind := .duty, who := "Autoridade Naval", what := "encaminhar bens estrangeiros à Receita Federal", exc := ["incorporados à União por força do art.32"], refs := [⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "", none⟩], quote := "serão encaminhados à Secretaria da Receita" }] }] }
 
 noncomputable def c_lei_7542_1986_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 30, "31", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 30, "31", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 30, "31", "", none⟩, rules := [{ kind := .effect, who := "autorizações anteriores", what := "permanecer não prejudicadas e sujeitas a esta lei", when := "concedidas até promulgação desta lei", refs := [⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 0, "1", "", none⟩], quote := "não ficarão prejudicadas, ficando os interessados" }] }] }
 
 noncomputable def c_lei_7542_1986_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "", none⟩, rules := [{ kind := .effect, who := "bens ou coisas perdidos", what := "são considerados incorporados ao domínio da União", cond := ["decorrentes de sinistro há mais de 20 anos", "não requerida autorização em 1 ano"], quote := "serão considerados, automaticamente, incorporados ao" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "p1", some 0⟩, rules := [{ kind := .effect, who := "destroços de navios de casco de madeira", what := "consideram-se automaticamente incorporados ao domínio da União", cond := ["afundados nos séculos XVI, XVII e XVIII"], refs := [⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "", none⟩], quote := "ter-se-ão como automaticamente incorporados ao" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 31, "32", "p2", some 1⟩, rules := [{ kind := .permission, who := "empresas cadastradas", what := "realizar excursões de turismo submarino em sítios arqueológicos", cond := ["comunicada autoridade naval", "sem riscos inaceitáveis"], quote := "É livre, dependendo apenas de comunicação" },
+        { kind := .prohibition, who := "mergulhadores", what := "remover qualquer bem ou parte deste", scope := "turismo submarino em sítios arqueológicos", quote := "sendo vedada aos mergulhadores a remoção" }] }] }
 
 noncomputable def c_lei_7542_1986_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 32, "33", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 32, "33", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 32, "33", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 32, "33", "", none⟩, rules := [{ kind := .right, who := "interessado", what := "interpor pedido de reconsideração ou recurso sem efeito suspensivo", quote := "caberá pedido de reconsideração à própria Autoridade" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 32, "33", "pu", some 0⟩, rules := [{ kind := .definition, who := "Ministro da Marinha", what := "instância final na Administração Pública para recursos contra decisões", quote := "o Ministro da Marinha é considerado" }] }] }
 
 noncomputable def c_lei_7542_1986_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 33, "34", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 33, "34", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 33, "34", "", none⟩, rules := [{ kind := .definition, who := "Autoridades Navais", what := "autoridades do Ministério da Marinha conforme regulamentos", quote := "São consideradas Autoridades Navais, para fins" }] }] }
 
 noncomputable def c_lei_7542_1986_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 34, "35", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 34, "35", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 34, "35", "", none⟩, rules := [{ kind := .power, who := "Ministro da Marinha", what := "baixar e manter atualizadas instruções necessárias à sua execução", quote := "baixará e manterá atualizadas instruções necessárias" }] }] }
 
 noncomputable def c_lei_7542_1986_35 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 35, "36", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 35, "36", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 35, "36", "", none⟩, rules := [{ kind := .penalty, who := "infratores", what := "sujeitam-se às sanções do Código Penal e legislação vigente", quote := "sujeitam os infratores às sanções cabíveis" }] }] }
 
 noncomputable def c_lei_7542_1986_36 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 36, "37", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 36, "37", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 36, "37", "", none⟩, rules := [{ kind := .commencement, who := "lei", what := "entra em vigor na data de sua publicação", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_7542_1986_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 37, "38", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 37, "38", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 542, "lei-7542-1986", some 37, "38", "", none⟩, rules := [{ kind := .revocation, who := "lei", what := "revoga dispositivos citados e disposições em contrário", quote := "Ficam revogados os arts. 731 a" }] }] }
 
 noncomputable def c_lei_7543_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "lei", what := "altera redação do art. 543 § 3º da CLT", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 706, "543", "p3", some 2⟩], quote := "passa a vigorar com a seguinte redação" }] }] }
 
 noncomputable def c_lei_7543_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "lei", what := "entra em vigor na data de sua publicação", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_7543_1986_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 543, "lei-7543-1986", some 2, "3", "", none⟩, rules := [{ kind := .revocation, who := "lei", what := "revogam-se as disposições em contrário", quote := "Revogam-se as disposições em contrário." }] }] }
 
 noncomputable def c_lei_7545_1986_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 545, "lei-7545-1986", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 545, "lei-7545-1986", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 545, "lei-7545-1986", some 6, "7", "", none⟩, rules := [{ kind := .revocation, who := "lei", what := "revogam-se as disposições em contrário", quote := "Revogam-se as disposições em contrário." }] }] }
 
 noncomputable def c_lei_7547_1986_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 547, "lei-7547-1986", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 547, "lei-7547-1986", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 547, "lei-7547-1986", some 4, "5", "", none⟩, rules := [{ kind := .commencement, who := "lei", what := "entra em vigor na data de sua publicação", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_7547_1986_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 547, "lei-7547-1986", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 547, "lei-7547-1986", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 547, "lei-7547-1986", some 5, "6", "", none⟩, rules := [{ kind := .revocation, who := "lei", what := "revogam-se as disposições em contrário", quote := "Revogam-se as disposições em contrário." }] }] }
 
 noncomputable def c_lei_7548_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "servidores públicos dos Territórios Federais", what := "ter aplicação do Decreto-lei nº 2.251, de 1985", quote := "Aplica-se, no que couber, o disposto" }] }] }
 
 noncomputable def all : List Coverage := [c_lei_7525_1986_6, c_lei_7525_1986_7, c_lei_7525_1986_8, c_lei_7525_1986_9, c_lei_7525_1986_10, c_lei_7525_1986_11, c_lei_7525_1986_12, c_lei_7525_1986_13, c_lei_7526_1986_0, c_lei_7526_1986_1, c_lei_7526_1986_2, c_lei_7527_1986_0, c_lei_7527_1986_1, c_lei_7527_1986_2, c_lei_7527_1986_3, c_lei_7530_1986_0, c_lei_7530_1986_10, c_lei_7530_1986_11, c_lei_7530_1986_12, c_lei_7531_1986_0, c_lei_7531_1986_1, c_lei_7531_1986_2, c_lei_7531_1986_3, c_lei_7531_1986_4, c_lei_7531_1986_5, c_lei_7532_1986_0, c_lei_7532_1986_1, c_lei_7532_1986_2, c_lei_7532_1986_3, c_lei_7533_1986_0, c_lei_7533_1986_1, c_lei_7533_1986_2, c_lei_7533_1986_3, c_lei_7533_1986_4, c_lei_7533_1986_5, c_lei_7533_1986_6, c_lei_7533_1986_7, c_lei_7533_1986_8, c_lei_7533_1986_9, c_lei_7533_1986_10, c_lei_7533_1986_11, c_lei_7533_1986_12, c_lei_7533_1986_13, c_lei_7533_1986_14, c_lei_7533_1986_15, c_lei_7533_1986_16, c_lei_7534_1986_0, c_lei_7534_1986_1, c_lei_7534_1986_2, c_lei_7535_1986_0, c_lei_7535_1986_3, c_lei_7535_1986_4, c_lei_7535_1986_5, c_lei_7535_1986_6, c_lei_7536_1986_1, c_lei_7536_1986_2, c_lei_7536_1986_3, c_lei_7537_1986_0, c_lei_7537_1986_1, c_lei_7537_1986_2, c_lei_7539_1986_0, c_lei_7539_1986_1, c_lei_7539_1986_2, c_lei_7539_1986_3, c_lei_7539_1986_4, c_lei_7540_1986_0, c_lei_7540_1986_1, c_lei_7540_1986_2, c_lei_7540_1986_3, c_lei_7540_1986_4, c_lei_7540_1986_5, c_lei_7541_1986_0, c_lei_7541_1986_1, c_lei_7541_1986_2, c_lei_7541_1986_3, c_lei_7542_1986_0, c_lei_7542_1986_1, c_lei_7542_1986_2, c_lei_7542_1986_3, c_lei_7542_1986_4, c_lei_7542_1986_5, c_lei_7542_1986_6, c_lei_7542_1986_7, c_lei_7542_1986_8, c_lei_7542_1986_9, c_lei_7542_1986_10, c_lei_7542_1986_11, c_lei_7542_1986_12, c_lei_7542_1986_13, c_lei_7542_1986_14, c_lei_7542_1986_15, c_lei_7542_1986_16, c_lei_7542_1986_17, c_lei_7542_1986_18, c_lei_7542_1986_19, c_lei_7542_1986_20, c_lei_7542_1986_21, c_lei_7542_1986_22, c_lei_7542_1986_23, c_lei_7542_1986_24, c_lei_7542_1986_25, c_lei_7542_1986_26, c_lei_7542_1986_27, c_lei_7542_1986_28, c_lei_7542_1986_29, c_lei_7542_1986_30, c_lei_7542_1986_31, c_lei_7542_1986_32, c_lei_7542_1986_33, c_lei_7542_1986_34, c_lei_7542_1986_35, c_lei_7542_1986_36, c_lei_7542_1986_37, c_lei_7543_1986_0, c_lei_7543_1986_1, c_lei_7543_1986_2, c_lei_7545_1986_6, c_lei_7547_1986_4, c_lei_7547_1986_5, c_lei_7548_1986_0]
 /-- Every rule sits on a dispositivo that exists, every place it cites exists, and every dispositivo in force is accounted for (one theorem per group of about 300 items). -/

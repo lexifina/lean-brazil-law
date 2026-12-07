@@ -300,7 +300,7 @@ noncomputable def c_lei_7422_1985_3 : Coverage :=
 noncomputable def c_lei_7422_1985_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 422, "lei-7422-1985", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 422, "lei-7422-1985", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 422, "lei-7422-1985", some 4, "5", "", none⟩, rules := [{ kind := .effect, who := "efeitos financeiros desta Lei", what := "vigorar a partir da publicação do ato transpositivo", quote := "vigorarão a partir da publicação do ato" }] }] }
 
 noncomputable def c_lei_7422_1985_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 422, "lei-7422-1985", some 5, "6", "", none⟩, lo := 0, hi := 0,

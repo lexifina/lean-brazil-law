@@ -970,7 +970,7 @@ noncomputable def c_lei_12651_2012_77 : Coverage :=
 noncomputable def c_lei_12651_2012_78 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 651, "lei-12651-2012", some 78, "74", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 651, "lei-12651-2012", some 78, "74", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 651, "lei-12651-2012", some 78, "74", "", none⟩, rules := [] }] }
 
 noncomputable def c_lei_12651_2012_79 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 651, "lei-12651-2012", some 79, "75", "", none⟩, lo := 0, hi := 0,

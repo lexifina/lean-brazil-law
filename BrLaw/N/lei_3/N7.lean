@@ -456,7 +456,7 @@ noncomputable def c_lei_3334_1957_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 4, "5", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 4, "5", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 4, "5", "I", some 0⟩, rules := [{ kind := .duty, who := "administração", what := "prover cargos de Auxiliar Administrativo e outros pelos atuais ocupantes", quote := "os cargos de Auxiliar Administrativo serão" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 4, "5", "p1", some 1⟩, rules := [{ kind := .procedure, who := "TCU", what := "observar sistema vertical decrescente pela referência ocupada anteriormente", quote := "obedecer-se-á o sistema vertical decrescente" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 4, "5", "p2", some 2⟩, rules := [{ kind := .procedure, who := "TCU", what := "desempatar provimento pela maior antiguidade na referência", quote := "Em caso de empate prevalecera a maior" }] }] }
 
@@ -517,7 +517,7 @@ noncomputable def c_lei_3334_1957_14 : Coverage :=
 noncomputable def c_lei_3334_1957_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 15, "16", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 15, "16", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 15, "16", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial ao Tribunal de Contas da União", amt := "Cr$ 5.000.000,00", quote := "É autorizado o Poder Executivo a" }] }] }
 
 noncomputable def c_lei_3334_1957_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 343, "lei-3334-1957", some 16, "17", "", none⟩, lo := 0, hi := 0,
@@ -533,7 +533,7 @@ noncomputable def c_lei_3337_1957_0 : Coverage :=
 noncomputable def c_lei_3337_1957_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 346, "lei-3337-1957", some 1, "2", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 346, "lei-3337-1957", some 1, "2", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 346, "lei-3337-1957", some 1, "2", "", none⟩, rules := [{ kind := .permission, who := "Poder Executivo", what := "aplicar em empréstimo aos Estados, Municípios e Distrito Federal", amt := "até 30% do limite do art. 1º", refs := [⟨BrLaw.S.lei_3.cat, 346, "lei-3337-1957", some 0, "1", "", none⟩], quote := "Fica o Poder Executivo autorizado a" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 346, "lei-3337-1957", some 1, "2", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Poder Executivo", what := "aplicar recursos à medida do levantamento pela colocação de títulos", quote := "aplicação de que trata êste artigo será" }] }] }
 
 noncomputable def c_lei_3337_1957_2 : Coverage :=
@@ -568,7 +568,7 @@ noncomputable def c_lei_3338_1957_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 347, "lei-3338-1957", some 2, "3", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 347, "lei-3338-1957", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 347, "lei-3338-1957", some 2, "3", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 347, "lei-3338-1957", some 2, "3", "a", some 0⟩, rules := [{ kind := .purpose, who := "preparadores", what := "auxiliar o alistamento nas sedes das zonas eleitorais vagas", quote := "para as sedes das zonas eleitorais" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 347, "lei-3338-1957", some 2, "3", "b", some 1⟩, rules := [{ kind := .duty, who := "Tribunais Regionais Eleitorais", what := "nomear preparadores para sedes não sede de zona eleitoral", when := "dentro de 30 dias", quote := "sedes das comarcas, têrmos e municípios" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 347, "lei-3338-1957", some 2, "3", "c", some 2⟩, rules := [{ kind := .duty, who := "Tribunais Regionais Eleitorais", what := "nomear preparadores para sedes de distritos judiciários ou municipais", when := "dentro de 30 dias", quote := "para as sedes dos distritos judiciários" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 347, "lei-3338-1957", some 2, "3", "d", some 3⟩, rules := [{ kind := .duty, who := "Tribunais Regionais Eleitorais", what := "nomear preparadores para povoados a mais de doze quilômetros da sede", cond := ["povoados com mínimo de duzentos eleitores em potencial"], when := "dentro de 30 dias", quote := "para os povoados distantes mais de 12" }] },

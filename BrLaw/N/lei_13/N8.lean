@@ -812,7 +812,7 @@ noncomputable def c_lei_13105_2015_306 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 306, "307", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 306, "307", "", none⟩, rules := [{ kind := .effect, who := "fatos alegados pelo autor", what := "presumir-se-ão aceitos se o pedido cautelar não for contestado", when := "juiz decidirá dentro de 5 dias", quote := "presumir-se-ão aceitos pelo réu como" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 306, "307", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 306, "307", "pu", some 0⟩, rules := [{ kind := .procedure, who := "juiz e partes", what := "observar o procedimento comum", cond := ["contestado o pedido no prazo legal"], quote := "observar-se-á o procedimento comum" }] }] }
 
 noncomputable def c_lei_13105_2015_307 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 307, "308", "", none⟩, lo := 0, hi := 4,

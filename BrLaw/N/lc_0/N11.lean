@@ -652,7 +652,7 @@ noncomputable def c_lc_101_2000_1 : Coverage :=
 noncomputable def c_lc_101_2000_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 3, "4", "", none⟩, lo := 0, hi := 30,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 3, "4", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 3, "4", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 3, "4", "I/a", some 1⟩, rules := [{ kind := .duty, who := "lei de diretrizes orçamentárias", what := "dispor sobre equilíbrio entre receitas e despesas", quote := "equilíbrio entre receitas e despesas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .duty, who := "lei de diretrizes orçamentárias", what := "dispor sobre critérios e forma de limitação", quote := "critérios e forma de limitação de empenho" }] },
@@ -825,7 +825,7 @@ noncomputable def c_lc_101_2000_19 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 19, "19", "II", some 1⟩, rules := [{ kind := .effect, who := "Estados", what := "limitar despesa total com pessoal a 60%", amt := "60%", scope := "Estados", quote := "Estados: 60% (sessenta por cento)" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 19, "19", "III", some 2⟩, rules := [{ kind := .effect, who := "Municípios", what := "limitar despesa total com pessoal a 60%", amt := "60%", scope := "Municípios", quote := "Municípios: 60% (sessenta por cento)" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 19, "19", "p1", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 19, "19", "p1/I", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 19, "19", "p1/I", some 4⟩, rules := [{ kind := .exemption, who := "despesas de indenização por demissão", what := "não serem computadas na apuração dos limites", quote := "de indenização por demissão de servidores" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 19, "19", "p1/II", some 5⟩, rules := [{ kind := .exemption, who := "incentivo à demissão voluntária", what := "excluir do cômputo dos limites de despesa total", quote := "relativas a incentivos à demissão voluntária" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 19, "19", "p1/III", some 6⟩, rules := [{ kind := .exemption, who := "convocação extraordinária parlamentar", what := "excluir do cômputo dos limites de despesa total", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p6/II", some 11⟩], quote := "derivadas da aplicação do disposto no inciso" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 19, "19", "p1/IV", some 7⟩, rules := [{ kind := .exemption, who := "despesa judicial de competência anterior", what := "excluir do cômputo dos limites de despesa total", refs := [⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 18, "18", "p2", some 1⟩], quote := "decorrentes de decisão judicial e da competência" }] },
@@ -856,7 +856,7 @@ noncomputable def c_lc_101_2000_20 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "III/b", some 12⟩, rules := [{ kind := .effect, who := "Poder Executivo Municipal", what := "limitar despesa com pessoal a 54% da receita corrente líquida", amt := "54%", scope := "municipal", quote := "54% (cinqüenta e quatro por cento)" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "p1", some 13⟩, rules := [{ kind := .procedure, who := "Poder Legislativo e Poder Judiciário", what := "repartir limites entre órgãos proporcionalmente à média dos 3 exercícios anteriores", quote := "os limites serão repartidos entre seus órgãos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "p2", some 14⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "p2/I", some 15⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "p2/I", some 15⟩, rules := [{ kind := .definition, who := "órgão", what := "Ministério Público", quote := "o Ministério Público" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "p2/II", some 16⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "p2/II/a", some 17⟩, rules := [{ kind := .definition, who := "órgão do Poder Legislativo Federal", what := "abranger as Casas respectivas e o TCU", scope := "federal", quote := "Federal, as respectivas Casas e o Tribunal" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "p2/II/b", some 18⟩, rules := [{ kind := .definition, who := "órgão do Poder Legislativo Estadual", what := "abranger a Assembleia Legislativa e Tribunais de Contas", scope := "estadual", quote := "Estadual, a Assembléia Legislativa e os" }] },
@@ -919,7 +919,7 @@ noncomputable def c_lc_101_2000_24 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 24, "24", "", none⟩, rules := [{ kind := .prohibition, who := "ente da Federação", what := "criar, majorar ou estender benefício sem indicação de custeio total", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 218, "195", "p5", some 12⟩, ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 17, "17", "", none⟩], quote := "Nenhum benefício ou serviço relativo à" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 24, "24", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 24, "24", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 24, "24", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "ente federativo", what := "dispensar de compensação do art. 17 concessão por habilitação legal", quote := "concessão de benefício a quem satisfaça" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 24, "24", "p1/II", some 2⟩, rules := [{ kind := .exemption, who := "aumento de despesa previdenciária", what := "dispensar de compensação expansão quantitativa de atendimentos e serviços", quote := "expansão quantitativa do atendimento e dos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 24, "24", "p1/III", some 3⟩, rules := [{ kind := .exemption, who := "aumento de despesa previdenciária", what := "dispensar de compensação reajustamento mantenedor de valor real", quote := "reajustamento de valor do benefício ou" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 24, "24", "p2", some 4⟩, rules := [{ kind := .other, who := "regras de exigência e compensação de custeio", what := "aplicar a serviços de saúde, previdência e assistência social", quote := "O disposto neste artigo aplica-se a" }] }] }

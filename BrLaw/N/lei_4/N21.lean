@@ -185,7 +185,7 @@ noncomputable def c_lei_4430_1964_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 20, "21", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 20, "21", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 20, "21", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 20, "21", "I", some 0⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial pelo Ministério da Fazenda", amt := "Cr$ 900.000.000,00", refs := [⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 0, "1", "", none⟩], quote := "paxa atender à participação do Tesouro" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 20, "21", "II", some 1⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial para Fundo de Estabilidade do Seguro", amt := "Cr$ 100.000.000,00", refs := [⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 1, "2", "pu", some 0⟩], quote := "Cr$ 100.000.000,00 (cem milhões de" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 20, "21", "III", some 2⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial para integralizar Fundo de Estabilização", amt := "Cr$ 1.000.000.000,00", refs := [⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 2, "3", "", none⟩], quote := "Cr$ 1.000.000.000,00 (um bilhão de" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 438, "lei-4430-1964", some 20, "21", "pu", some 3⟩, rules := [{ kind := .duty, who := "Ministério da Fazenda", what := "debitar eventual saldo da dotação no Fundo de Estabilização", quote := "saldo, se houver, da dotação" }] }] }
@@ -357,10 +357,13 @@ noncomputable def c_lei_4439_1964_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p1", some 0⟩, rules := [{ kind := .effect, who := "cargo de provimento efetivo único", what := "transformar em cargo em comissão quando vagar", quote := "Existindo um só cargo de provimento" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p2", some 1⟩, rules := [{ kind := .effect, who := "cargos excedentes de Consultor-Jurídico", what := "extinguir quando vagarem salvo o último", quote := "Na hipótese de haver, atualmente, mais" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p1", some 0⟩, rules := [{ kind := .effect, who := "cargo de provimento efetivo único", what := "transformar em cargo em comissão quando vagar", quote := "Existindo um só cargo de provimento" },
+        { kind := .effect, who := "cargo de provimento efetivo", what := "É transformado em comissão quando vagar", cond := ["existir um só cargo efetivo"], quote := "será automàticamente transformado em cargo" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p2", some 1⟩, rules := [{ kind := .effect, who := "cargos excedentes de Consultor-Jurídico", what := "extinguir quando vagarem salvo o último", quote := "Na hipótese de haver, atualmente, mais" },
+        { kind := .effect, who := "cargos efetivos de Consultor-Jurídico", what := "São extintos ao vagarem, salvo o último", cond := ["houver mais de um cargo efetivo"], quote := "serão automàticamente extintos os vagos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p3", some 2⟩, rules := [{ kind := .effect, who := "cargos de Consultor Jurídico restantes", what := "extinguir quando vagarem", quote := "Nos demais órgãos da administração direta" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p4", some 3⟩, rules := [{ kind := .effect, who := "Procuradoria-Geral da Fazenda Nacional", what := "continuar órgão de consulta do Ministério da Fazenda", quote := "No Ministério da Fazenda, o órgão" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p4", some 3⟩, rules := [{ kind := .effect, who := "Procuradoria-Geral da Fazenda Nacional", what := "continuar órgão de consulta do Ministério da Fazenda", quote := "No Ministério da Fazenda, o órgão" },
+        { kind := .effect, who := "Procuradoria-Geral da Fazenda Nacional", what := "Continua como órgão de consulta jurídica do Ministério", quote := "continuará sendo a Procuradoria-Geral da Fazenda" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p1", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p1", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_4.cat, 447, "lei-4439-1964", some 19, "36", "p2", some 7⟩, rules := [], read := false },

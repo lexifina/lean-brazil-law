@@ -218,8 +218,8 @@ noncomputable def c_lei_12772_2012_56 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 772, "lei-12772-2012", some 56, "50", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 772, "lei-12772-2012", some 56, "50", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 772, "lei-12772-2012", some 56, "50", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 772, "lei-12772-2012", some 56, "50", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 772, "lei-12772-2012", some 56, "50", "II", some 1⟩, rules := [{ kind := .revocation, who := "Lei nº 11.344/2006", what := "revoga dispositivos da Lei nº 11.344, de 2006", when := "2013-03-01", quote := "os arts. 4º, 5º, 6º-A" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 772, "lei-12772-2012", some 56, "50", "III", some 2⟩, rules := [{ kind := .revocation, who := "Lei nº 12.677/2012", what := "revoga art. 4º da Lei nº 12.677, de 2012", when := "2013-03-01", quote := "o art. 4º da Lei nº 12.677" }] }] }
 
 noncomputable def c_lei_12773_2012_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 773, "lei-12773-2012", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -298,25 +298,25 @@ noncomputable def c_lei_12775_2012_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 1, "2", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 1, "2", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 1, "2", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 1, "2", "I", some 0⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 1º", what := "vencimento básico compreendido no subsídio e não mais devido", when := "a partir de 2013-01-01", quote := "vencimento básico; e" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 1, "2", "II", some 1⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 1º", what := "GDACHAN compreendida no subsídio e não mais devida", when := "a partir de 2013-01-01", quote := "Gratificação de Desempenho de Atividades de" }] }] }
 
 noncomputable def c_lei_12775_2012_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "VI", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "I", some 0⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber vantagens pessoais e VPNI", when := "a partir de 2013-01-01", quote := "vantagens pessoais e Vantagens Pessoais" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "II", some 1⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber diferenças individuais e resíduos", when := "a partir de 2013-01-01", quote := "diferenças individuais e resíduos" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "III", some 2⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber valores incorporados decorrentes de função ou cargo em comissão", when := "a partir de 2013-01-01", quote := "valores incorporados à remuneração decorrentes" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber valores incorporados referentes a quintos ou décimos", when := "a partir de 2013-01-01", quote := "valores incorporados à remuneração referentes" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "V", some 4⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber adicional por tempo de serviço incorporado", when := "a partir de 2013-01-01", quote := "valores incorporados à remuneração a" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "VI", some 5⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber vantagens incorporadas por normas estatutárias anteriores", when := "a partir de 2013-01-01", refs := [⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 201, "190", "", none⟩], quote := "vantagens incorporadas aos proventos ou pensões" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "IX", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "VIII", some 7⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber valores pagos a título de representação", when := "a partir de 2013-01-01", quote := "valores pagos a título de representação" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "IX", some 8⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber adicional por atividades insalubres, perigosas ou penosas", when := "a partir de 2013-01-01", quote := "adicional pelo exercício de atividades insalubres" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "X", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "XI", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "XII", some 11⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "XI", some 10⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber adicional pela prestação de serviço extraordinário", when := "a partir de 2013-01-01", quote := "adicional pela prestação de serviço extraordinário" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 2, "3", "XII", some 11⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos do art. 1º", what := "receber outras gratificações e adicionais não previstos expressamente", exc := ["expressamente mencionados no art. 5º"], when := "a partir de 2013-01-01", refs := [⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "", none⟩], quote := "outras gratificações e adicionais, de qualquer" }] }] }
 
 noncomputable def c_lei_12775_2012_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -327,11 +327,11 @@ noncomputable def c_lei_12775_2012_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "V", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "I", some 0⟩, rules := [{ kind := .right, who := "titulares dos cargos do art. 1º", what := "receber gratificação natalina cumulativamente ao subsídio", quote := "gratificação natalina;" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "II", some 1⟩, rules := [{ kind := .right, who := "titulares dos cargos do art. 1º", what := "receber adicional de férias cumulativamente ao subsídio", quote := "adicional de férias;" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "III", some 2⟩, rules := [{ kind := .right, who := "titulares dos cargos do art. 1º", what := "receber abono de permanência cumulativamente ao subsídio", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p19", some 39⟩], quote := "abono de permanência de que tratam" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "IV", some 3⟩, rules := [{ kind := .right, who := "titulares dos cargos do art. 1º", what := "receber retribuição por função de direção, chefia e assessoramento", quote := "retribuição pelo exercício de função de" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 4, "5", "V", some 4⟩, rules := [{ kind := .right, who := "titulares dos cargos do art. 1º", what := "receber parcelas indenizatórias previstas em lei cumulativamente ao subsídio", quote := "parcelas indenizatórias previstas em lei" }] }] }
 
 noncomputable def c_lei_12775_2012_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 5, "6", "", none⟩, lo := 0, hi := 2,
@@ -355,10 +355,10 @@ noncomputable def c_lei_12775_2012_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "I", some 0⟩, rules := [{ kind := .permission, who := "titulares dos cargos do art. 1º", what := "cessão ou exercício fora do órgão por requisições legais federais", quote := "requisições previstas em lei para órgãos" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "II", some 1⟩, rules := [{ kind := .permission, who := "titulares dos cargos do art. 1º", what := "cessão para cargo Natureza Especial ou DAS-4 ou superior federal", quote := "cessões para o exercício de cargo" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "III", some 2⟩, rules := [{ kind := .permission, who := "titulares dos cargos do art. 1º", what := "cessão para Secretário de Estado, DF, Capital ou município populoso", quote := "exercício de cargo de Secretário de" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 8, "9", "IV", some 3⟩, rules := [{ kind := .permission, who := "titulares dos cargos do art. 1º", what := "cessão para diretor ou presidente de empresa estatal federal", quote := "exercício de cargo de diretor ou" }] }] }
 
 noncomputable def c_lei_12775_2012_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 9, "10", "", none⟩, lo := 0, hi := 1,
@@ -370,25 +370,25 @@ noncomputable def c_lei_12775_2012_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 10, "11", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 10, "11", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 10, "11", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 10, "11", "I", some 0⟩, rules := [{ kind := .effect, who := "titulares dos cargos de Fiscal Federal Agropecuário", what := "vencimento básico compreendido no subsídio e não mais devido", when := "a partir de 2013-01-01", quote := "vencimento básico; e" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 10, "11", "II", some 1⟩, rules := [{ kind := .effect, who := "titulares dos cargos de Fiscal Federal Agropecuário", what := "GDFFA compreendida no subsídio e não mais devida", when := "a partir de 2013-01-01", quote := "Gratificação de Desempenho de Atividade dos" }] }] }
 
 noncomputable def c_lei_12775_2012_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "VI", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "I", some 0⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não são devidas vantagens pessoais e VPNI", when := "a partir de 1º de janeiro de 2013", quote := "vantagens pessoais e Vantagens Pessoais Nominalmente" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "II", some 1⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não são devidas diferenças individuais e resíduos", when := "a partir de 1º de janeiro de 2013", quote := "diferenças individuais e resíduos, de qualquer" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "III", some 2⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não são devidos valores incorporados por comissão ou função", when := "a partir de 1º de janeiro de 2013", quote := "valores incorporados à remuneração decorrentes do" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "IV", some 3⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não são devidos valores incorporados referentes a quintos ou décimos", when := "a partir de 1º de janeiro de 2013", quote := "valores incorporados à remuneração referentes a" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "V", some 4⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não é devido adicional por tempo de serviço", when := "a partir de 1º de janeiro de 2013", quote := "adicional por tempo de serviço" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "VI", some 5⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não são devidas vantagens incorporadas a proventos ou pensões", when := "a partir de 1º de janeiro de 2013", refs := [⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 201, "190", "", none⟩], quote := "vantagens incorporadas aos proventos ou pensões" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "IX", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "X", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "XI", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "XII", some 11⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "VIII", some 7⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não são devidos valores pagos a título de representação", when := "a partir de 1º de janeiro de 2013", quote := "valores pagos a título de representação" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "IX", some 8⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não é devido adicional de insalubridade, periculosidade ou penosidade", when := "a partir de 1º de janeiro de 2013", quote := "adicional pelo exercício de atividades insalubres" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "X", some 9⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não é devido adicional noturno", when := "a partir de 1º de janeiro de 2013", quote := "adicional noturno" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "XI", some 10⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não é devido adicional por serviço extraordinário", when := "a partir de 1º de janeiro de 2013", quote := "adicional pela prestação de serviço extraordinário" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 11, "12", "XII", some 11⟩, rules := [{ kind := .effect, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "não são devidas outras gratificações e adicionais", exc := ["explicitamente mencionados no art. 14"], when := "a partir de 1º de janeiro de 2013", refs := [⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "", none⟩], quote := "outras gratificações e adicionais, de qualquer" }] }] }
 
 noncomputable def c_lei_12775_2012_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 12, "13", "", none⟩, lo := 0, hi := 0,
@@ -399,11 +399,11 @@ noncomputable def c_lei_12775_2012_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "V", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "I", some 0⟩, rules := [{ kind := .right, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "perceber gratificação natalina cumulada ao subsídio", quote := "gratificação natalina" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "II", some 1⟩, rules := [{ kind := .right, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "perceber adicional de férias cumulado ao subsídio", quote := "adicional de férias" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "III", some 2⟩, rules := [{ kind := .right, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "perceber abono de permanência cumulado ao subsídio", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p19", some 39⟩], quote := "abono de permanência de que tratam" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "IV", some 3⟩, rules := [{ kind := .right, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "perceber retribuição por função de direção, chefia e assessoramento", quote := "retribuição pelo exercício de função de" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 13, "14", "V", some 4⟩, rules := [{ kind := .right, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "perceber parcelas indenizatórias previstas em lei", quote := "parcelas indenizatórias previstas em lei" }] }] }
 
 noncomputable def c_lei_12775_2012_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 14, "15", "", none⟩, lo := 0, hi := 2,
@@ -427,10 +427,10 @@ noncomputable def c_lei_12775_2012_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "I", some 0⟩, rules := [{ kind := .permission, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "serem cedidos ou ter exercício fora do órgão", cond := ["requisição prevista em lei para órgãos federais"], quote := "requisições previstas em lei para órgãos" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "II", some 1⟩, rules := [{ kind := .permission, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "serem cedidos ou ter exercício fora do órgão", cond := ["Natureza Especial ou comissão nível DAS-4 ou superior"], scope := "órgãos da União, autarquias ou fundações federais", quote := "cessões para o exercício de cargo" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "III", some 2⟩, rules := [{ kind := .permission, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "serem cedidos ou ter exercício fora do órgão", cond := ["Secretário ou dirigente máximo de entidade estadual/municipal"], quote := "exercício de cargo de Secretário de Estado" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 17, "18", "IV", some 3⟩, rules := [{ kind := .permission, who := "titulares dos cargos da Carreira de Fiscal Federal Agropecuário", what := "serem cedidos ou ter exercício fora do órgão", cond := ["diretor ou presidente de estatal federal"], quote := "exercício de cargo de diretor ou de" }] }] }
 
 noncomputable def c_lei_12775_2012_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 18, "19", "", none⟩, lo := 0, hi := 0,
@@ -471,7 +471,7 @@ noncomputable def c_lei_12775_2012_24 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 24, "25", "pu/VII", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 24, "25", "pu/VIII", some 8⟩, rules := [{ kind := .definition, who := "vencimentos", what := "incluem valores a título de representação", quote := "valores pagos a título de representação" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 24, "25", "pu/IX", some 9⟩, rules := [{ kind := .definition, who := "vencimentos", what := "incluem adicional de insalubridade periculosidade penosidade", quote := "adicional pelo exercício de atividades insalubres" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 24, "25", "pu/X", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 24, "25", "pu/X", some 10⟩, rules := [{ kind := .definition, who := "vencimentos", what := "compreender adicional noturno", scope := "neste artigo", quote := "adicional noturno" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 24, "25", "pu/XI", some 11⟩, rules := [{ kind := .definition, who := "vencimentos", what := "incluem adicional por serviço extraordinário", quote := "adicional pela prestação de serviço extraordinário" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 24, "25", "pu/XII", some 12⟩, rules := [{ kind := .definition, who := "vencimentos", what := "incluem outras gratificações e complementos", quote := "outras gratificações adicionais, ou parcelas" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 775, "lei-12775-2012", some 24, "25", "pu/XIII", some 13⟩, rules := [{ kind := .definition, who := "vencimentos", what := "incluem vantagens incorporadas judiciais ou administrativas", quote := "valores ou vantagens incorporadas à remuneração" }] }] }

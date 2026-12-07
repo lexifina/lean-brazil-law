@@ -214,7 +214,7 @@ noncomputable def c_lei_4851_1965_11 : Coverage :=
 noncomputable def c_lei_4851_1965_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 867, "lei-4851-1965", some 12, "13", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 867, "lei-4851-1965", some 12, "13", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 867, "lei-4851-1965", some 12, "13", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial ao Tribunal Superior do Trabalho", amt := "Cr$ 13.580.000", quote := "É o Poder Executivo autorizado a abrir" }] }] }
 
 noncomputable def c_lei_4851_1965_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 867, "lei-4851-1965", some 13, "14", "", none⟩, lo := 0, hi := 0,
@@ -224,7 +224,7 @@ noncomputable def c_lei_4851_1965_13 : Coverage :=
 noncomputable def c_lei_4851_1965_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 867, "lei-4851-1965", some 14, "15", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 867, "lei-4851-1965", some 14, "15", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 867, "lei-4851-1965", some 14, "15", "", none⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar as disposições em contrário", quote := "Revogam-se as deposições em contrário" }] }] }
 
 noncomputable def c_lei_4854_1965_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 870, "lei-4854-1965", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -497,7 +497,7 @@ noncomputable def c_lei_4862_1965_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 878, "lei-4862-1965", some 3, "4", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 878, "lei-4862-1965", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 878, "lei-4862-1965", some 3, "4", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 878, "lei-4862-1965", some 3, "4", "a", some 0⟩, rules := [{ kind := .exemption, who := "contribuintes", what := "recolher importâncias relativas a empréstimo público emergencial", quote := "empréstimo público de emergência, a que" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 878, "lei-4862-1965", some 3, "4", "b", some 1⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "não recolher valores de exercícios anteriores de empréstimo compulsório", quote := "empréstimo compulsório, de que trata a" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 878, "lei-4862-1965", some 3, "4", "c", some 2⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "não recolher adicional para reaparelhamento econômico de exercícios anteriores", quote := "adicional para o reaparelhamento econômico, a" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 878, "lei-4862-1965", some 3, "4", "d", some 3⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "não recolher adicional de renda das pessoas jurídicas de exercícios anteriores", exc := ["p1"], quote := "adicional de renda das pessoas jurídicas de" }] },

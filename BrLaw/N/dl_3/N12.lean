@@ -594,7 +594,7 @@ noncomputable def c_dl_3864_1941_14 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 864, "dl-3864-1941", some 14, "15", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 864, "dl-3864-1941", some 14, "15", "", none⟩, rules := [{ kind := .prohibition, who := "cidadão impedido", what := "servir no Exército, na Armada ou na Aeronáutica", cond := ["perder direitos de cidadão", "condenação incompatível ou expulsória"], quote := "Não poderá servir no Exército" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 864, "dl-3864-1941", some 14, "15", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 864, "dl-3864-1941", some 14, "15", "pu", some 0⟩, rules := [{ kind := .power, who := "Governo", what := "prescrever condições de seleção dos atingidos pelo caput", cond := ["em caso de guerra"], quote := "o Governo prescreverá as condições de" }] }] }
 
 noncomputable def c_dl_3864_1941_15 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 864, "dl-3864-1941", some 15, "16", "", none⟩, lo := 0, hi := 0,

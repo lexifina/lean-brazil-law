@@ -1,6 +1,7 @@
 import BrLaw.Kernel.Norm
 import BrLaw.S.dl_0
 import BrLaw.S.dl_1
+import BrLaw.S.lc_0
 import BrLaw.S.lei_1
 import BrLaw.S.lei_11
 import BrLaw.S.lei_4
@@ -12,77 +13,77 @@ open BrLaw
 noncomputable def c_lei_7548_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "vigorar na publicação, com efeitos financeiros retroativos", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_7548_1986_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 548, "lei-7548-1986", some 2, "3", "", none⟩, rules := [{ kind := .revocation, who := "todos", what := "revogam-se as disposições em contrário", quote := "Revogam-se as disposições em contrário." }] }] }
 
 noncomputable def c_lei_7551_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 551, "lei-7551-1986", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 551, "lei-7551-1986", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 551, "lei-7551-1986", some 0, "1", "", none⟩, rules := [{ kind := .revocation, who := "todos", what := "revogar o Decreto-lei nº 1.541, de 1977", quote := "Fica revogado o Decreto-lei nº 1.541" }] }] }
 
 noncomputable def c_lei_7551_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 551, "lei-7551-1986", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 551, "lei-7551-1986", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 551, "lei-7551-1986", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "vigorar na data de sua publicação", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_7552_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "cargos de Juiz-Presidente e Juiz do Tribunal Marítimo", what := "ter valores de vencimento e representação conforme tabela anexa", quote := "passam a ter os valores de vencimento" }] }] }
 
 noncomputable def c_lei_7552_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "todos", what := "retroagir efeitos financeiros a 1º de janeiro de 1986", when := "a partir de 1º de janeiro de 1986", quote := "retroagem a 1º de janeiro de" }] }] }
 
 noncomputable def c_lei_7552_1986_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 2, "3", "", none⟩, rules := [{ kind := .appropriation, who := "União", what := "custear despesas à conta do Orçamento Geral da União", quote := "A despesa decorrente da execução desta" }] }] }
 
 noncomputable def c_lei_7552_1986_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 3, "4", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "vigorar na data de sua publicação", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_7552_1986_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 552, "lei-7552-1986", some 4, "5", "", none⟩, rules := [{ kind := .revocation, who := "todos", what := "revogam-se as disposições em contrário", quote := "Revogam-se as disposições em contrário." }] }] }
 
 noncomputable def c_lei_7554_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "", none⟩, rules := [{ kind := .permission, who := "empresas siderúrgicas", what := "creditar-se de 95% da diferença do IPI apurado", amt := "95%", refs := [⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 2, "3", "", none⟩], quote := "poderão creditar-se, a título de incentivo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "p1", some 0⟩, rules := [{ kind := .effect, who := "crédito correspondente ao incentivo", what := "deduzir do montante do imposto devido por período", quote := "será deduzido do montante do imposto" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "p2", some 1⟩, rules := [{ kind := .power, who := "Ministério da Fazenda", what := "disciplinar aproveitamento de créditos fiscais específicos", quote := "serão aproveitados de acordo com as" }] }] }
 
 noncomputable def c_lei_7554_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "", none⟩, rules := [{ kind := .duty, who := "empresa beneficiária", what := "depositar valor do incentivo em conta especial no Banco do Brasil", quote := "será depositada, em nome da empresa" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "p1", some 0⟩, rules := [{ kind := .procedure, who := "empresa beneficiária", what := "efetivar depósito dentro do prazo de recolhimento do imposto", quote := "far-se-à dentro do prazo de recolhimento" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "p2", some 1⟩, rules := [{ kind := .effect, who := "estabelecimentos que industrializem múltiplos produtos incentivados", what := "aplicar o menor prazo de recolhimento", refs := [⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "", none⟩], quote := "prevalecerá, para os efeitos do disposto" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "p3", some 2⟩, rules := [{ kind := .penalty, who := "empresa beneficiária", what := "perder direito ao incentivo por falta de depósito no prazo", quote := "importará na perda do direito ao" }] }] }
 
 noncomputable def c_lei_7554_1986_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 2, "3", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 2, "3", "", none⟩, rules := [{ kind := .definition, who := "estabelecimentos industriais de empresas siderúrgicas", what := "estabelecimentos produtores de derivados indicados pelo CONSIDER com aço próprio", quote := "Entende-se por estabelecimentos industriais de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 2, "3", "pu", some 0⟩, rules := [{ kind := .right, who := "estabelecimentos enquadrados pelo CONSIDER", what := "utilizar incentivo do art. 1º para todos derivados industrializados", refs := [⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 0, "1", "", none⟩], quote := "poderão utilizar-se do incentivo previsto no" }] }] }
 
 noncomputable def c_lei_7554_1986_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p4", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "", none⟩, rules := [{ kind := .procedure, who := "CONSIDER", what := "liberar importâncias depositadas para aplicação em projetos de incremento", refs := [⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 1, "2", "", none⟩], quote := "serão liberadas, nos termos das instruções" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p1", some 0⟩, rules := [{ kind := .permission, who := "empresas beneficiárias", what := "aplicar importâncias na subscrição de ações de outras empresas siderúrgicas", cond := ["a critério do CONSIDER"], quote := "poderão ser autorizadas a aplicar" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p2", some 1⟩, rules := [{ kind := .procedure, who := "empresas beneficiárias", what := "aplicar quantias depositadas até último dia do segundo ano subseqüente", when := "quantias depositadas até 31 de dezembro", quote := "far-se-á o último dia do" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p3", some 2⟩, rules := [{ kind := .duty, who := "Banco do Brasil S.A.", what := "transferir importâncias depositadas à conta da Receita da União", exc := ["ressalvado o disposto no parágrafo seguinte"], quote := "serão transferidas pelo Banco do Brasil" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p4", some 3⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "prorrogar prazo do § 2º por até dois anos", cond := ["quando se tratar de projeto próprio"], amt := "até 2 anos", refs := [⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 3, "4", "p2", some 1⟩], quote := "poderá prorrogar, por até 2" }] }] }
 
 noncomputable def c_lei_7554_1986_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 554, "lei-7554-1986", some 4, "5", "", none⟩, lo := 0, hi := 1,
@@ -250,7 +251,7 @@ noncomputable def c_lei_7557_1986_5 : Coverage :=
 noncomputable def c_lei_7557_1986_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 557, "lei-7557-1986", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 557, "lei-7557-1986", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 557, "lei-7557-1986", some 6, "7", "", none⟩, rules := [{ kind := .power, who := "Superior Tribunal Militar", what := "criar funções gratificadas necessárias aos serviços das Secretarias e Auditorias", refs := [⟨BrLaw.S.lc_0.cat, 9, "lc-10-1971", some 4, "5", "", none⟩], quote := "serão criadas pelo Superior Tribunal Militar" }] }] }
 
 noncomputable def c_lei_7557_1986_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 557, "lei-7557-1986", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -641,11 +642,11 @@ noncomputable def c_lei_7565_1986_11 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "VI", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "II", some 1⟩, rules := [{ kind := .power, who := "Ministério da Aeronáutica", what := "exercer orientação, coordenação, controle e fiscalização sobre tráfego aéreo", exc := ["atribuições específicas fixadas em lei"], quote := "o tráfego aéreo;" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "III", some 2⟩, rules := [{ kind := .power, who := "Ministério da Aeronáutica", what := "fiscalizar e controlar a infra-estrutura aeronáutica", exc := ["atribuições específicas fixadas em lei"], quote := "a infra-estrutura aeronáutica;" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "IV", some 3⟩, rules := [{ kind := .power, who := "Ministério da Aeronáutica", what := "orientar, coordenar, controlar e fiscalizar a aeronave", exc := ["atribuições específicas fixadas em lei"], quote := "a aeronave;" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "V", some 4⟩, rules := [{ kind := .power, who := "Ministério da Aeronáutica", what := "orientar, coordenar, controlar e fiscalizar a tripulação", exc := ["atribuições específicas fixadas em lei"], quote := "a tripulação;" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 11, "12", "VI", some 5⟩, rules := [{ kind := .power, who := "Ministério da Aeronáutica", what := "fiscalizar serviços direta ou indiretamente relacionados ao vôo", exc := ["atribuições específicas fixadas em lei"], quote := "os serviços, direta ou indiretamente relacionados" }] }] }
 
 noncomputable def c_lei_7565_1986_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 12, "13", "", none⟩, lo := 0, hi := 0,
@@ -737,16 +738,16 @@ noncomputable def c_lei_7565_1986_24 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "IX", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "X", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "I", some 0⟩, rules := [{ kind := .effect, who := "sistema aeroportuário", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "", none⟩, ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 47, "46", "", none⟩], quote := "o sistema aeroportuário (artigos 26" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "II", some 1⟩, rules := [{ kind := .effect, who := "sistema de proteção ao vôo", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 48, "47", "", none⟩, ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 66, "65", "", none⟩], quote := "o sistema de proteção ao vôo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "III", some 2⟩, rules := [{ kind := .effect, who := "sistema de segurança de vôo", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 67, "66", "", none⟩, ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 72, "71", "", none⟩], quote := "o sistema de segurança de vôo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "IV", some 3⟩, rules := [{ kind := .effect, who := "sistema de Registro Aeronáutico Brasileiro", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 73, "72", "", none⟩], quote := "o sistema de Registro Aeronáutico Brasileiro" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "V", some 4⟩, rules := [{ kind := .effect, who := "sistema de investigação e prevenção de acidentes aeronáuticos", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 87, "86", "", none⟩, ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 113, "93", "", none⟩], quote := "o sistema de investigação e prevenção" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "VI", some 5⟩, rules := [{ kind := .effect, who := "sistema de facilitação, segurança e coordenação do transporte aéreo", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 114, "94", "", none⟩, ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 116, "96", "", none⟩], quote := "o sistema de facilitação, segurança e" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "VII", some 6⟩, rules := [{ kind := .effect, who := "sistema de formação e adestramento de pessoal", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 117, "97", "", none⟩, ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 123, "100", "", none⟩], quote := "o sistema de formação e adestramento" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "VIII", some 7⟩, rules := [{ kind := .effect, who := "sistema de indústria aeronáutica", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 124, "101", "", none⟩], quote := "o sistema de indústria aeronáutica (artigo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "IX", some 8⟩, rules := [{ kind := .effect, who := "sistema de serviços auxiliares", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 125, "102", "", none⟩, ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 127, "104", "", none⟩], quote := "o sistema de serviços auxiliares (artigos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "X", some 9⟩, rules := [{ kind := .effect, who := "sistema de coordenação da infra-estrutura aeronáutica", what := "integra a infra-estrutura aeronáutica", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 128, "105", "", none⟩], quote := "o sistema de coordenação da infra-estrutura" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 24, "25", "p1", some 10⟩, rules := [{ kind := .duty, who := "prestadores de serviços de infraestrutura", what := "obedecer às previsões regulamentares estabelecidas pela autoridade aeronáutica", quote := "instalação e o funcionamento de quaisquer serviços" }] }] }
 
 noncomputable def all : List Coverage := [c_lei_7548_1986_1, c_lei_7548_1986_2, c_lei_7551_1986_0, c_lei_7551_1986_1, c_lei_7552_1986_0, c_lei_7552_1986_1, c_lei_7552_1986_2, c_lei_7552_1986_3, c_lei_7552_1986_4, c_lei_7554_1986_0, c_lei_7554_1986_1, c_lei_7554_1986_2, c_lei_7554_1986_3, c_lei_7554_1986_4, c_lei_7554_1986_5, c_lei_7554_1986_6, c_lei_7554_1986_8, c_lei_7554_1986_9, c_lei_7555_1986_0, c_lei_7555_1986_1, c_lei_7555_1986_2, c_lei_7555_1986_3, c_lei_7555_1986_4, c_lei_7555_1986_5, c_lei_7555_1986_6, c_lei_7555_1986_7, c_lei_7555_1986_8, c_lei_7555_1986_9, c_lei_7555_1986_10, c_lei_7556_1986_0, c_lei_7556_1986_1, c_lei_7556_1986_2, c_lei_7556_1986_3, c_lei_7557_1986_0, c_lei_7557_1986_1, c_lei_7557_1986_2, c_lei_7557_1986_3, c_lei_7557_1986_4, c_lei_7557_1986_5, c_lei_7557_1986_6, c_lei_7557_1986_7, c_lei_7557_1986_8, c_lei_7557_1986_9, c_lei_7558_1986_0, c_lei_7558_1986_1, c_lei_7558_1986_2, c_lei_7558_1986_3, c_lei_7558_1986_4, c_lei_7559_1986_0, c_lei_7559_1986_1, c_lei_7559_1986_2, c_lei_7559_1986_3, c_lei_7559_1986_4, c_lei_7560_1986_0, c_lei_7560_1986_1, c_lei_7560_1986_2, c_lei_7560_1986_3, c_lei_7560_1986_4, c_lei_7560_1986_5, c_lei_7560_1986_6, c_lei_7560_1986_7, c_lei_7560_1986_8, c_lei_7560_1986_9, c_lei_7560_1986_10, c_lei_7561_1986_0, c_lei_7561_1986_1, c_lei_7561_1986_2, c_lei_7561_1986_3, c_lei_7562_1986_0, c_lei_7562_1986_1, c_lei_7562_1986_2, c_lei_7562_1986_3, c_lei_7562_1986_4, c_lei_7562_1986_5, c_lei_7562_1986_6, c_lei_7562_1986_7, c_lei_7562_1986_8, c_lei_7563_1986_0, c_lei_7563_1986_1, c_lei_7563_1986_3, c_lei_7563_1986_4, c_lei_7563_1986_5, c_lei_7563_1986_7, c_lei_7563_1986_8, c_lei_7563_1986_9, c_lei_7564_1986_0, c_lei_7564_1986_1, c_lei_7564_1986_2, c_lei_7564_1986_3, c_lei_7564_1986_4, c_lei_7564_1986_5, c_lei_7564_1986_6, c_lei_7564_1986_7, c_lei_7564_1986_8, c_lei_7564_1986_9, c_lei_7565_1986_0, c_lei_7565_1986_1, c_lei_7565_1986_2, c_lei_7565_1986_3, c_lei_7565_1986_4, c_lei_7565_1986_5, c_lei_7565_1986_6, c_lei_7565_1986_7, c_lei_7565_1986_8, c_lei_7565_1986_9, c_lei_7565_1986_10, c_lei_7565_1986_11, c_lei_7565_1986_12, c_lei_7565_1986_13, c_lei_7565_1986_14, c_lei_7565_1986_15, c_lei_7565_1986_16, c_lei_7565_1986_17, c_lei_7565_1986_18, c_lei_7565_1986_19, c_lei_7565_1986_20, c_lei_7565_1986_21, c_lei_7565_1986_22, c_lei_7565_1986_23, c_lei_7565_1986_24]

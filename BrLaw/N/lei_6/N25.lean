@@ -310,7 +310,7 @@ noncomputable def c_lei_6439_1977_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 439, "lei-6439-1977", some 21, "22", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 439, "lei-6439-1977", some 21, "22", "", none⟩, rules := [{ kind := .duty, who := "servidores do SINPAS", what := "recolher contribuição para custeio de assistência patronal", quote := "A contribuição devida pelos atuais funcionários" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 439, "lei-6439-1977", some 21, "22", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 439, "lei-6439-1977", some 21, "22", "pu", some 0⟩, rules := [{ kind := .duty, who := "entidades do SINPAS", what := "prever até 3% para assistência patronal", amt := "até 3%", quote := "farão constar de seus orçamentos recursos" }] }] }
 
 noncomputable def c_lei_6439_1977_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 439, "lei-6439-1977", some 22, "23", "", none⟩, lo := 0, hi := 2,
@@ -486,7 +486,8 @@ noncomputable def c_lei_6448_1977_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 2, "3", "p2", some 5⟩, rules := [{ kind := .procedure, who := "eleitores locais", what := "requerer criação mediante representação ao Governador do Território", amt := "1/5 do eleitorado", quote := "O processo de criação do Município" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 2, "3", "p3", some 6⟩, rules := [{ kind := .prohibition, who := "Poder Público", what := "criar Município gerando desatendimento de requisitos ao originário", quote := "Não será criado novo Município, desde" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 2, "3", "p4", some 7⟩, rules := [{ kind := .power, who := "órgãos específicos", what := "apurar requisitos de criação municipal conforme cada área", quote := "Os requisitos exigidos nos itens I" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 2, "3", "p5", some 8⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 2, "3", "p5", some 8⟩, rules := [{ kind := .duty, who := "Governador do Território", what := "solicitar informações sobre requisitos aos órgãos competentes", quote := "Governador do Território solicitará, aos órgãos" },
+        { kind := .duty, who := "órgãos informantes", what := "prestar informações no prazo de 60 dias do recebimento", quote := "a serem prestadas no prazo de" }] }] }
 
 noncomputable def c_lei_6448_1977_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -750,8 +751,8 @@ noncomputable def c_lei_6448_1977_36 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "II", some 1⟩, rules := [{ kind := .duty, who := "despesas de capital", what := "obedecer ao orçamento plurianual de investimentos", quote := "as despesas de capital obedecerão ao" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "III", some 2⟩, rules := [{ kind := .prohibition, who := "orçamento municipal e execução", what := "praticar estornos, créditos ilimitados ou excesso de despesa", quote := "constituem vedações, no orçamento e" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "IV", some 3⟩, rules := [{ kind := .definition, who := "orçamento municipal", what := "abranger despesas e receitas da administração", quote := "o orçamento, dividido em corrente e" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "VI", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "V", some 4⟩, rules := [{ kind := .duty, who := "órgãos da administração indireta", what := "ter receita e despesa incluídas no orçamento em dotações globais", quote := "a receita e a despesa dos" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "VI", some 5⟩, rules := [{ kind := .definition, who := "previsão da receita", what := "compreender todas as rendas e suprimentos de fundos", quote := "a previsão da receita compreenderá todas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "VII", some 6⟩, rules := [{ kind := .prohibition, who := "deliberação orçamentária", what := "vincular receita tributária ressalvada despesa de capital", quote := "nenhum tributo terá sua arrecadação vinculada" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "VIII", some 7⟩, rules := [{ kind := .prohibition, who := "administração municipal", what := "empenhar despesa plurianual sem previsão prévia", quote := "cuja execução exceda um exercício financeiro" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "IX", some 8⟩, rules := [{ kind := .prohibition, who := "deliberação orçamentária anual", what := "autorizar despesa superior às receitas estimadas", quote := "montante da despesa autorizada, em cada" }] },
@@ -760,7 +761,7 @@ noncomputable def c_lei_6448_1977_36 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "XII", some 11⟩, rules := [{ kind := .prohibition, who := "Câmara Municipal", what := "deliberar emenda que aumente ou modifique despesa", quote := "nenhuma emenda que acarrete aumento de" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "XIII", some 12⟩, rules := [{ kind := .procedure, who := "Prefeito e Câmara Municipal", what := "tramitar projeto orçamentário anual nos prazos fixados", quote := "projeto de deliberação orçamentária anual" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "XIV", some 13⟩, rules := [{ kind := .prohibition, who := "operação de crédito por antecipação", what := "exceder 25% da receita estimada", quote := "não poderá exceder a quarta parte" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "XV", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 36, "37", "XV", some 14⟩, rules := [{ kind := .duty, who := "deliberação autorizadora de crédito", what := "fixar dotações para juros, amortização e resgate no orçamento anual", quote := "a deliberação que autorizar operação de" }] }] }
 
 noncomputable def c_lei_6448_1977_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 448, "lei-6448-1977", some 37, "38", "", none⟩, lo := 0, hi := 0,

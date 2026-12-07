@@ -277,7 +277,7 @@ noncomputable def c_lei_10406_2002_1896 : Coverage :=
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1896, "1843", "", none⟩, rules := [{ kind := .effect, who := "sobrinhos ou tios", what := "herdam os sobrinhos ou, na falta destes, os tios", cond := ["falta de irmãos"], quote := "Na falta de irmãos, herdarão os" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1896, "1843", "p1", some 0⟩, rules := [{ kind := .effect, who := "filhos de irmãos falecidos", what := "herdam por cabeça", cond := ["concorrerem somente filhos de irmãos falecidos"], quote := "herdarão por cabeça" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1896, "1843", "p2", some 1⟩, rules := [{ kind := .effect, who := "filhos de irmãos unilaterais", what := "herdam metade da cota de filhos de bilaterais", cond := ["concorrerem com filhos de bilaterais"], amt := "metade do que herdar cada um daqueles", quote := "cada um destes herdará a metade" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1896, "1843", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1896, "1843", "p3", some 2⟩, rules := [{ kind := .effect, who := "herança", what := "divide-se por igual se todos forem bilaterais ou unilaterais", quote := "herdarão por igual" }] }] }
 
 noncomputable def c_lei_10406_2002_1897 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1897, "1844", "", none⟩, lo := 0, hi := 0,

@@ -466,7 +466,7 @@ noncomputable def c_lei_3434_1958_126 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 126, "127", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 126, "127", "", none⟩, rules := [{ kind := .procedure, who := "Secretaria", what := "funcionar nos dias úteis em horário fixado pelo Procurador-Geral", quote := "funciona todos os dias úteis, no" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 126, "127", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 126, "127", "pu", some 0⟩, rules := [{ kind := .power, who := "diretor da Secretaria", what := "antecipar ou prorrogar expediente de servidores", cond := ["excesso, atraso, urgência ou conveniência"], quote := "poderá o expediente ser antecipado ou" }] }] }
 
 noncomputable def c_lei_3434_1958_127 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 127, "128", "", none⟩, lo := 0, hi := 0,

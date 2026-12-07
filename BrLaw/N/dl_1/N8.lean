@@ -18,7 +18,7 @@ noncomputable def c_dl_1002_1969_566 : Coverage :=
 noncomputable def c_dl_1002_1969_567 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 567, "567", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 567, "567", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 567, "567", "", none⟩, rules := [{ kind := .power, who := "Superior Tribunal Militar", what := "estabelecer normas regimentais complementares para o processo recursal", quote := "estabelecerá normas complementares para o processo" }] }] }
 
 noncomputable def c_dl_1002_1969_568 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 568, "568", "", none⟩, lo := 0, hi := 0,
@@ -238,7 +238,7 @@ noncomputable def c_dl_1002_1969_606 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 606, "606", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 606, "606", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 606, "606", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 606, "606", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 606, "606", "b", some 1⟩, rules := [{ kind := .power, who := "Conselho de Justiça, Auditor ou STM", what := "conceder sursis se circunstâncias autorizarem prognose positiva", quote := "autorizem a presunção de que não" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 606, "606", "pu", some 2⟩, rules := [{ kind := .exemption, who := "penas de reforma, graduação, função e acessórias", what := "exclusão dos efeitos da suspensão condicional concedida", quote := "A suspensão não se estende às" }] }] }
 

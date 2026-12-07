@@ -1,5 +1,6 @@
 import BrLaw.Kernel.Norm
 import BrLaw.S.dl_0
+import BrLaw.S.dl_1
 import BrLaw.S.dl_7
 import BrLaw.S.lei_4
 
@@ -175,7 +176,7 @@ noncomputable def c_dl_41_1966_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 80, "dl-41-1966", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 80, "dl-41-1966", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 80, "dl-41-1966", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 80, "dl-41-1966", some 1, "2", "I", some 0⟩, rules := [{ kind := .effect, who := "sociedade civil assistencial", what := "é dissolvida", cond := ["deixar de desempenhar efetivamente atividades assistenciais"], quote := "Deixar de desempenhar efetivamente as atividades" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 80, "dl-41-1966", some 1, "2", "II", some 1⟩, rules := [{ kind := .effect, who := "sociedade civil de fins assistenciais", what := "dissolvida", cond := ["aplicar recursos em fins diversos dos estatutários"], quote := "Aplicar as importâncias representadas pelos" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 80, "dl-41-1966", some 1, "2", "III", some 2⟩, rules := [{ kind := .effect, who := "sociedade civil de fins assistenciais", what := "dissolvida", cond := ["ficar sem efetiva administração por abandono"], quote := "Ficar sem efetiva administração, por" }] }] }
 
@@ -720,8 +721,8 @@ noncomputable def c_dl_56_1966_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 110, "dl-56-1966", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 110, "dl-56-1966", some 2, "3", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 110, "dl-56-1966", some 2, "3", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 110, "dl-56-1966", some 2, "3", "c", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 110, "dl-56-1966", some 2, "3", "b", some 1⟩, rules := [{ kind := .effect, who := "álcool", what := "é considerado clandestino e apreendido sem indenização", cond := ["quantidade em depósito superior à diferença registrada"], exc := ["produção do dia ainda por registrar"], quote := "o álcool encontrado em depósitos das" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 110, "dl-56-1966", some 2, "3", "c", some 2⟩, rules := [{ kind := .effect, who := "açúcar", what := "é considerado clandestino e apreendido sem indenização", cond := ["numeração repetida ou sacaria sem indicações exigidas"], refs := [⟨BrLaw.S.dl_1.cat, 1655, "dl-1831-1939", some 30, "31", "p1", some 0⟩, ⟨BrLaw.S.dl_1.cat, 1655, "dl-1831-1939", some 30, "31", "p2", some 1⟩], quote := "cuja numeração de fabricação ou de" }] }] }
 
 noncomputable def c_dl_56_1966_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 110, "dl-56-1966", some 3, "4", "", none⟩, lo := 0, hi := 1,

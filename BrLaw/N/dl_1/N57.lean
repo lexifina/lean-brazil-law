@@ -27,7 +27,8 @@ noncomputable def c_dl_1782_1980_4 : Coverage :=
 noncomputable def c_dl_1782_1980_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1558, "dl-1782-1980", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1558, "dl-1782-1980", some 5, "6", "", none⟩, rules := [{ kind := .duty, who := "União", what := "restituir empréstimo em 10 parcelas sem correção", when := "a partir de julho de 1982", amt := "juros de 6% ao ano", quote := "restituído em 10 (dez) parcelas iguais, mensais e sucessivas, a partir do mês de julho de 1982, sem" }] }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1558, "dl-1782-1980", some 5, "6", "", none⟩, rules := [{ kind := .duty, who := "União", what := "restituir empréstimo em 10 parcelas sem correção", when := "a partir de julho de 1982", amt := "juros de 6% ao ano", quote := "restituído em 10 (dez) parcelas iguais, mensais e sucessivas, a partir do mês de julho de 1982, sem" },
+        { kind := .duty, who := "União", what := "restituir empréstimo em 10 parcelas mensais atualizadas com juros", when := "a partir de julho de 1982", amt := "10 parcelas, juros de 3% ao ano", quote := "O empréstimo será restituído em 10" }] }] }
 
 noncomputable def c_dl_1782_1980_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1558, "dl-1782-1980", some 6, "6", "", none⟩, lo := 0, hi := 1,
@@ -382,7 +383,7 @@ noncomputable def c_dl_1799_1980_2 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 2, "3", "", none⟩, rules := [{ kind := .power, who := "GETAT", what := "exercer poderes inerentes à colonização e regularização fundiária", refs := [⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 0, "1", "", none⟩], quote := "Caberão ao GETAT, no desempenho das" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 2, "3", "p1", some 0⟩, rules := [{ kind := .power, who := "GETAT", what := "atuar com poderes de representação da União", quote := "atuará investido de poderes de representação" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 2, "3", "p2", some 1⟩, rules := [{ kind := .power, who := "Presidente do GETAT", what := "promover e decidir processo discriminatório administrativo", quote := "será promovido e decidido por seu" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 2, "3", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 2, "3", "p3", some 2⟩, rules := [{ kind := .procedure, who := "interessados", what := "celebrar termos cabíveis com a União após notificação", when := "de 10 a 60 dias da juntada", quote := "notificar-se-ão os interessados para, em prazo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 2, "3", "p4", some 3⟩, rules := [{ kind := .power, who := "GETAT", what := "pleitear em nome da União medidas expropriatórias", quote := "Competirão ao GETAT, quanto aos imóveis" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 2, "3", "p5", some 4⟩, rules := [{ kind := .permission, who := "GETAT", what := "efetuar composições submetidas à homologação judicial", quote := "poderá efetuar composições relativas a áreas" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1592, "dl-1799-1980", some 2, "3", "p6", some 5⟩, rules := [{ kind := .prohibition, who := "GETAT", what := "promover discriminação judicial salvo quando inviável via administrativa", exc := ["inviável a solução administrativa"], quote := "somente promoverá a discriminação judicial de" }] },
@@ -479,9 +480,12 @@ noncomputable def c_dl_1801_1980_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/a", some 1⟩, rules := [{ kind := .effect, who := "AFRMM arrecadado por empresas estrangeiras", what := "destinar integralmente ao FMM", quote := "O AFRMM arrecadado pelas empresas estrangeiras" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .effect, who := "AFRMM arrecadado com embarcação afretada estrangeira", what := "destinar integralmente ao FMM", quote := "arrecadado pelos armadores ou empresas nacionais" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/c", some 3⟩, rules := [{ kind := .effect, who := "AFRMM em linhas de longo curso", what := "destinar 86% ao FMM", amt := "86%", quote := "86% (oitenta e seis por cento)" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/a", some 1⟩, rules := [{ kind := .effect, who := "AFRMM arrecadado por empresas estrangeiras", what := "destinar integralmente ao FMM", quote := "O AFRMM arrecadado pelas empresas estrangeiras" },
+        { kind := .effect, who := "FMM", what := "receber AFRMM arrecadado pelas empresas estrangeiras de navegação", quote := "AFRMM arrecadado pelas empresas estrangeiras" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .effect, who := "AFRMM arrecadado com embarcação afretada estrangeira", what := "destinar integralmente ao FMM", quote := "arrecadado pelos armadores ou empresas nacionais" },
+        { kind := .effect, who := "FMM", what := "receber AFRMM arrecadado em embarcação afretada de outra bandeira", quote := "operando embarcação afetada de outra bandeira" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/c", some 3⟩, rules := [{ kind := .effect, who := "AFRMM em linhas de longo curso", what := "destinar 86% ao FMM", amt := "86%", quote := "86% (oitenta e seis por cento)" },
+        { kind := .effect, who := "FMM", what := "receber percentual do AFRMM de longo curso", amt := "86%", quote := "86% (oitenta e seis por cento)" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/d", some 4⟩, rules := [{ kind := .effect, who := "AFRMM arrecadado por entidade estatal", what := "destinar 65% ao FMM", amt := "65%", quote := "65% (sessenta e cinco por cento)" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/e", some 5⟩, rules := [{ kind := .effect, who := "AFRMM arrecadado por armador nacional", what := "destinar 50% ao FMM", amt := "50%", quote := "50% (cinqüenta por cento) do AFRMM" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "I/a", some 6⟩, rules := [], read := false },
@@ -537,25 +541,25 @@ noncomputable def c_dl_1801_1980_11 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/c", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/d", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/e", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/f", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/g", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/a", some 1⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "conceder empréstimo para construção de embarcações", amt := "até 90%", quote := "para construção de embarcações em estaleiros" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/b", some 2⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "conceder empréstimo para aquisição e instalação de equipamentos", amt := "até 90%", quote := "para aquisição e instalação de equipamentos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/c", some 3⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "conceder empréstimo a empresas de pesca nacionais", cond := ["alocados recursos específicos ao FMM"], amt := "até 85%", quote := "a empresas de pesca nacionais" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/d", some 4⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "conceder empréstimo para construção de embarcações destinadas à exportação", amt := "até 80%", quote := "destinadas à exportação, até o limite" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/e", some 5⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "conceder empréstimo para reparo de embarcações em estaleiros nacionais", quote := "necessidades financeiras com reparo de suas" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/f", some 6⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "conceder empréstimo a armadores, empresas de navegação e estaleiros", quote := "no interesse da política de Marinha" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "I/g", some 7⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "conceder empréstimo à Marinha do Brasil", amt := "até 90%", quote := "à Marinha do Brasil, para a" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "II", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "II/a", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "II/b", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "II/a", some 9⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "aplicar recursos a fundo perdido no ressarcimento de excedente", quote := "no ressarcimento do excedente de custo" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "II/b", some 10⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "aplicar recursos a fundo perdido em projetos de pesquisa e tecnologia", quote := "em projetos a serem executados por" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "III", some 11⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "III/a", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "III/b", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p1", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p2", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p3", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p4", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p5", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p6", some 19⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "III/a", some 12⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "aplicar recursos na aquisição de ORTN e LTN", refs := [⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 8, "9", "", none⟩], quote := "na aquisição de Obrigações Reajustáveis" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "III/b", some 13⟩, rules := [{ kind := .permission, who := "gestor do FMM", what := "aplicar recursos na liquidação de compromissos com antecipação de aplicações", quote := "na liquidação de compromissos com a" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p1", some 14⟩, rules := [{ kind := .effect, who := "empréstimos do inciso I", what := "subordina-se às disponibilidades do FMM e diretrizes ministeriais", quote := "concessão dos empréstimos a que se" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p2", some 15⟩, rules := [{ kind := .duty, who := "Ministro dos Transportes", what := "fixar a cada dois anos as parcelas de armador utilizadas", refs := [⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 3, "4", "", none⟩], quote := "fixará, a cada dois anos, a" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p3", some 16⟩, rules := [{ kind := .power, who := "Ministro dos Transportes", what := "autorizar complementação da diferença a fundo perdido", cond := ["AFRMM gerado for inferior ao custo"], refs := [⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 4, "5", "", none⟩], quote := "poderá o Ministro dos Transportes autorizar" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p4", some 17⟩, rules := [{ kind := .duty, who := "gestor do FMM", what := "limitar aplicações anuais às receitas de juros e transações financeiras", quote := "não devem exceder, anualmente, a receita" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p5", some 18⟩, rules := [{ kind := .effect, who := "empréstimos do inciso I", what := "depender de prévia aprovação do Ministério dos Transportes", cond := ["elevarem responsabilidade a mais de 100.000 UPC"], quote := "dependerão de prévia aprovação do Ministério" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 11, "12", "p6", some 19⟩, rules := [{ kind := .power, who := "SUNAMAM", what := "estabelecer condições de efetivação de parcelas não financiadas dos contratos", quote := "estabelecerá as condições em que os" }] }] }
 
 noncomputable def c_dl_1801_1980_12 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1596, "dl-1801-1980", some 12, "13", "", none⟩, lo := 0, hi := 5,

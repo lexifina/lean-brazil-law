@@ -681,7 +681,7 @@ noncomputable def c_lei_15233_2025_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 233, "lei-15233-2025", some 14, "15", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 233, "lei-15233-2025", some 14, "15", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 233, "lei-15233-2025", some 14, "15", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 233, "lei-15233-2025", some 14, "15", "I", some 0⟩, rules := [{ kind := .purpose, who := "empresa subsidiária do Grupo Hospitalar Conceição S.A.", what := "desenvolver projetos de pesquisa, ensino, extensão e inovação", quote := "desenvolver projetos de pesquisa, de ensino" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 233, "lei-15233-2025", some 14, "15", "II", some 1⟩, rules := [{ kind := .power, who := "subsidiária do Grupo Hospitalar Conceição S.A.", what := "prestar serviços técnico-científicos remunerados ao GHC, Ministério da Saúde e sociedade", quote := "prestar serviços técnico-científicos remunerados ao" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 233, "lei-15233-2025", some 14, "15", "III", some 2⟩, rules := [{ kind := .power, who := "subsidiária do Grupo Hospitalar Conceição S.A.", what := "realizar e promover atividades científicas e culturais", quote := "realizar e promover atividades científicas e" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 233, "lei-15233-2025", some 14, "15", "IV", some 3⟩, rules := [{ kind := .power, who := "subsidiária do Grupo Hospitalar Conceição S.A.", what := "conceder bolsas de estudo e de pesquisa", quote := "conceder bolsas de estudo e de" }] },

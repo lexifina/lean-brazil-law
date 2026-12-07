@@ -75,7 +75,7 @@ noncomputable def c_dl_1001_1969_261 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 261, "261", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 261, "261", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 261, "261", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 261, "261", "I", some 0⟩, rules := [{ kind := .penalty, who := "condenado por dano qualificado", what := "reclusão até quatro anos cumulada à violência", cond := ["com violência à pessoa ou ameaça"], amt := "até 4 anos", quote := "com violência à pessoa ou" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 261, "261", "II", some 1⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão, até quatro anos, e pena da violência", cond := ["emprego de substância inflamável ou explosiva"], exc := ["fato constitui crime mais grave"], quote := "com emprêgo de substância inflamável ou" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 261, "261", "III", some 2⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão, até quatro anos, e pena da violência", cond := ["motivo egoístico ou prejuízo considerável"], quote := "por motivo egoístico ou com prejuízo" }] }] }
 
@@ -95,7 +95,7 @@ noncomputable def c_dl_1001_1969_264 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 264, "264", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 264, "264", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 264, "264", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 264, "264", "I", some 0⟩, rules := [{ kind := .penalty, who := "condenado por dano em instalações", what := "reclusão de dois a dez anos", amt := "2 a 10 anos", quote := "aeronave, hangar, depósito, pista ou" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 264, "264", "II", some 1⟩, rules := [{ kind := .penalty, who := "praticante", what := "reclusão, de dois a dez anos", cond := ["em estabelecimento militar ou centro industrial militar"], quote := "em estabelecimento militar sob regime industrial" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 264, "264", "pu", some 2⟩, rules := [{ kind := .effect, who := "praticante", what := "aplica-se o disposto nos parágrafos do art. 263", quote := "Aplica-se o disposto nos parágrafos" }] }] }
 
@@ -212,7 +212,7 @@ noncomputable def c_dl_1001_1969_281 : Coverage :=
 noncomputable def c_dl_1001_1969_282 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 282, "282", "", none⟩, lo := 0, hi := 8,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 282, "282", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 282, "282", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 282, "282", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 282, "282", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 282, "282", "III", some 2⟩, rules := [] },
@@ -480,7 +480,7 @@ noncomputable def c_dl_1001_1969_325 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 325, "325", "", none⟩, rules := [{ kind := .penalty, who := "agente", what := "detenção de dois a seis meses", exc := ["constitui crime mais grave"], quote := "detenção, de dois a seis meses" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 325, "325", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 325, "325", "pu/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 325, "325", "pu/I", some 1⟩, rules := [{ kind := .penalty, who := "agente", what := "detenção de dois a seis meses", cond := ["o fato atenta contra administração militar"], quote := "indevidamente se se apossa de correspondência" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 325, "325", "pu/II", some 2⟩, rules := [{ kind := .penalty, who := "agente", what := "detenção de dois a seis meses", cond := ["atente contra administração militar"], quote := "abusivamente utiliza comunicação de interêsse militar" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 325, "325", "pu/III", some 3⟩, rules := [{ kind := .penalty, who := "agente", what := "detenção de dois a seis meses", cond := ["atente contra administração militar"], quote := "impede a comunicação referida no número" }] }] }
 
@@ -659,7 +659,7 @@ noncomputable def c_dl_1001_1969_355 : Coverage :=
 noncomputable def c_dl_1001_1969_356 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 356, "356", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 356, "356", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 356, "356", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 356, "356", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 356, "356", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 356, "356", "III", some 2⟩, rules := [] },

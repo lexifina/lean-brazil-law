@@ -251,7 +251,7 @@ noncomputable def c_lei_12350_2010_56 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 350, "lei-12350-2010", some 56, "56-A", "", none⟩, rules := [{ kind := .right, who := "titular de crédito presumido", what := "compensar ou ressarcir saldo apurado desde 2006", refs := [⟨BrLaw.S.lei_10.cat, 925, "lei-10925-2004", some 7, "8", "p3", some 5⟩], quote := "poderá:." }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 350, "lei-12350-2010", some 56, "56-A", "I", some 0⟩, rules := [{ kind := .right, who := "titular de crédito presumido", what := "compensar com débitos administrados pela Receita Federal", quote := "ser compensado com débitos próprios" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 350, "lei-12350-2010", some 56, "56-A", "II", some 1⟩, rules := [{ kind := .right, who := "titular de crédito presumido", what := "ressarcir saldo de créditos presumidos em dinheiro", quote := "ser ressarcido em dinheiro, observada" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 350, "lei-12350-2010", some 56, "56-A", "p1", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 350, "lei-12350-2010", some 56, "56-A", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 350, "lei-12350-2010", some 56, "56-A", "p1/I", some 3⟩, rules := [{ kind := .procedure, who := "requerente", what := "pleitear compensação de créditos de 2006 a 2008", when := "a partir do mês subsequente à publicação", quote := "relativamente aos créditos apurados nos" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 350, "lei-12350-2010", some 56, "56-A", "p1/II", some 4⟩, rules := [{ kind := .procedure, who := "requerente", what := "pleitear compensação de créditos a partir de 2012", when := "a partir de 1º de janeiro de 2012", quote := "a partir de 1º de janeiro" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 350, "lei-12350-2010", some 56, "56-A", "p2", some 5⟩, rules := [{ kind := .other, who := "titular de crédito presumido", what := "limitar compensação a créditos vinculados à exportação", refs := [⟨BrLaw.S.lei_10.cat, 637, "lei-10637-2002", some 2, "3", "p8", some 31⟩, ⟨BrLaw.S.lei_10.cat, 637, "lei-10637-2002", some 2, "3", "p9", some 34⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 2, "3", "p8", some 32⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 2, "3", "p9", some 35⟩], quote := "aplica-se aos créditos presumidos que" }] }] }
@@ -614,7 +614,7 @@ noncomputable def c_lei_12351_2010_33 : Coverage :=
 noncomputable def c_lei_12351_2010_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 34, "35", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 34, "35", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 34, "35", "", none⟩, rules := [{ kind := .duty, who := "partes do acordo de individualização", what := "indicar o operador da respectiva jazida", quote := "O acordo de individualização da produção" }] }] }
 
 noncomputable def c_lei_12351_2010_35 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 35, "36", "", none⟩, lo := 0, hi := 2,
@@ -626,12 +626,12 @@ noncomputable def c_lei_12351_2010_35 : Coverage :=
 noncomputable def c_lei_12351_2010_36 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 36, "37", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 36, "37", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 36, "37", "", none⟩, rules := [{ kind := .duty, who := "União", what := "celebrar acordo de individualização da produção", cond := ["fora do pré-sal ou estratégicas", "estenda por áreas não concedidas"], quote := "A União, representada pela ANP, celebrará" }] }] }
 
 noncomputable def c_lei_12351_2010_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 37, "38", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 37, "38", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 37, "38", "", none⟩, rules := [{ kind := .permission, who := "ANP", what := "contratar diretamente a Petrobras para avaliação de jazidas", refs := [⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 35, "36", "", none⟩, ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 36, "37", "", none⟩], quote := "A ANP poderá contratar diretamente" }] }] }
 
 noncomputable def c_lei_12351_2010_38 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 38, "39", "", none⟩, lo := 0, hi := 1,
@@ -648,7 +648,7 @@ noncomputable def c_lei_12351_2010_39 : Coverage :=
 noncomputable def c_lei_12351_2010_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 40, "41", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 40, "41", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 40, "41", "", none⟩, rules := [{ kind := .effect, who := "operador da jazida", what := "suspender desenvolvimento e produção da jazida", exc := ["autorizado sob condições definidas pela ANP"], when := "enquanto não aprovado acordo de individualização", quote := "O desenvolvimento e a produção da jazida" }] }] }
 
 noncomputable def c_lei_12351_2010_41 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 41, "42", "", none⟩, lo := 0, hi := 4,
@@ -720,8 +720,9 @@ noncomputable def c_lei_12351_2010_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "", none⟩, rules := [{ kind := .duty, who := "partes do contrato de partilha", what := "prever pagamento de até 1% da produção aos proprietários da terra", cond := ["bloco se localizar em terra"], amt := "até 1%", quote := "conterá cláusula determinando o pagamento, em moeda" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "p1", some 0⟩, rules := [{ kind := .effect, who := "participação a proprietários da terra", what := "ser distribuída na proporção da produção demarcada", refs := [⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "", none⟩], quote := "será distribuída na proporção da produção" },
+        { kind := .prohibition, who := "qualquer pessoa", what := "incluir participação dos proprietários no custo em óleo", refs := [⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "", none⟩], quote := "vedada a sua inclusão no cálculo" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "p2", some 1⟩, rules := [{ kind := .duty, who := "ANP", what := "efetivar cálculo da participação de terceiro", refs := [⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 45, "43", "", none⟩], quote := "cálculo da participação de terceiro de que" }] }] }
 
 noncomputable def c_lei_12351_2010_46 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 351, "lei-12351-2010", some 46, "44", "", none⟩, lo := 0, hi := 0,

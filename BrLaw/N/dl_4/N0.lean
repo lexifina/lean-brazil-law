@@ -10,7 +10,7 @@ noncomputable def c_dl_4014_1942_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "despachantes aduaneiros", what := "exclusividade na promoção de despachos aduaneiros", quote := "só os despachantes aduaneiros, por" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 0, "1", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 0, "1", "p1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 0, "1", "p1/a", some 1⟩, rules := [{ kind := .permission, who := "donos ou consignatários das mercadorias", what := "processar desembaraço de mercadorias importadas por cabotagem", scope := "repartições aduaneiras", quote := "pelos próprios donos ou consignatários" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 0, "1", "p1/b", some 2⟩, rules := [{ kind := .permission, who := "despachantes aduaneiros", what := "processar desembaraço de cabotagem com declaração escrita", refs := [⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 2, "3", "", none⟩], quote := "autorizados por meio de declaração escrita" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 0, "1", "p2", some 3⟩, rules := [{ kind := .permission, who := "procurador do dono ou consignatário", what := "desembaraçar cabotagem onde não houver despachantes", quote := "desembaraço das mercadorias, a que" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 0, "1", "p3", some 4⟩, rules := [{ kind := .exemption, who := "bagagens e encomendas postais de particulares", what := "dispensa de interveniência de despachante", quote := "desembaraço de encomendas postais, destinadas" }] }] }
@@ -296,9 +296,9 @@ noncomputable def c_dl_4014_1942_49 : Coverage :=
       { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "e", some 9⟩, rules := [{ kind := .penalty, who := "despachante aduaneiro", what := "suspensão até completar caução desfalcada", refs := [⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 44, "45", "", none⟩], quote := "suspensão nos casos do artigo 45" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "f", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "f/1", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "f/2", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "f/3", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "f/4", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "f/2", some 12⟩, rules := [{ kind := .penalty, who := "despachantes e ajudantes", what := "ter cassada a autorização", cond := ["infração do art. 5º e art. 30"], refs := [⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 4, "5", "", none⟩, ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 0, "1", "", none⟩, ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 29, "30", "", none⟩], quote := "pela infração dos artigos 5º" }] },
+      { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "f/3", some 13⟩, rules := [{ kind := .penalty, who := "despachantes e ajudantes", what := "ter cassada a autorização", cond := ["abuso de confiança"], refs := [⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 39, "40", "", none⟩], quote := "abuso de confiança a que se refere" }] },
+      { loc := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 49, "50", "f/4", some 14⟩, rules := [{ kind := .penalty, who := "despachantes e ajudantes", what := "ter cassada a autorização", cond := ["inobservância do artigo 11"], refs := [⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 10, "11", "", none⟩], quote := "por inobservância do artigo 11" }] }] }
 
 noncomputable def c_dl_4014_1942_50 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 14, "dl-4014-1942", some 50, "51", "", none⟩, lo := 0, hi := 0,
@@ -516,8 +516,8 @@ noncomputable def c_dl_4073_1942_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 9, "10", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 9, "10", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 9, "10", "2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 9, "10", "1", some 0⟩, rules := [{ kind := .definition, who := "cursos ordinários do segundo ciclo", what := "abranger cursos técnicos", quote := "Cursos técnicos." }] },
+      { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 9, "10", "2", some 1⟩, rules := [{ kind := .definition, who := "cursos ordinários do segundo ciclo", what := "abranger cursos pedagógicos", quote := "Cursos pedagógicos." }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 9, "10", "p1", some 2⟩, rules := [{ kind := .purpose, who := "cursos técnicos", what := "destinar-se ao ensino de técnicas próprias a funções na indústria", quote := "cursos técnicos são destinados ao ensino" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 9, "10", "p2", some 3⟩, rules := [{ kind := .purpose, who := "cursos pedagógicos", what := "destinar-se à formação docente e administrativa no ensino industrial", quote := "cursos pedagógicos destinam-se à formação" }] }] }
 
@@ -531,7 +531,7 @@ noncomputable def c_dl_4073_1942_11 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 11, "12", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 11, "12", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 11, "12", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 11, "12", "a", some 0⟩, rules := [{ kind := .definition, who := "cursos extraordinários", what := "compreender cursos de continuação", quote := "cursos de continuação;" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 11, "12", "b", some 1⟩, rules := [{ kind := .definition, who := "cursos extraordinários", what := "compreender cursos de continuação, aperfeiçoamento e especialização", quote := "cursos de aperfeiçoamento" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 11, "12", "c", some 2⟩, rules := [{ kind := .definition, who := "cursos extraordinários", what := "compreender cursos de continuação, aperfeiçoamento e especialização", quote := "cursos de especialização" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 11, "12", "p1", some 3⟩, rules := [{ kind := .purpose, who := "cursos de continuação", what := "dar qualificação profissional a jovens e adultos não diplomados", quote := "cursos de continuação destinam-se a dar" }] },

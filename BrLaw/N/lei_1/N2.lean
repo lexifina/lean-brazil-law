@@ -162,7 +162,7 @@ noncomputable def c_lei_1081_1950_3 : Coverage :=
 noncomputable def c_lei_1081_1950_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 82, "lei-1081-1950", some 4, "5", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_1.cat, 82, "lei-1081-1950", some 4, "5", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_1.cat, 82, "lei-1081-1950", some 4, "5", "", none⟩, rules := [{ kind := .procedure, who := "repartição subordinada", what := "obter prévia autorização de Ministro ou Chefe do Gabinete Civil", quote := "depende de prévia autorização do Ministro" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 82, "lei-1081-1950", some 4, "5", "p1", some 0⟩, rules := [{ kind := .procedure, who := "repartição solicitante", what := "instruir pedido de autorização com justificativa e especificações", quote := "No pedido de autorização das referidas" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 82, "lei-1081-1950", some 4, "5", "p2", some 1⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "conceder autorização por permuta somente acompanhada de laudo", quote := "autorização da aquisição mediante permuta só" }] }] }
 

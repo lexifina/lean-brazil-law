@@ -432,7 +432,7 @@ noncomputable def c_lei_7087_1982_30 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 30, "31", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 30, "31", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 30, "31", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 30, "31", "I/a", some 1⟩, rules := [{ kind := .right, who := "beneficiário", what := "pensão por tempo de mandato", quote := "por tempo de mandato" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 30, "31", "I/b", some 2⟩, rules := [{ kind := .establishment, who := "IPC", what := "pensão por tempo de contribuição", quote := "por tempo de contribuição" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 30, "31", "I/c", some 3⟩, rules := [{ kind := .establishment, who := "IPC", what := "pensão por tempo de serviço", quote := "por tempo de serviço" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 30, "31", "I/d", some 4⟩, rules := [{ kind := .establishment, who := "IPC", what := "pensão por invalidez", quote := "por invalidez" }] },
@@ -540,7 +540,7 @@ noncomputable def c_lei_7087_1982_44 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 44, "45", "II", some 1⟩, rules := [{ kind := .effect, who := "pensão do IPC", what := "ser reduzida de dois terços por remuneração pública", cond := ["remuneração igual ou superior aos subsídios federais"], amt := "2/3", quote := "reduzido de 2/3 (dois terços)" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 44, "45", "p1", some 2⟩, rules := [{ kind := .exemption, who := "pensionista com direito adquirido prévio", what := "não se aplicar suspensão ou redução de benefício", quote := "não se aplica aos pensionistas com direito" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 44, "45", "p2", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 44, "45", "p2/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 44, "45", "p2/a", some 4⟩, rules := [{ kind := .duty, who := "pensionista", what := "declarar se investido em mandato legislativo federal", when := "entre 1º e 31 de março", quote := "estar, ou não, investido no" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 44, "45", "p2/b", some 5⟩, rules := [{ kind := .duty, who := "pensionista", what := "declarar exercício de função pública e rendimentos", when := "de 1º a 31 de março", quote := "exercer, ou não, outro mandato" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 44, "45", "p2/c", some 6⟩, rules := [{ kind := .duty, who := "pensionista", what := "declarar anualmente seu estado civil e domicílio", when := "de 1º a 31 de março", quote := "estado civil e domicílio" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 87, "lei-7087-1982", some 44, "45", "p3", some 7⟩, rules := [{ kind := .penalty, who := "pensionista omisso", what := "ter a pensão suspensa automaticamente", quote := "implicará na suspensão automática da pensão" }] }] }
@@ -717,7 +717,7 @@ noncomputable def c_lei_7094_1983_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 94, "lei-7094-1983", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 94, "lei-7094-1983", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Secretaria do TRE do Paraná", what := "criar cargos do Quadro Permanente", quote := "São criados, no Quadro Permanente da" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 94, "lei-7094-1983", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 94, "lei-7094-1983", some 0, "1", "pu", some 0⟩, rules := [{ kind := .procedure, who := "candidato a Auxiliar Judiciário", what := "ingresso mediante concurso público de provas", quote := "O ingresso na categoria funcional de" }] }] }
 
 noncomputable def c_lei_7094_1983_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 94, "lei-7094-1983", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -744,7 +744,7 @@ noncomputable def c_lei_7095_1983_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 95, "lei-7095-1983", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 95, "lei-7095-1983", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 95, "lei-7095-1983", some 0, "1", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 95, "lei-7095-1983", some 0, "1", "II", some 1⟩, rules := [{ kind := .power, who := "Governo do Distrito Federal", what := "contrair empréstimo junto ao BNDES", amt := "até US$ 812.135,72", quote := "US$ 812,135.72 (oitocentos e doze" }] }] }
 
 noncomputable def c_lei_7095_1983_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 95, "lei-7095-1983", some 1, "2", "", none⟩, lo := 0, hi := 0,

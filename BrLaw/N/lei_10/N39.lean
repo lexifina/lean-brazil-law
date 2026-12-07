@@ -19,10 +19,10 @@ noncomputable def c_lei_10768_2003_8 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "I", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "I/a", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "I/a", some 3⟩, rules := [{ kind := .effect, who := "vencimentos de Especialistas", what := "integrar Vencimento Básico", quote := "Vencimento Básico;" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "I/b", some 4⟩, rules := [{ kind := .effect, who := "titulares dos incisos I e II", what := "vencimentos constituem-se de GDRH", quote := "Gratificação de Desempenho de Atividade" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "II", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "II/a", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "II/a", some 6⟩, rules := [{ kind := .effect, who := "vencimentos de Analistas Administrativos", what := "integrar Vencimento Básico", quote := "Vencimento Básico;" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "II/b", some 7⟩, rules := [{ kind := .effect, who := "titulares do inciso III", what := "vencimentos constituem-se de GDATR", refs := [⟨BrLaw.S.lei_10.cat, 871, "lei-10871-2004", some 29, "20-A", "", none⟩], quote := "Gratificação de Desempenho de Atividade de Regulação" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "pu", some 8⟩, rules := [{ kind := .prohibition, who := "titulares dos cargos", what := "perceber Vantagem Pecuniária Individual", refs := [⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 8, "8-A", "", none⟩], quote := "Os servidores de que trata o" }] }] }
 
@@ -31,10 +31,10 @@ noncomputable def c_lei_10768_2003_9 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "I/a", some 1⟩, rules := [{ kind := .effect, who := "remuneração de Especialistas", what := "compor-se de vencimento básico", when := "a partir de 1º de janeiro de 2014", quote := "vencimento básico; e" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "I/b", some 2⟩, rules := [{ kind := .effect, who := "titulares dos incisos I e II", what := "remuneração inclui GDRH", when := "a partir de 1º de janeiro de 2014", quote := "Gratificação de Desempenho de Atividade de Recursos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "II", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "II/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "II/a", some 4⟩, rules := [{ kind := .effect, who := "remuneração de Analistas Administrativos", what := "compor-se de vencimento básico", when := "a partir de 1º de janeiro de 2014", quote := "vencimento básico; e" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "II/b", some 5⟩, rules := [{ kind := .effect, who := "titulares do inciso III", what := "remuneração inclui GDATR", when := "a partir de 1º de janeiro de 2014", refs := [⟨BrLaw.S.lei_10.cat, 871, "lei-10871-2004", some 29, "20-A", "", none⟩], quote := "Gratificação de Desempenho de Atividade Técnico-Administrativa" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 9, "8-B", "pu", some 6⟩, rules := [{ kind := .revocation, who := "legislador", what := "extingue Gratificação de Qualificação", when := "a partir de 1º de janeiro de 2014", quote := "fica extinta a Gratificação de Qualificação" }] }] }
 

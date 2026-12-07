@@ -333,7 +333,7 @@ noncomputable def c_lei_3409_1958_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 420, "lei-3409-1958", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 420, "lei-3409-1958", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 420, "lei-3409-1958", some 0, "1", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 420, "lei-3409-1958", some 0, "1", "a", some 0⟩, rules := [{ kind := .exemption, who := "Prelazia do Xingu", what := "isenção de direitos de importação, consumo e taxas aduaneiras de trator", exc := ["taxa de previdência social"], quote := "um trator com todos os acessórios" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 420, "lei-3409-1958", some 0, "1", "b", some 1⟩, rules := [{ kind := .exemption, who := "Prelazia do Xingu", what := "isenção de tributos aduaneiros sobre máquina", exc := ["taxa de previdência social"], quote := "uma máquina para olaria" }] }] }
 
 noncomputable def c_lei_3409_1958_1 : Coverage :=

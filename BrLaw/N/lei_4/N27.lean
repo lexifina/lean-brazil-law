@@ -575,7 +575,7 @@ noncomputable def c_lei_4537_1964_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 548, "lei-4537-1964", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Justiça do Trabalho da 4ª Região", what := "criar oito Juntas de Conciliação e Julgamento", scope := "4ª Região", quote := "São criadas na 4ª Região da" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 548, "lei-4537-1964", some 0, "1", "p1", some 0⟩, rules := [{ kind := .effect, who := "Juntas sediadas em Porto Alegre", what := "ter jurisdição restrita a quatro municípios", scope := "Porto Alegre, Gravataí, Viamão e Guaíba", quote := "jurisdição das Juntas sediadas em Porto" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 548, "lei-4537-1964", some 0, "1", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 548, "lei-4537-1964", some 0, "1", "p2", some 1⟩, rules := [{ kind := .effect, who := "Juntas de Conciliação e Julgamento criadas", what := "ter jurisdição restrita ao território sede, com exceções", quote := "A Jurisdição das Juntas ora criadas" }] }] }
 
 noncomputable def c_lei_4537_1964_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 548, "lei-4537-1964", some 1, "2", "", none⟩, lo := 0, hi := 1,

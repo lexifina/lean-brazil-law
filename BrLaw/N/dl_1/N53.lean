@@ -592,7 +592,7 @@ noncomputable def c_dl_1713_1939_209 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 209, "211", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 209, "211", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 209, "211", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 209, "211", "I", some 0⟩, rules := [{ kind := .prohibition, who := "funcionário", what := "acumular funções ou cargos federais com estaduais, municipais ou paraestatais", quote := "A acumulação de funções ou cargos" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 209, "211", "II", some 1⟩, rules := [{ kind := .prohibition, who := "servidor", what := "acumular proventos de inatividade com cargos funções", quote := "disponibilidade e à aposentadoria, bem como" }] }] }
 
 noncomputable def c_dl_1713_1939_210 : Coverage :=
@@ -822,7 +822,7 @@ noncomputable def c_dl_1713_1939_236 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 236, "238", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 236, "238", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 236, "238", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 236, "238", "I", some 0⟩, rules := [{ kind := .penalty, who := "funcionário", what := "sofrer pena de demissão por abandono de cargo", quote := "Abandono do cargo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 236, "238", "II", some 1⟩, rules := [{ kind := .penalty, who := "autoridade competente", what := "aplicar demissão por abandono da função", cond := ["ato de designação do Presidente da República"], quote := "Abandono da função, si o ato" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 236, "238", "III", some 2⟩, rules := [{ kind := .penalty, who := "autoridade competente", what := "aplicar demissão por procedimento irregular comprovado", quote := "Procedimento irregular do funcionário, devidamente" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 236, "238", "IV", some 3⟩, rules := [{ kind := .penalty, who := "autoridade competente", what := "aplicar demissão por ineficiência ou inaptidão", exc := ["possibilidade de readaptação"], quote := "Ineficiência ou falta de aptidão" }] },

@@ -533,7 +533,7 @@ noncomputable def c_lei_12550_2011_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "", none⟩, rules := [{ kind := .permission, who := "EBSERH", what := "prestar serviços mediante contrato com instituições federais ou congêneres", quote := "poderá prestar os serviços relacionados" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "p1/I", some 1⟩, rules := [{ kind := .duty, who := "signatários", what := "estabelecer no contrato as obrigações dos signatários", quote := "as obrigações dos signatários" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "p1/II", some 2⟩, rules := [{ kind := .duty, who := "partes do contrato", what := "estabelecer metas de desempenho, indicadores e prazos", quote := "as metas de desempenho, indicadores" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "p1/III", some 3⟩, rules := [{ kind := .duty, who := "signatários", what := "estabelecer sistemática de acompanhamento e avaliação com critérios e parâmetros", quote := "a respectiva sistemática de acompanhamento" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "p1/IV", some 4⟩, rules := [{ kind := .duty, who := "signatários", what := "prever uso da avaliação de resultados para aprimoramento e melhorias", quote := "a previsão de que a avaliação" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "p2", some 5⟩, rules := [{ kind := .duty, who := "EBSERH e entidade contratante", what := "dar ampla divulgação ao contrato na internet", quote := "será dada ampla divulgação por intermédio" }] },
@@ -554,9 +554,9 @@ noncomputable def c_lei_12550_2011_7 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "II/a", some 2⟩, rules := [{ kind := .establishment, who := "EBSERH", what := "auferir receitas da prestação de serviços compreendidos no objeto", quote := "da prestação de serviços compreendidos" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "II/b", some 3⟩, rules := [{ kind := .establishment, who := "EBSERH", what := "auferir receitas da alienação de bens e direitos", quote := "da alienação de bens e direitos" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "II/c", some 4⟩, rules := [{ kind := .establishment, who := "EBSERH", what := "auferir receitas das aplicações financeiras que realizar", quote := "das aplicações financeiras que realizar" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "II/d", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "II/d", some 5⟩, rules := [{ kind := .establishment, who := "EBSERH", what := "receitas dos direitos patrimoniais", quote := "dos direitos patrimoniais, tais como" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "II/e", some 6⟩, rules := [{ kind := .establishment, who := "EBSERH", what := "auferir receitas de acordos e convênios celebrados", quote := "dos acordos e convênios que" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "III", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "III", some 7⟩, rules := [{ kind := .establishment, who := "EBSERH", what := "doações, legados, subvenções e outros destinados", quote := "doações, legados, subvenções e outros" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "IV", some 8⟩, rules := [{ kind := .establishment, who := "EBSERH", what := "auferir rendas provenientes de outras fontes", quote := "rendas provenientes de outras fontes" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 7, "8", "pu", some 9⟩, rules := [{ kind := .duty, who := "EBSERH", what := "reinvestir lucro líquido no atendimento do objeto social", exc := ["parcelas de reserva legal e de contingência"], quote := "O lucro líquido da EBSERH" }] }] }
 
@@ -572,12 +572,12 @@ noncomputable def c_lei_12550_2011_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 9, "10", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 9, "10", "", none⟩, rules := [{ kind := .effect, who := "EBSERH", what := "submeter pessoal permanente à CLT mediante concurso público", quote := "O regime de pessoal permanente da" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 9, "10", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 9, "10", "pu", some 0⟩, rules := [{ kind := .permission, who := "EBSERH", what := "estabelecer cômputo de exercício correlato como título", quote := "poderão estabelecer, como título, o cômputo" }] }] }
 
 noncomputable def c_lei_12550_2011_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 10, "11", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 10, "11", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 10, "11", "", none⟩, rules := [{ kind := .power, who := "EBSERH", what := "contratar pessoal técnico e administrativo temporário", quote := "autorizada a contratar, mediante processo seletivo" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 10, "11", "p1", some 0⟩, rules := [{ kind := .duty, who := "EBSERH", what := "celebrar contratos temporários apenas nos prazos limites especificados", when := "até 2 anos da constituição; primeiros 180 dias do contrato", refs := [⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 10, "11", "", none⟩, ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 5, "6", "", none⟩], quote := "somente poderão ser celebrados durante" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 10, "11", "p2", some 1⟩, rules := [{ kind := .permission, who := "EBSERH", what := "prorrogar contratos temporários uma vez até limite de cinco anos", amt := "5 anos", refs := [⟨BrLaw.S.lei_12.cat, 550, "lei-12550-2011", some 10, "11", "", none⟩], quote := "poderão ser prorrogados uma única vez" }] }] }
 
@@ -655,14 +655,14 @@ noncomputable def c_lei_12562_2011_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 2, "3", "I", some 0⟩, rules := [{ kind := .duty, who := "autor da representação", what := "indicar o princípio constitucional violado ou disposições questionadas", quote := "a indicação do princípio constitucional" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 2, "3", "II", some 1⟩, rules := [{ kind := .duty, who := "autor da representação", what := "indicar ato normativo administrativo concreto ou omissão questionados", quote := "a indicação do ato normativo" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 2, "3", "III", some 2⟩, rules := [{ kind := .duty, who := "autor da representação", what := "comprovar a violação de princípio constitucional ou recusa de lei", quote := "a prova da violação do" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 2, "3", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 2, "3", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 2, "3", "IV", some 3⟩, rules := [{ kind := .duty, who := "autor da representação interventiva", what := "formular o pedido com suas especificações", quote := "o pedido, com suas especificações" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 2, "3", "pu", some 4⟩, rules := [{ kind := .procedure, who := "autor da representação interventiva", what := "apresentar petição inicial em 2 vias com documentos", amt := "2 vias", quote := "apresentada em 2 (duas) vias" }] }] }
 
 noncomputable def c_lei_12562_2011_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 3, "4", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 3, "4", "", none⟩, rules := [{ kind := .duty, who := "relator", what := "indeferir liminarmente petição inicial sem requisitos inadequada ou inepta", quote := "A petição inicial será indeferida" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 3, "4", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 3, "4", "pu", some 0⟩, rules := [{ kind := .right, who := "legitimado", what := "interpor agravo da decisão de indeferimento", when := "no prazo de 5 dias", quote := "caberá agravo, no prazo de" }] }] }
 
 noncomputable def c_lei_12562_2011_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 4, "5", "", none⟩, lo := 0, hi := 2,
@@ -675,14 +675,15 @@ noncomputable def c_lei_12562_2011_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 5, "6", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 5, "6", "", none⟩, rules := [{ kind := .duty, who := "relator", what := "solicitar informações às autoridades responsáveis para manifestação em dez dias", when := "em até 10 dias", amt := "10 dias", quote := "o relator solicitará as informações" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 5, "6", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 5, "6", "p1", some 0⟩, rules := [{ kind := .duty, who := "Advogado-Geral da União", what := "manifestar-se nos autos sucessivamente", when := "prazo de 10 dias", quote := "Advogado-Geral da União e o Procurador-Geral" },
+        { kind := .duty, who := "Procurador-Geral da República", what := "manifestar-se nos autos sucessivamente", when := "prazo de 10 dias", quote := "Procurador-Geral da República, que deverão" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 5, "6", "p2", some 1⟩, rules := [{ kind := .duty, who := "relator", what := "tentar dirimir o conflito gerador do pedido na forma regimental", quote := "deverá tentar dirimir o conflito" }] }] }
 
 noncomputable def c_lei_12562_2011_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 6, "7", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 6, "7", "", none⟩, rules := [{ kind := .permission, who := "relator", what := "requisitar informações perícias ou designar audiência pública", quote := "poderá o relator requisitar informações" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 6, "7", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 6, "7", "pu", some 0⟩, rules := [{ kind := .power, who := "relator", what := "autorizar manifestação e juntada por interessados", quote := "Poderão ser autorizadas, a critério" }] }] }
 
 noncomputable def c_lei_12562_2011_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -698,18 +699,20 @@ noncomputable def c_lei_12562_2011_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 9, "10", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 9, "10", "", none⟩, rules := [{ kind := .effect, who := "Supremo Tribunal Federal", what := "proclamar decisão por no mínimo seis manifestações no mesmo sentido", amt := "6 Ministros", quote := "se num ou noutro sentido" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 9, "10", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 9, "10", "pu", some 0⟩, rules := [{ kind := .duty, who := "Supremo Tribunal Federal", what := "suspender o julgamento até atingir quórum", cond := ["faltarem Ministros que possam influir"], quote := "julgamento será suspenso, a fim" }] }] }
 
 noncomputable def c_lei_12562_2011_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 10, "11", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 10, "11", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 10, "11", "", none⟩, rules := [{ kind := .duty, who := "Supremo Tribunal Federal", what := "comunicar autoridades responsáveis pela prática dos atos", when := "julgada a ação", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 36, "36", "p1", some 4⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 36, "36", "p3", some 6⟩], quote := "far-se-á a comunicação às autoridades" },
+        { kind := .duty, who := "Presidente do Supremo Tribunal Federal", what := "levar acórdão ao Presidente da República", cond := ["procedente a representação"], refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 36, "36", "p1", some 4⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 36, "36", "p3", some 6⟩], quote := "levá-lo-á ao conhecimento do Presidente" },
+        { kind := .duty, who := "Presidente da República", what := "dar cumprimento aos dispositivos constitucionais de intervenção", when := "até 15 dias improrrogáveis", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 36, "36", "p1", some 4⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 36, "36", "p3", some 6⟩], quote := "prazo improrrogável de até 15" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 10, "11", "pu", some 0⟩, rules := [{ kind := .duty, who := "Supremo Tribunal Federal", what := "publicar parte dispositiva no Diário da Justiça e DOU", when := "no prazo de 10 dias do trânsito", amt := "10 dias", quote := "a parte dispositiva será publicada" }] }] }
 
 noncomputable def c_lei_12562_2011_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 11, "12", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 11, "12", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 11, "12", "", none⟩, rules := [{ kind := .effect, who := "decisão sobre a representação interventiva", what := "torna-se irrecorrível e insuscetível de rescisória", quote := "é irrecorrível, sendo insuscetível de" }] }] }
 
 noncomputable def c_lei_12562_2011_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 562, "lei-12562-2011", some 12, "13", "", none⟩, lo := 0, hi := 0,
@@ -772,7 +775,7 @@ noncomputable def c_lei_12587_2012_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "", none⟩, rules := [{ kind := .definition, who := "Sistema Nacional de Mobilidade Urbana", what := "modos, serviços e infraestruturas para deslocamento de pessoas e cargas", quote := "conjunto organizado e coordenado dos modos de transporte" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p1/I", some 1⟩, rules := [{ kind := .definition, who := "modos de transporte urbano motorizados", what := "modos de transporte urbano motorizados", quote := "motorizados; e" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p1/II", some 2⟩, rules := [{ kind := .definition, who := "modos de transporte urbano não motorizados", what := "modalidades de transporte urbano não motorizadas", quote := "não motorizados" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2/I", some 4⟩, rules := [] },
@@ -782,8 +785,8 @@ noncomputable def c_lei_12587_2012_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2/II/a", some 8⟩, rules := [{ kind := .definition, who := "transporte urbano coletivo", what := "serviço de transporte urbano quanto à característica coletivo", quote := "coletivo" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2/II/b", some 9⟩, rules := [{ kind := .definition, who := "transporte urbano individual", what := "serviço de transporte urbano quanto à característica individual", quote := "individual" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2/III", some 10⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2/III/a", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2/III/b", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2/III/a", some 11⟩, rules := [{ kind := .definition, who := "serviços de transporte público", what := "serviço classificado quanto à natureza pública", quote := "público;" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p2/III/b", some 12⟩, rules := [{ kind := .definition, who := "serviços de transporte privado", what := "serviço classificado quanto à natureza privada", quote := "privado." }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p3", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p3/I", some 14⟩, rules := [{ kind := .definition, who := "infraestruturas de mobilidade urbana", what := "vias e logradouros públicos, inclusive metroferrovias, hidrovias e ciclovias", quote := "vias e demais logradouros públicos, inclusive metroferrovias" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 587, "lei-12587-2012", some 2, "3", "p3/II", some 15⟩, rules := [{ kind := .definition, who := "infraestruturas de mobilidade urbana", what := "estacionamentos", quote := "estacionamentos" }] },

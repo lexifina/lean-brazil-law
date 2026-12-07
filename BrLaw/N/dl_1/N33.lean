@@ -140,7 +140,7 @@ noncomputable def c_dl_1470_1976_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 936, "dl-1470-1976", some 0, "1", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 936, "dl-1470-1976", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 936, "dl-1470-1976", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 936, "dl-1470-1976", some 0, "1", "I", some 0⟩, rules := [{ kind := .duty, who := "requerente de passaporte comum", what := "recolher doze mil cruzeiros em dinheiro para emissão ou prorrogação", amt := "Cr$ 12.000,00", quote := "emissão ou prorrogação de passaporte comum" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 936, "dl-1470-1976", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "concessão de visto policial de saída", what := "condiciona-se a recolhimento em dinheiro", amt := "Cr$ 12.000,00", quote := "a concessão, em passaporte emitido" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 936, "dl-1470-1976", some 0, "1", "III", some 2⟩, rules := [{ kind := .effect, who := "concessão de visto a estrangeiro permanente", what := "condiciona-se a recolhimento em dinheiro", amt := "Cr$ 12.000,00", quote := "A concessão, para estrangeiro admitido" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 936, "dl-1470-1976", some 0, "1", "p1", some 3⟩, rules := [{ kind := .duty, who := "pessoa constante além do titular", what := "exige recolhimento de valor idêntico", quote := "recolhimento será igualmente exigido em" }] },
@@ -427,7 +427,7 @@ noncomputable def c_dl_1485_1976_2 : Coverage :=
 noncomputable def c_dl_1485_1976_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 966, "dl-1485-1976", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 966, "dl-1485-1976", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 966, "dl-1485-1976", some 3, "4", "", none⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "atribuir créditos fiscais a Lojas Credenciadas mediante alíquotas fixadas", refs := [⟨BrLaw.S.dl_1.cat, 966, "dl-1485-1976", some 1, "2", "", none⟩], quote := "Fica o Ministro da Fazenda autorizado a" }] }] }
 
 noncomputable def c_dl_1485_1976_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 966, "dl-1485-1976", some 4, "5", "", none⟩, lo := 0, hi := 1,

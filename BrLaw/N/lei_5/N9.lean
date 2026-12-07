@@ -690,7 +690,7 @@ noncomputable def c_lei_5194_1966_52 : Coverage :=
 noncomputable def c_lei_5194_1966_53 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 198, "lei-5194-1966", some 53, "54", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 198, "lei-5194-1966", some 53, "54", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 198, "lei-5194-1966", some 53, "54", "", none⟩, rules := [{ kind := .power, who := "Conselhos Regionais", what := "dirimir dúvida ou omissão sobre aplicação da lei", quote := "Aos Conselhos Regionais é cometido o" }] }] }
 
 noncomputable def c_lei_5194_1966_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 198, "lei-5194-1966", some 54, "55", "", none⟩, lo := 0, hi := 0,

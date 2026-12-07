@@ -634,7 +634,7 @@ noncomputable def c_lc_126_2007_20 : Coverage :=
 noncomputable def c_lc_126_2007_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 125, "lc-126-2007", some 21, "22", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 125, "lc-126-2007", some 21, "22", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 125, "lc-126-2007", some 21, "22", "", none⟩, rules := [{ kind := .permission, who := "IRB-Brasil Resseguros S.A.", what := "continuar exercendo atividades de resseguro e retrocessão como ressegurador local", quote := "fica autorizado a continuar exercendo suas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 125, "lc-126-2007", some 21, "22", "pu", some 0⟩, rules := [{ kind := .duty, who := "IRB-Brasil Resseguros S.A.", what := "fornecer informações dados e documentos solicitados ao órgão fiscalizador de seguros", quote := "fornecerá ao órgão fiscalizador da atividade" }] }] }
 
 noncomputable def c_lc_126_2007_22 : Coverage :=

@@ -108,7 +108,7 @@ noncomputable def c_lei_5194_1966_79 : Coverage :=
 noncomputable def c_lei_5194_1966_80 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 198, "lei-5194-1966", some 80, "81", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 198, "lei-5194-1966", some 80, "81", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 198, "lei-5194-1966", some 80, "81", "", none⟩, rules := [{ kind := .prohibition, who := "profissional", what := "exercer funções eletivas em Conselhos por mais de dois períodos sucessivos", quote := "Nenhum profissional poderá exercer funções eletivas" }] }] }
 
 noncomputable def c_lei_5194_1966_81 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 198, "lei-5194-1966", some 81, "82", "", none⟩, lo := 0, hi := 0,

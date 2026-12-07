@@ -146,7 +146,7 @@ noncomputable def c_lei_11080_2004_16 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 80, "lei-11080-2004", some 16, "17", "I", some 0⟩, rules := [{ kind := .effect, who := "receitas adicionais da ABDI", what := "incluir recursos orçamentários transferidos pela União", quote := "recursos que lhe forem transferidos em" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 80, "lei-11080-2004", some 16, "17", "II", some 1⟩, rules := [{ kind := .effect, who := "receitas adicionais da ABDI", what := "incluir recursos de convênios, acordos e contratos", quote := "recursos provenientes de convênios, acordos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 80, "lei-11080-2004", some 16, "17", "III", some 2⟩, rules := [{ kind := .effect, who := "receitas adicionais da ABDI", what := "incluir doações, legados, subvenções e outros", quote := "doações, legados, subvenções e outros" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 80, "lei-11080-2004", some 16, "17", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 80, "lei-11080-2004", some 16, "17", "IV", some 3⟩, rules := [{ kind := .right, who := "ABDI", what := "receber recursos decorrentes de decisão judicial", quote := "decorrentes de decisão judicial" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 80, "lei-11080-2004", some 16, "17", "V", some 4⟩, rules := [{ kind := .effect, who := "receitas adicionais da ABDI", what := "incluir valores de alienação ou aluguel de bens", quote := "valores apurados com a venda ou" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 80, "lei-11080-2004", some 16, "17", "VI", some 5⟩, rules := [{ kind := .effect, who := "receitas adicionais da ABDI", what := "incluir rendimentos de aplicações autorizadas pelo Conselho", quote := "rendimentos resultantes de aplicações financeiras e" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 80, "lei-11080-2004", some 16, "17", "VII", some 6⟩, rules := [{ kind := .effect, who := "receitas adicionais da ABDI", what := "incluir recursos da prestação de serviços institucionais", quote := "recursos provenientes da prestação de serviços" }] }] }
@@ -459,7 +459,7 @@ noncomputable def c_lei_11090_2005_32 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 32, "24-C", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 32, "24-C", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 32, "24-C", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 32, "24-C", "II", some 1⟩, rules := [{ kind := .prohibition, who := "titulares de cargos do Plano de Reforma e Desenvolvimento Agrário", what := "perceber GAE", when := "a partir de 1º de março de 2008", quote := "Gratificação de Atividade Executiva - GAE" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 32, "24-C", "pu", some 2⟩, rules := [{ kind := .effect, who := "titulares de cargos do Plano", what := "incorporar valor da GAE ao vencimento básico", quote := "valor da GAE fica incorporado ao vencimento" }] }] }
 
 noncomputable def c_lei_11090_2005_33 : Coverage :=
@@ -489,11 +489,11 @@ noncomputable def c_lei_11090_2005_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "p1/I", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "p1/II", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "p1/II", some 4⟩, rules := [{ kind := .prohibition, who := "integrantes dos cargos de Agente de Inspeção e Atividades Agropecuárias", what := "receber VPI", when := "a partir de 1º de abril de 2008", quote := "Vantagem Pecuniária Individual - VPI" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "p2", some 5⟩, rules := [{ kind := .effect, who := "integrantes dos cargos efetivos referidos", what := "incorporar valor da GAE ao vencimento básico", when := "a partir de 1º de abril de 2008", refs := [⟨BrLaw.S.lei_11.cat, 90, "lei-11090-2005", some 39, "29-A", "", none⟩], quote := "valor da GAE fica incorporado ao vencimento" }] }] }
 
 noncomputable def c_lei_11090_2005_40 : Coverage :=
@@ -601,10 +601,10 @@ noncomputable def c_lei_11091_2005_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "II", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "III", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "IV", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "pu", some 4⟩, rules := [{ kind := .duty, who := "Ministério da Educação", what := "redistribuir cargos vagos e alocados provisoriamente às IFEs", refs := [⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 3, "4", "IV", some 3⟩, ⟨BrLaw.S.lei_11.cat, 91, "lei-11091-2005", some 46, "24", "p1/I", some 1⟩], quote := "deverão ser redistribuídos para as Instituições" }] }] }
 
 noncomputable def c_lei_11091_2005_4 : Coverage :=

@@ -746,7 +746,7 @@ noncomputable def c_lei_15367_2026_44 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 44, "45", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 44, "45", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 44, "45", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 44, "45", "I/a", some 1⟩, rules := [{ kind := .establishment, who := "Anvisa", what := "criar 200 cargos de Especialista em Regulação e Vigilância Sanitária", amt := "200 cargos", refs := [⟨BrLaw.S.lei_10.cat, 871, "lei-10871-2004", some 0, "1", "IX", some 8⟩], quote := "cargos de Especialista em Regulação" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 44, "45", "I/b", some 2⟩, rules := [{ kind := .establishment, who := "Anvisa", what := "criar cargos de Técnico em Regulação e Vigilância Sanitária", amt := "25 cargos", refs := [⟨BrLaw.S.lei_10.cat, 871, "lei-10871-2004", some 0, "1", "XVI", some 15⟩], quote := "25 (vinte e cinco) cargos" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 44, "45", "II", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 44, "45", "II/a", some 4⟩, rules := [] },

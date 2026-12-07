@@ -168,7 +168,7 @@ noncomputable def c_lei_13300_2016_7 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 7, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 7, "8", "I", some 0⟩, rules := [{ kind := .power, who := "juiz", what := "determinar prazo razoável para edição de norma", quote := "determinar prazo razoável para que o" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 7, "8", "II", some 1⟩, rules := [{ kind := .power, who := "juiz", what := "estabelecer condições de exercício do direito reclamado", quote := "estabelecer as condições em que se" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 7, "8", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 7, "8", "pu", some 2⟩, rules := [{ kind := .exemption, who := "Poder Judiciário", what := "dispensar a determinação de prazo razoável", cond := ["impetrado descumpriu prazo em mandado anterior"], refs := [⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 7, "8", "I", some 0⟩], quote := "Será dispensada a determinação a que" }] }] }
 
 noncomputable def c_lei_13300_2016_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 8, "9", "", none⟩, lo := 0, hi := 3,
@@ -182,7 +182,7 @@ noncomputable def c_lei_13300_2016_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 9, "10", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 9, "10", "", none⟩, rules := [{ kind := .power, who := "juiz", what := "rever a decisão a pedido de interessado", when := "sobrevierem relevantes modificações de fato ou direito", quote := "a decisão poderá ser revista, a" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 9, "10", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 9, "10", "pu", some 0⟩, rules := [{ kind := .procedure, who := "ação de revisão", what := "observar no que couber o procedimento estabelecido nesta Lei", quote := "ação de revisão observará" }] }] }
 
 noncomputable def c_lei_13300_2016_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 300, "lei-13300-2016", some 10, "11", "", none⟩, lo := 0, hi := 1,
@@ -490,7 +490,7 @@ noncomputable def c_lei_13303_2016_16 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 16, "17", "III", some 8⟩, rules := [{ kind := .definition, who := "requisito de elegibilidade", what := "não incidência nas hipóteses de inelegibilidade da LC 64/1990", refs := [⟨BrLaw.S.lc_0.cat, 63, "lc-64-1990", some 0, "1", "I", some 0⟩], quote := "não se enquadrar nas hipóteses" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 16, "17", "p1", some 9⟩, rules := [{ kind := .permission, who := "empresa pública e sociedade de economia mista", what := "dispor no estatuto sobre contratação de seguro de responsabilidade civil", quote := "O estatuto da empresa pública" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 16, "17", "p2", some 10⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 16, "17", "p2/I", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 16, "17", "p2/I", some 11⟩, rules := [{ kind := .prohibition, who := "autoridade indicante", what := "indicar representante de regulador, ministro, secretário, dirigente partidário ou parlamentar", quote := "de representante do órgão regulador ao" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 16, "17", "p2/II", some 12⟩, rules := [{ kind := .prohibition, who := "autoridade competente", what := "indicar pessoa atuante em estrutura de partido ou campanha eleitoral recente", when := "nos últimos 36 meses", quote := "de pessoa que atuou, nos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 16, "17", "p2/III", some 13⟩, rules := [{ kind := .prohibition, who := "autoridade competente", what := "indicar pessoa que exerça cargo em organização sindical", quote := "de pessoa que exerça cargo" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 16, "17", "p2/IV", some 14⟩, rules := [{ kind := .prohibition, who := "autoridade competente", what := "indicar contratante fornecedor comprador de ente controlador ou da estatal em 3 anos", when := "em período inferior a 3 anos", quote := "de pessoa que tenha firmado" }] },
@@ -543,7 +543,7 @@ noncomputable def c_lei_13303_2016_22 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 22, "22", "p2", some 8⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 22, "22", "p2/I", some 9⟩, rules := [{ kind := .procedure, who := "empresa pública e sociedade de economia mista", what := "arredondar para número inteiro imediatamente superior", cond := ["fração for igual ou superior a 0,5"], quote := "imediatamente superior, quando a fração for igual" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 22, "22", "p2/II", some 10⟩, rules := [{ kind := .procedure, who := "empresa pública e sociedade de economia mista", what := "arredondar para número inteiro imediatamente inferior", cond := ["fração for inferior a 0,5"], quote := "imediatamente inferior, quando a fração for inferior" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 22, "22", "p3", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 22, "22", "p3", some 11⟩, rules := [{ kind := .exemption, who := "vagas ocupadas por conselheiros eleitos por empregados", what := "não serem computadas nas vagas de membros independentes", refs := [⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 18, "19", "p1", some 0⟩], quote := "Não serão consideradas, para o cômputo" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 22, "22", "p4", some 12⟩, rules := [{ kind := .effect, who := "empresa pública e sociedade de economia mista", what := "computar vagas ocupadas por eleitos por minoritários", refs := [⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 18, "19", "p2", some 1⟩], quote := "Serão consideradas, para o cômputo das" }] }] }
 
 noncomputable def c_lei_13303_2016_23 : Coverage :=
@@ -737,7 +737,7 @@ noncomputable def c_lei_13303_2016_38 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 38, "38", "", none⟩, lo := 0, hi := 15,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 38, "38", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 38, "38", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 38, "38", "I", some 0⟩, rules := [{ kind := .prohibition, who := "empresa", what := "não participar de licitações nem ser contratada", cond := ["administrador ou sócio com mais de 5% for diretor ou empregado"], quote := "cujo administrador ou sócio detentor" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 38, "38", "II", some 1⟩, rules := [{ kind := .prohibition, who := "empresa suspensa pela estatal", what := "participar de licitação ou contratar com a respectiva estatal", quote := "suspensa pela empresa pública ou sociedade" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 38, "38", "III", some 2⟩, rules := [{ kind := .prohibition, who := "empresa declarada inidônea", what := "participar de licitação ou contratar com a estatal", when := "enquanto perdurarem os efeitos da sanção", quote := "declarada inidônea pela União, por" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 38, "38", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "empresa com sócio de entidade sancionada", what := "participar de licitação ou contratar com a empresa estatal", quote := "constituída por sócio de empresa que" }] },
@@ -818,10 +818,10 @@ noncomputable def c_lei_13303_2016_42 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "X/c", some 27⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1", some 28⟩, rules := [{ kind := .duty, who := "empresa pública e sociedade de economia mista", what := "restringir contratações integradas e semi-integradas a obras e serviços", refs := [⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "V", some 4⟩, ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "VI", some 5⟩], quote := "restringir-se-ão a obras e serviços" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/I", some 29⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/I/a", some 30⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/I/b", some 31⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/I/a", some 30⟩, rules := [{ kind := .duty, who := "instrumento convocatório", what := "conter anteprojeto de engenharia na contratação integrada", when := "contratação integrada", quote := "anteprojeto de engenharia, no caso de" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/I/b", some 31⟩, rules := [{ kind := .duty, who := "instrumento convocatório", what := "conter projeto básico", when := "empreitada ou contratação semi-integrada", quote := "projeto básico, nos casos de empreitada" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/I/c", some 32⟩, rules := [{ kind := .duty, who := "empresa pública e sociedade de economia mista", what := "incluir documento técnico com frações passíveis de inovação", quote := "documento técnico, com definição precisa das" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/I/d", some 33⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/I/d", some 33⟩, rules := [{ kind := .duty, who := "instrumento convocatório", what := "conter matriz de riscos", quote := "matriz de riscos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/II", some 34⟩, rules := [{ kind := .procedure, who := "empresa pública e sociedade de economia mista", what := "calcular valor estimado com base em mercado ou parâmetros", quote := "o valor estimado do objeto a" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/III", some 35⟩, rules := [{ kind := .procedure, who := "empresa pública e sociedade de economia mista", what := "adotar julgamento por menor preço ou técnica e preço", quote := "o critério de julgamento a ser" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 42, "42", "p1/IV", some 36⟩, rules := [{ kind := .permission, who := "contratante", what := "alterar o projeto básico na contratação semi-integrada", cond := ["demonstrada superioridade das inovações"], quote := "o projeto básico poderá ser alterado" }] },
@@ -848,7 +848,7 @@ noncomputable def c_lei_13303_2016_43 : Coverage :=
 noncomputable def c_lei_13303_2016_44 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 44, "44", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 44, "44", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 44, "44", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 44, "44", "I", some 0⟩, rules := [{ kind := .prohibition, who := "elaborador de anteprojeto ou projeto básico", what := "participar de licitações para obras e serviços", quote := "de pessoa física ou jurídica que" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 44, "44", "II", some 1⟩, rules := [{ kind := .prohibition, who := "consorciada elaboradora de anteprojeto ou projeto", what := "participar da licitação da obra", quote := "de pessoa jurídica que participar de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 44, "44", "III", some 2⟩, rules := [{ kind := .prohibition, who := "pessoa jurídica com autor do projeto", what := "participar da licitação", cond := ["autor for gestor ou deter mais de 5%"], amt := "> 5%", quote := "de pessoa jurídica da qual o" }] },
@@ -874,7 +874,7 @@ noncomputable def c_lei_13303_2016_47 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 47, "47", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 47, "47", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 47, "47", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 47, "47", "I/a", some 1⟩, rules := [{ kind := .power, who := "empresa pública e sociedade de economia mista", what := "indicar marca ou modelo na licitação", cond := ["necessária a padronização do objeto"], quote := "em decorrência da necessidade de padronização" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 47, "47", "I/b", some 2⟩, rules := [{ kind := .permission, who := "empresa pública e sociedade de economia mista", what := "indicar marca exclusiva apta a atender o objeto", quote := "quando determinada marca ou modelo comercializado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 47, "47", "I/c", some 3⟩, rules := [{ kind := .permission, who := "empresa pública e sociedade de economia mista", what := "indicar marca de referência com cláusula de similaridade", quote := "quando for necessária, para compreensão do" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 47, "47", "II", some 4⟩, rules := [{ kind := .permission, who := "empresa pública e sociedade de economia mista", what := "exigir amostra justificadamente na pré-qualificação ou no julgamento", quote := "exigir amostra do bem no procedimento" }] },
@@ -893,7 +893,7 @@ noncomputable def c_lei_13303_2016_49 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 49, "49", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 49, "49", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 49, "49", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 49, "49", "I", some 0⟩, rules := [{ kind := .duty, who := "empresa pública e sociedade de economia mista", what := "realizar avaliação formal prévia à alienação", exc := ["hipóteses dos incisos XVI a XVIII art. 29"], refs := [⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 29, "29", "XVI", some 15⟩, ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 29, "29", "XVIII", some 17⟩], quote := "avaliação formal do bem contemplado, ressalvadas" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 49, "49", "II", some 1⟩, rules := [{ kind := .duty, who := "empresa pública e sociedade de economia mista", what := "licitar previamente a alienação de bens", exc := ["ressalva do § 3º do art. 28"], refs := [⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 28, "28", "p3", some 2⟩], quote := "licitação, ressalvado o previsto no" }] }] }
 
 noncomputable def c_lei_13303_2016_50 : Coverage :=
@@ -929,7 +929,7 @@ noncomputable def c_lei_13303_2016_53 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 53, "53", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 53, "53", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 53, "53", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 53, "53", "I", some 0⟩, rules := [{ kind := .permission, who := "comissão de licitação", what := "admitir apresentação de lances intermediários", when := "adotado o modo de disputa aberto", quote := "a apresentação de lances intermediários" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 53, "53", "II", some 1⟩, rules := [{ kind := .permission, who := "empresa pública e sociedade de economia mista", what := "reiniciar disputa aberta para demais colocações se diferença >= 10%", cond := ["diferença de pelo menos 10%"], amt := ">= 10%", quote := "o reinício da disputa aberta, após" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 53, "53", "pu", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 53, "53", "pu/I", some 3⟩, rules := [{ kind := .definition, who := "lances intermediários", what := "lances iguais ou inferiores ao maior no critério maior oferta", quote := "iguais ou inferiores ao maior já ofertado" }] },
@@ -965,7 +965,7 @@ noncomputable def c_lei_13303_2016_55 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 55, "55", "I", some 0⟩, rules := [{ kind := .procedure, who := "licitantes empatados", what := "apresentar nova proposta fechada em disputa final contínua", quote := "disputa final, em que os licitantes" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 55, "55", "II", some 1⟩, rules := [{ kind := .procedure, who := "empresa pública ou sociedade de economia mista", what := "avaliar desempenho contratual prévio com sistema objetivo instituído", cond := ["exista sistema objetivo de avaliação instituído"], quote := "avaliação do desempenho contratual prévio dos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 55, "55", "III", some 2⟩, rules := [{ kind := .procedure, who := "empresa pública ou sociedade de economia mista", what := "aplicar critérios de desempate das leis indicadas", refs := [⟨BrLaw.S.lei_8.cat, 248, "lei-8248-1991", some 2, "3", "", none⟩], quote := "os critérios estabelecidos no art. 3º" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 55, "55", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 55, "55", "IV", some 3⟩, rules := [{ kind := .procedure, who := "comissão de licitação", what := "realizar sorteio", when := "persistir o empate", quote := "sorteio." }] }] }
 
 noncomputable def c_lei_13303_2016_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 303, "lei-13303-2016", some 56, "56", "", none⟩, lo := 0, hi := 12,

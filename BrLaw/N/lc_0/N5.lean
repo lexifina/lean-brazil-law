@@ -178,7 +178,7 @@ noncomputable def c_lc_63_1990_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 62, "lc-63-1990", some 2, "3", "", none⟩, lo := 0, hi := 22,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 62, "lc-63-1990", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 62, "lc-63-1990", some 2, "3", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 62, "lc-63-1990", some 2, "3", "I", some 0⟩, rules := [{ kind := .duty, who := "Estados", what := "creditar parcela do ICMS proporcional ao valor adicionado", amt := "no mínimo 65%", quote := "65% (sessenta e cinco por cento)" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 62, "lc-63-1990", some 2, "3", "II", some 1⟩, rules := [{ kind := .duty, who := "Estados", what := "creditar parcela segundo lei estadual e indicadores", amt := "até 35%", quote := "até 35% (trinta e cinco por" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 62, "lc-63-1990", some 2, "3", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 62, "lc-63-1990", some 2, "3", "p1/I", some 3⟩, rules := [{ kind := .definition, who := "valor adicionado", what := "saídas e serviços menos entradas de mercadorias", quote := "ao valor das mercadorias saídas" }] },
@@ -415,7 +415,7 @@ noncomputable def c_lc_64_1990_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 63, "lc-64-1990", some 10, "11", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 63, "lc-64-1990", some 10, "11", "", none⟩, rules := [{ kind := .procedure, who := "Tribunal Regional Eleitoral", what := "realizar sessão de julgamento com relatório, sustentações e votos", quote := "Na sessão do julgamento, que poderá" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 63, "lc-64-1990", some 10, "11", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 63, "lc-64-1990", some 10, "11", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Tribunal Regional Eleitoral", what := "lavrar acórdão indicando direito, fatos e circunstâncias", when := "Proclamado o resultado", quote := "Proclamado o resultado, o Tribunal se" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 63, "lc-64-1990", some 10, "11", "p2", some 1⟩, rules := [{ kind := .procedure, who := "partes", what := "interpor recurso especial ao TSE em 3 dias", when := "terminada a sessão e publicado acórdão", quote := "prazo de 3 (três) dias," }] }] }
 
 noncomputable def c_lc_64_1990_11 : Coverage :=
@@ -604,9 +604,9 @@ noncomputable def c_lc_70_1991_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "contribuição será de dois por cento sobre o faturamento mensal", amt := "2%", quote := "contribuição de que trata o artigo anterior" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 1, "2", "pu", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 1, "2", "pu/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 1, "2", "pu/b", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 1, "2", "pu", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 1, "2", "pu/a", some 1⟩, rules := [{ kind := .exemption, who := "sujeito passivo", what := "excluir IPI destacado em separado da receita bruta", quote := "do imposto sobre produtos industrializados, quando" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 1, "2", "pu/b", some 2⟩, rules := [{ kind := .exemption, who := "sujeito passivo", what := "excluir vendas canceladas, devolvidas e descontos incondicionais", quote := "das vendas canceladas, das devolvidas e" }] }] }
 
 noncomputable def c_lc_70_1991_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 69, "lc-70-1991", some 2, "3", "", none⟩, lo := 0, hi := 0,

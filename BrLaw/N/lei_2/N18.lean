@@ -440,8 +440,8 @@ noncomputable def c_lei_2763_1956_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 782, "lei-2763-1956", some 1, "2", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 782, "lei-2763-1956", some 1, "2", "", none⟩, rules := [{ kind := .establishment, who := "Justiça do Trabalho", what := "criar um cargo de juiz e duas funções", quote := "São criados um cargo de juiz" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 782, "lei-2763-1956", some 1, "2", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_2.cat, 782, "lei-2763-1956", some 1, "2", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 782, "lei-2763-1956", some 1, "2", "p1", some 0⟩, rules := [{ kind := .establishment, who := "Justiça do Trabalho", what := "um suplente para cada vogal", quote := "Haverá um suplente para cada vogal" }] },
+      { loc := ⟨BrLaw.S.lei_2.cat, 782, "lei-2763-1956", some 1, "2", "p2", some 1⟩, rules := [{ kind := .effect, who := "cargo e funções", what := "ter vencimentos fixados na Lei nº 499 de 1948", refs := [⟨BrLaw.S.lei_2.cat, 782, "lei-2763-1956", some 4, "5", "", none⟩], quote := "serão os fixados na Lei nº 499" }] }] }
 
 noncomputable def c_lei_2763_1956_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 782, "lei-2763-1956", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -507,8 +507,8 @@ noncomputable def c_lei_2770_1956_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 789, "lei-2770-1956", some 1, "2", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 789, "lei-2770-1956", some 1, "2", "", none⟩, rules := [{ kind := .prohibition, who := "juiz ou Tribunal", what := "não ordenar execução de entrega sem garantia prévia", quote := "não será ordenada pelo juiz ou" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 789, "lei-2770-1956", some 1, "2", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_2.cat, 789, "lei-2770-1956", some 1, "2", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 789, "lei-2770-1956", some 1, "2", "p1", some 0⟩, rules := [{ kind := .procedure, who := "autor ou requerente", what := "prestar fiança bancária ou caução de 150% do valor", amt := "150% do valor ad-valorem", quote := "consistirão no oferecimento de fiança" }] },
+      { loc := ⟨BrLaw.S.lei_2.cat, 789, "lei-2770-1956", some 1, "2", "p2", some 1⟩, rules := [{ kind := .procedure, who := "autor ou requerente", what := "comprovar valor exigível mediante documento da Carteira de Comércio Exterior", quote := "será comprovado com documento expedido" }] }] }
 
 noncomputable def c_lei_2770_1956_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 789, "lei-2770-1956", some 2, "3", "", none⟩, lo := 0, hi := 0,

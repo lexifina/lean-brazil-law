@@ -46,7 +46,7 @@ noncomputable def c_lei_14112_2020_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 112, "lei-14112-2020", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 112, "lei-14112-2020", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "destinatário da norma", what := "altera a Lei 11101 de 2005", quote := "passa a vigorar com as seguintes" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 112, "lei-14112-2020", some 0, "1", "p13", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 112, "lei-14112-2020", some 0, "1", "p13", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_14112_2020_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 112, "lei-14112-2020", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -104,7 +104,7 @@ noncomputable def c_lei_14113_2020_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Fundeb", what := "Fundo de Manutenção e Desenvolvimento da Educação Básica e Valorização dos Profissionais", scope := "Estados e Distrito Federal", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 236, "212-A", "", none⟩], quote := "Fica instituído, no âmbito de cada" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 0, "1", "pu", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 0, "1", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 0, "1", "pu/I", some 1⟩, rules := [{ kind := .duty, who := "Estados, DF e Municípios", what := "aplicar no mínimo 5% dos impostos e transferências da cesta Fundeb", amt := "mínimo de 5%", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 2, "3", "", none⟩], quote := "pelo menos 5% (cinco por cento)" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 0, "1", "pu/II", some 2⟩, rules := [{ kind := .duty, who := "Estados, DF e Municípios", what := "aplicar no mínimo 25% dos demais impostos e transferências no ensino", amt := "mínimo de 25%", quote := "pelo menos 25% (vinte e cinco" }] }] }
 
@@ -172,7 +172,7 @@ noncomputable def c_lei_14113_2020_6 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p3/I/b", some 5⟩, rules := [{ kind := .permission, who := "gestor do Fundeb", what := "computar matrículas em centros familiares de alternância no campo", quote := "na educação do campo oferecida em" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p3/I/c", some 6⟩, rules := [{ kind := .permission, who := "gestor do Fundeb", what := "computar matrículas de pré-escolas conveniadas para crianças de 4 e 5 anos", amt := "4 e 5 anos", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p4/I", some 10⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p4/II", some 11⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p4/III", some 12⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p4/IV", some 13⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p4/V", some 14⟩], quote := "nas pré-escolas, até a universalização" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p3/I/d", some 7⟩, rules := [{ kind := .permission, who := "gestor do Fundeb", what := "computar matrículas de educação especial de instituições exclusivas conveniadas", refs := [⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 73, "58", "p3", some 2⟩], quote := "na educação especial, oferecida, nos termos" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p3/II", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p3/II", some 8⟩, rules := [{ kind := .permission, who := "poder público", what := "computar matrículas de educação profissional técnica de nível médio", refs := [⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 48, "36-C", "", none⟩], quote := "em relação a instituições públicas de ensino" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p4", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p4/I", some 10⟩, rules := [{ kind := .duty, who := "instituição comunitária, confessional ou filantrópica conveniada", what := "oferecer igualdade de condições de acesso e atendimento educacional gratuito", quote := "oferecer igualdade de condições para o" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p4/II", some 11⟩, rules := [{ kind := .duty, who := "instituição comunitária, confessional ou filantrópica conveniada", what := "comprovar finalidade não lucrativa e reinvestir excedentes financeiros na educação", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 6, "7", "p3", some 2⟩], quote := "comprovar finalidade não lucrativa e aplicar" }] },
@@ -260,7 +260,7 @@ noncomputable def c_lei_14113_2020_13 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p2/I", some 7⟩, rules := [{ kind := .effect, who := "metodologia de cálculo", what := "considerar nível e avanço dos resultados médios", quote := "nível e o avanço, com maior" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p2/II", some 8⟩, rules := [{ kind := .effect, who := "metodologia de cálculo", what := "considerar taxas de aprovação no ensino fundamental/médio", quote := "taxas de aprovação no ensino fundamental" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p2/III", some 9⟩, rules := [{ kind := .effect, who := "metodologia de cálculo", what := "considerar taxas de atendimento escolar na educação básica", quote := "taxas de atendimento escolar das crianças" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p3", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p3", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p3/I", some 11⟩, rules := [{ kind := .effect, who := "medida de equidade", what := "basear-se na escala de proficiência do Inep", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p2/I", some 7⟩], quote := "será baseada na escala de níveis" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p3/II", some 12⟩, rules := [{ kind := .effect, who := "medida de equidade", what := "ponderar estudantes abaixo do nível adequado", quote := "considerará em seu cálculo a proporção" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p3/II/a", some 13⟩, rules := [] },
@@ -291,7 +291,7 @@ noncomputable def c_lei_14113_2020_15 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "VII", some 6⟩, rules := [{ kind := .duty, who := "Poder Executivo federal", what := "publicar aplicações mínimas em educação infantil", when := "até 31 de dezembro de cada exercício", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 28, "28", "", none⟩], quote := "aplicações mínimas pelas redes de ensino" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "VIII", some 7⟩, rules := [{ kind := .duty, who := "Poder Executivo federal", what := "publicar redes beneficiadas com complementação-VAAR e valores", when := "até 31 de dezembro de cada exercício", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "", none⟩], quote := "redes de ensino beneficiadas com a" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "p1", some 8⟩, rules := [{ kind := .duty, who := "Poder Executivo federal", what := "atualizar estimativas a cada 4 meses", when := "a cada 4 meses no exercício", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "", none⟩], quote := "estimativas serão atualizadas a cada 4" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "p2", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "p2", some 9⟩, rules := [{ kind := .duty, who := "União", what := "repassar complementação mensalmente observados cronograma e percentuais mínimos", amt := "mín. 5% mensal, 45% jul, 85% dez, 100% jan", quote := "contemplará pagamentos mensais de, no mínimo" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "p3", some 10⟩, rules := [{ kind := .effect, who := "complementação da União", what := "ser ajustada em parcela única no quadrimestre", when := "no primeiro quadrimestre do exercício subsequente", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 4, "5", "", none⟩], quote := "será ajustado, no primeiro quadrimestre" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "p4", some 11⟩, rules := [{ kind := .duty, who := "Estados e Distrito Federal", what := "publicar e enviar à STN arrecadação efetiva", when := "até 31 de janeiro", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "p3", some 10⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 2, "3", "", none⟩], quote := "deverão publicar em meio oficial e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "p5", some 12⟩, rules := [] },
@@ -342,7 +342,7 @@ noncomputable def c_lei_14113_2020_18 : Coverage :=
 noncomputable def c_lei_14113_2020_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 19, "20", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 19, "20", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 19, "20", "", none⟩, rules := [{ kind := .duty, who := "unidades transferidoras", what := "disponibilizar recursos dos Fundos à CEF ou BB", quote := "disponibilizados pelas unidades transferidoras" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 19, "20", "pu", some 0⟩, rules := [{ kind := .definition, who := "unidades transferidoras", what := "União, Estados e DF quanto às parcelas de sua responsabilidade", quote := "São unidades transferidoras a União, os" }] }] }
 
 noncomputable def c_lei_14113_2020_20 : Coverage :=
@@ -605,112 +605,112 @@ noncomputable def c_lei_14113_2020_41 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "", none⟩, lo := 0, hi := 22,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "VI", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "I", some 0⟩, rules := [{ kind := .effect, who := "União", what := "complementar no mínimo 12%", when := "no primeiro ano", amt := "12%", quote := "12% (doze por cento), no primeiro" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "II", some 1⟩, rules := [{ kind := .effect, who := "União", what := "complementar no mínimo 15%", when := "no segundo ano", amt := "15%", quote := "15% (quinze por cento), no segundo" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "III", some 2⟩, rules := [{ kind := .effect, who := "União", what := "complementar no mínimo 17%", when := "no terceiro ano", amt := "17%", quote := "17% (dezessete por cento), no terceiro" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "IV", some 3⟩, rules := [{ kind := .effect, who := "União", what := "complementar no mínimo 19%", when := "no quarto ano", amt := "19%", quote := "19% (dezenove por cento), no quarto" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "V", some 4⟩, rules := [{ kind := .effect, who := "União", what := "complementar no mínimo 21%", when := "no quinto ano", amt := "21%", quote := "21% (vinte e um por cento), no quinto" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "VI", some 5⟩, rules := [{ kind := .effect, who := "União", what := "complementar no mínimo 23%", when := "no sexto ano", amt := "23%", quote := "23% (vinte e três por cento), no sexto" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/I", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/II", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/III", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/IV", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/V", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/VI", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/I", some 7⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar no mínimo 2 pontos percentuais", when := "no primeiro ano", amt := "2 pontos percentuais", quote := "2 (dois) pontos percentuais, no" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/II", some 8⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar no mínimo 5 pontos percentuais", when := "no segundo ano", amt := "5 pontos percentuais", quote := "5 (cinco) pontos percentuais, no" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/III", some 9⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar no mínimo 6,25 pontos percentuais", when := "no terceiro ano", amt := "6,25 pontos percentuais", quote := "6,25 (seis inteiros e vinte" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/IV", some 10⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar no mínimo 7,5 pontos percentuais", when := "no quarto ano", amt := "7,5 pontos percentuais", quote := "7,5 (sete inteiros e cinco" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/V", some 11⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar no mínimo 9 pontos percentuais", when := "no quinto ano", amt := "9 pontos percentuais", quote := "9 (nove) pontos percentuais, no" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p1/VI", some 12⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar no mínimo 10,5 pontos percentuais", when := "no sexto ano", amt := "10,5 pontos percentuais", quote := "10,5 (dez inteiros e cinco" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2", some 13⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2/I", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2/II", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2/III", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2/IV", some 17⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2/I", some 14⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar 0,75 ponto percentual", when := "no terceiro ano", amt := "0,75 ponto percentual", quote := "0,75 (setenta e cinco centésimos)" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2/II", some 15⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar 1,5 ponto percentual", when := "no quarto ano", amt := "1,5 ponto percentual", quote := "1,5 (um inteiro e cinco" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2/III", some 16⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar 2 pontos percentuais", when := "no quinto ano", amt := "2 pontos percentuais", quote := "2 (dois) pontos percentuais, no" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p2/IV", some 17⟩, rules := [{ kind := .effect, who := "complementação da União", what := "observar 2,5 pontos percentuais", when := "no sexto ano", amt := "2,5 pontos percentuais", quote := "2,5 (dois inteiros e cinco" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p3", some 18⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p3/I", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p3/II", some 20⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p3/III", some 21⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p3/I", some 19⟩, rules := [{ kind := .duty, who := "entes federados", what := "disponibilizar informações e dados contábeis, orçamentários e fiscais", when := "no primeiro ano de vigência", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 12, "13", "p4", some 8⟩], quote := "entes disponibilizarão as informações e os" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p3/II", some 20⟩, rules := [{ kind := .procedure, who := "Tesouro Nacional", what := "iniciar cronograma da complementação-VAAT em julho e ajustá-lo", when := "no primeiro ano de vigência", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "p2", some 9⟩], quote := "cronograma mensal de pagamentos da complementação-VAAT" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 41, "41", "p3/III", some 21⟩, rules := [{ kind := .duty, who := "Poder Executivo federal", what := "publicar estimativas da complementação-VAAT em 2021", when := "até 30 de junho de 2021", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "V", some 4⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 15, "16", "VI", some 5⟩], quote := "Poder Executivo federal publicará até 30" }] }] }
 
 noncomputable def c_lei_14113_2020_42 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 42, "42", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 42, "42", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 42, "42", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 42, "42", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 42, "42", "", none⟩, rules := [{ kind := .duty, who := "entes federados", what := "instituir novos conselhos dos Fundos", when := "em 90 dias da vigência", quote := "conselhos dos Fundos serão instituídos no" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 42, "42", "p1", some 0⟩, rules := [{ kind := .power, who := "conselhos existentes", what := "exercer funções de acompanhamento e controle | until: até instituição dos novos conselhos", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 42, "42", "", none⟩], quote := "caberá aos conselhos existentes na data" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 42, "42", "p2", some 1⟩, rules := [{ kind := .effect, who := "conselheiros municipais", what := "extinguir primeiro mandato em 31 de dezembro de 2022", when := "em 31 de dezembro de 2022", scope := "conselhos municipais", quote := "primeiro mandato dos conselheiros extinguir-se-á" }] }] }
 
 noncomputable def c_lei_14113_2020_43 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "", none⟩, lo := 0, hi := 34,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "III", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/a", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/a/1", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/a/2", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/a/1", some 6⟩, rules := [{ kind := .effect, who := "creche pública integral", what := "atribuir ponderação de 1,30", when := "exercícios de 2021 a 2023", amt := "1,30", quote := "pública: 1,30 (um inteiro e" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/a/2", some 7⟩, rules := [{ kind := .effect, who := "creche conveniada integral", what := "atribuir ponderação de 1,10", when := "exercícios de 2021 a 2023", amt := "1,10", quote := "conveniada: 1,10 (um inteiro e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/b", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/b/1", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/b/2", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/c", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/d", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/e", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/f", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/g", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/h", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/i", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/j", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/k", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/l", some 20⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/m", some 21⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/n", some 22⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/o", some 23⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/p", some 24⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/q", some 25⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/r", some 26⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/II", some 27⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/b/1", some 9⟩, rules := [{ kind := .effect, who := "creche pública parcial", what := "atribuir ponderação de 1,20", when := "exercícios de 2021 a 2023", amt := "1,20", quote := "pública: 1,20 (um inteiro e" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/b/2", some 10⟩, rules := [{ kind := .effect, who := "creche conveniada parcial", what := "atribuir ponderação de 0,80", when := "exercícios de 2021 a 2023", amt := "0,80", quote := "conveniada: 0,80 (oitenta centésimos)" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/c", some 11⟩, rules := [{ kind := .effect, who := "pré-escola em tempo integral", what := "atribuir ponderação de 1,30", when := "exercícios de 2021 a 2023", amt := "1,30", quote := "pré-escola em tempo integral: 1,30" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/d", some 12⟩, rules := [{ kind := .effect, who := "pré-escola em tempo parcial", what := "atribuir ponderação de 1,10", when := "exercícios de 2021 a 2023", amt := "1,10", quote := "pré-escola em tempo parcial: 1,10" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/e", some 13⟩, rules := [{ kind := .effect, who := "anos iniciais do ensino fundamental urbano", what := "atribuir ponderação de 1,00", when := "exercícios de 2021 a 2023", amt := "1,00", quote := "anos iniciais do ensino fundamental urbano:" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/f", some 14⟩, rules := [{ kind := .effect, who := "anos iniciais do ensino fundamental no campo", what := "atribuir ponderação de 1,15", when := "exercícios de 2021 a 2023", amt := "1,15", quote := "anos iniciais do ensino fundamental no" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/g", some 15⟩, rules := [{ kind := .effect, who := "anos finais do ensino fundamental urbano", what := "atribuir ponderação de 1,10", when := "exercícios de 2021 a 2023", amt := "1,10", quote := "anos finais do ensino fundamental urbano:" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/h", some 16⟩, rules := [{ kind := .effect, who := "anos finais do ensino fundamental no campo", what := "atribuir ponderação de 1,20", when := "exercícios de 2021 a 2023", amt := "1,20", quote := "anos finais do ensino fundamental no" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/i", some 17⟩, rules := [{ kind := .effect, who := "ensino fundamental em tempo integral", what := "atribuir ponderação de 1,30", when := "exercícios de 2021 a 2023", amt := "1,30", quote := "ensino fundamental em tempo integral: 1,30" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/j", some 18⟩, rules := [{ kind := .effect, who := "ensino médio urbano", what := "atribuir ponderação de 1,25", when := "exercícios de 2021 a 2023", amt := "1,25", quote := "ensino médio urbano: 1,25 (um" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/k", some 19⟩, rules := [{ kind := .effect, who := "ensino médio no campo", what := "atribuir ponderação de 1,30", when := "exercícios de 2021 a 2023", amt := "1,30", quote := "ensino médio no campo: 1,30" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/l", some 20⟩, rules := [{ kind := .effect, who := "ensino médio em tempo integral", what := "atribuir ponderação de 1,30", when := "exercícios de 2021 a 2023", amt := "1,30", quote := "ensino médio em tempo integral: 1,30" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/m", some 21⟩, rules := [{ kind := .effect, who := "ensino médio articulado à educação profissional", what := "atribuir ponderação de 1,30", when := "exercícios de 2021 a 2023", amt := "1,30", quote := "ensino médio articulado à educação profissional:" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/n", some 22⟩, rules := [{ kind := .effect, who := "educação especial", what := "atribuir ponderação de 1,20", when := "exercícios de 2021 a 2023", amt := "1,20", quote := "educação especial: 1,20 (um inteiro" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/o", some 23⟩, rules := [{ kind := .effect, who := "educação indígena e quilombola", what := "atribuir ponderação de 1,20", when := "exercícios de 2021 a 2023", amt := "1,20", quote := "educação indígena e quilombola: 1,20" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/p", some 24⟩, rules := [{ kind := .effect, who := "EJA com avaliação no processo", what := "atribuir ponderação de 0,80", when := "exercícios de 2021 a 2023", amt := "0,80", quote := "educação de jovens e adultos com" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/q", some 25⟩, rules := [{ kind := .effect, who := "EJA profissional de nível médio", what := "atribuir ponderação de 1,20", when := "exercícios de 2021 a 2023", amt := "1,20", quote := "educação de jovens e adultos integrada" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/r", some 26⟩, rules := [{ kind := .effect, who := "formação técnica e profissional", what := "atribuir ponderação de 1,30", when := "exercícios de 2021 a 2023", amt := "1,30", refs := [⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 45, "36", "V", some 4⟩], quote := "formação técnica e profissional prevista no" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/II", some 27⟩, rules := [{ kind := .effect, who := "diferenças e ponderações socioeconômicas", what := "atribuir valores unitários especificados no Anexo", when := "exercícios de 2021 a 2023", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "II", some 1⟩], quote := "para as diferenças e as ponderações" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/III", some 28⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/III/a", some 29⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/III/b", some 30⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p2", some 31⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p3", some 32⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p4", some 33⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/III/a", some 29⟩, rules := [{ kind := .permission, who := "Ministério da Educação", what := "adotar metodologia provisória de cálculo definida pelo Inep", when := "exercícios de 2021 a 2023", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 28, "28", "", none⟩], quote := "poderá ser adotada metodologia provisória de" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/III/b", some 30⟩, rules := [{ kind := .effect, who := "indicador para educação infantil", what := "adotar número de matrículas em educação infantil municipal", cond := ["não houver definição da alínea a"], when := "exercícios de 2021 a 2023", quote := "será adotado o número de matrículas" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p2", some 31⟩, rules := [{ kind := .effect, who := "complementação-VAAT", what := "aplicar fator multiplicativo de 1,50 às ponderações infantis", when := "exercícios de 2021 a 2023", amt := "1,50", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/a", some 5⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/b", some 8⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/c", some 11⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p1/I/d", some 12⟩], quote := "Para fins de distribuição da complementação-VAAT," }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p3", some 32⟩, rules := [{ kind := .procedure, who := "Comissão Intergovernamental", what := "publicar resolução com deliberações no Diário Oficial", when := "até 31 de outubro de 2023", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 16, "17", "p2", some 4⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 17, "18", "", none⟩], quote := "constarão de resolução publicada no Diário" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 43, "43", "p4", some 33⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "definir excepcionalmente por regulamento indicadores de atendimento educacional", when := "exercício financeiro de 2023", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 4, "5", "III", some 2⟩], quote := "serão excepcionalmente definidos por regulamento, de" }] }] }
 
 noncomputable def c_lei_14113_2020_44 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 44, "43-A", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 44, "43-A", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 44, "43-A", "", none⟩, rules := [{ kind := .procedure, who := "poder público", what := "implementar indicador de potencial de arrecadação tributária", when := "a partir de 2027", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 9, "10", "III", some 2⟩], quote := "indicador de potencial de arrecadação tributária" }] }] }
 
 noncomputable def c_lei_14113_2020_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 45, "43-B", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 45, "43-B", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 45, "43-B", "", none⟩, rules := [{ kind := .procedure, who := "poder público", what := "aferir progressivamente informações do novo ensino médio", when := "a partir de 2022", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 13, "14", "p3/II", some 12⟩], quote := "serão aferidas, a partir de 2022" }] }] }
 
 noncomputable def c_lei_14113_2020_46 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 46, "44", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 46, "44", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 46, "44", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 46, "44", "", none⟩, rules := [{ kind := .procedure, who := "poder público", what := "manter sistemática de repartição da Lei 11494 com coeficientes de 2020", when := "no primeiro trimestre de 2021", quote := "No primeiro trimestre de 2021" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 46, "44", "pu", some 0⟩, rules := [{ kind := .procedure, who := "União", what := "adotar cronograma de complementação do primeiro trimestre de 2020", when := "no primeiro trimestre de 2021", quote := "cronograma de distribuição estabelecido para o" }] }] }
 
 noncomputable def c_lei_14113_2020_47 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 47, "45", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 47, "45", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 47, "45", "", none⟩, rules := [{ kind := .procedure, who := "poder público", what := "realizar distribuição dos recursos dos Fundos conforme esta Lei", when := "a partir de 1º de abril de 2021", quote := "distribuição dos recursos dos Fundos será" }] }] }
 
 noncomputable def c_lei_14113_2020_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 48, "46", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 48, "46", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 48, "46", "", none⟩, rules := [{ kind := .procedure, who := "poder público", what := "realizar ajuste da distribuição do primeiro trimestre de 2021", when := "em maio de 2021", quote := "ajuste da diferença observada entre a" }] }] }
 
 noncomputable def c_lei_14113_2020_49 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "", none⟩, rules := [{ kind := .duty, who := "entes federados", what := "realizar repasses e movimentação dos Fundos em contas específicas", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 19, "20", "", none⟩], quote := "deverão ocorrer por meio das contas" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "p1", some 0⟩, rules := [{ kind := .duty, who := "titulares de contas", what := "transferir saldos de instituições diversas para as contas específicas", when := "até 31 de janeiro de 2021", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 19, "20", "", none⟩, ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "", none⟩], quote := "deverão ser integralmente transferidos, até" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "p2", some 1⟩, rules := [{ kind := .duty, who := "titulares de contas", what := "processar ajustes e utilizar créditos nos termos desta Lei", when := "a partir de 1º de janeiro de 2021", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 49, "47", "", none⟩], quote := "processados nas contas de que trata" }] }] }
 
 noncomputable def c_lei_14113_2020_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "", none⟩, lo := 0, hi := 10,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "III", some 2⟩, rules := [] },
@@ -719,71 +719,71 @@ noncomputable def c_lei_14113_2020_50 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "p1/II", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "p1/III", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "p2", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "p2/I", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "p2/II", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "p2/I", some 8⟩, rules := [{ kind := .effect, who := "valor a ser pago a cada profissional", what := "ser proporcional à jornada e meses de efetivo exercício", refs := [⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 79, "61", "III", some 2⟩], quote := "é proporcional à jornada de trabalho" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "p2/II", some 9⟩, rules := [{ kind := .effect, who := "valor pago", what := "ter caráter indenizatório e não se incorporar à remuneração ou proventos", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 50, "47-A", "p1", some 3⟩], quote := "tem caráter indenizatório e não se" }] }] }
 
 noncomputable def c_lei_14113_2020_51 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 51, "48", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 51, "48", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 51, "48", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 51, "48", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 51, "48", "", none⟩, rules := [{ kind := .permission, who := "Municípios", what := "integrar Conselho do Fundo ao Conselho Municipal de Educação", quote := "Os Municípios poderão integrar, nos termos" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 51, "48", "p1", some 0⟩, rules := [{ kind := .power, who := "câmara específica", what := "exercer competência deliberativa e terminativa no acompanhamento do Fundeb", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 51, "48", "", none⟩], quote := "terá competência deliberativa e terminativa" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 51, "48", "p2", some 1⟩, rules := [{ kind := .effect, who := "conselhos municipais de educação", what := "submeter-se às regras do art. 34, § 5º para constituição", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 34, "34", "p5", some 48⟩], quote := "Aplicar-se-ão para a constituição dos conselhos" }] }] }
 
 noncomputable def c_lei_14113_2020_52 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 52, "49", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 52, "49", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 52, "49", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 52, "49", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 52, "49", "", none⟩, rules := [{ kind := .duty, who := "União, Estados, Distrito Federal e Municípios", what := "assegurar melhoria da qualidade do ensino no financiamento", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 235, "212", "", none⟩], quote := "deverão assegurar no financiamento da educação" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 52, "49", "p1", some 0⟩, rules := [{ kind := .right, who := "comunidade educacional e população", what := "participar da definição do padrão nacional de qualidade", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 52, "49", "", none⟩], quote := "É assegurada a participação popular e" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 52, "49", "p2", some 1⟩, rules := [{ kind := .duty, who := "aplicador da lei", what := "considerar condições de oferta e referenciar-se no CAQ", when := "quando regulamentado", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 234, "211", "p7", some 6⟩], quote := "considerarão as condições adequadas de oferta" }] }] }
 
 noncomputable def c_lei_14113_2020_53 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "pu", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "pu/II", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "", none⟩, rules := [{ kind := .duty, who := "União", what := "desenvolver e apoiar políticas de estímulo à melhoria educacional", quote := "A União desenvolverá e apoiará políticas" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "pu", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "pu/I", some 1⟩, rules := [{ kind := .duty, who := "União, Estados e Distrito Federal", what := "desenvolver programas para conclusão educacional de pessoas presas", quote := "que cumpram pena no sistema penitenciário" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 53, "50", "pu/II", some 2⟩, rules := [{ kind := .duty, who := "União, Estados e Distrito Federal", what := "desenvolver programas para conclusão educacional de socioeducandos", quote := "aos quais tenham sido aplicadas medidas" }] }] }
 
 noncomputable def c_lei_14113_2020_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "III", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "IV", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 54, "51", "pu", some 4⟩, rules := [{ kind := .duty, who := "Estados, Distrito Federal e Municípios", what := "contemplar capacitação profissional voltada à formação continuada", quote := "Os planos de carreira deverão contemplar" }] }] }
 
 noncomputable def c_lei_14113_2020_55 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 55, "52", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 55, "52", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 55, "52", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 55, "52", "", none⟩, rules := [{ kind := .duty, who := "poder público", what := "avaliar impactos nos Fundos e meios contra perdas financeiras", cond := ["na hipótese do art. 212, § 8º da CF"], refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 235, "212", "p8", some 7⟩], quote := "deverão ser avaliados os impactos nos" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 55, "52", "pu", some 0⟩, rules := [{ kind := .duty, who := "entes federativos", what := "buscar que recursos vinculados igualem média dos 3 exercícios", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 55, "52", "", none⟩], quote := "deve-se buscar meios para que o" }] }] }
 
 noncomputable def c_lei_14113_2020_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 56, "53", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 56, "53", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 56, "53", "", none⟩, rules := [{ kind := .revocation, who := "Lei nº 11.494/2007", what := "revogar a Lei nº 11.494/2007 ressalvados caput do art. 12", exc := ["caput do art. 12 da Lei nº 11.494/2007"], when := "a partir de 1º de janeiro de 2021", refs := [⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 11, "12", "", none⟩], quote := "Fica revogada, a partir de 1º" }] }] }
 
 noncomputable def c_lei_14113_2020_57 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 57, "54", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 57, "54", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 113, "lei-14113-2020", some 57, "54", "", none⟩, rules := [{ kind := .commencement, who := "Lei nº 14.113/2020", what := "entra em vigor na data da sua publicação", quote := "entra em vigor na data da" }] }] }
 
 noncomputable def c_lei_14115_2020_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 0, "1", "", none⟩, rules := [{ kind := .appropriation, who := "União", what := "aumentar participação no FGO para garantias do Pronampe", refs := [⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "", none⟩, ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 19, "20", "", none⟩, ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 9, "10", "p4", some 7⟩, ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 9, "10", "p5", some 8⟩], quote := "Fica aumentada a participação da União" }] }] }
 
 noncomputable def c_lei_14115_2020_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 1, "2", "", none⟩, rules := [{ kind := .amendment, who := "União", what := "alterar o art. 3º da Lei 13999/2020", refs := [⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 2, "3", "", none⟩], quote := "passa a vigorar com a seguinte" }] }] }
 
 noncomputable def c_lei_14115_2020_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 115, "lei-14115-2020", some 3, "4", "", none⟩, rules := [{ kind := .commencement, who := "União", what := "entrar em vigor na data da publicação", quote := "entra em vigor na data de" }] }] }
 
 noncomputable def c_lei_14117_2021_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 117, "lei-14117-2021", some 0, "1", "", none⟩, lo := 0, hi := 2,

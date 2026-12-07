@@ -17,7 +17,7 @@ noncomputable def c_lei_1002_1949_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_1.cat, 2, "lei-1002-1949", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_1.cat, 2, "lei-1002-1949", some 1, "2", "I", some 0⟩, rules := [{ kind := .effect, who := "dívidas renegociadas entre Leis 209 e 457", what := "aplicação da liquidação conjunta prevista no art. 1º", quote := "às dívidas de criadores ou" }] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 2, "lei-1002-1949", some 1, "2", "pu", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_1.cat, 2, "lei-1002-1949", some 1, "2", "pu", some 1⟩, rules := [{ kind := .definition, who := "acôrdo para os efeitos dêste número", what := "novação ou reforma de dívida sem garantia pignoratícia com prazo superior", quote := "Não se consideram acôrdos para os" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 2, "lei-1002-1949", some 1, "2", "pu/II", some 2⟩, rules := [{ kind := .effect, who := "dívidas de insolventes que ofereçam bens suficientes", what := "aplicação da liquidação conjunta prevista no art. 1º", quote := "às dívidas daqueles que, por" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 2, "lei-1002-1949", some 1, "2", "pu", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_1.cat, 2, "lei-1002-1949", some 1, "2", "pu/III", some 4⟩, rules := [{ kind := .effect, who := "dívidas anteriores a 19/12/1946 não novadas", what := "aplicação da liquidação conjunta prevista no art. 1º", quote := "às dívidas de criadores e" }] },
@@ -329,7 +329,7 @@ noncomputable def c_lei_1046_1950_5 : Coverage :=
 noncomputable def c_lei_1046_1950_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 6, "7", "", none⟩, rules := [{ kind := .prohibition, who := "credor de empréstimo consignado", what := "cobrar juros compensatórios acima do limite fixado", amt := "max 12% ao ano; max 10% residência própria", quote := "Juros compensatórios dos empréstimos em dinheiro" }] }] }
 
 noncomputable def c_lei_1046_1950_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 7, "8", "", none⟩, lo := 0, hi := 1,
@@ -400,7 +400,7 @@ noncomputable def c_lei_1046_1950_18 : Coverage :=
       { loc := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 18, "19", "", none⟩, rules := [{ kind := .procedure, who := "órgão averbador", what := "averbar empréstimo em dinheiro mediante contrato isento", quote := "averbadas mediante contrato, isento de" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 18, "19", "p1", some 0⟩, rules := [{ kind := .procedure, who := "consignante e consignatário", what := "assinar contrato em duas vias sem testemunhas", quote := "lavrados em duas vias, serão" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 18, "19", "p2", some 1⟩, rules := [{ kind := .duty, who := "órgão averbador", what := "arquivar a segunda via do contrato", quote := "segunda via do contrato ficará" }] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 18, "19", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 18, "19", "p3", some 2⟩, rules := [{ kind := .right, who := "consignatário", what := "obter certidão da averbação mediante requerimento", quote := "Da averbação dar-se-á certidão ao" }] }] }
 
 noncomputable def c_lei_1046_1950_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 47, "lei-1046-1950", some 19, "20", "", none⟩, lo := 0, hi := 3,
@@ -636,7 +636,7 @@ noncomputable def c_lei_1054_1950_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 55, "lei-1054-1950", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_1.cat, 55, "lei-1054-1950", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Poder Executivo", what := "criar Sub-Estação Experimental em Parintins", scope := "Parintins, Amazonas", quote := "É criada, no Município de Parintins" }] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 55, "lei-1054-1950", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 55, "lei-1054-1950", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "Sub-Estação Experimental", what := "subordinar a Sub-Estação Experimental ao Instituto Agronômico do Norte", quote := "ficará subordinada ao Instituto Agronômico do" }] }] }
 
 noncomputable def c_lei_1054_1950_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 55, "lei-1054-1950", some 1, "2", "", none⟩, lo := 0, hi := 1,
@@ -658,7 +658,7 @@ noncomputable def c_lei_1058_1950_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 59, "lei-1058-1950", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_1.cat, 59, "lei-1058-1950", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "pessoal da Comissão de Contrôle dos Acordos", what := "ser aproveitado interinamente em cargo inicial", refs := [⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 13, "14", "", none⟩], quote := "será aproveitado, interinamente, em cargo" }] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 59, "lei-1058-1950", some 1, "2", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_1.cat, 59, "lei-1058-1950", some 1, "2", "p1", some 0⟩, rules := [{ kind := .right, who := "pessoal da Comissão de Contrôle", what := "ter preferência em nomeações nas secretarias indicadas se requerida", cond := ["requerer tempestivamente"], quote := "preferências nas nomeações para as secretarias" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 59, "lei-1058-1950", some 1, "2", "p2", some 1⟩, rules := [{ kind := .right, who := "serventuários da Comissão", what := "ter preferência na nomeação em igualdade de condições", cond := ["habilitados em concurso"], quote := "terão preferência em igualdade de condições" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 59, "lei-1058-1950", some 1, "2", "p3", some 2⟩, rules := [{ kind := .effect, who := "pessoal efetivado", what := "contar tempo de serviço para efeito de promoção", quote := "levar-se-á em conta, para efeito" }] }] }
 

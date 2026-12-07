@@ -334,7 +334,7 @@ noncomputable def c_lei_8541_1992_45 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 541, "lei-8541-1992", some 45, "46", "", none⟩, rules := [{ kind := .duty, who := "pagador de rendimento decorrente de decisão judicial", what := "reter imposto sobre a renda na fonte", when := "no momento em que se torne disponível", quote := "será retido na fonte pela pessoa" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 541, "lei-8541-1992", some 45, "46", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 541, "lei-8541-1992", some 45, "46", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 541, "lei-8541-1992", some 45, "46", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "dispensar soma mensal para juros e lucros cessantes", quote := "juros e indenizações por lucros cessantes" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 541, "lei-8541-1992", some 45, "46", "p1/II", some 2⟩, rules := [{ kind := .exemption, who := "honorários advocatícios judiciais", what := "dispensar soma dos rendimentos pagos no mês", quote := "honorários advocatícios;" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 541, "lei-8541-1992", some 45, "46", "p1/III", some 3⟩, rules := [{ kind := .exemption, who := "remuneração por serviços profissionais específicos judiciais", what := "dispensar soma dos rendimentos pagos no mês", quote := "remuneração pela prestação de serviços de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 541, "lei-8541-1992", some 45, "46", "p2", some 4⟩, rules := [{ kind := .duty, who := "retentor de imposto sujeito à tabela progressiva", what := "aplicar a tabela progressiva vigente no pagamento", quote := "deverá ser utilizada a tabela vigente" }] }] }
@@ -653,7 +653,7 @@ noncomputable def c_lei_8617_1993_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 617, "lei-8617-1993", some 4, "5", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 617, "lei-8617-1993", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 617, "lei-8617-1993", some 4, "5", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 617, "lei-8617-1993", some 4, "5", "I", some 0⟩, rules := [{ kind := .power, who := "Brasil", what := "tomar medidas de fiscalização para evitar infrações especificadas", scope := "na zona contígua", quote := "evitar as infrações às leis e" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 617, "lei-8617-1993", some 4, "5", "II", some 1⟩, rules := [{ kind := .power, who := "Brasil", what := "tomar medidas de fiscalização para reprimir infrações a leis e regulamentos", scope := "zona contígua", quote := "reprimir as infrações às leis" }] }] }
 
 noncomputable def c_lei_8617_1993_5 : Coverage :=

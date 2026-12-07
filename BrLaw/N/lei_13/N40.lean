@@ -253,8 +253,8 @@ noncomputable def c_lei_13606_2018_43 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p4", some 13⟩, rules := [{ kind := .permission, who := "beneficiário", what := "renegociar custeio mediante exclusão de indenização recebida", quote := "somente podem ser renegociadas mediante a" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p5", some 14⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p5/I", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p5/II", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p5/III", some 17⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p5/II", some 16⟩, rules := [{ kind := .prohibition, who := "mutuário", what := "renegociar operação contratada com desvio de crédito", exc := ["irregularidade sanada previamente à renegociação"], quote := "operações contratadas por mutuários que tenham" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p5/III", some 17⟩, rules := [{ kind := .prohibition, who := "grande produtor no Matopiba", what := "renegociar operações de crédito rural", exc := ["emergência ou calamidade reconhecida"], quote := "operações contratadas por grandes produtores nos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p6", some 18⟩, rules := [{ kind := .exemption, who := "mutuário em município com calamidade ou emergência", what := "dispensa de amortização mínima", refs := [⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "IV", some 3⟩], quote := "fica dispensada a amortização mínima estabelecida" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p7", some 19⟩, rules := [{ kind := .power, who := "CMN", what := "regulamentar disposições deste artigo em trinta dias", exc := ["operações com recursos do FNE"], refs := [⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 43, "36", "p5/III", some 17⟩], quote := "CMN regulamentará as disposições deste artigo," }] }] }
 
@@ -293,7 +293,7 @@ noncomputable def c_lei_13606_2018_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 48, "40", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 48, "40", "", none⟩, rules := [{ kind := .commencement, who := "lei", what := "entrada em vigor na data de sua publicação", quote := "entra em vigor na data de sua" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 48, "40", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 48, "40", "I", some 0⟩, rules := [{ kind := .commencement, who := "arts. 14 e 15", what := "produzem efeitos a partir das datas indicadas", refs := [⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 24, "25", "p13", some 19⟩, ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 13, "14", "", none⟩, ⟨BrLaw.S.lei_8.cat, 870, "lei-8870-1994", some 24, "25", "p7", some 7⟩, ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 14, "15", "", none⟩], quote := "a partir de 1º de janeiro" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 606, "lei-13606-2018", some 48, "40", "II", some 1⟩, rules := [{ kind := .effect, who := "demais dispositivos", what := "produção de efeitos a partir da publicação", quote := "a partir da data de sua publicação," }] }] }
 
 noncomputable def c_lei_13607_2018_0 : Coverage :=
@@ -582,7 +582,7 @@ noncomputable def c_lei_13627_2018_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 627, "lei-13627-2018", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 627, "lei-13627-2018", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Dia Nacional do Arquiteto e Urbanista", what := "fica instituída a data de 15 de dezembro", quote := "Fica instituída a data de" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 627, "lei-13627-2018", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 627, "lei-13627-2018", some 0, "1", "pu", some 0⟩, rules := [{ kind := .purpose, who := "data de 15 de dezembro", what := "homenageia Oscar Niemeyer e fundação do CAU", quote := "homenagem ao Arquiteto Oscar Niemeyer" }] }] }
 
 noncomputable def c_lei_13627_2018_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 627, "lei-13627-2018", some 1, "2", "", none⟩, lo := 0, hi := 0,

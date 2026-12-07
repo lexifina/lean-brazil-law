@@ -420,7 +420,7 @@ noncomputable def c_lei_6752_1979_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 752, "lei-6752-1979", some 34, "35", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 752, "lei-6752-1979", some 34, "35", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 752, "lei-6752-1979", some 34, "35", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 752, "lei-6752-1979", some 34, "35", "a", some 0⟩, rules := [{ kind := .procedure, who := "Polícia Militar", what := "constituir Quadro de Oficiais mediante aproveitamento de concludentes de CFO", quote := "dos candidatos que tenham concluído aproveitamento" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 752, "lei-6752-1979", some 34, "35", "b", some 1⟩, rules := [{ kind := .power, who := "Ministro de Estado", what := "aprovar aproveitamento de Tenentes da Reserva não Remunerada", cond := ["submetidos a estágio e havendo conveniência"], quote := "Tenentes da Reserva não Remunerada das" }] }] }
 
 noncomputable def c_lei_6752_1979_35 : Coverage :=

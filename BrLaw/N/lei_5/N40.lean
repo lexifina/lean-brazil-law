@@ -139,7 +139,7 @@ noncomputable def c_lei_5980_1973_1 : Coverage :=
 noncomputable def c_lei_5980_1973_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 996, "lei-5980-1973", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 996, "lei-5980-1973", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 996, "lei-5980-1973", some 2, "3", "", none⟩, rules := [{ kind := .purpose, who := "domínio útil da área referida", what := "destina-se à permuta por imóveis no Estado da Guanabara", refs := [⟨BrLaw.S.lei_5.cat, 996, "lei-5980-1973", some 0, "1", "", none⟩], quote := "destina à permuta pelos imóveis" }] }] }
 
 noncomputable def c_lei_5980_1973_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 996, "lei-5980-1973", some 3, "4", "", none⟩, lo := 0, hi := 0,

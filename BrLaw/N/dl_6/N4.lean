@@ -129,8 +129,10 @@ noncomputable def c_dl_6259_1944_11 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "", none⟩, rules := [{ kind := .duty, who := "concessionário de loteria", what := "recolher diferença entre caução e prêmio maior", cond := ["prêmio maior ultrapassar valor da caução"], when := "até oito dias antes do sorteio", refs := [⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 10, "11", "", none⟩], quote := "fica obrigado a recolher, nas espécies" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "p1", some 0⟩, rules := [{ kind := .procedure, who := "concessionário de loteria", what := "recolher diferença onde o poder concedente determinar", quote := "O recolhimento da diferença a que alude" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "p2", some 1⟩, rules := [{ kind := .procedure, who := "concessionário da loteria federal", what := "provar direito à restituição com certificado do Fiscal Geral", quote := "direito à restituição da diferença pleiteada" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "p1", some 0⟩, rules := [{ kind := .procedure, who := "concessionário de loteria", what := "recolher diferença onde o poder concedente determinar", quote := "O recolhimento da diferença a que alude" },
+        { kind := .duty, who := "concessionário", what := "recolher a diferença onde o poder concedente determinar", quote := "recolhimento da diferença a que alude" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "p2", some 1⟩, rules := [{ kind := .procedure, who := "concessionário da loteria federal", what := "provar direito à restituição com certificado do Fiscal Geral", quote := "direito à restituição da diferença pleiteada" },
+        { kind := .procedure, who := "concessionário da loteria federal", what := "comprovar direito à restituição com certificado do Fiscal Geral", quote := "direito à restituição da diferença pleiteada" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "p3", some 2⟩, rules := [{ kind := .procedure, who := "Diretor das Rendas Internas", what := "efetuar restituição por despacho no verso do conhecimento", quote := "far-se-á a restituição da diferença" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "p1", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 11, "12", "p2", some 4⟩, rules := [], read := false }] }
@@ -232,7 +234,7 @@ noncomputable def c_dl_6259_1944_27 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 27, "30", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 27, "30", "", none⟩, rules := [{ kind := .duty, who := "concessionário de loteria", what := "pagar prêmio imediatamente na sede ou em 15 dias nas agências", quote := "O pagamento será imediato à apresentação" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 27, "30", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 27, "30", "pu", some 0⟩, rules := [{ kind := .procedure, who := "portador do bilhete", what := "apresentar bilhete não pago à autoridade competente para receber guia", quote := "portador do bilhete que não fôr satisfeito" }] }] }
 
 noncomputable def c_dl_6259_1944_28 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 28, "31", "", none⟩, lo := 0, hi := 0,
@@ -472,9 +474,9 @@ noncomputable def c_dl_6259_1944_65 : Coverage :=
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "a", some 0⟩, rules := [{ kind := .power, who := "fiscais regionais", what := "apreender ou mandar apreender bilhetes em circulação", quote := "apreender ou fazer apreender os bilhetes indevidamente" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "b", some 1⟩, rules := [{ kind := .power, who := "fiscais regionais", what := "requisitar força policial para diligências regulamentares", quote := "requisitar das autoridades policiais a fôrça necessária" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "c", some 2⟩, rules := [{ kind := .duty, who := "fiscais regionais", what := "impedir curso de bilhetes de loterias irregulares", quote := "impedir, por todos os meios ao seu alcance," }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "d", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "d", some 3⟩, rules := [{ kind := .duty, who := "fiscais regionais", what := "fornecer guias para pagamento do imposto proporcional", amt := "5%", quote := "fornecer guias para o pagamento do" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "e", some 4⟩, rules := [{ kind := .duty, who := "fiscais regionais", what := "apresentar relatório de trabalhos ao fiscal geral", when := "até 31 de janeiro de cada ano", quote := "apresentar ao fiscal geral de loterias, até" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "f", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "f", some 5⟩, rules := [{ kind := .duty, who := "fiscais regionais", what := "exigir prova de pagamento do imposto estadual", quote := "exigir a prova do pagamento do" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 259, "dl-6259-1944", some 65, "68", "g", some 6⟩, rules := [{ kind := .duty, who := "fiscais regionais", what := "assistir às extrações da loteria estadual", quote := "assistir às extrações da lotoria." }] }] }
 
 noncomputable def c_dl_6259_1944_66 : Coverage :=
@@ -541,7 +543,7 @@ noncomputable def c_dl_6273_1944_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 273, "dl-6273-1944", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_6.cat, 273, "dl-6273-1944", some 2, "3", "", none⟩, rules := [{ kind := .amendment, who := "Decreto-lei nº 5.545/1943", what := "altera redação do § 1º do art. 2º", refs := [⟨BrLaw.S.dl_5.cat, 544, "dl-5545-1943", some 1, "2", "p1", some 0⟩], quote := "O § 1º do art. 2º" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 273, "dl-6273-1944", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_6.cat, 273, "dl-6273-1944", some 2, "3", "pu", some 0⟩, rules := [{ kind := .effect, who := "Presidente da República", what := "estender referência da alínea a ao novo texto", refs := [⟨BrLaw.S.dl_5.cat, 544, "dl-5545-1943", some 2, "3", "a", some 0⟩], quote := "se estende a referência feita pela" }] }] }
 
 noncomputable def c_dl_6273_1944_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 273, "dl-6273-1944", some 3, "4", "", none⟩, lo := 0, hi := 0,

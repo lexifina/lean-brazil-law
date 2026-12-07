@@ -249,7 +249,8 @@ noncomputable def c_lei_15421_2026_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 0, "1", "I", some 0⟩, rules := [{ kind := .purpose, who := "todos", what := "dispor sobre a Copa Feminina FIFA 2027", quote := "medidas relativas à realização da Copa" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 0, "1", "I", some 0⟩, rules := [{ kind := .purpose, who := "todos", what := "dispor sobre a Copa Feminina FIFA 2027", quote := "medidas relativas à realização da Copa" },
+        { kind := .purpose, who := "Lei nº 15.421/2026", what := "dispor sobre medidas para Copa do Mundo Feminina FIFA 2027", quote := "as medidas relativas à realização da Copa" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 0, "1", "I", some 1⟩, rules := [], read := false }] }
 
 noncomputable def c_lei_15421_2026_1 : Coverage :=
@@ -451,7 +452,7 @@ noncomputable def c_lei_15421_2026_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 19, "20", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 19, "20", "", none⟩, rules := [{ kind := .permission, who := "pessoa natural", what := "prestar serviço voluntário à FIFA", quote := "Fica autorizada a prestação de" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 19, "20", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 19, "20", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 19, "20", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "serviço voluntário", what := "não gerar vínculo trabalhista ou previdenciário", quote := "não gerará vínculo empregatício nem" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 19, "20", "p1/II", some 2⟩, rules := [{ kind := .duty, who := "entidade contratante e voluntário", what := "celebrar termo de adesão", quote := "será exercido mediante a celebração" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 19, "20", "p2", some 3⟩, rules := [{ kind := .effect, who := "meios para prestação de serviço", what := "não descaracterizar gratuidade voluntária", quote := "não descaracterizará a gratuidade do" }] },
@@ -545,7 +546,7 @@ noncomputable def c_lei_15421_2026_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 34, "35", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 34, "35", "", none⟩, rules := [{ kind := .duty, who := "entes federativos", what := "disponibilizar forças públicas de segurança necessárias aos eventos oficiais", quote := "Deverão ser disponibilizadas, às custas" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 34, "35", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 34, "35", "p1", some 0⟩, rules := [{ kind := .permission, who := "Forças Armadas", what := "ser empregadas na forma prevista em legislação de regência", quote := "Forças Armadas poderão ser empregadas" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 34, "35", "p2", some 1⟩, rules := [{ kind := .duty, who := "União", what := "disponibilizar escoltas policiais necessárias a delegações, árbitros e membros FIFA", quote := "A União, em cooperação com" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 34, "35", "p3", some 2⟩, rules := [{ kind := .duty, who := "entes federativos", what := "adotar medidas para treinar profissionais de segurança no uso comedido", quote := "deverá adotar as medidas necessárias" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 34, "35", "p4", some 3⟩, rules := [{ kind := .power, who := "Polícia Federal", what := "estabelecer procedimentos específicos para prestadores de serviço de segurança pública", refs := [⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 34, "35", "p3", some 2⟩], quote := "Caberá à Polícia Federal, no" }] }] }
@@ -725,14 +726,14 @@ noncomputable def c_lei_15421_2026_61 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "IX", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "II", some 1⟩, rules := [{ kind := .duty, who := "infrator", what := "indenizar danos e lucros cessantes de publicidade ostensiva", exc := ["com autorização da FIFA"], refs := [⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 55, "56", "", none⟩], quote := "publicidade ostensiva fixa ou móvel" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "III", some 2⟩, rules := [{ kind := .duty, who := "infrator", what := "indenizar danos e lucros cessantes de publicidade aérea náutica", exc := ["com autorização da FIFA"], refs := [⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 55, "56", "", none⟩], quote := "publicidade aérea ou náutica" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "IV", some 3⟩, rules := [{ kind := .duty, who := "infrator", what := "indenizar danos de apropriação não autorizada de propriedade intelectual", exc := ["com autorização da FIFA"], quote := "utilização, reprodução, transmissão, exibição" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "V", some 4⟩, rules := [{ kind := .duty, who := "infrator", what := "indenizar danos por exibição pública indevida de partidas", exc := ["com autorização da FIFA"], quote := "exibição pública das partidas por qualquer" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "VI", some 5⟩, rules := [{ kind := .duty, who := "infrator", what := "indenizar danos por reprodução não autorizada de imagens", exc := ["com autorização da FIFA"], refs := [⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 60, "61", "p1", some 0⟩], quote := "reprodução, transmissão, retransmissão, exibição" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "VII", some 6⟩, rules := [{ kind := .duty, who := "infrator", what := "indenizar danos por registro ou uso de domínio indevido", exc := ["com autorização da FIFA"], quote := "registro, uso ou manutenção do nome" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "VIII", some 7⟩, rules := [{ kind := .duty, who := "infrator", what := "indenizar danos por negociação onerosa indevida de ingressos", exc := ["com autorização da FIFA", "revenda pela plataforma da FIFA"], quote := "venda, oferecimento, transporte, ocultação" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "IX", some 8⟩, rules := [{ kind := .duty, who := "infrator", what := "indenizar danos por uso promocional não autorizado de ingressos", exc := ["com autorização da FIFA"], quote := "uso de ingressos, de convites" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "p1", some 9⟩, rules := [{ kind := .effect, who := "indenização", what := "englobar danos sofridos, lucros cessantes e proveito obtido", quote := "O valor da indenização prevista neste artigo" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "p2", some 10⟩, rules := [{ kind := .effect, who := "organizadores de exibição pública", what := "responder solidariamente pela reparação dos danos do caput", refs := [⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "", none⟩, ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 61, "62", "V", some 4⟩], quote := "Serão solidariamente responsáveis pela reparação dos" }] }] }
 
@@ -783,9 +784,9 @@ noncomputable def c_lei_15421_2026_70 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 70, "71", "", none⟩, rules := [{ kind := .effect, who := "Lei nº 15.421/2026", what := "prevalecer sobre normas gerais que abordem temas nela tratados", quote := "As disposições desta Lei prevalecerão sobre as" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 70, "71", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 70, "71", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 70, "71", "pu/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 70, "71", "pu/III", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 70, "71", "pu/I", some 1⟩, rules := [{ kind := .effect, who := "Lei nº 9.279/1996", what := "aplicar-se subsidiariamente", quote := "a Lei nº 9.279, de" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 70, "71", "pu/II", some 2⟩, rules := [{ kind := .effect, who := "Lei nº 9.609/1998", what := "aplicar-se subsidiariamente", quote := "a Lei nº 9.609, de" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 70, "71", "pu/III", some 3⟩, rules := [{ kind := .effect, who := "Lei nº 9.610/1998", what := "aplicar-se subsidiariamente", quote := "a Lei nº 9.610, de" }] }] }
 
 noncomputable def c_lei_15421_2026_72 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 421, "lei-15421-2026", some 72, "73", "", none⟩, lo := 0, hi := 1,

@@ -295,7 +295,8 @@ noncomputable def c_dl_7903_1945_207 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_7.cat, 900, "dl-7903-1945", some 207, "209", "", none⟩, rules := [{ kind := .effect, who := "cópia fotostática de documento", what := "Ter fé pública quando devidamente autenticada pelo Departamento", quote := "serão devidamente autenticadas e merecerão" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 900, "dl-7903-1945", some 207, "209", "p1", some 0⟩, rules := [{ kind := .duty, who := "requerente", what := "Pagar selo fixo e taxas de certidão por cópia fotostática", amt := "Cr$ 5,00", quote := "Cobrar-se-á por cópia fotostática, o" }] },
-      { loc := ⟨BrLaw.S.dl_7.cat, 900, "dl-7903-1945", some 207, "209", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_7.cat, 900, "dl-7903-1945", some 207, "209", "p2", some 1⟩, rules := [{ kind := .procedure, who := "servidor competente", what := "aplicar selo no último exemplar e autenticar demais com assinatura", cond := ["forem várias as cópias fotostáticas"], quote := "o sêlo será aplicado no último" },
+        { kind := .duty, who := "autoridade competente", what := "adotar classificação do Quadro I para exames prévios e arquivamento", quote := "será adotada a classificação estabelecida no" }] }] }
 
 noncomputable def c_dl_7903_1945_208 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_7.cat, 900, "dl-7903-1945", some 208, "211", "", none⟩, lo := 0, hi := 0,

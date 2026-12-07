@@ -620,7 +620,7 @@ noncomputable def c_lei_7523_1986_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 523, "lei-7523-1986", some 15, "16", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 523, "lei-7523-1986", some 15, "16", "", none⟩, rules := [{ kind := .establishment, who := "Procuradoria Regional do Trabalho da 14ª Região", what := "criar órgão do MPU junto à JT", quote := "Fica criada, como órgão do Ministério" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 523, "lei-7523-1986", some 15, "16", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 523, "lei-7523-1986", some 15, "16", "pu", some 0⟩, rules := [{ kind := .establishment, who := "Procuradoria Regional do Trabalho da 14ª Região", what := "compor-se de 4 Procuradores do Trabalho", amt := "4 procuradores", quote := "compor-se-á de 4 (quatro) Procuradores" }] }] }
 
 noncomputable def c_lei_7523_1986_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 523, "lei-7523-1986", some 16, "17", "", none⟩, lo := 0, hi := 0,
@@ -706,7 +706,7 @@ noncomputable def c_lei_7525_1986_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 525, "lei-7525-1986", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 525, "lei-7525-1986", some 3, "4", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 525, "lei-7525-1986", some 3, "4", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 525, "lei-7525-1986", some 3, "4", "p1/I", some 1⟩, rules := [{ kind := .definition, who := "zona de produção principal", what := "inclui instalações industriais de processamento, tratamento, armazenamento e escoamento", quote := "instalações industriais para processamento, tratamento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 525, "lei-7525-1986", some 3, "4", "p1/II", some 2⟩, rules := [{ kind := .definition, who := "zona de produção principal", what := "inclui Município com instalações de apoio especificadas", quote := "instalações relacionadas às atividades de apoio" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 525, "lei-7525-1986", some 3, "4", "p2", some 3⟩, rules := [{ kind := .definition, who := "zona de produção secundária", what := "Municípios atravessados por dutos ligados ao escoamento da produção", quote := "Consideram-se como zona de produção secundária" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 525, "lei-7525-1986", some 3, "4", "p3", some 4⟩, rules := [{ kind := .definition, who := "zona limítrofe à de produção principal", what := "Municípios contíguos ou que sofram consequências socioeconômicas da produção", quote := "Consideram-se como zona limítrofe à" }] },

@@ -86,8 +86,8 @@ noncomputable def c_dl_6732_1944_0 : Coverage :=
       { loc := ⟨BrLaw.S.dl_6.cat, 731, "dl-6732-1944", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_6.cat, 731, "dl-6732-1944", some 0, "1", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_6.cat, 731, "dl-6732-1944", some 0, "1", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_6.cat, 731, "dl-6732-1944", some 0, "1", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_6.cat, 731, "dl-6732-1944", some 0, "1", "I/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 731, "dl-6732-1944", some 0, "1", "I/b", some 2⟩, rules := [{ kind := .purpose, who := "Biblioteca Nacional", what := "manter coleções de manuscritos, cartas e estampas", quote := "coleções de manuscritos, cartas geográficas" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 731, "dl-6732-1944", some 0, "1", "I/c", some 3⟩, rules := [{ kind := .purpose, who := "Biblioteca Nacional", what := "manter coleções selecionadas de obras estrangeiras", quote := "coleções selecionadas de obras estrangeiras" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 731, "dl-6732-1944", some 0, "1", "II", some 4⟩, rules := [{ kind := .purpose, who := "Biblioteca Nacional", what := "promover divulgação da cultura e divulgar patrimônio bibliográfico nacional", quote := "promover, pelos meios a seu" }] }] }
 
 noncomputable def c_dl_6732_1944_1 : Coverage :=
@@ -234,7 +234,7 @@ noncomputable def c_dl_6749_1944_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 748, "dl-6749-1944", some 7, "8", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_6.cat, 748, "dl-6749-1944", some 7, "8", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 748, "dl-6749-1944", some 7, "8", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 748, "dl-6749-1944", some 7, "8", "I", some 0⟩, rules := [{ kind := .definition, who := "órgãos competentes", what := "órgãos específicos de edifícios públicos centralizados", scope := "nos Ministérios Civis com tais órgãos", quote := "Os órgãos específicos de edifícios públicos" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 748, "dl-6749-1944", some 7, "8", "II", some 1⟩, rules := [{ kind := .definition, who := "órgãos competentes", what := "comissões ou repartições de obras e conservação nos demais Ministérios", quote := "As comissões ou repartições a" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 748, "dl-6749-1944", some 7, "8", "III", some 2⟩, rules := [{ kind := .definition, who := "órgãos competentes", what := "Divisão de Edifícios Públicos do DASP nos casos específicos do órgão", quote := "A D.E.P. do D.A.S.P. -" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 748, "dl-6749-1944", some 7, "8", "p1", some 3⟩, rules := [] },
@@ -703,7 +703,7 @@ noncomputable def c_dl_6887_1944_11 : Coverage :=
 noncomputable def c_dl_6887_1944_12 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 12, "13", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 12, "13", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 12, "13", "", none⟩, rules := [{ kind := .prohibition, who := "autoridade judiciária", what := "delegar a qualquer outra a própria jurisdição", exc := ["nos casos estabelecidos em lei"], quote := "Nenhuma autoridade judiciária pode delegar" }] }] }
 
 noncomputable def c_dl_6887_1944_13 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 13, "14", "", none⟩, lo := 0, hi := 0,
@@ -719,10 +719,14 @@ noncomputable def c_dl_6887_1944_15 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "", none⟩, lo := 0, hi := 58,
     items := [
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "a", some 0⟩, rules := [{ kind := .power, who := "juiz de direito", what := "assinar livros, decidir dúvidas e fixar prazos", quote := "para aquisição ou legalização dos livros" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "b", some 1⟩, rules := [{ kind := .power, who := "juiz de direito", what := "fixar prazo para pagamento de encargos fiscais", quote := "para o pagamento de emolumentos, impostos" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "c", some 2⟩, rules := [{ kind := .power, who := "juiz de direito", what := "fixar prazo para regularização do arquivo", quote := "para a regularização e boa guarda" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "d", some 3⟩, rules := [{ kind := .power, who := "juiz de direito", what := "fixar prazo para suprir erros e abusos", quote := "para a emenda de erros, abusos" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "a", some 0⟩, rules := [{ kind := .power, who := "juiz de direito", what := "assinar livros, decidir dúvidas e fixar prazos", quote := "para aquisição ou legalização dos livros" },
+        { kind := .power, who := "juízes de direito", what := "marcar prazo para aquisição ou legalização de livros", quote := "para aquisição ou legalização dos livros" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "b", some 1⟩, rules := [{ kind := .power, who := "juiz de direito", what := "fixar prazo para pagamento de encargos fiscais", quote := "para o pagamento de emolumentos, impostos" },
+        { kind := .power, who := "juízes de direito", what := "marcar prazo para pagamento de encargos fiscais", quote := "para o pagamento de emolumentos" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "c", some 2⟩, rules := [{ kind := .power, who := "juiz de direito", what := "fixar prazo para regularização do arquivo", quote := "para a regularização e boa guarda" },
+        { kind := .power, who := "juízes de direito", what := "marcar prazo para regularização do arquivo", quote := "para a regularização e boa guarda" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "d", some 3⟩, rules := [{ kind := .power, who := "juiz de direito", what := "fixar prazo para suprir erros e abusos", quote := "para a emenda de erros, abusos" },
+        { kind := .power, who := "juízes de direito", what := "marcar prazo para emendar erros e abusos", quote := "para a emenda de erros" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "d/10", some 4⟩, rules := [{ kind := .power, who := "juiz de direito", what := "nomear ad hoc serventuários da justiça", exc := ["escrivão e oficial dos juízos de paz"], quote := "Nomear, ad-hoc, os serventuários da" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "d/11", some 5⟩, rules := [{ kind := .power, who := "juiz de direito", what := "impor aos oficiais civis a pena legal", quote := "Impor, a requerimento de órgão do" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "d/12", some 6⟩, rules := [{ kind := .power, who := "juiz de direito", what := "velar pela administração do edifício dos serviços judiciários", quote := "Velar pela direção, guarda, conservação e" }] },
@@ -763,16 +767,16 @@ noncomputable def c_dl_6887_1944_15 : Coverage :=
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "b/41", some 41⟩, rules := [{ kind := .duty, who := "juiz de direito", what := "recolher rendimentos e dívidas ativas apuradas", quote := "Proceder de modo idêntico em relação" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "b/42", some 42⟩, rules := [{ kind := .duty, who := "juiz de direito", what := "entregar bens de ausentes a quem de direito", quote := "Fazer a entrega dos bens de" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "b/43", some 43⟩, rules := [{ kind := .power, who := "juiz de direito", what := "providenciar sobre bens vagos conforme CPC", quote := "Providenciar sôbre os bens vagos na" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "b/44", some 44⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "b/44", some 44⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "a", some 45⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "b", some 46⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "c", some 47⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "d", some 48⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "e", some 49⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "f", some 50⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "g", some 51⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "h", some 52⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "i", some 53⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "e", some 49⟩, rules := [{ kind := .power, who := "juízes de direito", what := "processar e julgar pedidos de naturalização", quote := "as naturalizações" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "f", some 50⟩, rules := [{ kind := .power, who := "juízes de direito", what := "processar e julgar causas de interesse municipal", quote := "as causas em que o município fôr" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "g", some 51⟩, rules := [{ kind := .power, who := "juízes de direito", what := "processar e julgar desapropriações e demolitórias", quote := "as desapropriações por utilidade pública e" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "h", some 52⟩, rules := [{ kind := .power, who := "juízes de direito", what := "processar e julgar infrações sanitárias", quote := "as infrações sanitárias" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "i", some 53⟩, rules := [{ kind := .power, who := "juízes de direito", what := "processar e julgar infrações de normas municipais", quote := "as infrações de leis e regulamentos" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "i/45", some 54⟩, rules := [{ kind := .power, who := "juiz de direito", what := "homologar sentenças arbitrais", quote := "Homologar as sentenças dos juízes árbitros;" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "i/46", some 55⟩, rules := [{ kind := .power, who := "juiz de direito", what := "administrar Justiça do Trabalho supletivamente", exc := ["onde houver Junta de Conciliação"], quote := "Exercer a administração da Justiça do" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 15, "16", "i/47", some 56⟩, rules := [{ kind := .power, who := "juiz de direito", what := "decidir embargos de nulidade ou infringentes", quote := "Decidir os embargos de nulidade ou" }] },

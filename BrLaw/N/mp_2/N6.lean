@@ -162,7 +162,7 @@ noncomputable def c_mp_2228_1_2001_37 : Coverage :=
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 37, "36", "I", some 0⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "recolher Condecine na data do registro do título para mercados indicados", refs := [⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 0, "1", "XV", some 17⟩], quote := "na data do registro do título para os mercados de salas" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 37, "36", "II", some 1⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "recolher Condecine na data do registro do título para radiodifusão e outros", quote := "na data do registro do título para o mercado de serviços de radiodifusão" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 37, "36", "III", some 2⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "recolher Condecine no registro ou até primeiro dia útil seguinte à solicitação", quote := "na data do registro do título ou até o primeiro" }] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 37, "36", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 37, "36", "IV", some 3⟩, rules := [{ kind := .duty, who := "sujeito passivo", what := "recolher a CONDECINE à ANCINE", when := "na data do registro do título", quote := "na data do registro do título, para o" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 37, "36", "V", some 4⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "recolher Condecine na data do pagamento, crédito, emprego ou remessa", refs := [⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 32, "32", "pu", some 3⟩], quote := "na data do pagamento, crédito, emprego" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 37, "36", "VI", some 5⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "recolher Condecine na data da concessão do certificado de classificação indicativa", quote := "na data da concessão do certificado" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 37, "36", "VII", some 6⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "recolher Condecine anualmente até 31 de março para serviços indicados", refs := [⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 32, "32", "II", some 1⟩], quote := "anualmente, até o dia 31 de" }] }] }
@@ -281,7 +281,7 @@ noncomputable def c_mp_2228_1_2001_48 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 48, "47", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 48, "47", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 48, "47", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 48, "47", "I", some 0⟩, rules := [{ kind := .establishment, who := "ANCINE", what := "institui o PRODECINE para fomento audiovisual", quote := "o Programa de Apoio ao Desenvolvimento do Cinema" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 48, "47", "II", some 1⟩, rules := [{ kind := .establishment, who := "Ancine", what := "instituir o Programa PRODAV", quote := "o Programa de Apoio ao Desenvolvimento" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 48, "47", "III", some 2⟩, rules := [{ kind := .establishment, who := "Ancine", what := "instituir o Programa PRÓ-INFRA", quote := "o Programa de Apoio ao Desenvolvimento" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 537, "mp-2228-1-2001", some 48, "47", "p1", some 3⟩, rules := [{ kind := .permission, who := "Ancine", what := "aplicar recursos do PRODECINE a fundo perdido", cond := ["nos casos específicos previstos no regulamento"], quote := "poderão ser objeto de aplicação a" }] },
@@ -474,7 +474,7 @@ noncomputable def c_mp_2229_43_2001_0 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 0, "1", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 0, "1", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 0, "1", "II", some 1⟩, rules := [{ kind := .establishment, who := "Carreiras da União", what := "reestruturar analista e técnico de planejamento e orçamento", quote := "Analista de Planejamento e Orçamento e" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 0, "1", "III", some 2⟩, rules := [{ kind := .establishment, who := "Carreiras da União", what := "reestruturar analista de comércio exterior", quote := "Analista de Comércio Exterior" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 0, "1", "IV", some 3⟩, rules := [{ kind := .establishment, who := "Carreiras da União", what := "reestruturar especialista em políticas públicas e gestão governamental", quote := "Especialista em Políticas Públicas e Gestão" }] },
@@ -707,7 +707,7 @@ noncomputable def c_mp_2229_43_2001_51 : Coverage :=
 noncomputable def c_mp_2229_43_2001_52 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 52, "50", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 52, "50", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 52, "50", "", none⟩, rules := [{ kind := .power, who := "Advogado-Geral da União", what := "editar atos necessários ao cumprimento desta Medida Provisória", quote := "Advogado-Geral da União editará os atos necessários" }] }] }
 
 noncomputable def c_mp_2229_43_2001_53 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 53, "51", "", none⟩, lo := 0, hi := 0,

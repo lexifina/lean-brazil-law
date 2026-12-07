@@ -516,7 +516,7 @@ noncomputable def c_lei_6665_1979_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 665, "lei-6665-1979", some 3, "4", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 665, "lei-6665-1979", some 3, "4", "", none⟩, rules := [{ kind := .effect, who := "CODEBAR", what := "capital inicial de Cr$ 700.000.000,00 alterável por autorização ministerial", amt := "Cr$ 700.000.000,00", quote := "capital da CODEBAR será de Cr$" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 665, "lei-6665-1979", some 3, "4", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 665, "lei-6665-1979", some 3, "4", "p1", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "doar ações de Barcarena ao Município de Barcarena", quote := "Poder Executivo fica autorizado a fazer" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 665, "lei-6665-1979", some 3, "4", "p2", some 1⟩, rules := [{ kind := .effect, who := "CODEBAR", what := "vinculação ao Ministério do Interior enquanto a União for acionista", quote := "vincula-se ao Ministério do Interior para" }] }] }
 
 noncomputable def c_lei_6665_1979_4 : Coverage :=

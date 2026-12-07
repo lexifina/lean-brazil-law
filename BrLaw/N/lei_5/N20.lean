@@ -296,7 +296,7 @@ noncomputable def c_lei_5496_1968_2 : Coverage :=
 noncomputable def c_lei_5497_1968_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 505, "lei-5497-1968", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 505, "lei-5497-1968", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 505, "lei-5497-1968", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "sujeito passivo", what := "pagar taxa adicional em novo valor", amt := "NCr$ 0,05", quote := "elevado para NCr$0,05" }] }] }
 
 noncomputable def c_lei_5497_1968_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 505, "lei-5497-1968", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -471,7 +471,7 @@ noncomputable def c_lei_5508_1968_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 516, "lei-5508-1968", some 4, "5", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 516, "lei-5508-1968", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 516, "lei-5508-1968", some 4, "5", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 516, "lei-5508-1968", some 4, "5", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 516, "lei-5508-1968", some 4, "5", "b", some 1⟩, rules := [{ kind := .permission, who := "SUDENE", what := "conceder prêmios ou bolsas a autores", cond := ["proposta de interesse para o desenvolvimento"], quote := "propostas fundamentadas de melhoria de tecnologia" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 516, "lei-5508-1968", some 4, "5", "c", some 2⟩, rules := [{ kind := .permission, who := "SUDENE", what := "conceder prêmios ou bolsas a autores", cond := ["proposta de interesse para o desenvolvimento"], quote := "propostas fundamentadas de aproveitamento econômico" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 516, "lei-5508-1968", some 4, "5", "pu", some 3⟩, rules := [{ kind := .effect, who := "concessão de prêmios ou bolsas", what := "condicionada a critério de interesse regional", quote := "sòmente serão concedidos quando, a critério" }] }] }

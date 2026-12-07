@@ -262,7 +262,7 @@ noncomputable def c_lei_10336_2001_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 336, "lei-10336-2001", some 8, "7", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 336, "lei-10336-2001", some 8, "7", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 336, "lei-10336-2001", some 8, "7", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 336, "lei-10336-2001", some 8, "7", "I", some 0⟩, rules := [{ kind := .right, who := "contribuinte da Cide", what := "deduzir da Cide incidente valor pago na importação", quote := "pago na importação daqueles produtos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 336, "lei-10336-2001", some 8, "7", "II", some 1⟩, rules := [{ kind := .permission, who := "contribuinte", what := "deduzir da Cide incidente na comercialização valor pago na aquisição", quote := "incidente quando da aquisição daqueles produtos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 336, "lei-10336-2001", some 8, "7", "pu", some 2⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "dedução efetuada pelo valor global das importações mensais sem segregação", quote := "dedução de que trata este artigo" }] }] }
 

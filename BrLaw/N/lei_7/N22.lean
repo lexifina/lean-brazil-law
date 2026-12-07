@@ -476,7 +476,7 @@ noncomputable def c_lei_7448_1985_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 448, "lei-7448-1985", some 1, "2", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 448, "lei-7448-1985", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 448, "lei-7448-1985", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 448, "lei-7448-1985", some 1, "2", "I", some 0⟩, rules := [{ kind := .effect, who := "Fundo do EMFA", what := "constituem recursos os oriundos do FRO-EMFA", quote := "os oriundos do Fundo de Rações" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 448, "lei-7448-1985", some 1, "2", "II", some 1⟩, rules := [{ kind := .effect, who := "Fundo do EMFA", what := "constituem recursos os do FEI-EMFA", quote := "os provenientes do Fundo de Estocagem" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 448, "lei-7448-1985", some 1, "2", "III", some 2⟩, rules := [{ kind := .effect, who := "Fundo do EMFA", what := "constituem recursos indenizações de Auxílio-Moradia e Taxa de Ocupação", quote := "os oriundos do recolhimento da indenização" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 448, "lei-7448-1985", some 1, "2", "IV", some 3⟩, rules := [{ kind := .effect, who := "Fundo do EMFA", what := "constituem recursos operações de venda, aluguel ou permuta", quote := "os originados de operações de venda" }] },

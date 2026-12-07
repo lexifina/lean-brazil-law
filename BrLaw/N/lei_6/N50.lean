@@ -371,7 +371,7 @@ noncomputable def c_lei_6923_1981_25 : Coverage :=
 noncomputable def c_lei_6923_1981_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 923, "lei-6923-1981", some 26, "27", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 923, "lei-6923-1981", some 26, "27", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 923, "lei-6923-1981", some 26, "27", "", none⟩, rules := [{ kind := .power, who := "Ministros Militares", what := "expedir instruções necessárias à execução desta Lei", quote := "expedirão as instruções que se fizerem" }] }] }
 
 noncomputable def c_lei_6923_1981_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 923, "lei-6923-1981", some 27, "28", "", none⟩, lo := 0, hi := 0,

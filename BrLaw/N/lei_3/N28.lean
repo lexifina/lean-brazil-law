@@ -113,11 +113,11 @@ noncomputable def c_lei_3958_1961_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "d", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "e", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "a", some 0⟩, rules := [{ kind := .effect, who := "Faculdade de Filosofia", what := "federalizada e incorporada à Universidade", quote := "Faculdade de Filosofia, Ciências e Letras" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "b", some 1⟩, rules := [{ kind := .effect, who := "Faculdade de Ciências Econômicas", what := "federalizada e incorporada à Universidade", quote := "Faculdade de Ciências Econômicas" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "c", some 2⟩, rules := [{ kind := .effect, who := "Escola Fluminense de Engenharia", what := "federalizada e incorporada à Universidade", quote := "Escola Fluminense de Engenharia" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "d", some 3⟩, rules := [{ kind := .effect, who := "Escola de Serviço Social", what := "federalizada e incorporada à Universidade", quote := "Escola de Serviço Social" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "e", some 4⟩, rules := [{ kind := .effect, who := "Escola de Enfermagem", what := "federalizada e incorporada à Universidade", quote := "Escola de Enfermagem" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "p1", some 5⟩, rules := [{ kind := .effect, who := "bens móveis, imóveis e direitos das instituições", what := "incorporação ao patrimônio da Universidade mediante escritura pública", quote := "são incorporados ao Patrimônio da Universidade" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "p2", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_3.cat, 975, "lei-3958-1961", some 9, "10", "p2/I", some 7⟩, rules := [{ kind := .right, who := "professores catedráticos efetivos", what := "aproveitamento no Quadro Permanente do Ministério da Educação e Cultura", quote := "os professôres catedráticos efetivos, no" }] },
@@ -612,7 +612,7 @@ noncomputable def c_lei_3995_1961_11 : Coverage :=
 noncomputable def c_lei_3995_1961_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 1014, "lei-3995-1961", some 12, "13", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 1014, "lei-3995-1961", some 12, "13", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 1014, "lei-3995-1961", some 12, "13", "", none⟩, rules := [{ kind := .appropriation, who := "CHESF", what := "reinvestir dividendos de ações ordinárias", scope := "obras do Plano de Eletrificação", quote := "fica autorizado o reinvestimento dos dividendos" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 1014, "lei-3995-1961", some 12, "13", "p1", some 0⟩, rules := [{ kind := .permission, who := "União", what := "reinvestir dividendos cabíveis em outras sociedades", quote := "reinvestidos, para o mesmo fim a" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 1014, "lei-3995-1961", some 12, "13", "p2", some 1⟩, rules := [{ kind := .procedure, who := "União", what := "reinvestimento depende de aprovação da SUDENE", quote := "só poderá ser feito com a" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 1014, "lei-3995-1961", some 12, "13", "p3", some 2⟩, rules := [{ kind := .duty, who := "fonte pagadora", what := "reter na fonte dividendos até execução final", when := "até completar Plano de Eletrificação", quote := "serão retidos na fonte, cessando a" }] }] }

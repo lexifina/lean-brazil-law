@@ -15,7 +15,8 @@ noncomputable def c_dl_6227_1944_115 : Coverage :=
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 115, "116", "", none⟩, rules := [{ kind := .effect, who := "reabilitação", what := "extinguir pena de interdição de direitos após 4 anos", amt := "após 4 anos", quote := "A reabilitação extingue a pena de" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 115, "116", "I", some 0⟩, rules := [{ kind := .effect, who := "reabilitação", what := "exigir provas efetivas de bom comportamento", quote := "provas efetivas de bom comportamento" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 115, "116", "II", some 1⟩, rules := [{ kind := .effect, who := "reabilitação", what := "exigir ressarcimento do dano se possível", quote := "tenha ressarcido o dano causado pelo" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 115, "116", "p2", some 2⟩, rules := [{ kind := .effect, who := "prazo para reabilitação", what := "ser de oito anos para reincidente", cond := ["condenado reincidente"], amt := "8 anos", quote := "o prazo mínimo para reabilitação é" }] },
+      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 115, "116", "p2", some 2⟩, rules := [{ kind := .effect, who := "prazo para reabilitação", what := "ser de oito anos para reincidente", cond := ["condenado reincidente"], amt := "8 anos", quote := "o prazo mínimo para reabilitação é" },
+        { kind := .effect, who := "condenado reincidente", what := "prazo mínimo para reabilitação passa a oito anos", quote := "prazo mínimo para reabilitação é o" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 115, "116", "p2", some 3⟩, rules := [], read := false }] }
 
 noncomputable def c_dl_6227_1944_116 : Coverage :=
@@ -294,7 +295,7 @@ noncomputable def c_dl_6227_1944_163 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 163, "164", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 163, "164", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 163, "164", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 163, "164", "I", some 0⟩, rules := [{ kind := .penalty, who := "militar", what := "incorrer nas penas do crime de deserção", cond := ["não se apresentar em oito dias de trânsito"], quote := "não se apresenta no lugar designado" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 163, "164", "II", some 1⟩, rules := [{ kind := .penalty, who := "militar", what := "detenção, de seis meses a dois anos", quote := "deixa de se apresentar à autoridade" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 163, "164", "III", some 2⟩, rules := [{ kind := .penalty, who := "militar", what := "detenção, de seis meses a dois anos", quote := "tendo cumprido a pena, deixa" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 163, "164", "IV", some 3⟩, rules := [{ kind := .penalty, who := "militar", what := "detenção, de seis meses a dois anos", quote := "consegue exclusão do serviço ativo" }] }] }
@@ -465,7 +466,7 @@ noncomputable def c_dl_6227_1944_186 : Coverage :=
 noncomputable def c_dl_6227_1944_187 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 187, "190", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 187, "190", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 187, "190", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 187, "190", "I", some 0⟩, rules := [{ kind := .effect, who := "condenado", what := "pena aumentada de um terço", cond := ["contra militar ou funcionário em funções"], quote := "contra militar, ou funcionário público, em" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 187, "190", "II", some 1⟩, rules := [{ kind := .effect, who := "condenado", what := "pena aumentada de um terço", cond := ["em presença coletiva ou facilitação pública"], quote := "na presença de duas ou mais" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 187, "190", "pu", some 2⟩, rules := [{ kind := .effect, who := "condenado", what := "pena aplicada em dobro", cond := ["contra superior ou mediante paga"], exc := ["o fato constitui crime mais grave"], quote := "aplica-se a pena em dôbro" }] }] }
@@ -492,7 +493,7 @@ noncomputable def c_dl_6227_1944_190 : Coverage :=
 noncomputable def c_dl_6227_1944_191 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 191, "194", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 191, "194", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 191, "194", "", none⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão de 4 a 12 anos se lesão grave, 8 a 20 anos se morte", cond := ["violência resultar lesão corporal grave ou morte"], amt := "4 a 12 anos, 8 a 20 anos", quote := "Se da violência resulta lesão corporal" }] }] }
 
 noncomputable def c_dl_6227_1944_192 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_6.cat, 227, "dl-6227-1944", some 192, "195", "", none⟩, lo := 0, hi := 1,

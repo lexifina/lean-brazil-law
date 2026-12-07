@@ -243,7 +243,7 @@ noncomputable def c_lei_11284_2006_64 : Coverage :=
 noncomputable def c_lei_11284_2006_65 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 65, "66", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 65, "66", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 65, "66", "", none⟩, rules := [{ kind := .establishment, who := "Poder Executivo Federal", what := "criar 49 cargos DAS para integrar estrutura do SFB", amt := "49 cargos DAS", quote := "Ficam criados 49 (quarenta e" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 65, "66", "I", some 0⟩, rules := [{ kind := .establishment, who := "Poder Executivo Federal", what := "criar um cargo DAS-6", amt := "1 cargo", quote := "1 (um) DAS-6" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 65, "66", "II", some 1⟩, rules := [{ kind := .establishment, who := "Poder Executivo Federal", what := "criar quatro cargos DAS-5", amt := "4 cargos", quote := "4 (quatro) DAS-5" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 65, "66", "III", some 2⟩, rules := [{ kind := .establishment, who := "Poder Executivo Federal", what := "criar dezessete cargos DAS-4", amt := "17 cargos", quote := "17 (dezessete) DAS-4" }] },
@@ -327,8 +327,8 @@ noncomputable def c_lei_11284_2006_77 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "I", some 0⟩, rules := [{ kind := .permission, who := "poder concedente", what := "realizar concessões florestais em unidades de manejo de até 750.000ha", when := "até a aprovação do primeiro Paof", amt := "750.000 ha, 100 km", scope := "ao longo da BR-163", quote := "unidades de manejo em áreas públicas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "II/a", some 2⟩, rules := [{ kind := .duty, who := "poder concedente", what := "obter autorização prévia do órgão gestor da unidade", quote := "autorização prévia do órgão gestor" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "II/b", some 3⟩, rules := [{ kind := .duty, who := "poder concedente", what := "obter aprovação prévia do plano de manejo", quote := "aprovação prévia do plano de manejo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 77, "78", "II/c", some 4⟩, rules := [{ kind := .duty, who := "poder concedente", what := "realizar oitiva do conselho consultivo da unidade", refs := [⟨BrLaw.S.lei_11.cat, 284, "lei-11284-2006", some 47, "48", "p3", some 2⟩], quote := "oitiva do conselho consultivo da unidade" }] },
@@ -443,7 +443,7 @@ noncomputable def c_lei_11289_2006_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 289, "lei-11289-2006", some 3, "4", "II", some 1⟩, rules := [{ kind := .procedure, who := "União", what := "deduzir dívidas garantidas pela União vencidas e não pagas", quote := "contraídas pela unidade federada com" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 289, "lei-11289-2006", some 3, "4", "III", some 2⟩, rules := [{ kind := .procedure, who := "União", what := "deduzir dívidas vencidas e não pagas da administração federal", quote := "contraídas pela unidade federada junto" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 289, "lei-11289-2006", some 3, "4", "pu", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 289, "lei-11289-2006", some 3, "4", "pu/I", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 289, "lei-11289-2006", some 3, "4", "pu/I", some 4⟩, rules := [{ kind := .power, who := "Poder Executivo Federal", what := "autorizar inclusão de títulos da unidade federada na entrega de recursos", quote := "a inclusão, como mais uma opção" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 289, "lei-11289-2006", some 3, "4", "pu/II", some 5⟩, rules := [{ kind := .power, who := "Poder Executivo Federal", what := "autorizar suspensão temporária da dedução por falta de informações", refs := [⟨BrLaw.S.lei_11.cat, 289, "lei-11289-2006", some 3, "4", "III", some 2⟩], quote := "suspensão temporária da dedução de" }] }] }
 
 noncomputable def c_lei_11289_2006_4 : Coverage :=
@@ -544,7 +544,7 @@ noncomputable def c_lei_11292_2006_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 292, "lei-11292-2006", some 14, "15", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 292, "lei-11292-2006", some 14, "15", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 292, "lei-11292-2006", some 14, "15", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 292, "lei-11292-2006", some 14, "15", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 292, "lei-11292-2006", some 14, "15", "II", some 1⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "encaminhar projeto prevendo redistribuição aos Quadros Específicos das Agências Reguladoras", when := "em até 180 dias da publicação", quote := "a inclusão nos respectivos Quadros" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 292, "lei-11292-2006", some 14, "15", "p1", some 2⟩, rules := [{ kind := .prohibition, who := "Agências Reguladoras", what := "ter somatório de cargos providos superior ao quantitativo prévio", refs := [⟨BrLaw.S.lei_11.cat, 292, "lei-11292-2006", some 14, "15", "II", some 1⟩], quote := "não poderá ser superior aos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 292, "lei-11292-2006", some 14, "15", "p2", some 3⟩, rules := [{ kind := .prohibition, who := "Agências Reguladoras", what := "requisitar servidor para cargo abaixo de DAS-4", quote := "somente poderão ser requisitados pelas" }] },

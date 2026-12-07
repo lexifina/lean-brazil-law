@@ -321,14 +321,14 @@ noncomputable def c_lei_7799_1989_46 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "I/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "I/a", some 1⟩, rules := [{ kind := .effect, who := "rendimento real em aplicação de renda fixa", what := "sofrer incidência de imposto de renda retido na fonte", cond := ["prazo inferior a 30 dias"], amt := "35%", quote := "35%, quando o prazo da operação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "I/b", some 2⟩, rules := [{ kind := .effect, who := "rendimento real em aplicação de renda fixa", what := "sofrer incidência de imposto de renda retido na fonte", cond := ["prazo de 30 a 59 dias"], amt := "30%", quote := "30%, quando o prazo da operação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "I/c", some 3⟩, rules := [{ kind := .effect, who := "rendimento real em aplicação de renda fixa", what := "sofrer incidência de imposto de renda retido na fonte", cond := ["prazo igual ou superior a 60 dias"], amt := "25%", quote := "25%, quando o prazo da operação" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "II", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "II/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "II/b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "II/c", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "p1", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "II/a", some 5⟩, rules := [{ kind := .effect, who := "rendimento real em aplicação de renda fixa", what := "sofrer incidência de imposto de renda retido na fonte", cond := ["beneficiário não identificado", "prazo inferior a 30 dias"], amt := "50%", quote := "50%, quando o prazo da operação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "II/b", some 6⟩, rules := [{ kind := .effect, who := "rendimento real em aplicação de renda fixa", what := "sofrer incidência de imposto de renda retido na fonte", cond := ["beneficiário não identificado", "prazo de 30 a 59 dias"], amt := "40%", quote := "40%, quando o prazo da operação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "II/c", some 7⟩, rules := [{ kind := .effect, who := "rendimento real em aplicação de renda fixa", what := "sofrer incidência de imposto de renda retido na fonte", cond := ["beneficiário não identificado", "prazo igual ou superior a 60 dias"], amt := "35%", quote := "35%, quando o prazo da operação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "p1", some 8⟩, rules := [{ kind := .effect, who := "operação em bolsas de valores, mercadorias e futuros", what := "submeter-se à incidência do imposto de renda na fonte", quote := "aplica-se, também, às operações de financiamento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "p2", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "p2/a", some 10⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 46, "47", "p2/b", some 11⟩, rules := [], read := false }] }
@@ -338,13 +338,13 @@ noncomputable def c_lei_7799_1989_47 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "I/a", some 1⟩, rules := [{ kind := .effect, who := "aplicação em fundo de curto prazo", what := "sofrer incidência do imposto sobre valores brutos apropriados diariamente", cond := ["fundo com quotas nominativas não endossáveis"], amt := "2,5%", quote := "dois e meio por cento, quando" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "I/b", some 2⟩, rules := [{ kind := .effect, who := "aplicação em fundo de curto prazo", what := "sofrer incidência do imposto sobre valores brutos apropriados diariamente", exc := ["fundo com quotas nominativas não endossáveis"], amt := "5%", quote := "cinco por cento, nos demais casos" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "II", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "II/a", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "II/b", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "III", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "pu", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "II/a", some 4⟩, rules := [{ kind := .effect, who := "operação iniciada e encerrada no mesmo dia", what := "sofrer tributação sobre o rendimento bruto", cond := ["beneficiário identificado"], amt := "40%", quote := "quarenta por cento, quando o beneficiário" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "II/b", some 5⟩, rules := [{ kind := .effect, who := "operação iniciada e encerrada no mesmo dia", what := "sofrer tributação sobre o rendimento bruto", cond := ["beneficiário não identificado"], amt := "50%", quote := "cinqüenta por cento, quando o beneficiário" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "III", some 6⟩, rules := [{ kind := .exemption, who := "rendimento de caderneta de poupança", what := "excluir-se das disposições do artigo anterior", quote := "Os rendimentos creditados ou pagos sobre" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 47, "48", "pu", some 7⟩, rules := [{ kind := .effect, who := "base de cálculo do imposto de renda na fonte", what := "acrescer-se de rendimentos periódicos líquidos atualizados", quote := "serão adicionados ao valor da cessão" }] }] }
 
 noncomputable def c_lei_7799_1989_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 48, "49", "", none⟩, lo := 0, hi := 0,
@@ -360,7 +360,7 @@ noncomputable def c_lei_7799_1989_49 : Coverage :=
 noncomputable def c_lei_7799_1989_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 50, "51", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 50, "51", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 50, "51", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 50, "51", "I", some 0⟩, rules := [{ kind := .effect, who := "imposto de renda retido", what := "antecipação do devido na declaração", cond := ["beneficiário pessoa jurídica sob lucro real"], quote := "antecipação do devido na declaração, quando" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 50, "51", "II", some 1⟩, rules := [{ kind := .right, who := "contribuinte pessoa física", what := "deduzir na declaração ou optar exclusivamente fonte", refs := [⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 22, "24", "", none⟩], quote := "redução do devido na declaração anual" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 50, "51", "III", some 2⟩, rules := [{ kind := .effect, who := "imposto de renda retido", what := "devido exclusivamente na fonte", exc := ["hipóteses dos incisos I e II"], quote := "devido exclusivamente na fonte nos demais" }] },
@@ -378,7 +378,7 @@ noncomputable def c_lei_7799_1989_52 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 52, "53", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 52, "53", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 52, "53", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 52, "53", "I/a", some 1⟩, rules := [{ kind := .duty, who := "fonte pagadora", what := "reter imposto de renda na liquidação da operação", when := "na liquidação", quote := "em relação às operações de financiamento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 52, "53", "I/b", some 2⟩, rules := [{ kind := .duty, who := "fonte pagadora", what := "reter imposto na cessão liquidação resgate", exc := ["financiamento em bolsas", "fundos de curto prazo"], quote := "nos demais casos, exceto em relação" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 52, "53", "II", some 3⟩, rules := [{ kind := .duty, who := "administrador do fundo de curto prazo", what := "reter imposto na apropriação diária bruta", quote := "pelo administrador do fundo de curto" }] }] }
 
@@ -517,8 +517,10 @@ noncomputable def c_lei_7799_1989_70 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "I/d", some 4⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "recolher IPI até último dia útil da segunda quinzena com atualização", amt := "posição 8703", quote := "último dia útil da segunda quinzena" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "I/e", some 5⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "recolher IPI dos demais produtos até último dia da terceira quinzena", quote := "último dia útil da terceira quinzena" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "II", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "II/a", some 7⟩, rules := [{ kind := .procedure, who := "fonte pagadora", what := "recolher IRRF até décimo dia da quinzena subsequente com atualização exclusiva", quote := "décimo dia da quinzena subseqüente" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "II/b", some 8⟩, rules := [{ kind := .procedure, who := "fonte pagadora", what := "recolher IRRF na data da remessa para residentes no exterior", cond := ["remessa anterior ao prazo geral"], quote := "data da remessa ao exterior, no" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "II/a", some 7⟩, rules := [{ kind := .procedure, who := "fonte pagadora", what := "recolher IRRF até décimo dia da quinzena subsequente com atualização exclusiva", quote := "décimo dia da quinzena subseqüente" },
+        { kind := .effect, who := "recolhimento do IRRF", what := "fica sujeito exclusivamente a atualização monetaria", when := "ate decimo dia da quinzena subsequente", quote := "até o décimo dia da quinzena" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "II/b", some 8⟩, rules := [{ kind := .procedure, who := "fonte pagadora", what := "recolher IRRF na data da remessa para residentes no exterior", cond := ["remessa anterior ao prazo geral"], quote := "data da remessa ao exterior, no" },
+        { kind := .effect, who := "recolhimento do IRRF", what := "fica sujeito exclusivamente a atualização monetaria", cond := ["rendimentos de residentes no exterior", "remessa antes da alinea a"], when := "na data da remessa ao exterior", quote := "na data da remessa ao exterior" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "II/a", some 9⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "II/b", some 10⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 799, "lei-7799-1989", some 70, "69", "IV", some 11⟩, rules := [] },

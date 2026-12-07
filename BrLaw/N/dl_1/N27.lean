@@ -366,7 +366,7 @@ noncomputable def c_dl_1361_1974_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "Governador do Distrito Federal", what := "fixar vencimento mensal em Cr$16.000,00", amt := "Cr$ 16.000,00", quote := "O vencimento mensal do Governador" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 1, "2", "pu", some 0⟩, rules := [{ kind := .effect, who := "Governador do Distrito Federal", what := "reduzir representação mensal para vinte por cento", amt := "20%", refs := [⟨BrLaw.S.dl_0.cat, 900, "dl-455-1969", some 1, "2", "", none⟩], quote := "representação mensal atribuída ao Governador" }] }] }
 
 noncomputable def c_dl_1361_1974_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 2, "3", "", none⟩, lo := 0, hi := 1,
@@ -383,8 +383,8 @@ noncomputable def c_dl_1361_1974_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 4, "5", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 4, "5", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 4, "5", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 4, "5", "I", some 0⟩, rules := [{ kind := .effect, who := "limite máximo de retribuição", what := "fixar limite máximo de retribuição", when := "1º de dezembro de 1974 a 28 de fevereiro de 1975", amt := "Cr$ 7.909,00", quote := "de Cr$7.909,00 (sete mil, novecentos e nove cruzeiros)" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 4, "5", "II", some 1⟩, rules := [{ kind := .effect, who := "limite máximo de retribuição", what := "fixar limite máximo de retribuição", when := "a partir de 1º de março de 1975", amt := "Cr$ 9.347,00", quote := "de Cr$9.347,00 (nove mil trezentos e quarenta e sete cruzeiros)" }] }] }
 
 noncomputable def c_dl_1361_1974_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 5, "6", "", none⟩, lo := 0, hi := 3,
@@ -412,8 +412,8 @@ noncomputable def c_dl_1361_1974_8 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 8, "9", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 8, "9", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 8, "9", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 8, "9", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 8, "9", "I", some 0⟩, rules := [{ kind := .effect, who := "limite máximo de retribuição", what := "fixar limite máximo de retribuição", when := "1º de dezembro de 1974 a 28 de fevereiro de 1975", amt := "Cr$ 8.668,00", quote := "de Cr$8.668,00 (oito mil, seiscentos e sessenta e oito cruzeiros)" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 8, "9", "II", some 1⟩, rules := [{ kind := .effect, who := "limite máximo de retribuição", what := "fixar limite máximo de retribuição", when := "a partir de 1º de março de 1975", amt := "Cr$ 9.850,00", quote := "de Cr$9.850,00 (nove mil, oitocentos e cinqüenta cruzeiros)" }] }] }
 
 noncomputable def c_dl_1361_1974_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 9, "10", "", none⟩, lo := 0, hi := 1,
@@ -441,7 +441,7 @@ noncomputable def c_dl_1361_1974_12 : Coverage :=
 noncomputable def c_dl_1361_1974_13 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 13, "14", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 13, "14", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 13, "14", "", none⟩, rules := [{ kind := .exemption, who := "titulares de cargos dos arts. 2º e 3º", what := "excluir da antecipação e perceber vencimentos reduzidos", when := "a partir de 1º de dezembro de 1974", amt := "85%", refs := [⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 11, "12", "", none⟩, ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 1, "2", "", none⟩, ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 2, "3", "", none⟩], quote := "antecipação estabelecida no artigo 12 não se estende" }] }] }
 
 noncomputable def c_dl_1361_1974_14 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 718, "dl-1361-1974", some 14, "15", "", none⟩, lo := 0, hi := 1,

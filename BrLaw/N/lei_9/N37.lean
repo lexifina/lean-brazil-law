@@ -15,7 +15,7 @@ noncomputable def c_lei_9650_1998_14 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 650, "lei-9650-1998", some 14, "9-A", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 650, "lei-9650-1998", some 14, "9-A", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 650, "lei-9650-1998", some 14, "9-A", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 650, "lei-9650-1998", some 14, "9-A", "II", some 1⟩, rules := [{ kind := .effect, who := "titulares do cargo de Técnico do Banco Central do Brasil", what := "passam a ser remunerados exclusivamente por subsídio", when := "a partir de 1º de julho de 2008", quote := "Técnico do Banco Central do Brasil" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 650, "lei-9650-1998", some 14, "9-A", "pu", some 2⟩, rules := [{ kind := .effect, who := "titulares de Analista e Técnico", what := "terem subsídios fixados no Anexo II-A com efeitos nele especificados", refs := [⟨BrLaw.S.lei_9.cat, 650, "lei-9650-1998", some 14, "9-A", "", none⟩], quote := "valores do subsídio dos titulares dos" }] }] }
 
 noncomputable def c_lei_9650_1998_15 : Coverage :=
@@ -574,7 +574,7 @@ noncomputable def c_lei_9656_1998_9 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 9, "10", "p11/VI", some 31⟩, rules := [{ kind := .right, who := "interessado", what := "interpor recurso contra relatório final", when := "em até 15 dias após relatório", quote := "possibilidade de recurso, no prazo de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 9, "10", "p12", some 32⟩, rules := [{ kind := .definition, who := "rol de procedimentos e eventos em saúde suplementar", what := "referência básica e fixador de diretrizes de atenção", when := "planos contratados a partir de 01/01/1999", quote := "constitui a referência básica para os" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 9, "10", "p13", some 33⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 9, "10", "p13/I", some 34⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 9, "10", "p13/I", some 34⟩, rules := [{ kind := .duty, who := "operadora de planos de assistência à saúde", what := "autorizar cobertura fora do rol comprovada eficácia científica", quote := "exista comprovação da eficácia, à luz" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 9, "10", "p13/II", some 35⟩, rules := [{ kind := .duty, who := "operadora de planos de assistência à saúde", what := "autorizar tratamento extrarrol recomendado pela Conitec ou órgão internacional", quote := "existam recomendações pela Comissão Nacional de" }] }] }
 
 noncomputable def c_lei_9656_1998_10 : Coverage :=
@@ -788,11 +788,11 @@ noncomputable def c_lei_9656_1998_27 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "", none⟩, rules := [{ kind := .prohibition, who := "operadoras de planos privados de assistência à saúde", what := "requerer concordata ou sujeitar-se a falência", quote := "não podem requerer concordata e não estão" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/III", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "operadoras de planos privados de assistência à saúde", what := "sujeição a falência ou insolvência civil", cond := ["ativo não pagar metade dos quirografários"], when := "no curso da liquidação extrajudicial", quote := "o ativo da massa liquidanda" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "operadoras de planos privados de assistência à saúde", what := "sujeição a falência ou insolvência civil", cond := ["ativo realizável insuficiente para despesas administrativas"], when := "no curso da liquidação extrajudicial", quote := "o ativo realizável da massa liquidanda" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/III", some 3⟩, rules := [{ kind := .effect, who := "operadoras de planos privados de assistência à saúde", what := "sujeição a falência ou insolvência civil", cond := ["indícios de condutas típicas falimentares"], when := "no curso da liquidação extrajudicial", quote := "nas hipóteses de fundados indícios" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p2", some 4⟩, rules := [{ kind := .definition, who := "ativo realizável", what := "ativo conversível em prazo compatível para despesas", quote := "define-se ativo realizável como sendo todo" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p3", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p3", some 5⟩, rules := [{ kind := .power, who := "ANS", what := "autorizar liquidante a requerer falência ou insolvência", cond := ["verificada hipótese do § 1º"], refs := [⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/I", some 1⟩, ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/II", some 2⟩, ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p1/III", some 3⟩], quote := "ANS poderá autorizá-lo a requerer" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p4", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p4/I", some 7⟩, rules := [{ kind := .effect, who := "prazos judiciais em relação à massa", what := "manutenção da suspensão", when := "na distribuição do requerimento", quote := "a manutenção da suspensão dos prazos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 27, "23", "p4/II", some 8⟩, rules := [{ kind := .effect, who := "procedimentos administrativos de liquidação", what := "suspensão imediata", exc := ["relativos a guarda e proteção dos bens"], when := "na distribuição do requerimento", quote := "a suspensão dos procedimentos administrativos" }] },
@@ -911,7 +911,7 @@ noncomputable def c_lei_9656_1998_41 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "", none⟩, rules := [{ kind := .duty, who := "operadoras de planos de assistência à saúde", what := "ressarcir serviços prestados pelo SUS a beneficiários", refs := [⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 0, "1", "p1", some 5⟩], quote := "Serão ressarcidos pelas operadoras dos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p1", some 0⟩, rules := [{ kind := .procedure, who := "operadoras de planos de saúde", what := "efetuar ressarcimento mediante crédito ao FNS", quote := "O ressarcimento será efetuado pelas" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p2", some 1⟩, rules := [{ kind := .duty, who := "ANS", what := "disponibilizar às operadoras procedimentos realizados para beneficiários", quote := "ANS disponibilizará às operadoras a discriminação" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p3", some 2⟩, rules := [{ kind := .duty, who := "operadoras de planos de saúde", what := "efetuar ressarcimento até o 15º dia do recebimento da notificação", when := "até 15 dias da notificação", quote := "A operadora efetuará o ressarcimento até" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p4", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p4/I", some 4⟩, rules := [{ kind := .effect, who := "ressarcimento em atraso", what := "juros de mora de um por cento ao mês", quote := "juros de mora contados do mês" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p4/II", some 5⟩, rules := [{ kind := .penalty, who := "operadora em mora no ressarcimento", what := "multa de mora de dez por cento", quote := "multa de mora de dez por" }] },
@@ -920,7 +920,7 @@ noncomputable def c_lei_9656_1998_41 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p7", some 8⟩, rules := [{ kind := .power, who := "ANS", what := "disciplinar impugnação e procedimentos de cobrança de ressarcimento", refs := [⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p2", some 1⟩], quote := "ANS disciplinará o processo de glosa" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p8", some 9⟩, rules := [{ kind := .effect, who := "valores a serem ressarcidos", what := "limitação entre tabela SUS e preços das operadoras", refs := [⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 0, "1", "p1", some 5⟩], quote := "não serão inferiores aos praticados pelo" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p9", some 10⟩, rules := [{ kind := .exemption, who := "valores de ressarcimento arrecadados", what := "cômputo para aplicação de recursos mínimos da saúde", refs := [⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p3", some 2⟩, ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p6", some 7⟩], quote := "não serão computados para fins de" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p10", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p10", some 11⟩, rules := [{ kind := .permission, who := "operadoras de planos de saúde e União", what := "converter ressarcimento em prestação de serviços no SUS via termo de compromisso", quote := "A obrigação de ressarcimento de que trata" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 656, "lei-9656-1998", some 41, "32", "p10", some 12⟩, rules := [], read := false }] }
 
 noncomputable def c_lei_9656_1998_42 : Coverage :=

@@ -130,8 +130,10 @@ noncomputable def c_lei_5315_1967_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p1", some 0⟩, rules := [{ kind := .duty, who := "Ministérios Militares", what := "fornecer a prova de participação efetiva ao interessado", quote := "prova da participação efetiva em operações" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2/a", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2/I", some 3⟩, rules := [{ kind := .definition, who := "prova de participação efetiva no Exército", what := "diploma de Campanha ou certificado de serviço na Itália", quote := "diploma da Medalha de Campanha ou" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2/II", some 4⟩, rules := [{ kind := .definition, who := "prova de participação efetiva no Exército", what := "certificado de missões de vigilância do litoral ou ilhas", quote := "certificado de que tenha participado efetivamente" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2/I", some 3⟩, rules := [{ kind := .definition, who := "prova de participação efetiva no Exército", what := "diploma de Campanha ou certificado de serviço na Itália", quote := "diploma da Medalha de Campanha ou" },
+        { kind := .definition, who := "dados de informação para prova no Exército", what := "diploma da Medalha de Campanha ou certificado no Teatro da Itália", scope := "Exército", quote := "diploma da Medalha de Campanha ou" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2/II", some 4⟩, rules := [{ kind := .definition, who := "prova de participação efetiva no Exército", what := "certificado de missões de vigilância do litoral ou ilhas", quote := "certificado de que tenha participado efetivamente" },
+        { kind := .definition, who := "dados de informação para prova no Exército", what := "certificado de missões de vigilância ou integrantes de ilhas oceânicas", scope := "Exército", quote := "certificado de que tenha participado efetivamente" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2/II/b", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2/I", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 0, "1", "p2/I/c", some 7⟩, rules := [] },
@@ -182,7 +184,7 @@ noncomputable def c_lei_5315_1967_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 7, "8", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 7, "8", "", none⟩, rules := [{ kind := .right, who := "ex-combatente funcionário civil", what := "promoção após interstício legal e se houver vaga", quote := "fica assegurado o direito à promoção" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 7, "8", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 7, "8", "pu", some 0⟩, rules := [{ kind := .right, who := "ex-combatente", what := "preferência nas promoções subsequentes", cond := ["igualdade de merecimento ou antiguidade"], quote := "terá preferência, em igualdade de condições" }] }] }
 
 noncomputable def c_lei_5315_1967_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 320, "lei-5315-1967", some 8, "9", "", none⟩, lo := 0, hi := 1,
@@ -392,7 +394,7 @@ noncomputable def c_lei_5320_1967_1 : Coverage :=
 noncomputable def c_lei_5321_1967_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 326, "lei-5321-1967", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 326, "lei-5321-1967", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 326, "lei-5321-1967", some 0, "1", "", none⟩, rules := [{ kind := .duty, who := "Governo Federal", what := "assumir a iniciativa de comemoração do centenário de Nilo Peçanha", when := "2 de outubro de 1967", quote := "assumirá, nos têrmos desta Lei, a iniciativa" }] }] }
 
 noncomputable def c_lei_5321_1967_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 326, "lei-5321-1967", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -417,7 +419,7 @@ noncomputable def c_lei_5321_1967_4 : Coverage :=
 noncomputable def c_lei_5321_1967_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 326, "lei-5321-1967", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 326, "lei-5321-1967", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 326, "lei-5321-1967", some 5, "6", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "vigor na data de publicação", quote := "entra em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_5321_1967_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 326, "lei-5321-1967", some 6, "7", "", none⟩, lo := 0, hi := 0,

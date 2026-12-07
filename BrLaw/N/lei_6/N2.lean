@@ -11,112 +11,112 @@ noncomputable def c_lei_6015_1973_57 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p1", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p2", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p3-A", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p7", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p8", some 12⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "I", some 0⟩, rules := [{ kind := .permission, who := "interessado", what := "requerer inclusão de sobrenomes familiares perante registrador", quote := "inclusão de sobrenomes familiares" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "II", some 1⟩, rules := [{ kind := .permission, who := "cônjuge", what := "requerer inclusão ou exclusão de sobrenome do cônjuge", when := "na constância do casamento", quote := "inclusão ou exclusão de sobrenome do" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "III", some 2⟩, rules := [{ kind := .permission, who := "ex-cônjuge", what := "requerer exclusão de sobrenome do ex-cônjuge", when := "após dissolução da sociedade conjugal", quote := "exclusão de sobrenome do ex-cônjuge" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "IV", some 3⟩, rules := [{ kind := .permission, who := "interessado", what := "requerer alteração de sobrenomes decorrente de filiação", quote := "inclusão e exclusão de sobrenomes em" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p1", some 4⟩, rules := [{ kind := .permission, who := "interessado", what := "requerer averbação de nome abreviado registrado ou profissional", quote := "Poderá, também, ser averbado, nos" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p2", some 5⟩, rules := [{ kind := .permission, who := "convivente em união estável registrada", what := "requerer inclusão de sobrenome do companheiro ou alterações", quote := "poderão requerer a inclusão de sobrenome" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p3-A", some 7⟩, rules := [{ kind := .procedure, who := "oficial de registro civil", what := "averbar extinção de união estável retornando ao nome de solteiro", quote := "retorno ao nome de solteiro ou" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p7", some 11⟩, rules := [{ kind := .duty, who := "juiz competente", what := "determinar averbação de sentença sem divulgar nome alterado", cond := ["alteração por fundada coação ou ameaça"], quote := "o juiz competente determinará que haja" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 57, "57", "p8", some 12⟩, rules := [{ kind := .permission, who := "enteado ou enteada", what := "requerer averbação de sobrenome de padrasto ou madrasta", cond := ["motivo justificável", "consentimento expresso"], quote := "poderá requerer ao oficial de registro" }] }] }
 
 noncomputable def c_lei_6015_1973_58 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 58, "58", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 58, "58", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 58, "58", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 58, "58", "", none⟩, rules := [{ kind := .permission, who := "interessado", what := "substituir prenome por apelidos públicos notórios", quote := "admitindo-se, todavia, a sua substituição" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 58, "58", "pu", some 0⟩, rules := [{ kind := .permission, who := "juiz competente", what := "admitir em sentença substituição de prenome por coação", cond := ["ouvida do Ministério Público"], quote := "substituição do prenome será ainda admitida" }] }] }
 
 noncomputable def c_lei_6015_1973_59 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 59, "59", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 59, "59", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 59, "59", "", none⟩, rules := [{ kind := .prohibition, who := "oficial de registro civil", what := "declarar nome do pai sem sua autorização expressa", cond := ["filho ilegítimo"], quote := "não será declarado o nome do" }] }] }
 
 noncomputable def c_lei_6015_1973_60 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 60, "60", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 60, "60", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 60, "60", "", none⟩, rules := [{ kind := .duty, who := "oficial de registro civil", what := "fazer constar nome do pai ou mãe declarante", cond := ["ainda que ilegítimos"], quote := "O registro conterá o nome do" }] }] }
 
 noncomputable def c_lei_6015_1973_61 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 61, "61", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 61, "61", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 61, "61", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 61, "61", "", none⟩, rules := [{ kind := .procedure, who := "oficial competente", what := "fazer registro de exposto com base nas declarações comunicadas", exc := ["motivo de força maior comprovada"], refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 51, "51", "", none⟩, ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 46, "46", "", none⟩, ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 61, "61", "pu", some 0⟩], quote := "o registro será feito de acordo" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 61, "61", "pu", some 0⟩, rules := [{ kind := .procedure, who := "declarante", what := "declarar dados do exposto e remeter objetos ao Juiz", quote := "Declarar-se-á o dia, mês e ano" }] }] }
 
 noncomputable def c_lei_6015_1973_62 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 62, "62", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 62, "62", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 62, "62", "", none⟩, rules := [{ kind := .power, who := "Juiz de Menores", what := "promover registro de nascimento de menor abandonado sob sua jurisdição", quote := "poderá fazer-se por iniciativa deste" }] }] }
 
 noncomputable def c_lei_6015_1973_63 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 63, "63", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 63, "63", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 63, "63", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 63, "63", "", none⟩, rules := [{ kind := .duty, who := "declarante", what := "declarar ordem de nascimento e atribuir duplo prenome ou nome diverso", cond := ["caso de gêmeos"], quote := "será declarada no assento especial" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 63, "63", "pu", some 0⟩, rules := [{ kind := .duty, who := "declarante", what := "atribuir duplo prenome ou nome completo diverso aos irmãos", cond := ["pretender dar o mesmo prenome"], quote := "Também serão obrigados a duplo prenome" }] }] }
 
 noncomputable def c_lei_6015_1973_64 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 64, "64", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 64, "64", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 64, "64", "", none⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "lavrar assentos de nascimento em navio brasileiro mercante ou de guerra", when := "logo que o fato se verificar", quote := "Os assentos de nascimento em navio" }] }] }
 
 noncomputable def c_lei_6015_1973_65 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 65, "65", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 65, "65", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 65, "65", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 65, "65", "", none⟩, rules := [{ kind := .duty, who := "comandante de navio", what := "depositar duas cópias autenticadas do assento e entregar terceira ao interessado", when := "No primeiro porto a que se chegar", quote := "o comandante depositará imediatamente, na capitania" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 65, "65", "pu", some 0⟩, rules := [{ kind := .permission, who := "pais brasileiros", what := "registrar nascimento a bordo de aeronave ou navio estrangeiro no desembarque", quote := "poderão ser dados a registro pelos pais" }] }] }
 
 noncomputable def c_lei_6015_1973_66 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 66, "66", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 66, "66", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 66, "66", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 66, "66", "", none⟩, rules := [{ kind := .procedure, who := "administração militar", what := "lavrar assento de nascimento em livro militar e trasladar a cartório", when := "quando em campanha", quote := "Pode ser tomado assento de nascimento" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 66, "66", "pu", some 0⟩, rules := [{ kind := .effect, who := "interessado", what := "estender a faculdade de assento a filho de civil", when := "em conseqüência de operações de guerra", quote := "A providência de que trata este artigo" }] }] }
 
 noncomputable def c_lei_6015_1973_67 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "", none⟩, lo := 0, hi := 9,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p4-A", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p5", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p6", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p7", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p8", some 8⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "", none⟩, rules := [{ kind := .procedure, who := "interessados", what := "requerer expedição de certidão de habilitação ao oficial competente", quote := "requererão ao oficial do registro" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p1", some 0⟩, rules := [{ kind := .procedure, who := "oficial de registro", what := "dar publicidade eletrônica e extrair certificado em até 5 dias", cond := ["documentação estiver em ordem"], refs := [⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1578, "1532", "", none⟩], quote := "dará publicidade, em meio eletrônico" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p4-A", some 4⟩, rules := [{ kind := .permission, who := "partes", what := "identificar-se e apresentar documentos eletronicamente com autoria e integridade comprovadas", quote := "poderão ser realizadas eletronicamente" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p5", some 5⟩, rules := [{ kind := .procedure, who := "oficial de registro e juiz", what := "processar e julgar impedimento ou causa suspensiva nos prazos legais", cond := ["houver impedimento ou arguição suspensiva"], quote := "dará ciência do fato aos nubentes" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p6", some 6⟩, rules := [{ kind := .duty, who := "oficial celebrante", what := "comunicar eletronicamente oficial da habilitação para anotação no procedimento", cond := ["celebração ocorrer perante oficial diverso"], quote := "deverá ser comunicado o oficial" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p7", some 7⟩, rules := [{ kind := .procedure, who := "oficial de registro", what := "celebrar casamento no dia hora e lugar solicitados e designados", when := "expedido o certificado de habilitação", quote := "celebrar-se-á o casamento" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 67, "67", "p8", some 8⟩, rules := [{ kind := .permission, who := "nubentes e oficial", what := "realizar celebração do casamento em meio eletrônico por videoconferência", quote := "poderá ser realizada, a requerimento dos nubentes" }] }] }
 
 noncomputable def c_lei_6015_1973_68 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 68, "68", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 68, "68", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 68, "68", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 68, "68", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 68, "68", "", none⟩, rules := [{ kind := .procedure, who := "interessado", what := "deduzir intenção perante o juiz com testemunhas e documentos", cond := ["quiser justificar fato para habilitação"], quote := "deduzirá sua intenção perante o Juiz" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 68, "68", "p1", some 0⟩, rules := [{ kind := .procedure, who := "juiz e Ministério Público", what := "inquirir testemunhas em 5 dias, manifestar-se em 24h e julgar", quote := "decidindo o Juiz em igual prazo" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 68, "68", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juízo", what := "encaminhar autos ao oficial do registro para anexação à habilitação", quote := "serão encaminhados ao oficial do registro" }] }] }
 
 noncomputable def c_lei_6015_1973_69 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 69, "69", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 69, "69", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 69, "69", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 69, "69", "", none⟩, rules := [{ kind := .procedure, who := "contraentes", what := "requerer dispensa de proclamas ao oficial provando urgência em 24h", quote := "deduzirão os motivos de urgência" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 69, "69", "p2", some 1⟩, rules := [{ kind := .power, who := "oficial de registro", what := "dispensar ou não a publicação eletrônica em 24 horas", quote := "poderá dispensar ou não a publicação" }] }] }
 
 noncomputable def c_lei_6015_1973_70 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 70, "70", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 70, "70", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 70, "70", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 70, "70", "", none⟩, rules := [{ kind := .procedure, who := "oficial", what := "lavrar assento de casamento com os requisitos enumerados", quote := "logo depois de celebrado, será lavrado assento" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 70, "70", "pu", some 0⟩, rules := [{ kind := .procedure, who := "testemunhas do casamento", what := "comparecer em número de pelo menos duas", exc := ["lei dispuser de modo diverso"], quote := "As testemunhas serão, pelo menos, duas" }] }] }
 
 noncomputable def c_lei_6015_1973_71 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p5", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p6", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p7", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "", none⟩, rules := [{ kind := .procedure, who := "companheiros", what := "requerer conversão da união estável em casamento perante oficial da residência", quote := "deverá ser requerida pelos companheiros perante" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p1", some 0⟩, rules := [{ kind := .procedure, who := "oficial de registro civil", what := "iniciar processo de habilitação fazendo constar conversão dos proclamas", quote := "Recebido o requerimento, será iniciado o" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p2", some 1⟩, rules := [{ kind := .duty, who := "mandatário", what := "apresentar procuração pública com prazo de até 30 dias", cond := ["requerimento for por mandato"], amt := "30 dias", quote := "a procuração deverá ser pública e" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p3", some 2⟩, rules := [{ kind := .procedure, who := "oficial de registro civil", what := "lavrar assento de conversão independentemente de autorização judicial ou celebração", cond := ["pedido estiver em termos"], quote := "será lavrado o assento da conversão" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p4", some 3⟩, rules := [{ kind := .procedure, who := "oficial de registro civil", what := "lavrar assento no Livro B sem requisitos da celebração", quote := "será lavrado no Livro B, sem" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p5", some 4⟩, rules := [{ kind := .duty, who := "companheiros", what := "superar impedimentos legais e adotar regime de bens civil", quote := "dependerá da superação dos impedimentos legais" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p6", some 5⟩, rules := [{ kind := .prohibition, who := "oficial de registro civil", what := "fazer constar data de início ou período da união", exc := ["prévia certificação eletrônica perante oficial de registro"], quote := "Não constará do assento de casamento" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 71, "70-A", "p7", some 6⟩, rules := [{ kind := .effect, who := "falecimento da parte", what := "não impedir lavratura do assento de conversão", cond := ["pedido estiver em termos", "no curso da habilitação"], quote := "não impedirá a lavratura do assento" }] }] }
 
 noncomputable def c_lei_6015_1973_72 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 72, "71", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 72, "71", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 72, "71", "", none⟩, rules := [{ kind := .right, who := "nubentes habilitados", what := "pedir certidão de habilitação para casamento religioso com prazo", quote := "poderão pedir ao oficial que lhe" }] }] }
 
 noncomputable def c_lei_6015_1973_73 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 73, "72", "", none⟩, lo := 0, hi := 1,
@@ -126,67 +126,67 @@ noncomputable def c_lei_6015_1973_73 : Coverage :=
 noncomputable def c_lei_6015_1973_74 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "", none⟩, rules := [{ kind := .permission, who := "celebrante ou interessado", what := "requerer registro de casamento religioso perante oficial que expediu certidão", when := "em 30 dias da realização", amt := "30 dias", quote := "requerer-lhe o registro ao oficial do" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "p1", some 0⟩, rules := [{ kind := .procedure, who := "termo de casamento religioso", what := "conter requisitos do ato, celebrante, certidão, testemunhas e contraentes", quote := "O assento ou termo conterá a" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "p2", some 1⟩, rules := [{ kind := .duty, who := "oficial de registro", what := "fazer registro no prazo de vinte e quatro horas", when := "após anotada a entrada do requerimento", amt := "24 horas", quote := "oficial fará o registro no prazo" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 74, "73", "p3", some 2⟩, rules := [{ kind := .duty, who := "autoridade ou ministro celebrante", what := "arquivar certidão de habilitação e anotar data da celebração", quote := "arquivará a certidão de habilitação que" }] }] }
 
 noncomputable def c_lei_6015_1973_75 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 75, "74", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 75, "74", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 75, "74", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 75, "74", "", none⟩, rules := [{ kind := .permission, who := "nubentes", what := "registrar casamento religioso celebrado sem prévia habilitação", cond := ["apresentados prova do ato e documentos exigidos"], quote := "poderá ser registrado desde que apresentados" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 75, "74", "pu", some 0⟩, rules := [{ kind := .duty, who := "oficial", what := "fazer registro do casamento religioso", cond := ["processada habilitação e certificada inexistência de impedimentos"], refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 70, "70", "", none⟩], quote := "o oficial fará o registro do" }] }] }
 
 noncomputable def c_lei_6015_1973_76 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 76, "75", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 76, "75", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 76, "75", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 76, "75", "", none⟩, rules := [{ kind := .effect, who := "registro de casamento religioso", what := "produzir efeitos jurídicos a contar da celebração", quote := "produzirá efeitos jurídicos a contar da" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 76, "75", "pu", some 0⟩, rules := [{ kind := .duty, who := "oficial de registro civil", what := "comunicar o registro ao Ministério da Economia e ao INSS", quote := "comunicará o registro ao Ministério da" }] }] }
 
 noncomputable def c_lei_6015_1973_77 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p5", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "", none⟩, rules := [{ kind := .permission, who := "contraentes", what := "realizar casamento na presença de seis testemunhas", cond := ["iminente risco de vida e autoridade ausente"], when := "dentro de 5 dias perante autoridade", quote := "o casamento poderá realizar-se na presença" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p1", some 0⟩, rules := [{ kind := .permission, who := "qualquer interessado", what := "requerer intimação de testemunhas", cond := ["testemunhas não comparecerem espontaneamente"], quote := "poderá qualquer interessado requerer a sua" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p2", some 1⟩, rules := [{ kind := .procedure, who := "autoridade judiciária", what := "ouvir Ministério Público e realizar diligências sobre impedimento", quote := "será ouvido o órgão do Ministério" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p3", some 2⟩, rules := [{ kind := .procedure, who := "Juiz", what := "decidir em 5 dias", when := "ouvidos interessados e MP em 5 dias", quote := "o Juiz decidirá em igual prazo" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p4", some 3⟩, rules := [{ kind := .right, who := "interessado", what := "interpor apelação com efeito suspensivo e devolutivo", quote := "caberá apelação com ambos os efeitos" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 77, "76", "p5", some 4⟩, rules := [{ kind := .duty, who := "Juiz", what := "mandar registrar sentença no Livro de Casamento", when := "transitada em julgado a sentença", quote := "o Juiz mandará registrá-la no Livro" }] }] }
 
 noncomputable def c_lei_6015_1973_78 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 78, "77", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 78, "77", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 78, "77", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 78, "77", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 78, "77", "", none⟩, rules := [{ kind := .prohibition, who := "qualquer pessoa", what := "fazer sepultamento sem certidão do oficial de registro", quote := "Nenhum sepultamento será feito sem certidão" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 78, "77", "p1", some 0⟩, rules := [{ kind := .duty, who := "oficial", what := "verificar se houve registro de nascimento prévio", cond := ["óbito de criança de menos de 1 ano"], quote := "o oficial verificará se houve registro" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 78, "77", "p2", some 1⟩, rules := [{ kind := .prohibition, who := "qualquer pessoa", what := "cremar cadáver sem requisitos legais cumpridos", exc := ["manifestada vontade ou interesse de saúde pública"], quote := "somente será feita daquele que houver" }] }] }
 
 noncomputable def c_lei_6015_1973_79 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 79, "78", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 79, "78", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 79, "78", "", none⟩, rules := [{ kind := .procedure, who := "oficial de registro civil", what := "lavrar assento de óbito dentro dos prazos legais", cond := ["impossível lavrar em 24 horas do falecimento"], refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 50, "50", "", none⟩], quote := "o assento será lavrado depois" }] }] }
 
 noncomputable def c_lei_6015_1973_80 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 80, "79", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 80, "79", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 80, "79", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 80, "79", "", none⟩, rules := [{ kind := .duty, who := "pessoas indicadas", what := "fazer declaração de óbito", quote := "São obrigados a fazer declaração" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 80, "79", "pu", some 0⟩, rules := [{ kind := .permission, who := "declarante", what := "fazer declaração por meio de preposto", quote := "declaração poderá ser feita por meio" }] }] }
 
 noncomputable def c_lei_6015_1973_81 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 81, "80", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 81, "80", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 81, "80", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 81, "80", "", none⟩, rules := [{ kind := .duty, who := "oficial de registro civil", what := "lavrar assento de óbito com requisitos", quote := "O assento de óbito deverá conter" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 81, "80", "pu", some 0⟩, rules := [{ kind := .duty, who := "oficial de registro civil", what := "comunicar óbito à Receita Federal e SSP", exc := ["informação for manifestamente desnecessária"], quote := "oficial de registro civil comunicará o" }] }] }
 
 noncomputable def c_lei_6015_1973_82 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 82, "81", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 82, "81", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 82, "81", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 82, "81", "", none⟩, rules := [{ kind := .duty, who := "oficial de registro civil", what := "conter indicações e circunstâncias no assento", cond := ["finado for desconhecido"], quote := "assento deverá conter declaração de estatura" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 82, "81", "pu", some 0⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "extrair individual dactiloscópica", cond := ["no local existir esse serviço"], quote := "será extraída a individual dactiloscópica" }] }] }
 
 noncomputable def c_lei_6015_1973_83 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 83, "82", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 83, "82", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 83, "82", "", none⟩, rules := [{ kind := .duty, who := "pessoa que fizer a comunicação", what := "assinar o assento ou fazê-lo a rogo", quote := "assento deverá ser assinado pela pessoa" }] }] }
 
 noncomputable def c_lei_6015_1973_84 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 84, "83", "", none⟩, lo := 0, hi := 0,
@@ -457,19 +457,19 @@ noncomputable def c_lei_6015_1973_125 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "I/a", some 1⟩, rules := [{ kind := .duty, who := "requerente", what := "declarar título, sedes e indicar proprietários", scope := "jornais e periódicos", quote := "título do jornal ou periódico, sede" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "I/b", some 2⟩, rules := [{ kind := .duty, who := "requerente de matrícula", what := "qualificar e comprovar nacionalidade de diretor", quote := "prova da nacionalidade do diretor ou" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "I/c", some 3⟩, rules := [{ kind := .duty, who := "requerente de matrícula", what := "qualificar e comprovar nacionalidade do proprietário", quote := "prova da nacionalidade do proprietário" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "I/d", some 4⟩, rules := [{ kind := .duty, who := "requerente de matrícula", what := "apresentar atos constitutivos e qualificar administradores", cond := ["propriedade de pessoa jurídica"], quote := "exemplar do respectivo estatuto ou contrato" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "II", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "II/a", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "II/b", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "II/a", some 6⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar dados do gerente e proprietário", cond := ["pessoa natural"], scope := "oficinas impressoras", quote := "nome, nacionalidade, idade e residência" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "II/b", some 7⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar sede, localização e denominação", scope := "oficinas impressoras", quote := "sede da administração, lugar, rua" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "II/c", some 8⟩, rules := [{ kind := .duty, who := "requerente de matrícula", what := "apresentar exemplar de contrato ou estatuto", cond := ["pertencentes a pessoa jurídica"], quote := "exemplar do contrato ou estatuto social" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "III", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "III/a", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "III/b", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "III/a", some 10⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar designação, sede e localização do estúdio", scope := "empresas de radiodifusão", quote := "designação da emissora, sede de" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "III/b", some 11⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar e comprovar qualificação de responsável", scope := "empresas de radiodifusão", quote := "prova de nacionalidade do diretor" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "IV", some 12⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "IV/a", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "IV/a", some 13⟩, rules := [{ kind := .duty, who := "requerente", what := "indicar dados do gerente e proprietário", cond := ["pessoa natural"], scope := "empresas noticiosas", quote := "nome, nacionalidade, idade e residência" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "IV/b", some 14⟩, rules := [{ kind := .duty, who := "requerente de matrícula", what := "informar sede da administração", quote := "sede da administração" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "IV/c", some 15⟩, rules := [{ kind := .duty, who := "requerente de matrícula", what := "apresentar contrato ou estatuto social", cond := ["pessoa jurídica"], quote := "exemplar do contrato ou estatuto social" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 125, "123", "p1", some 16⟩, rules := [{ kind := .duty, who := "responsável pela matrícula", what := "averbar alterações na matrícula", when := "no prazo de oito dias", quote := "deverão ser averbadas na matrícula" }] },
@@ -479,14 +479,14 @@ noncomputable def c_lei_6015_1973_126 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 126, "124", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 126, "124", "", none⟩, rules := [{ kind := .penalty, who := "infrator", what := "pagar multa por falta de matrícula", amt := "meio a dois salários mínimos", quote := "será punida com multa que terá" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 126, "124", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 126, "124", "p1", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "fixar prazo para matrícula ou alteração", when := "não inferior a vinte dias", quote := "fixará prazo, não inferior a" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 126, "124", "p2", some 1⟩, rules := [{ kind := .power, who := "autoridade judiciária", what := "aplicar multa mediante representação do oficial", quote := "A multa será aplicada pela autoridade" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 126, "124", "p3", some 2⟩, rules := [{ kind := .power, who := "juiz", what := "impor nova multa agravada em cinquenta por cento", cond := ["descumprido prazo assinalado na sentença"], amt := "agravando-a de 50%", refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 126, "124", "p1", some 0⟩], quote := "o Juiz poderá impor nova multa" }] }] }
 
 noncomputable def c_lei_6015_1973_127 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 127, "125", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 127, "125", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 127, "125", "", none⟩, rules := [{ kind := .definition, who := "clandestino", what := "jornal ou periódico sem matrícula ou qualificações", refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 124, "122", "", none⟩], quote := "Considera-se clandestino o jornal" }] }] }
 
 noncomputable def c_lei_6015_1973_128 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 128, "126", "", none⟩, lo := 0, hi := 0,
@@ -502,7 +502,7 @@ noncomputable def c_lei_6015_1973_129 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 129, "127", "III", some 2⟩, rules := [{ kind := .duty, who := "oficial de registro de títulos e documentos", what := "transcrever caução de títulos de crédito", quote := "da caução de títulos de crédito" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 129, "127", "V", some 4⟩, rules := [{ kind := .duty, who := "oficial de registro de títulos e documentos", what := "transcrever contrato de parceria agrícola ou pecuária", quote := "do contrato de parceria agrícola ou" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 129, "127", "VI", some 5⟩, rules := [{ kind := .duty, who := "oficial de registro de títulos e documentos", what := "transcrever mandado judicial de renovação de arrendamento", quote := "do mandado judicial de renovação do" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 129, "127", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 129, "127", "VII", some 6⟩, rules := [{ kind := .right, who := "interessado", what := "requerer registro facultativo de documento para conservação", quote := "facultativo, de quaisquer documentos, para" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 129, "127", "pu", some 7⟩, rules := [{ kind := .power, who := "oficial de registro de títulos e documentos", what := "realizar registros não atribuídos a outro ofício", quote := "Caberá ao Registro de Títulos e" }] }] }
 
 noncomputable def c_lei_6015_1973_130 : Coverage :=
@@ -512,13 +512,14 @@ noncomputable def c_lei_6015_1973_130 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 130, "127-A", "p1", some 0⟩, rules := [{ kind := .right, who := "requerente", what := "ter acesso exclusivo ao conteúdo do registro", exc := ["requisição tributária", "determinação judicial"], refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 130, "127-A", "", none⟩], quote := "O acesso ao conteúdo do registro" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 130, "127-A", "p1/I", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 130, "127-A", "p1/II", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 130, "127-A", "p2", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 130, "127-A", "p2", some 3⟩, rules := [{ kind := .permission, who := "apresentante", what := "autorizar disponibilização de documentos a órgãos públicos via Serp", when := "a qualquer momento", quote := "poderá autorizar, a qualquer momento" },
+        { kind := .exemption, who := "apresentante", what := "dispensada a guarda física dos documentos de interesse fiscal, administrativo ou judicial", quote := "dispensada a guarda pelo apresentante" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 130, "127-A", "p3", some 4⟩, rules := [{ kind := .procedure, who := "oficial de registro de títulos e documentos", what := "certificar registro facultativo por termo com páginas", quote := "A certificação do registro será feita" }] }] }
 
 noncomputable def c_lei_6015_1973_131 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 131, "128", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 131, "128", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 131, "128", "", none⟩, rules := [{ kind := .duty, who := "oficial de registro", what := "averbar à margem dos registros ocorrências que os alterem", quote := "À margem dos respectivos registros, serão averbadas" }] }] }
 
 noncomputable def c_lei_6015_1973_132 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 132, "129", "", none⟩, lo := 0, hi := 5,
@@ -533,9 +534,9 @@ noncomputable def c_lei_6015_1973_133 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "", none⟩, rules := [{ kind := .procedure, who := "interessado", what := "registrar atos nas circunscrições territoriais dos domicílios", refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 129, "127", "", none⟩, ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 132, "129", "", none⟩], quote := "Os atos enumerados nos arts. 127" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "I", some 0⟩, rules := [{ kind := .duty, who := "oficial de registro", what := "registrar atos no domicílio comum das partes", cond := ["residirem na mesma circunscrição territorial"], quote := "das partes, quando residirem na mesma circunscrição" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "II", some 1⟩, rules := [{ kind := .procedure, who := "interessado", what := "registrar no domicílio de um devedor ou garantidor", cond := ["partes residirem em circunscrições territoriais diversas"], quote := "de um dos devedores ou garantidores" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "III", some 2⟩, rules := [{ kind := .duty, who := "oficial de registro", what := "registrar atos no domicílio de uma das partes", cond := ["não houver devedor ou garantidor"], quote := "de uma das partes, quando não houver" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "p1", some 3⟩, rules := [{ kind := .effect, who := "atos registrados", what := "produzir efeitos a partir do registro", quote := "Os atos de que trata este" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "p2", some 4⟩, rules := [{ kind := .exemption, who := "apresentante", what := "dispensar reconhecimento de firma em documento particular", quote := "O registro de títulos e documentos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 133, "130", "p3", some 5⟩, rules := [{ kind := .duty, who := "credor", what := "reconhecer firma em quitação física de título", quote := "deverá conter o reconhecimento de firma" }] }] }
@@ -551,9 +552,9 @@ noncomputable def c_lei_6015_1973_135 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "I", some 0⟩, rules := [{ kind := .establishment, who := "Registro de Títulos e Documentos", what := "Livro A protocolo de apontamentos diários", quote := "Livro A - protocolo para apontamentos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "II", some 1⟩, rules := [{ kind := .establishment, who := "Registro de Títulos e Documentos", what := "Livro B para trasladação integral", quote := "Livro B - para trasladação integral" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "III", some 2⟩, rules := [{ kind := .establishment, who := "oficial de registro de títulos e documentos", what := "manter Livro C para inscrição por extração", quote := "Livro C - para inscrição," }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "IV", some 3⟩, rules := [{ kind := .establishment, who := "oficial de registro de títulos e documentos", what := "manter Livro D indicador pessoal", quote := "Livro D - indicador pessoal," }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "V", some 4⟩, rules := [{ kind := .establishment, who := "oficial de registro de títulos e documentos", what := "manter Livro E indicador real", quote := "Livro E - indicador real," }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "VI", some 5⟩, rules := [{ kind := .establishment, who := "Registro de Títulos e Documentos", what := "Livro F para conservação de documentos", quote := "Livro F - para registro facultativo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 135, "132", "VII", some 6⟩, rules := [{ kind := .establishment, who := "Registro de Títulos e Documentos", what := "Livro G indicador pessoal do Livro F", quote := "Livro G - indicador pessoal específico" }] }] }
 
@@ -565,14 +566,14 @@ noncomputable def c_lei_6015_1973_136 : Coverage :=
 noncomputable def c_lei_6015_1973_137 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 137, "134", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 137, "134", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 137, "134", "", none⟩, rules := [{ kind := .power, who := "Juiz", what := "autorizar o desdobramento dos livros de registro", cond := ["em caso de afluência de serviço"], quote := "poderá autorizar o desdobramento" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 137, "134", "pu", some 0⟩, rules := [{ kind := .procedure, who := "oficial de registro de títulos e documentos", what := "identificar livros desdobrados com letras E F G", quote := "Esses livros desdobrados terão as indicações" }] }] }
 
 noncomputable def c_lei_6015_1973_138 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 138, "135", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 138, "135", "", none⟩, rules := [{ kind := .procedure, who := "oficial de registro de títulos e documentos", what := "escriturar protocolo com as colunas discriminadas", quote := "O protocolo deverá conter colunas para" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 138, "135", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 138, "135", "pu", some 0⟩, rules := [{ kind := .procedure, who := "oficial de registro de títulos e documentos", what := "remeter no protocolo ao número da página", when := "em seguida ao registro", quote := "far-se-á, no protocolo, remissão" }] }] }
 
 noncomputable def c_lei_6015_1973_139 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 139, "136", "", none⟩, lo := 0, hi := 0,
@@ -582,7 +583,7 @@ noncomputable def c_lei_6015_1973_139 : Coverage :=
 noncomputable def c_lei_6015_1973_140 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 140, "137", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 140, "137", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 140, "137", "", none⟩, rules := [{ kind := .procedure, who := "oficial de registro de títulos e documentos", what := "conter no livro de extrato colunas especificadas", quote := "conterá colunas para as seguintes" }] }] }
 
 noncomputable def c_lei_6015_1973_141 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 141, "138", "", none⟩, lo := 0, hi := 0,
@@ -619,24 +620,24 @@ noncomputable def c_lei_6015_1973_146 : Coverage :=
 noncomputable def c_lei_6015_1973_147 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 147, "147", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 147, "147", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 147, "147", "", none⟩, rules := [{ kind := .procedure, who := "oficial de registro de títulos e documentos", what := "efetuar lançamento, declarar dados e rubricar folhas", when := "protocolado o título ou documento", refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 144, "142", "p1", some 0⟩], quote := "far-se-á, em seguida, no" }] }] }
 
 noncomputable def c_lei_6015_1973_148 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 148, "148", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 148, "148", "", none⟩, rules := [{ kind := .duty, who := "interessado", what := "verter e registrar tradução para efeitos legais", quote := "Para produzirem efeitos legais no País" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 148, "148", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 148, "148", "pu", some 0⟩, rules := [{ kind := .duty, who := "interessado", what := "traduzir títulos estrangeiros para registro resumido", quote := "deverão ser sempre traduzidos." }] }] }
 
 noncomputable def c_lei_6015_1973_149 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 149, "149", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 149, "149", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 149, "149", "", none⟩, rules := [{ kind := .duty, who := "oficial ou servidores referidos", what := "fazer referência ao número de ordem no protocolo, datando e rubricando", when := "concluídos lançamentos nos livros respectivos", refs := [⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 144, "142", "p1", some 0⟩], quote := "será feita, nas anotações do protocolo," }] }] }
 
 noncomputable def c_lei_6015_1973_150 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 150, "150", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 150, "150", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 150, "150", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 150, "150", "", none⟩, rules := [{ kind := .procedure, who := "oficial de registro", what := "fazer apontamento no protocolo seguida e imediatamente", quote := "O apontamento do título, documento ou papel" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 150, "150", "pu", some 0⟩, rules := [{ kind := .procedure, who := "oficial de registro", what := "traçar linha horizontal separando apontamentos e lavrar termo de encerramento diário", when := "fim do expediente diário", quote := "será traçada uma linha horizontal, separando-o" }] }] }
 
 noncomputable def c_lei_6015_1973_151 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 151, "151", "", none⟩, lo := 0, hi := 0,
@@ -656,13 +657,13 @@ noncomputable def c_lei_6015_1973_153 : Coverage :=
 noncomputable def c_lei_6015_1973_154 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 154, "154", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 154, "154", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 154, "154", "", none⟩, rules := [{ kind := .duty, who := "oficial de registro", what := "mencionar títulos com registros adiados e respectivos motivos no encerramento", when := "ao findar a hora regulamentar", quote := "deverão ser mencionados, pelos respectivos números," }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 154, "154", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "oficial de registro de títulos e documentos", what := "admitir nova apresentação após hora regulamentar", quote := "nenhuma nova apresentação será admitida depois" }] }] }
 
 noncomputable def c_lei_6015_1973_155 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 155, "155", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 155, "155", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 155, "155", "", none⟩, rules := [{ kind := .duty, who := "oficial de registro", what := "mencionar circunstância no lançamento posterior e fazer referências recíprocas no protocolo", cond := ["registro por extrato e integral simultâneos"], quote := "mencionar-se-á essa circunstância no lançamento" }] }] }
 
 noncomputable def c_lei_6015_1973_156 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 15, "lei-6015-1973", some 156, "156", "", none⟩, lo := 0, hi := 1,

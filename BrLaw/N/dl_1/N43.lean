@@ -409,7 +409,7 @@ noncomputable def c_dl_1608_1939_502 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 502, "503", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 502, "503", "", none⟩, rules := [{ kind := .procedure, who := "juiz", what := "vender bens indivisíveis partilhando o preço salvo adjudicação ou condomínio", refs := [⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 703, "704", "", none⟩], quote := "bens não susceptíveis de divisão" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 502, "503", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 502, "503", "pu", some 0⟩, rules := [{ kind := .procedure, who := "juiz", what := "marca dia e cita interessados para licitação", cond := ["adjudicação requerida por 2 ou mais sem acordo"], quote := "o juiz marcará dia e mandará" }] }] }
 
 noncomputable def c_dl_1608_1939_503 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 503, "504", "", none⟩, lo := 0, hi := 4,

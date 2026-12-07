@@ -63,8 +63,8 @@ noncomputable def c_dl_3672_1941_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 672, "dl-3672-1941", some 6, "7", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 672, "dl-3672-1941", some 6, "7", "", none⟩, rules := [{ kind := .duty, who := "responsáveis por obras", what := "executar trabalhos necessários para eliminar causas de insalubridade", quote := "serão os responsáveis intimados a executar os" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 672, "dl-3672-1941", some 6, "7", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_3.cat, 672, "dl-3672-1941", some 6, "7", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 672, "dl-3672-1941", some 6, "7", "p1", some 0⟩, rules := [{ kind := .penalty, who := "responsáveis", what := "pagar multa de quinhentos réis a dois mil réis", cond := ["descumpridas as exigências feitas"], amt := "500$0 a 2:000$0", quote := "passíveis da multa de 500&0" }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 672, "dl-3672-1941", some 6, "7", "p2", some 1⟩, rules := [{ kind := .procedure, who := "autoridade sanitária", what := "agir conforme art. 6º, parágrafo único", cond := ["tratar-se de serviços públicos"], refs := [⟨BrLaw.S.dl_3.cat, 672, "dl-3672-1941", some 5, "6", "pu", some 0⟩], quote := "agirá de acordo com o disposto" }] }] }
 
 noncomputable def c_dl_3672_1941_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 672, "dl-3672-1941", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -351,7 +351,7 @@ noncomputable def c_dl_3688_1941_13 : Coverage :=
 noncomputable def c_dl_3688_1941_14 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 14, "15", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 14, "15", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 14, "15", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 14, "15", "I", some 0⟩, rules := [{ kind := .penalty, who := "condenado por vadiagem", what := "internação em colônia ou instituto por 1 ano", amt := "mínimo de um ano", refs := [⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 58, "59", "", none⟩], quote := "o condenado por vadiagem (art. 59);" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 14, "15", "II", some 1⟩, rules := [{ kind := .penalty, who := "condenado por mendicância", what := "internação em colônia ou instituto por 1 ano", amt := "mínimo de um ano", quote := "o condenado por mendicância (art. 60" }] }] }
 
@@ -441,7 +441,7 @@ noncomputable def c_dl_3688_1941_30 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 30, "31", "", none⟩, rules := [{ kind := .penalty, who := "quem descuidar da guarda de animal perigoso", what := "prisão simples de 10 dias a 2 meses ou multa", quote := "Pena - prisão simples, de dez dias" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 30, "31", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 30, "31", "pu/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 30, "31", "pu/a", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "cumprir pena do caput por abandono ou guarda inexperiente", quote := "abandona animal de tiro, carga ou" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 30, "31", "pu/b", some 2⟩, rules := [{ kind := .penalty, who := "quem excitar ou irritar animal pondo segurança em perigo", what := "prisão simples de 10 dias a 2 meses ou multa", quote := "excita ou irrita animal" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 30, "31", "pu/c", some 3⟩, rules := [{ kind := .penalty, who := "quem conduzir animal na via pública perigosamente", what := "prisão simples de 10 dias a 2 meses ou multa", quote := "conduz animal, na via pública" }] }] }
 
@@ -470,7 +470,7 @@ noncomputable def c_dl_3688_1941_35 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 35, "36", "", none⟩, rules := [{ kind := .penalty, who := "quem deixar de colocar sinal ou obstáculo exigido", what := "prisão simples de 10 dias a 2 meses ou multa", quote := "Pena - prisão simples, de dez dias" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 35, "36", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 35, "36", "pu/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 35, "36", "pu/a", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "cumprir pena do caput por apagar ou destruir sinalização", quote := "apaga sinal luminoso, destrói ou remove" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 35, "36", "pu/b", some 2⟩, rules := [{ kind := .penalty, who := "quem remover sinal de serviço público", what := "prisão simples de 10 dias a 2 meses ou multa", quote := "remove qualquer outro sinal de" }] }] }
 
 noncomputable def c_dl_3688_1941_36 : Coverage :=
@@ -526,7 +526,7 @@ noncomputable def c_dl_3688_1941_45 : Coverage :=
 noncomputable def c_dl_3688_1941_46 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 46, "47", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 46, "47", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 46, "47", "", none⟩, rules := [{ kind := .penalty, who := "infrator", what := "cumprir prisão simples de quinze dias a três meses ou multa", amt := "500$000 a 5:000$000", quote := "prisão simples, de quinze dias a" }] }] }
 
 noncomputable def c_dl_3688_1941_47 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 688, "dl-3688-1941", some 47, "48", "", none⟩, lo := 0, hi := 0,
@@ -701,7 +701,7 @@ noncomputable def c_dl_3689_1941_4 : Coverage :=
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "VIII", some 7⟩, rules := [{ kind := .power, who := "juiz das garantias", what := "prorrogar prazo de duração do inquérito de investigado preso", refs := [⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "p2", some 24⟩], quote := "prorrogar o prazo de duração do" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "IX", some 8⟩, rules := [{ kind := .power, who := "juiz das garantias", what := "determinar o trancamento do inquérito policial sem fundamento razoável", quote := "determinar o trancamento do inquérito policial" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "X", some 9⟩, rules := [{ kind := .power, who := "juiz das garantias", what := "requisitar documentos, laudos e informações ao delegado de polícia", quote := "requisitar documentos, laudos e informações ao" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "XI", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "XI", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "XI/a", some 11⟩, rules := [{ kind := .power, who := "juiz das garantias", what := "decidir sobre interceptação de comunicações", quote := "interceptação telefônica, do fluxo de comunicações" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "XI/b", some 12⟩, rules := [{ kind := .power, who := "juiz das garantias", what := "decidir sobre afastamento de sigilos fiscal, bancário, de dados e telefônico", quote := "afastamento dos sigilos fiscal, bancário, de" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 4, "3-B", "XI/c", some 13⟩, rules := [{ kind := .power, who := "juiz das garantias", what := "decidir sobre busca e apreensão domiciliar", quote := "busca e apreensão domiciliar" }] },

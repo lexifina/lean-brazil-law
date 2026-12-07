@@ -120,7 +120,7 @@ noncomputable def c_lei_10406_2002_473 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 473, "470", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 473, "470", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 473, "470", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 473, "470", "I", some 0⟩, rules := [{ kind := .effect, who := "contrato", what := "é eficaz só entre contratantes originários", cond := ["não indicação ou recusa do nomeado"], quote := "se não houver indicação de pessoa" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 473, "470", "II", some 1⟩, rules := [{ kind := .effect, who := "contratantes originários", what := "eficácia restrita a eles se nomeado insolvente desconhecido", quote := "se a pessoa nomeada era insolvente" }] }] }
 
 noncomputable def c_lei_10406_2002_474 : Coverage :=
@@ -257,7 +257,7 @@ noncomputable def c_lei_10406_2002_501 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 501, "496", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 501, "496", "", none⟩, rules := [{ kind := .effect, who := "venda de ascendente a descendente", what := "ser anulável", exc := ["outros descendentes e cônjuge expressamente consentirem"], quote := "É anulável a venda de ascendente" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 501, "496", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 501, "496", "pu", some 0⟩, rules := [{ kind := .exemption, who := "alienante", what := "dispensado do consentimento do cônjuge", cond := ["regime de separação obrigatória de bens"], quote := "dispensa-se o consentimento do cônjuge" }] }] }
 
 noncomputable def c_lei_10406_2002_502 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 502, "497", "", none⟩, lo := 0, hi := 5,
@@ -435,7 +435,7 @@ noncomputable def c_lei_10406_2002_534 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 534, "529", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 534, "529", "", none⟩, rules := [{ kind := .effect, who := "entrega de títulos e documentos", what := "substituir a tradição da coisa na venda sobre documentos", quote := "a tradição da coisa é substituída" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 534, "529", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 534, "529", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "comprador", what := "recusar pagamento por defeito da coisa", cond := ["documentação em ordem"], exc := ["defeito já houver sido comprovado"], quote := "não pode o comprador recusar o" }] }] }
 
 noncomputable def c_lei_10406_2002_535 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 535, "530", "", none⟩, lo := 0, hi := 0,

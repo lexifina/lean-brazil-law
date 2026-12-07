@@ -669,7 +669,7 @@ noncomputable def c_lei_14344_2022_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 344, "lei-14344-2022", some 1, "2", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 344, "lei-14344-2022", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 344, "lei-14344-2022", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 344, "lei-14344-2022", some 1, "2", "I", some 0⟩, rules := [{ kind := .definition, who := "violência doméstica e familiar contra criança e adolescente", what := "ação ou omissão lesiva no domicílio ou residência", quote := "no âmbito do domicílio ou" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 344, "lei-14344-2022", some 1, "2", "II", some 1⟩, rules := [{ kind := .definition, who := "violência doméstica e familiar contra criança e adolescente", what := "ação ou omissão lesiva no âmbito da família", quote := "no âmbito da família, compreendida como" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 344, "lei-14344-2022", some 1, "2", "III", some 2⟩, rules := [{ kind := .definition, who := "violência doméstica e familiar contra criança e adolescente", what := "ação ou omissão lesiva em relação doméstica familiar", quote := "em qualquer relação doméstica e familiar" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 344, "lei-14344-2022", some 1, "2", "pu", some 3⟩, rules := [{ kind := .procedure, who := "aplicador da lei", what := "observar definições da Lei nº 13.431/2017 para caracterização", refs := [⟨BrLaw.S.lei_14.cat, 344, "lei-14344-2022", some 1, "2", "", none⟩], quote := "deverão ser observadas as definições estabelecidas" }] }] }

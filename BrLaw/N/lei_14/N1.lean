@@ -273,19 +273,19 @@ noncomputable def c_lei_14020_2020_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "alterar art. 2º da Lei 10101/2000", refs := [⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "", none⟩, ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 1, "2", "", none⟩], quote := "passa a vigorar com a seguinte" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p3-A", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p5", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p5/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p5/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p6", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p7", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p7/I", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p7/II", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p8", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p8/I", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p8/II", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p9", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p10", some 12⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p3-A", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p5", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p5/I", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p5/II", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p6", some 4⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p7", some 5⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p7/I", some 6⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p7/II", some 7⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p8", some 8⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p8/I", some 9⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p8/II", some 10⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p9", some 11⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 31, "32", "p10", some 12⟩, rules := [] }] }
 
 noncomputable def c_lei_14020_2020_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 20, "lei-14020-2020", some 32, "33", "", none⟩, lo := 0, hi := 0,
@@ -553,7 +553,7 @@ noncomputable def c_lei_14024_2020_2 : Coverage :=
 noncomputable def c_lei_14025_2020_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 25, "lei-14025-2020", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 25, "lei-14025-2020", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 25, "lei-14025-2020", some 1, "2", "", none⟩, rules := [{ kind := .duty, who := "Sebrae", what := "destinar recursos ao Fundo de Aval", when := "competências de abril a junho de 2020", amt := "no mínimo 50%", refs := [⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 7, "8", "p3", some 2⟩], quote := "destinará ao Fundo de Aval às" }] }] }
 
 noncomputable def c_lei_14025_2020_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 25, "lei-14025-2020", some 2, "3", "", none⟩, lo := 0, hi := 0,

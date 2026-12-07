@@ -138,8 +138,8 @@ noncomputable def c_dl_2848_1940_417 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 417, "359-A", "", none⟩, rules := [{ kind := .penalty, who := "quem contrata operação de crédito sem autorização", what := "reclusão", amt := "de 1 a 2 anos", quote := "reclusão, de 1 (um) a 2 (dois) anos." }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 417, "359-A", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 417, "359-A", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 417, "359-A", "pu/II", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 417, "359-A", "pu/I", some 1⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão de 1 a 2 anos", amt := "1 a 2 anos", quote := "com inobservância de limite, condição ou" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 417, "359-A", "pu/II", some 2⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão de 1 a 2 anos", amt := "1 a 2 anos", quote := "quando o montante da dívida consolidada" }] }] }
 
 noncomputable def c_dl_2848_1940_418 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 418, "359-B", "", none⟩, lo := 0, hi := 0,
@@ -309,7 +309,7 @@ noncomputable def c_dl_2865_1940_3 : Coverage :=
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 3, "4", "c", some 2⟩, rules := [{ kind := .power, who := "administração do IPASE", what := "requisitar passagens e transportes em serviço", quote := "poderá requisitar transportes marítimos, ferroviários" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 3, "4", "d", some 3⟩, rules := [{ kind := .effect, who := "dívidas e obrigações passivas do IPASE", what := "aplicação dos prazos prescricionais da Fazenda Nacional", quote := "são extensivos às suas obrigações" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 3, "4", "e", some 4⟩, rules := [{ kind := .exemption, who := "operações de crédito e seguro do IPASE", what := "isenção do imposto de selo", quote := "estão isentos do imposto de selo" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 3, "4", "f", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 3, "4", "f", some 5⟩, rules := [{ kind := .exemption, who := "livros e documentos do IPASE e papéis firmados", what := "isenção do imposto de selo estendida aos atos correlatos", quote := "privilégio anterior abrange livros e" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 3, "4", "g", some 6⟩, rules := [{ kind := .exemption, who := "operações imobiliárias do IPASE", what := "isenção de impostos conferida à Fazenda", quote := "lhe é conferida a isenção de impostos" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 3, "4", "h", some 7⟩, rules := [{ kind := .permission, who := "IPASE", what := "adquirir bens da União sem hasta pública", quote := "poderá adquirir, por compra ou permuta" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 3, "4", "i", some 8⟩, rules := [{ kind := .right, who := "IPASE e seus procuradores", what := "gozar da via executiva fiscal da União", quote := "ser-lhe-á assegurada a via executiva fiscal" }] },
@@ -386,8 +386,10 @@ noncomputable def c_dl_2865_1940_14 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "", none⟩, rules := [{ kind := .duty, who := "IPASE", what := "gerir negócios através dos órgãos especificados", quote := "A gestão dos negócios do IPASE" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "I", some 0⟩, rules := [{ kind := .establishment, who := "IPASE", what := "institui Órgãos Centrais, Coordenador e Executivos", quote := "Orgãos Centrais Orgão Coordenador: Orgãos" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "I/a", some 1⟩, rules := [{ kind := .effect, who := "órgãos executivos", what := "subordinar-se diretamente ao presidente", quote := "subordinados diretamente ao presidente" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "I/b", some 2⟩, rules := [{ kind := .effect, who := "órgãos executivos", what := "subordinar-se aos Serviços Gerais de Administração", quote := "subordinados ao diretor dos Serviços Gerais" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "I/a", some 1⟩, rules := [{ kind := .effect, who := "órgãos executivos", what := "subordinar-se diretamente ao presidente", quote := "subordinados diretamente ao presidente" },
+        { kind := .establishment, who := "IPASE", what := "institui órgãos centrais subordinados diretamente ao presidente", quote := "subordinados diretamente ao presidente" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "I/b", some 2⟩, rules := [{ kind := .effect, who := "órgãos executivos", what := "subordinar-se aos Serviços Gerais de Administração", quote := "subordinados ao diretor dos Serviços Gerais" },
+        { kind := .establishment, who := "IPASE", what := "institui órgãos subordinados ao diretor dos Serviços Gerais de Administração", quote := "subordinados ao diretor dos Serviços Gerais" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "I/c", some 3⟩, rules := [{ kind := .effect, who := "órgãos executivos", what := "subordinar-se ao Departamento de Previdência", quote := "subordinados ao diretor do Departamento de" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "I/d", some 4⟩, rules := [{ kind := .effect, who := "órgãos executivos", what := "subordinar-se ao Departamento de Assistência", quote := "subordinados ao diretor do Departamento de" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 14, "15", "I/a", some 5⟩, rules := [], read := false },
@@ -449,7 +451,7 @@ noncomputable def c_dl_2865_1940_21 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 21, "22", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 21, "22", "", none⟩, rules := [{ kind := .power, who := "presidente do IPASE", what := "escolher e nomear procurador em comissão", quote := "dirigida por um procurador, escolhido e" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 21, "22", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 21, "22", "pu", some 0⟩, rules := [{ kind := .power, who := "presidente do IPASE", what := "escolher e nomear chefe da Publicidade", quote := "escolhido e nomeado em comissão" }] }] }
 
 noncomputable def c_dl_2865_1940_22 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 1346, "dl-2865-1940", some 22, "23", "", none⟩, lo := 0, hi := 0,

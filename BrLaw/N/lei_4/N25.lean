@@ -61,9 +61,9 @@ noncomputable def c_lei_4504_1964_109 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "I", some 0⟩, rules := [{ kind := .permission, who := "credor", what := "reajustar prestações e saldos devedores de lotes", quote := "lotes de terra com ou sem" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "II", some 1⟩, rules := [{ kind := .permission, who := "credor", what := "reajustar prestações e saldos devedores de máquinas", quote := "máquinas, equipamentos e implementos agrícolas, a" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "III", some 2⟩, rules := [{ kind := .permission, who := "credor", what := "reajustar prestações e saldos devedores de indústrias", quote := "instalação de indústrias de beneficiamento, para" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "p1", some 3⟩, rules := [{ kind := .procedure, who := "contratantes", what := "reajustar prestações proporcionalmente a índices anuais", quote := "O reajustamento de que trata este" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "p2", some 4⟩, rules := [{ kind := .effect, who := "contrato de venda a prazo", what := "observar prazo de até vinte, cinco ou quinze anos", quote := "limitados ao prazo máximo de vinte" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 109, "109", "p3", some 5⟩, rules := [{ kind := .exemption, who := "beneficiário", what := "não tributar correção monetária como rendimento", quote := "não constituirá rendimento tributável dos seus" }] }] }
@@ -429,7 +429,7 @@ noncomputable def c_lei_4505_1964_28 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 515, "lei-4505-1964", some 28, "29", "VIII/e", some 19⟩, rules := [{ kind := .penalty, who := "infrator residual", what := "pagar multa de Cr$ 5.000,00", amt := "Cr$ 5.000,00", quote := "os que cometerem infração desta" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 515, "lei-4505-1964", some 28, "29", "p1", some 20⟩, rules := [{ kind := .definition, who := "imposto devido do inciso I", what := "estimativa feita pelo contribuinte ou apuração fiscal", quote := "Para efeito de aplicação da" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 515, "lei-4505-1964", some 28, "29", "p2", some 21⟩, rules := [{ kind := .penalty, who := "infrator doloso do inciso II", what := "pagar multa de 20 vezes imposto", amt := ">= Cr$ 50.000,00", quote := "No caso do inciso II," }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 515, "lei-4505-1964", some 28, "29", "p3", some 22⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 515, "lei-4505-1964", some 28, "29", "p3", some 22⟩, rules := [{ kind := .penalty, who := "infratores", what := "pagar multa de 20 vezes o imposto", cond := ["tratar de nota promissória ou câmbio"], quote := "a multa será, em qualquer hipótese" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 515, "lei-4505-1964", some 28, "29", "p4", some 23⟩, rules := [{ kind := .effect, who := "devedores dos incisos indicados", what := "responder solidariamente pelas multas", exc := ["dolo ou fraude"], quote := "a responsabilidade pelo pagamento das" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 515, "lei-4505-1964", some 28, "29", "p5", some 24⟩, rules := [{ kind := .penalty, who := "extraviador de imposto inapurável", what := "pagar soma dos três últimos recolhimentos", amt := ">= Cr$ 100.000,00", quote := "Não sendo possível apurar o" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 515, "lei-4505-1964", some 28, "29", "p6", some 25⟩, rules := [{ kind := .effect, who := "autoridade fiscal", what := "aplicar multa independentemente de exibição judicial", quote := "a multa será aplicada independentemente" }] },
@@ -598,7 +598,7 @@ noncomputable def c_lei_4506_1964_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 3, "4", "", none⟩, rules := [{ kind := .effect, who := "rendimentos de menores", what := "tributar conjuntamente com os de seus pais", exc := ["p1/a", "p1/b", "p1/c"], quote := "tributados conjuntamente com os seus pais" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 3, "4", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 3, "4", "p1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 3, "4", "p1/a", some 1⟩, rules := [{ kind := .exemption, who := "filhos emancipados", what := "exclusão da tributação conjunta com os pais", quote := "aos filhos emancipados" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 3, "4", "p1/b", some 2⟩, rules := [{ kind := .permission, who := "filhos de primeiro leito de binuba", what := "apresentar declaração de rendimentos em separado", cond := ["no exercício do pátrio poder"], quote := "poderão apresentar declaração em separado" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 3, "4", "p1/c", some 3⟩, rules := [{ kind := .permission, who := "filhos menores auferindo rendimento de trabalho", what := "optar pela apresentação de declaração em separado", quote := "optem pela apresentação da declaração" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 3, "4", "p2", some 4⟩, rules := [{ kind := .duty, who := "pais ou representante legal", what := "representar os menores", quote := "menores serão representados por seus pais" }] },
@@ -625,7 +625,7 @@ noncomputable def c_lei_4506_1964_6 : Coverage :=
 noncomputable def c_lei_4506_1964_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 8, "9", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 8, "9", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 8, "9", "", none⟩, rules := [{ kind := .effect, who := "limite do § 2º do art. 14 da Lei 4.357/1964", what := "ser elevado para cinquenta por cento", amt := "50%", quote := "elevado para 50% (cinqüenta por cento)" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 8, "9", "p1", some 0⟩, rules := [{ kind := .effect, who := "comissões e taxas pagas a estabelecimentos de crédito", what := "equiparar a juros para fins de abatimento", quote := "Equiparam-se a juros de dívidas pessoais" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 8, "9", "p2", some 1⟩, rules := [{ kind := .duty, who := "contribuinte", what := "individualizar e destacar investimentos na declaração", quote := "deverão figurar, individualizados e destacadamente" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 8, "9", "p4", some 3⟩, rules := [{ kind := .prohibition, who := "pessoas físicas", what := "abater despesas médicas cobertas por apólices de seguro", quote := "Não poderão ser abatidas da renda bruta" }] }] }
@@ -730,7 +730,7 @@ noncomputable def c_lei_4506_1964_18 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 18, "19", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 18, "19", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 18, "19", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 18, "19", "I/a", some 1⟩, rules := [{ kind := .permission, who := "contribuinte", what := "distribuir rendimentos acumulados por mais de um exercício", cond := ["exceder 10% de outros rendimentos", "decorrer de incapacidade financeira do devedor"], amt := "> 10%", quote := "anterior incapacidade financeira do devedor" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 18, "19", "I/b", some 2⟩, rules := [{ kind := .permission, who := "contribuinte", what := "distribuir rendimentos acumulados por mais exercícios financeiros", cond := ["serviços anteriores, exceder 10% e disputa judicial"], quote := "de disputa judicial ou administrativa sôbre" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 18, "19", "I/c", some 3⟩, rules := [{ kind := .permission, who := "profissionais liberais", what := "distribuir rendimentos acumulados por mais exercícios financeiros", cond := ["serviços anteriores, exceder 10% e previsão contratual"], quote := "de estipulação contratual prevendo o recebimento" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 18, "19", "II", some 4⟩, rules := [{ kind := .permission, who := "testamenteiro", what := "distribuir prêmios ou vintenas por mais de um exercício", cond := ["inventário não encerrar em 18 meses"], quote := "prêmios ou vintenas do testamenteiro" }] },

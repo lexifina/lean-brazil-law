@@ -351,7 +351,7 @@ noncomputable def c_lei_11898_2009_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 898, "lei-11898-2009", some 12, "13", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 898, "lei-11898-2009", some 12, "13", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 898, "lei-11898-2009", some 12, "13", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 898, "lei-11898-2009", some 12, "13", "I", some 0⟩, rules := [{ kind := .effect, who := "infrator", what := "pagar multa sobre base de cálculo", cond := ["excesso for de até 20%"], amt := "50%", quote := "50% (cinqüenta por cento), na" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 898, "lei-11898-2009", some 12, "13", "II", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa sobre excesso de 20% a 50%", amt := "75%", quote := "75% (setenta e cinco por cento)" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 898, "lei-11898-2009", some 12, "13", "III", some 2⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa sobre excesso superior a 50%", amt := "100%", quote := "100% (cem por cento), na hipótese" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 898, "lei-11898-2009", some 12, "13", "p1", some 3⟩, rules := [{ kind := .effect, who := "multas", what := "aplicam-se por inobservância no período correspondente", refs := [⟨BrLaw.S.lei_11.cat, 898, "lei-11898-2009", some 12, "13", "", none⟩], quote := "aplicam-se por inobservância do limite" }] },
@@ -483,7 +483,7 @@ noncomputable def c_lei_11901_2009_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 901, "lei-11901-2009", some 7, "8", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 901, "lei-11901-2009", some 7, "8", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 901, "lei-11901-2009", some 7, "8", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 901, "lei-11901-2009", some 7, "8", "I", some 0⟩, rules := [{ kind := .penalty, who := "empresa especializada ou curso", what := "sofrer advertência", cond := ["infringir disposições desta Lei"], quote := "advertência" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 901, "lei-11901-2009", some 7, "8", "III", some 2⟩, rules := [{ kind := .penalty, who := "infrator", what := "proibição temporária de funcionamento", quote := "proibição temporária de funcionamento" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 901, "lei-11901-2009", some 7, "8", "IV", some 3⟩, rules := [{ kind := .penalty, who := "infrator", what := "cancelamento da autorização e registro", quote := "cancelamento da autorização e registro para" }] }] }
 
@@ -649,7 +649,7 @@ noncomputable def c_lei_11904_2009_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 15, "16", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 15, "16", "", none⟩, rules := [{ kind := .prohibition, who := "pessoal técnico dos museus públicos", what := "participar de comercialização de bens culturais", quote := "É vedada a participação direta ou" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 15, "16", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 15, "16", "pu", some 0⟩, rules := [{ kind := .permission, who := "funcionários em serviço nos museus", what := "realizar avaliação para fins comerciais", exc := ["fora de uso interno, interesse científico ou pedido público"], quote := "Atividades de avaliação para fins comerciais" }] }] }
 
 noncomputable def c_lei_11904_2009_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 16, "17", "", none⟩, lo := 0, hi := 1,
@@ -789,7 +789,7 @@ noncomputable def c_lei_11904_2009_40 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 40, "41", "", none⟩, rules := [{ kind := .purpose, who := "proteção dos bens culturais", what := "completar-se pelo inventário nacional", quote := "proteção dos bens culturais dos museus" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 40, "41", "p1", some 0⟩, rules := [{ kind := .definition, who := "inventário nacional", what := "inserção periódica sistematizada de dados dos bens culturais", quote := "Entende-se por inventário nacional a inserção" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 40, "41", "p2", some 1⟩, rules := [{ kind := .effect, who := "inventário nacional", what := "não implicar alteração em propriedade, posse ou direito", quote := "não terá implicações na propriedade, posse" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 40, "41", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 40, "41", "p3", some 2⟩, rules := [{ kind := .power, who := "União", what := "coordenar o inventário nacional dos bens culturais dos museus", quote := "será coordenado pela União" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 40, "41", "p4", some 3⟩, rules := [{ kind := .duty, who := "museus", what := "inserir dados sobre seus bens no inventário", quote := "responsabilizar-se-ão pela inserção dos dados sobre" }] }] }
 
 noncomputable def c_lei_11904_2009_41 : Coverage :=
@@ -816,12 +816,12 @@ noncomputable def c_lei_11904_2009_44 : Coverage :=
 noncomputable def c_lei_11904_2009_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "", none⟩, lo := 0, hi := 18,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "", none⟩, rules := [{ kind := .purpose, who := "Plano Museológico", what := "definir a missão básica e a função específica na sociedade", quote := "definirá sua missão básica e sua função" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "I", some 0⟩, rules := [{ kind := .permission, who := "museu", what := "contemplar diagnóstico participativo com concurso de colaboradores externos", quote := "diagnóstico participativo da instituição, podendo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "II", some 1⟩, rules := [{ kind := .permission, who := "museu", what := "contemplar identificação de espaços e conjuntos patrimoniais sob guarda", quote := "a identificação dos espaços, bem como" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "III", some 2⟩, rules := [{ kind := .permission, who := "museu", what := "contemplar identificação dos públicos a que se destina", quote := "identificação dos públicos a quem se destina" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "IV", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "IV/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "IV/a", some 4⟩, rules := [{ kind := .permission, who := "museu", what := "detalhar Programa Institucional no Plano Museológico", quote := "Institucional;" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "IV/b", some 5⟩, rules := [{ kind := .permission, who := "museu", what := "contemplar detalhamento do Programa de Gestão de Pessoas", quote := "de Gestão de Pessoas" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "IV/c", some 6⟩, rules := [{ kind := .permission, who := "museu", what := "contemplar detalhamento do Programa de Acervos", quote := "de Acervos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 904, "lei-11904-2009", some 45, "46", "IV/d", some 7⟩, rules := [{ kind := .permission, who := "museu", what := "contemplar detalhamento do Programa de Exposições", quote := "de Exposições" }] },

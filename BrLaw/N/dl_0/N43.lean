@@ -591,7 +591,8 @@ noncomputable def c_dl_756_1969_67 : Coverage :=
 noncomputable def c_dl_756_1969_68 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1494, "dl-756-1969", some 68, "69", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 1494, "dl-756-1969", some 68, "69", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1494, "dl-756-1969", some 68, "69", "", none⟩, rules := [{ kind := .commencement, who := "Decreto-lei nº 756/1969", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de" },
+        { kind := .revocation, who := "disposições em contrário", what := "revogadas expressamente", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_dl_757_1969_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1496, "dl-757-1969", some 0, "1", "", none⟩, lo := 0, hi := 0,

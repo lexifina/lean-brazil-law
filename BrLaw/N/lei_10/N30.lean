@@ -4,6 +4,7 @@ import BrLaw.S.lc_0
 import BrLaw.S.lei_10
 import BrLaw.S.lei_11
 import BrLaw.S.lei_7
+import BrLaw.S.lei_8
 import BrLaw.S.lei_9
 import BrLaw.S.mp_2
 
@@ -503,7 +504,7 @@ noncomputable def c_lei_10486_2002_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 486, "lei-10486-2002", some 39, "39", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 486, "lei-10486-2002", some 39, "39", "", none⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "obedecer à ordem de preferência do art. 37 na habilitação", refs := [⟨BrLaw.S.lei_10.cat, 486, "lei-10486-2002", some 37, "37", "", none⟩], quote := "A habilitação dos beneficiários obedecerá à" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 486, "lei-10486-2002", some 39, "39", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 486, "lei-10486-2002", some 39, "39", "p1", some 0⟩, rules := [{ kind := .effect, who := "beneficiário", what := "ser habilitado com pensão integral ou repartida igualmente", exc := ["p2"], quote := "O beneficiário será habilitado com" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 486, "lei-10486-2002", some 39, "39", "p2", some 1⟩, rules := [{ kind := .effect, who := "pai inválido e mãe separados", what := "dividir igualmente a pensão militar", quote := "Se o contribuinte deixar pai inválido e" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 486, "lei-10486-2002", some 39, "39", "p3", some 2⟩, rules := [{ kind := .right, who := "pensionista judiciária", what := "continuar recebendo alimentos conforme os valores fixados na decisão judicial", quote := "Havendo pensionista judiciária, a pensão alimentícia" }] }] }
 
@@ -716,7 +717,7 @@ noncomputable def c_lei_10505_2002_1 : Coverage :=
 noncomputable def c_lei_10506_2002_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 506, "lei-10506-2002", some 0, "236", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 506, "lei-10506-2002", some 0, "236", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 506, "lei-10506-2002", some 0, "236", "", none⟩, rules := [{ kind := .amendment, who := "Congresso Nacional", what := "altera o caput do art. 16 da Lei 8935/1994", refs := [⟨BrLaw.S.lei_8.cat, 935, "lei-8935-1994", some 17, "16", "", none⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 263, "236", "", none⟩], quote := "Altera o art. 16 da" }] }] }
 
 noncomputable def c_lei_10508_2002_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 508, "lei-10508-2002", some 0, "1", "", none⟩, lo := 0, hi := 0,

@@ -254,7 +254,7 @@ noncomputable def c_lei_14173_2021_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 173, "lei-14173-2021", some 11, "12", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 173, "lei-14173-2021", some 11, "12", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 173, "lei-14173-2021", some 11, "12", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 173, "lei-14173-2021", some 11, "12", "II", some 1⟩, rules := [{ kind := .revocation, who := "poder público", what := "revogar art. 10 da Lei 11934/2009", quote := "art. 10 da Lei nº 11.934" }] }] }
 
 noncomputable def c_lei_14173_2021_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 173, "lei-14173-2021", some 12, "13", "", none⟩, lo := 0, hi := 4,
@@ -316,16 +316,16 @@ noncomputable def c_lei_14176_2021_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 4, "5", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 4, "5", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 4, "5", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 4, "5", "I", some 0⟩, rules := [{ kind := .revocation, who := "poder público", what := "revogar dispositivo da LOAS", quote := "inciso I do § 3º do art. 20" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 4, "5", "II", some 1⟩, rules := [{ kind := .revocation, who := "poder público", what := "revogar dispositivo da LOAS", quote := "art. 20-A" }] }] }
 
 noncomputable def c_lei_14176_2021_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 5, "6", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 5, "6", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 5, "6", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 5, "6", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 5, "6", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 5, "6", "II", some 1⟩, rules := [{ kind := .commencement, who := "poder público", what := "entrar em vigor em data especificada", when := "2021-10-01", refs := [⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 1, "2", "", none⟩], quote := "em 1º de outubro de 2021" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 5, "6", "III", some 2⟩, rules := [{ kind := .commencement, who := "poder público", what := "entrar em vigor na data da publicação", quote := "na data de sua publicação, quanto aos demais" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 176, "lei-14176-2021", some 5, "6", "pu", some 3⟩, rules := [{ kind := .effect, who := "Poder Executivo", what := "condicionar ampliação de renda a decreto com requisitos fiscais", refs := [⟨BrLaw.S.lei_8.cat, 742, "lei-8742-1993", some 26, "20", "p11-A", some 19⟩], quote := "fica condicionada a decreto regulamentador do" }] }] }
 
 noncomputable def c_lei_14177_2021_0 : Coverage :=
@@ -342,8 +342,8 @@ noncomputable def c_lei_14179_2021_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 179, "lei-14179-2021", some 3, "4", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 179, "lei-14179-2021", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 179, "lei-14179-2021", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 179, "lei-14179-2021", some 3, "4", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 179, "lei-14179-2021", some 3, "4", "I", some 0⟩, rules := [{ kind := .revocation, who := "poder público", what := "revogar dispositivo sobre contribuição previdenciária rural", quote := "inciso III do caput do art. 10" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 179, "lei-14179-2021", some 3, "4", "II", some 1⟩, rules := [{ kind := .revocation, who := "poder público", what := "revogar dispositivo do Código Civil sobre penhor", quote := "art. 1.463 da Lei nº 10.406" }] }] }
 
 noncomputable def c_lei_14179_2021_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 179, "lei-14179-2021", some 4, "5", "", none⟩, lo := 0, hi := 0,
@@ -790,7 +790,7 @@ noncomputable def c_lei_14184_2021_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 184, "lei-14184-2021", some 1, "2", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "acrescer artigos à Lei nº 11.508/2007", quote := "passa a vigorar acrescida dos seguintes arts." }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 184, "lei-14184-2021", some 1, "2", "I", some 0⟩, rules := [{ kind := .permission, who := "empresa prestadora de serviços vinculados", what := "usufruir do regime da ZPE", cond := ["possuir vínculo contratual com empresa industrial autorizada"], quote := "vínculo contratual com empresa industrial autorizada" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 184, "lei-14184-2021", some 1, "2", "II", some 1⟩, rules := [{ kind := .permission, who := "empresa prestadora de serviços vinculados", what := "usufruir do regime da ZPE", cond := ["possuir projeto aprovado pelo CZPE"], quote := "projeto aprovado pelo CZPE" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 184, "lei-14184-2021", some 1, "2", "p1", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 184, "lei-14184-2021", some 1, "2", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 184, "lei-14184-2021", some 1, "2", "p2", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 184, "lei-14184-2021", some 1, "2", "p2/I", some 4⟩, rules := [{ kind := .definition, who := "serviços beneficiados", what := "serviços de Pesquisa e Desenvolvimento (P&D)", quote := "serviços de Pesquisa e Desenvolvimento (P&D)" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 184, "lei-14184-2021", some 1, "2", "p2/II", some 5⟩, rules := [{ kind := .definition, who := "serviços beneficiados", what := "serviços de engenharia e arquitetura", quote := "serviços de engenharia e arquitetura" }] },

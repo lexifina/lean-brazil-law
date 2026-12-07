@@ -157,7 +157,7 @@ noncomputable def c_dl_1634_1978_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1264, "dl-1634-1978", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1264, "dl-1634-1978", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1264, "dl-1634-1978", some 0, "1", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1264, "dl-1634-1978", some 0, "1", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1264, "dl-1634-1978", some 0, "1", "b", some 1⟩, rules := [{ kind := .exemption, who := "indústria autoprodutora com vapor para aproveitamento industrial", what := "isenta de empréstimo compulsório em favor da ELETROBRÁS", quote := "o vapor produzido pelas turbinas de" }] }] }
 
 noncomputable def c_dl_1634_1978_1 : Coverage :=
@@ -231,7 +231,7 @@ noncomputable def c_dl_1641_1978_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1278, "dl-1641-1978", some 7, "7", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1278, "dl-1641-1978", some 7, "7", "", none⟩, rules := [{ kind := .effect, who := "rendimentos reais de títulos com correção prefixada", what := "sujeitos ao IRRF exclusivo à alíquota de 50%", when := "a partir de 1º de janeiro de 1979", amt := "50%", quote := "sujeitos à incidência do imposto de" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1278, "dl-1641-1978", some 7, "7", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1278, "dl-1641-1978", some 7, "7", "p1", some 0⟩, rules := [{ kind := .definition, who := "rendimento real", what := "vinte por cento do rendimento nominal total do título", amt := "20%", quote := "Considera-se rendimento real 20%" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1278, "dl-1641-1978", some 7, "7", "p2", some 1⟩, rules := [{ kind := .power, who := "Conselho Monetário Nacional", what := "alterar o percentual de rendimento real de que trata o p1", quote := "poderá alterar, em função dos prazos" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1278, "dl-1641-1978", some 7, "7", "p3", some 2⟩, rules := [{ kind := .duty, who := "corretora distribuidora ou instituição financeira", what := "reter na fonte imposto na primeira negociação do título", quote := "será, pela corretora, distribuidora ou" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1278, "dl-1641-1978", some 7, "7", "p4", some 3⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "reter IRRF sobre diferença se negociar título por valor inferior", quote := "reterá o imposto de renda na" }] },
@@ -583,7 +583,7 @@ noncomputable def c_dl_1657_1979_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1310, "dl-1657-1979", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1310, "dl-1657-1979", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "contribuinte", what := "elevar limites fixados no DL 1596", when := "a partir de 1979", amt := "Cr$ 7.800,00, Cr$ 1.224,00", refs := [⟨BrLaw.S.dl_1.cat, 1188, "dl-1596-1977", some 0, "1", "", none⟩], quote := "ficam elevados, a partir do" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1310, "dl-1657-1979", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1310, "dl-1657-1979", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "porcentagem para cálculo de crédito", what := "mantida em doze por cento", amt := "12%", refs := [⟨BrLaw.S.dl_1.cat, 1188, "dl-1596-1977", some 0, "1", "pu", some 0⟩], quote := "Fica mantida em 12%" }] }] }
 
 noncomputable def c_dl_1657_1979_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1310, "dl-1657-1979", some 1, "2", "", none⟩, lo := 0, hi := 0,

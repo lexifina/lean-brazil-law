@@ -542,7 +542,7 @@ noncomputable def c_lei_2083_1953_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 18, "19", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 18, "19", "", none⟩, rules := [{ kind := .duty, who := "juiz", what := "mandar citar responsável para justificar recusa", when := "dentro em 24 horas", quote := "mandará citar o responsável para, em" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 18, "19", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 18, "19", "pu", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "proferir decisão judicial", when := "em 24 horas seguintes", quote := "o juiz proferirá a sua" }] }] }
 
 noncomputable def c_lei_2083_1953_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 19, "20", "", none⟩, lo := 0, hi := 0,
@@ -713,7 +713,7 @@ noncomputable def c_lei_2083_1953_44 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 44, "45", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 44, "45", "", none⟩, rules := [{ kind := .procedure, who := "juiz", what := "relatar o processo sem manifestar opinião", quote := "fará breve relatório do processo, expondo" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 44, "45", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 44, "45", "p1", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "conceder a palavra sucessivamente a acusador e defensor", when := "após o relatório", quote := "Em seguida dará a palavra" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 44, "45", "p2", some 1⟩, rules := [{ kind := .right, who := "partes ou jurado", what := "requerer leitura de peças e oitiva testemunhal", when := "antes de iniciados os debates", quote := "qualquer das partes ou qualquer jurado" }] }] }
 
 noncomputable def c_lei_2083_1953_45 : Coverage :=
@@ -768,7 +768,8 @@ noncomputable def c_lei_2083_1953_53 : Coverage :=
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "", none⟩, rules := [{ kind := .procedure, who := "autoridade administrativa", what := "apreender exemplares e remeter um ao MP", when := "em vinte e quatro horas", quote := "procederá imediatamente à apreensão dos exemplares" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "p1", some 0⟩, rules := [{ kind := .duty, who := "Ministério Público", what := "pedir citação e requerer diligências", when := "no prazo de cinco dias", quote := "Ministério Público, no prazo de cinco" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "p2", some 1⟩, rules := [{ kind := .right, who := "citados", what := "apresentar defesa escrita e requerer diligências", when := "no prazo de cinco dias", quote := "apresentar defesa escrita requerendo diligências" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "p3", some 2⟩, rules := [{ kind := .duty, who := "juiz", what := "deferir diligências indispensáveis e decidir após ouvir partes", when := "ouvidas as partes no prazo de três dias", quote := "deferirá as diligências indispensáveis ao esclarecimento" },
+        { kind := .right, who := "partes", what := "interpor apelação da sentença no prazo e forma legais", quote := "Da sentença caberá apelação no prazo" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "p4", some 3⟩, rules := [{ kind := .duty, who := "autoridade administrativa", what := "devolver exemplares apreendidos sob fiscalização judicial", cond := ["não reconhecidos os motivos da apreensão"], quote := "devolverá os exemplares apreendidos, sob" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "p5", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "p5/a", some 5⟩, rules := [{ kind := .procedure, who := "juiz competente", what := "destinar exemplares para destruição", cond := ["reconhecida ocorrência dos fatos incriminados"], quote := "exemplares serão confiados à autoridade administrativa" }] },
@@ -779,7 +780,7 @@ noncomputable def c_lei_2083_1953_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 54, "55", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 54, "55", "", none⟩, rules := [{ kind := .power, who := "autoridade administrativa", what := "suspender impressão, circulação e distribuição do periódico", cond := ["reincidência na transgressão do art. 53"], refs := [⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 52, "53", "", none⟩, ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "", none⟩], quote := "determinar a suspensão da impressão, circulação" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 54, "55", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 54, "55", "p1", some 0⟩, rules := [{ kind := .power, who := "autoridade administrativa", what := "adotar medidas como fechamento e apreensão sucessiva", cond := ["não cumprida a suspensão determinada"], quote := "adotará as medidas necessárias à observância" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 54, "55", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juízo", what := "apreciar a suspensão em conjunto com apreensão", refs := [⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 52, "53", "", none⟩, ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "", none⟩], quote := "suspensão do jornal ou periódico prevista" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 54, "55", "p3", some 2⟩, rules := [{ kind := .duty, who := "autoridade administrativa", what := "levantar suspensão e sustar medidas asseguratórias", cond := ["não reconhecidos motivos na primeira instância"], refs := [⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 53, "54", "p4", some 3⟩], quote := "autoridade administrativa, observado o disposto no" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 87, "lei-2083-1953", some 54, "55", "p4", some 3⟩, rules := [] },

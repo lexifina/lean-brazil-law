@@ -221,7 +221,8 @@ noncomputable def c_dl_891_1938_61 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1762, "dl-891-1938", some 61, "63", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1762, "dl-891-1938", some 61, "63", "", none⟩, rules := [{ kind := .duty, who := "autoridades sanitárias e policiais", what := "prestar auxílio recíproco nas diligências necessárias", quote := "prestarão auxilio recíproco nas diligências" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1762, "dl-891-1938", some 61, "63", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1762, "dl-891-1938", some 61, "63", "pu", some 0⟩, rules := [{ kind := .duty, who := "autoridades sanitárias e policiais", what := "conduzir investigações sob sigilo até encerramento e remessa a juízo", quote := "investigações procedidas por essas autoridades serão feitas" },
+        { kind := .prohibition, who := "qualquer pessoa", what := "divulgar notícia a respeito das investigações", when := "até remessa dos autos a juízo", quote := "não podendo até então ser divulgada qualquer" }] }] }
 
 noncomputable def c_dl_891_1938_62 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1762, "dl-891-1938", some 62, "64", "", none⟩, lo := 0, hi := 0,

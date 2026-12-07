@@ -77,7 +77,7 @@ noncomputable def c_dl_4073_1942_57 : Coverage :=
 noncomputable def c_dl_4073_1942_58 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 58, "59", "", none⟩, lo := 0, hi := 8,
     items := [
-      { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 58, "59", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 58, "59", "", none⟩, rules := [{ kind := .definition, who := "escolas equiparadas e reconhecidas", what := "modalidades de estabelecimentos de ensino industrial e técnico", quote := "Alem das escolas industriais" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 58, "59", "p1", some 0⟩, rules := [{ kind := .definition, who := "escolas equiparadas", what := "escolas estaduais ou distritais autorizadas pelo Governo Federal", quote := "Equiparadas serão as escolas industriais ou" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 58, "59", "p2", some 1⟩, rules := [{ kind := .definition, who := "escolas reconhecidas", what := "escolas municipais ou privadas autorizadas pelo Governo Federal", quote := "Reconhecidas serão as escolas industriais ou" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 71, "dl-4073-1942", some 58, "59", "p3", some 2⟩, rules := [{ kind := .duty, who := "poder público concedente", what := "verificar previamente condições de eficiência para equiparação ou reconhecimento", quote := "Conceder-se-á a equiparação ou o reconhecimento," }] },

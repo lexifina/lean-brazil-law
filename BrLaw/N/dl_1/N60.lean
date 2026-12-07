@@ -118,7 +118,7 @@ noncomputable def c_dl_1831_1939_78 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1655, "dl-1831-1939", some 78, "79", "", none⟩, rules := [{ kind := .procedure, who := "fiscal", what := "avaliar maquinário apreendido e fazer constar do auto", quote := "avaliação será feita pelo fiscal e" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1655, "dl-1831-1939", some 78, "79", "p1", some 0⟩, rules := [{ kind := .right, who := "autuado", what := "impugnar avaliação feita pelo fiscal", quote := "autuado poderá impugnar a avaliação" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1655, "dl-1831-1939", some 78, "79", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1655, "dl-1831-1939", some 78, "79", "p2", some 1⟩, rules := [{ kind := .power, who := "órgão julgador", what := "Determinar nova avaliação por duas pessoas idôneas", when := "impugnada a avaliação", quote := "poderá determinar a realização de nova" }] }] }
 
 noncomputable def c_dl_1831_1939_79 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1655, "dl-1831-1939", some 79, "80", "", none⟩, lo := 0, hi := 2,
@@ -204,7 +204,7 @@ noncomputable def c_dl_1831_1980_8 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 8, "9", "", none⟩, rules := [{ kind := .effect, who := "categoria de Inspetor Sanitário", what := "fica estruturada na forma do Anexo IV", quote := "fica estruturada na forma constante do Anexo IV" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 8, "9", "p1", some 0⟩, rules := [{ kind := .power, who := "Governador do Distrito Federal", what := "localizar por decreto servidores da categoria de Inspetor Sanitário", quote := "serão localizados, inclusive com mudança de classe" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 8, "9", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 8, "9", "p2", some 1⟩, rules := [{ kind := .effect, who := "aposentados", what := "ter proventos revistos com base na estrutura do artigo", quote := "servirá de base para a revisão" }] }] }
 
 noncomputable def c_dl_1831_1980_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 9, "10", "", none⟩, lo := 0, hi := 0,
@@ -215,7 +215,7 @@ noncomputable def c_dl_1831_1980_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 10, "11", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 10, "11", "", none⟩, rules := [{ kind := .exemption, who := "servidor da Administração Direta ou Autarquias do DF", what := "é dispensado de limite de idade para inscrição em concurso", refs := [⟨BrLaw.S.lei_6.cat, 700, "lei-6700-1979", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_6.cat, 700, "lei-6700-1979", some 2, "3", "", none⟩], quote := "Independerá de idade a inscrição do candidato" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 10, "11", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 10, "11", "pu", some 0⟩, rules := [{ kind := .effect, who := "aprovação em concurso", what := "surtir efeito apenas se mantida qualidade de servidor ativo", exc := ["posse sem qualidade de ativo", "aposentadoria concomitante"], quote := "a habilitação no concurso somente produzirá" }] }] }
 
 noncomputable def c_dl_1831_1980_11 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1656, "dl-1831-1980", some 11, "12", "", none⟩, lo := 0, hi := 0,
@@ -251,7 +251,7 @@ noncomputable def c_dl_1832_1980_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 2, "3", "", none⟩, rules := [{ kind := .effect, who := "cargos do Grupo Apoio Judiciário", what := "têm escalas de referências fixadas conforme o Anexo", quote := "serão as constantes do Anexo III mencionado" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 2, "3", "pu", some 0⟩, rules := [{ kind := .effect, who := "cargos e empregos comuns TFR e Poder Executivo", what := "ficarem distribuídos por classe conforme Anexo IV do Decreto-lei 1820/1980", quote := "ficam distribuídos por classe, na forma" }] }] }
 
 noncomputable def c_dl_1832_1980_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -262,7 +262,7 @@ noncomputable def c_dl_1832_1980_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 4, "5", "", none⟩, rules := [{ kind := .amendment, who := "Gratificação de Atividade", what := "passa a denominar-se Gratificação de Nível Superior", refs := [⟨BrLaw.S.dl_1.cat, 886, "dl-1445-1976", some 9, "10", "", none⟩, ⟨BrLaw.S.dl_1.cat, 912, "dl-1458-1976", some 4, "5", "", none⟩, ⟨BrLaw.S.dl_1.cat, 912, "dl-1458-1976", some 7, "8", "", none⟩], quote := "passa a denominar-se Gratificação de Nível Superior" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 4, "5", "pu", some 0⟩, rules := [{ kind := .right, who := "ocupante de cargo com jornada inferior a 40h", what := "receber 50% da Gratificação de Nível Superior", amt := "50%", quote := "fará jus a 50% (cinqüenta" }] }] }
 
 noncomputable def c_dl_1832_1980_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1658, "dl-1832-1980", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -648,7 +648,7 @@ noncomputable def c_dl_1841_1980_1 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1676, "dl-1841-1980", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1676, "dl-1841-1980", some 1, "2", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1676, "dl-1841-1980", some 1, "2", "I/a", some 1⟩, rules := [{ kind := .right, who := "pessoas físicas", what := "redução de 4% sobre saldo da poupança", when := "a partir do exercício de 1982", amt := "4%", quote := "4% do saldo médio anual de" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1676, "dl-1841-1980", some 1, "2", "II", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1676, "dl-1841-1980", some 1, "2", "II", some 3⟩, rules := [{ kind := .permission, who := "pessoa física", what := "deduzir do imposto de renda percentual de subscrição de ações", when := "a partir do exercício de 1982", amt := "45%", quote := "subscrição de ações do Banco do" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1676, "dl-1841-1980", some 1, "2", "III", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1676, "dl-1841-1980", some 1, "2", "III/a", some 5⟩, rules := [{ kind := .right, who := "pessoas físicas", what := "redução de 30% na subscrição garantida ao público", when := "a partir do exercício de 1982", amt := "30%", quote := "quando se tratar de emissão que" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1676, "dl-1841-1980", some 1, "2", "III/b", some 6⟩, rules := [{ kind := .right, who := "pessoas físicas", what := "redução de 10% nas demais subscrições de ações", when := "a partir do exercício de 1982", amt := "10%", quote := "nas demais hipóteses de distribuição de" }] }] }

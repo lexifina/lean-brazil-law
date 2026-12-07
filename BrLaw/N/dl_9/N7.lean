@@ -118,7 +118,7 @@ noncomputable def c_dl_9631_1946_15 : Coverage :=
 noncomputable def c_dl_9631_1946_16 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 631, "dl-9631-1946", some 16, "17", "", none⟩, lo := 0, hi := 11,
     items := [
-      { loc := ⟨BrLaw.S.dl_9.cat, 631, "dl-9631-1946", some 16, "17", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 631, "dl-9631-1946", some 16, "17", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_9.cat, 631, "dl-9631-1946", some 16, "17", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_9.cat, 631, "dl-9631-1946", some 16, "17", "b", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_9.cat, 631, "dl-9631-1946", some 16, "17", "c", some 2⟩, rules := [] },

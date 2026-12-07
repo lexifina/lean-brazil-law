@@ -155,7 +155,7 @@ noncomputable def c_lei_10742_2003_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p6", some 7⟩, rules := [{ kind := .duty, who := "CMED", what := "dar transparência e publicidade aos critérios de ajuste", refs := [⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p1", some 0⟩, ⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p2", some 1⟩], quote := "CMED dará transparência e publicidade" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p7", some 8⟩, rules := [{ kind := .procedure, who := "CMED", what := "realizar ajustes de preços anualmente", quote := "ajustes de preços ocorrerão anualmente" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p8", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p8/I", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p8/I", some 10⟩, rules := [{ kind := .effect, who := "primeiro ajuste de preços", what := "considerar o preço fabricante do medicamento em 31/08/2003", when := "março de 2004", amt := "data 31/08/2003", quote := "o preço fabricante do medicamento em" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p8/II", some 11⟩, rules := [{ kind := .procedure, who := "CMED", what := "primeiro ajuste considerar IPCA acumulado de setembro de 2003", when := "em março de 2004", quote := "IPCA acumulado a partir de" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 742, "lei-10742-2003", some 3, "4", "p9", some 12⟩, rules := [{ kind := .power, who := "Conselho de Ministros da CMED", what := "autorizar ajuste positivo ou determinar negativo", when := "em 31 de agosto de 2003", quote := "Conselho de Ministros da CMED" }] }] }
 
@@ -278,14 +278,14 @@ noncomputable def c_lei_10743_2003_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 8, "9", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 8, "9", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 8, "9", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 8, "9", "I", some 0⟩, rules := [{ kind := .penalty, who := "mercadoria", what := "perdimento se submetida a despacho sem amparo do Certificado", quote := "submetida a procedimento de despacho aduaneiro" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 8, "9", "II", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "perdimento da mercadoria na posse em zona primária sem Certificado", quote := "na posse de qualquer pessoa" }] }] }
 
 noncomputable def c_lei_10743_2003_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 9, "10", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 9, "10", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 9, "10", "I", some 0⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa de cem por cento do valor da mercadoria", amt := "100% do valor da mercadoria", scope := "zona secundária", quote := "ao comércio internacional de diamantes brutos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 743, "lei-10743-2003", some 9, "10", "II", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa de cem por cento por praticar artifício fraudulento", amt := "100% do valor da mercadoria", quote := "à prática de artifício para" }] }] }
 
 noncomputable def c_lei_10743_2003_10 : Coverage :=
@@ -641,7 +641,7 @@ noncomputable def c_lei_10762_2003_6 : Coverage :=
 noncomputable def c_lei_10762_2003_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 762, "lei-10762-2003", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 762, "lei-10762-2003", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 762, "lei-10762-2003", some 7, "8", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "alterar arts. 17 e 26 da Lei 9427/1996", refs := [⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 19, "17", "", none⟩, ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 29, "26", "", none⟩], quote := "Os arts. 17 e 26" }] }] }
 
 noncomputable def c_lei_10762_2003_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 762, "lei-10762-2003", some 8, "9", "", none⟩, lo := 0, hi := 0,
@@ -717,7 +717,7 @@ noncomputable def c_lei_10768_2003_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 0, "1", "I", some 0⟩, rules := [{ kind := .establishment, who := "ANA", what := "criar 239 cargos de Especialista em Regulação", quote := "239 (duzentos e trinta e nove) cargos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 0, "1", "II", some 1⟩, rules := [{ kind := .establishment, who := "quadro de pessoal da ANA", what := "cria cargos de Especialista em Geoprocessamento", amt := "27 cargos", scope := "quadro de pessoal da ANA", quote := "vinte e sete cargos de Especialista" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 768, "lei-10768-2003", some 0, "1", "III", some 2⟩, rules := [{ kind := .establishment, who := "quadro de pessoal da ANA", what := "cria cargos de Analista Administrativo", amt := "84 cargos", scope := "quadro de pessoal da ANA", quote := "oitenta e quatro cargos de Analista" }] }] }
 

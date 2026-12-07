@@ -632,7 +632,7 @@ noncomputable def c_lei_9279_1996_18 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 18, "19", "II", some 1⟩, rules := [{ kind := .duty, who := "depositante de pedido de patente", what := "conter relatório descritivo no pedido de patente", quote := "relatório descritivo" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 18, "19", "III", some 2⟩, rules := [{ kind := .duty, who := "depositante de pedido de patente", what := "conter reivindicações no pedido de patente", quote := "reivindicações" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 18, "19", "IV", some 3⟩, rules := [{ kind := .duty, who := "depositante de pedido de patente", what := "conter desenhos, se for o caso, no pedido de patente", quote := "desenhos, se for o caso" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 18, "19", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 18, "19", "V", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 18, "19", "VI", some 5⟩, rules := [{ kind := .duty, who := "depositante de pedido de patente", what := "conter comprovante do pagamento da retribuição de depósito", quote := "comprovante do pagamento da retribuição relativa" }] }] }
 
 noncomputable def c_lei_9279_1996_19 : Coverage :=

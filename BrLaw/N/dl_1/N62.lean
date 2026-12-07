@@ -110,7 +110,7 @@ noncomputable def c_dl_1881_1981_1 : Coverage :=
 noncomputable def c_dl_1881_1981_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1756, "dl-1881-1981", some 2, "3", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1756, "dl-1881-1981", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1756, "dl-1881-1981", some 2, "3", "", none⟩, rules := [{ kind := .establishment, who := "Reserva do FPM", what := "constituir-se por 4% dos recursos especificados", amt := "4,0%", refs := [⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 94, "91", "", none⟩], quote := "A Reserva referida no artigo anterior" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1756, "dl-1881-1981", some 2, "3", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1756, "dl-1881-1981", some 2, "3", "pu/a", some 1⟩, rules := [{ kind := .effect, who := "distribuição da Reserva", what := "utiliza fator representativo da população", quote := "fator representativo da população, assim estabelecido" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1756, "dl-1881-1981", some 2, "3", "pu/b", some 2⟩, rules := [{ kind := .effect, who := "distribuição da Reserva", what := "utiliza fator representativo do inverso da renda per capita", refs := [⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 93, "90", "", none⟩], quote := "fator representativo do inverso da renda" }] }] }
@@ -451,9 +451,9 @@ noncomputable def c_dl_1893_1981_11 : Coverage :=
 noncomputable def c_dl_1894_1981_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "p1", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "p1", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "p1/a", some 2⟩, rules := [{ kind := .effect, who := "crédito de IPI na compra de produtor-vendedor ou comerciante contribuinte", what := "equivale ao tributo constante da respectiva nota fiscal", quote := "ao montante desse tributo, constante da" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "p1/b", some 3⟩, rules := [{ kind := .effect, who := "crédito de IPI na compra de não contribuinte", what := "equivale a até tributo da última saída industrial", quote := "até o montante deste tributo que" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1782, "dl-1894-1981", some 0, "1", "p2", some 4⟩, rules := [{ kind := .prohibition, who := "produtor-vendedor", what := "fruir incentivos fiscais em exportações realizadas por outrem com seus produtos", quote := "É vedada ao produtor-vendedor a" }] }] }

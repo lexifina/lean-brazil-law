@@ -529,7 +529,7 @@ noncomputable def c_lei_2180_1954_73 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 185, "lei-2180-1954", some 73, "68", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 185, "lei-2180-1954", some 73, "68", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 185, "lei-2180-1954", some 73, "68", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 185, "lei-2180-1954", some 73, "68", "a", some 0⟩, rules := [{ kind := .procedure, who := "Tribunal Marítimo", what := "apresentar relatório no julgamento", quote := "relatório" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 185, "lei-2180-1954", some 73, "68", "b", some 1⟩, rules := [{ kind := .procedure, who := "partes", what := "sustentar sucessivamente alegações finais no julgamento", quote := "sustentação das alegações finais, sucessivamente" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 185, "lei-2180-1954", some 73, "68", "c", some 2⟩, rules := [{ kind := .procedure, who := "Tribunal Marítimo", what := "conhecer preliminares suscitadas e agravos", quote := "conhecimento das preliminares suscitadas e" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 185, "lei-2180-1954", some 73, "68", "d", some 3⟩, rules := [{ kind := .procedure, who := "Tribunal Marítimo", what := "discutir matéria em julgamento", quote := "discussão da matéria em julgamento" }] },

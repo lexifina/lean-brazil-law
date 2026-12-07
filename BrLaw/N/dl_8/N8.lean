@@ -160,7 +160,7 @@ noncomputable def c_dl_8695_1946_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 686, "dl-8695-1946", some 1, "2", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 686, "dl-8695-1946", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 686, "dl-8695-1946", some 1, "2", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 686, "dl-8695-1946", some 1, "2", "a", some 0⟩, rules := [{ kind := .effect, who := "carreiras especificadas", what := "são privativas de agrônomos ou engenheiros-agrônomos", quote := "de agrônomos ou engenheiros-agrônomos, as carreiras" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 686, "dl-8695-1946", some 1, "2", "b", some 1⟩, rules := [{ kind := .effect, who := "carreiras especificadas na alínea b", what := "privativas de veterinários ou médicos-veterinários", quote := "de veterinários ou médicos-veterinários, as carreiras" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 686, "dl-8695-1946", some 1, "2", "c", some 2⟩, rules := [{ kind := .effect, who := "carreiras especificadas na alínea c", what := "privativas de agrônomos ou engenheiros-agrônomos e veterinários", quote := "de agrônomos ou engenheiros-agrônomos e veterinários" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 686, "dl-8695-1946", some 1, "2", "d", some 3⟩, rules := [{ kind := .effect, who := "carreiras de Químico-Agrícola e Enologista", what := "privativas de agrônomos ou engenheiros-agrônomos e químicos", quote := "de agrônomos ou engenheiros-agrônomos e químicos" }] },
@@ -615,7 +615,8 @@ noncomputable def c_dl_8732_1946_1 : Coverage :=
 noncomputable def c_dl_8732_1946_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 723, "dl-8732-1946", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 723, "dl-8732-1946", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 723, "dl-8732-1946", some 2, "3", "", none⟩, rules := [{ kind := .commencement, who := "este decreto-lei", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de sua publicação" },
+        { kind := .revocation, who := "disposições em contrário", what := "são revogadas", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_dl_8737_1946_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -646,16 +647,25 @@ noncomputable def c_dl_8737_1946_1 : Coverage :=
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p4/b", some 17⟩, rules := [{ kind := .power, who := "Diretor Geral", what := "designar chefes de seções e encarregado de turma", quote := "designados pelo Diretor Geral" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5", some 18⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I", some 19⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/a", some 20⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "registrar papéis recebidos e encaminhá-los diretamente a despacho", quote := "registrar os papéis recebidos, obedecida" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/b", some 21⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "autuar papéis iniciais ou indicar processos para juntada", quote := "autuar os papéis, quando constituírem" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/c", some 22⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "registrar encaminhamento dos papéis e prestar informações a órgãos e partes", quote := "registrar o encaminhamento dos papéis" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/d", some 23⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "registrar e expedir a correspondência do Conselho", quote := "registrar e expedir a correspondência" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/e", some 24⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "encaminhar a destino os atos dependentes de publicação", quote := "encaminhar a seus destinos os atos" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/a", some 20⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "registrar papéis recebidos e encaminhá-los diretamente a despacho", quote := "registrar os papéis recebidos, obedecida" },
+        { kind := .duty, who := "Secretaria", what := "registrar e encaminhar papéis recebidos", quote := "registrar os papéis recebidos" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/b", some 21⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "autuar papéis iniciais ou indicar processos para juntada", quote := "autuar os papéis, quando constituírem" },
+        { kind := .duty, who := "Secretaria", what := "autuar papéis ou indicar processos para apensação", quote := "autuar os papéis, quando constituírem" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/c", some 22⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "registrar encaminhamento dos papéis e prestar informações a órgãos e partes", quote := "registrar o encaminhamento dos papéis" },
+        { kind := .duty, who := "Secretaria", what := "registrar encaminhamento e fornecer informações", quote := "registrar o encaminhamento dos papéis" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/d", some 23⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "registrar e expedir a correspondência do Conselho", quote := "registrar e expedir a correspondência" },
+        { kind := .duty, who := "Secretaria", what := "registrar e expedir correspondência do Conselho", quote := "registrar e expedir a correspondência" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/I/e", some 24⟩, rules := [{ kind := .duty, who := "Seção de Comunicações", what := "encaminhar a destino os atos dependentes de publicação", quote := "encaminhar a seus destinos os atos" },
+        { kind := .duty, who := "Secretaria", what := "encaminhar atos dependentes de publicação", quote := "encaminhar a seus destinos os atos" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II", some 25⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II/a", some 26⟩, rules := [{ kind := .duty, who := "Seção de Diligências", what := "lavrar termos relativos ao movimento dos processos mediante notas", quote := "lavrar os têrmos relativos ao movimento" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II/b", some 27⟩, rules := [{ kind := .duty, who := "Seção de Diligências", what := "remeter processos a órgãos competentes e praticar atos processuais inerentes", quote := "remeter diretamente os processos aos órgãos" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II/c", some 28⟩, rules := [{ kind := .duty, who := "Seção de Diligências", what := "preparar papeletas, pautas de julgamento e resumos para publicação", quote := "preparar as papeletas e organizar" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II/d", some 29⟩, rules := [{ kind := .duty, who := "Seção de Diligências", what := "lavrar as atas das sessões", quote := "lavrar as atas das sessões" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II/a", some 26⟩, rules := [{ kind := .duty, who := "Seção de Diligências", what := "lavrar termos relativos ao movimento dos processos mediante notas", quote := "lavrar os têrmos relativos ao movimento" },
+        { kind := .duty, who := "Secretaria", what := "lavrar termos de movimento dos processos", quote := "lavrar os têrmos relativos ao" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II/b", some 27⟩, rules := [{ kind := .duty, who := "Seção de Diligências", what := "remeter processos a órgãos competentes e praticar atos processuais inerentes", quote := "remeter diretamente os processos aos órgãos" },
+        { kind := .duty, who := "Secretaria", what := "remeter processos, executar diligências e atos processuais", quote := "remeter diretamente os processos aos órgãos" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II/c", some 28⟩, rules := [{ kind := .duty, who := "Seção de Diligências", what := "preparar papeletas, pautas de julgamento e resumos para publicação", quote := "preparar as papeletas e organizar" },
+        { kind := .duty, who := "Secretaria", what := "preparar papeletas, organizar pautas e resumos de julgados", quote := "preparar as papeletas e organizar" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/II/d", some 29⟩, rules := [{ kind := .duty, who := "Seção de Diligências", what := "lavrar as atas das sessões", quote := "lavrar as atas das sessões" },
+        { kind := .duty, who := "Secretaria", what := "lavrar as atas das sessões", quote := "lavrar as atas das sessões" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/III", some 30⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/III/a", some 31⟩, rules := [{ kind := .duty, who := "Seção de Acórdãos", what := "preparar acórdãos e providenciar sua publicação após assinados", quote := "preparar os acórdãos dos processos julgados" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/III/b", some 32⟩, rules := [{ kind := .duty, who := "Seção de Acórdãos", what := "anotar nos originais e cópias a data de publicação", quote := "anotar nos originais e cópias dos acórdãos" }] },
@@ -666,10 +676,14 @@ noncomputable def c_dl_8737_1946_1 : Coverage :=
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/IV/c", some 37⟩, rules := [{ kind := .duty, who := "Seção de Taquigrafia", what := "realizar os demais serviços necessários de taquigrafia", quote := "realizar os demais serviços de taquigrafia" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/IV/d", some 38⟩, rules := [{ kind := .duty, who := "Seção de Taquigrafia", what := "executar os trabalhos de datilografia pertinentes à seção", quote := "executar os trabalhos de dactilografia pertinente" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V", some 39⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/a", some 40⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "executar limpeza da sede do Conselho e velar pelo material", quote := "executar os trabalhos de limpeza das salas" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/b", some 41⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "providenciar a coleta do lixo", quote := "providenciar a coleta do lixo" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/c", some 42⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "manter servidor na entrada para prestar informações e orientação ao público", quote := "manter sempre a entrada pelo menos um" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/e", some 43⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "organizar e manter cadastro do pessoal subordinado com órgão de exercício", quote := "organizar e manter em dia o cadastro" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/a", some 40⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "executar limpeza da sede do Conselho e velar pelo material", quote := "executar os trabalhos de limpeza das salas" },
+        { kind := .duty, who := "Secretaria", what := "limpar dependências da sede e velar por material", quote := "executar os trabalhos de limpeza" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/b", some 41⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "providenciar a coleta do lixo", quote := "providenciar a coleta do lixo" },
+        { kind := .duty, who := "Secretaria", what := "providenciar coleta de lixo", quote := "providenciar a coleta do lixo" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/c", some 42⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "manter servidor na entrada para prestar informações e orientação ao público", quote := "manter sempre a entrada pelo menos um" },
+        { kind := .duty, who := "Secretaria", what := "manter servidor na entrada para prestar informações", quote := "manter sempre a entrada pelo" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/e", some 43⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "organizar e manter cadastro do pessoal subordinado com órgão de exercício", quote := "organizar e manter em dia o cadastro" },
+        { kind := .duty, who := "Secretaria", what := "organizar cadastro do pessoal subordinado", quote := "organizar e manter em dia" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/f", some 44⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "exercer vigilância nos locais de entrada e saída das dependências", quote := "exercer vigilância nos lugares de entrada" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/g", some 45⟩, rules := [{ kind := .duty, who := "Turma de Portaria", what := "manter a regularidade do serviço e a disciplina do pessoal", quote := "manter a regularidade do serviço e a" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p5/V/a", some 46⟩, rules := [], read := false },
@@ -724,7 +738,8 @@ noncomputable def c_dl_8737_1946_1 : Coverage :=
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p8", some 95⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p8/a", some 96⟩, rules := [{ kind := .duty, who := "Chefes de Seção", what := "promover e fiscalizar os serviços afetos à Seção", quote := "promover e fiscalizar os serviços afetos" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p8/b", some 97⟩, rules := [{ kind := .power, who := "Chefes de Seção", what := "distribuir os trabalhos ao pessoal subordinado", quote := "distribuir os trabalhos ao pessoal subordinado" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p8/e", some 98⟩, rules := [{ kind := .duty, who := "Chefes de Seção", what := "manter estreita colaboração com demais órgãos da repartição", quote := "manter estreita colaboração com os demais" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p8/e", some 98⟩, rules := [{ kind := .duty, who := "Chefes de Seção", what := "manter estreita colaboração com demais órgãos da repartição", quote := "manter estreita colaboração com os demais" },
+        { kind := .duty, who := "Chefes de Seção", what := "manter colaboração com demais órgãos da repartição", quote := "manter estreita colaboração com os" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p8/d", some 99⟩, rules := [{ kind := .power, who := "Chefes de Seção", what := "propor medidas necessárias para bom desempenho da Seção", quote := "propor as medidas que julgar necessárias" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p8/e", some 100⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 1, "2", "p8/f", some 101⟩, rules := [{ kind := .duty, who := "Chefes de Seção", what := "encerrar o ponto do pessoal subordinado", quote := "encerrar o ponto do pessoal subordinado" }] },
@@ -774,7 +789,7 @@ noncomputable def c_dl_8737_1946_8 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 8, "9", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 8, "9", "", none⟩, rules := [{ kind := .effect, who := "gratificação de função", what := "elevada para Secretário de Conselho Regional e Secretário de Junta", amt := "Cr$ 5.400,00 anuais; Cr$ 4.200,00 anuais", quote := "Fica elevada para Cr$ 5.400,00" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 8, "9", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 8, "9", "pu", some 0⟩, rules := [{ kind := .establishment, who := "duas funções gratificadas de Distribuidor", what := "são criadas com gratificação anual fixada", amt := "Cr$ 5.400,00 anuais", scope := "sedes da 1ª e 2ª Regiões", quote := "Ficam criadas e fixadas em Cr$" }] }] }
 
 noncomputable def c_dl_8737_1946_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 728, "dl-8737-1946", some 9, "10", "", none⟩, lo := 0, hi := 0,

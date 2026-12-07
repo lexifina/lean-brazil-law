@@ -9,6 +9,7 @@ import BrLaw.S.lei_12
 import BrLaw.S.lei_4
 import BrLaw.S.lei_5
 import BrLaw.S.lei_6
+import BrLaw.S.lei_7
 import BrLaw.S.lei_8
 import BrLaw.S.lei_9
 import BrLaw.S.mp_2
@@ -25,9 +26,9 @@ noncomputable def c_lei_11051_2004_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "I", some 0⟩, rules := [{ kind := .permission, who := "cooperativas especificadas", what := "excluir valores repassados aos associados por serviços prestados", scope := "base de cálculo do PIS/Pasep e Cofins", quote := "os valores repassados aos associados pessoas físicas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "II", some 1⟩, rules := [{ kind := .permission, who := "cooperativas especificadas", what := "excluir receitas de vendas de bens e serviços adquiridos de não associados", scope := "base de cálculo do PIS/Pasep e Cofins", quote := "as receitas de vendas de bens, mercadorias" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "III", some 2⟩, rules := [{ kind := .permission, who := "cooperativas especificadas", what := "excluir receitas financeiras de repasses até o limite de encargos", scope := "base de cálculo do PIS/Pasep e Cofins", quote := "as receitas financeiras decorrentes de repasses" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "pu", some 3⟩, rules := [{ kind := .effect, who := "cooperativas que utilizarem exclusões", what := "sujeitar-se à incidência de PIS/Pasep sobre folha", refs := [⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 30, "30-A", "", none⟩, ⟨BrLaw.S.mp_2.cat, 339, "mp-2158-35-2001", some 12, "13", "", none⟩], quote := "ficará também sujeita à incidência da" }] }] }
 
 noncomputable def c_lei_11051_2004_31 : Coverage :=
@@ -74,7 +75,7 @@ noncomputable def c_lei_11051_2004_36 : Coverage :=
 noncomputable def c_lei_11052_2004_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 52, "lei-11052-2004", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 52, "lei-11052-2004", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 52, "lei-11052-2004", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "altera inciso XIV do art. 6º da Lei 7.713/1988", refs := [⟨BrLaw.S.lei_7.cat, 713, "lei-7713-1988", some 5, "6", "XIV", some 15⟩], quote := "O inciso XIV do art. 6º" }] }] }
 
 noncomputable def c_lei_11052_2004_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 52, "lei-11052-2004", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -149,7 +150,7 @@ noncomputable def c_lei_11053_2004_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p4/II", some 7⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "prazo contado a partir da aplicação", when := "em 2005", quote := "da data da aplicação, no caso" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p5", some 8⟩, rules := [{ kind := .effect, who := "fundo de investimento com títulos curtos", what := "sujeito à tributação deste artigo", quote := "É sujeito à tributação na forma" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p6", some 9⟩, rules := [{ kind := .exemption, who := "fundo de investimento", what := "afastamento de enquadramento curto em certas hipóteses", refs := [⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p5", some 8⟩], quote := "Não se aplica o disposto no §" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p7", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p7", some 10⟩, rules := [{ kind := .effect, who := "quotista", what := "tributado pela MP 206 até alteração e após pelo § 2º", refs := [⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p5", some 8⟩, ⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p2", some 1⟩], quote := "terá seus rendimentos tributados na forma" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p8", some 11⟩, rules := [{ kind := .exemption, who := "fundos e clubes de ações", what := "não sujeição a este artigo", quote := "disposto neste artigo não se aplica" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 53, "lei-11053-2004", some 5, "6", "p9", some 12⟩, rules := [{ kind := .power, who := "Secretaria da Receita Federal", what := "regulamentar periodicidade e cálculo do prazo", quote := "Secretaria da Receita Federal regulamentará a" }] }] }
 
@@ -582,7 +583,7 @@ noncomputable def c_lei_11076_2004_49 : Coverage :=
 noncomputable def c_lei_11076_2004_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 76, "lei-11076-2004", some 50, "44", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 76, "lei-11076-2004", some 50, "44", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 76, "lei-11076-2004", some 50, "44", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 76, "lei-11076-2004", some 50, "44", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 76, "lei-11076-2004", some 50, "44", "II", some 1⟩, rules := [{ kind := .exemption, who := "titular de CDCA, LCA ou CRA", what := "protesto cambial para direito de regresso", quote := "é dispensado o protesto cambial para" }] }] }
 
@@ -910,7 +911,7 @@ noncomputable def c_lei_11079_2004_17 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "", none⟩, rules := [{ kind := .appropriation, who := "União e entidades vinculadas", what := "participar de Fundo Garantidor de PPPs até 6 bilhões de reais", amt := "R$ 6.000.000.000,00", quote := "autorizadas a participar, no limite global" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "p1", some 0⟩, rules := [{ kind := .definition, who := "Fundo Garantidor de Parcerias Público-Privadas", what := "pessoa de natureza privada e patrimônio próprio separado", quote := "FGP terá natureza privada e patrimônio" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "p2", some 1⟩, rules := [{ kind := .effect, who := "patrimônio do FGP", what := "formado por aporte de bens, direitos e rendimentos auferidos", quote := "patrimônio do Fundo será formado pelo" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "p3", some 2⟩, rules := [{ kind := .duty, who := "empresa especializada", what := "apresentar laudo fundamentado com critérios e documentos avaliatórios", quote := "deverá apresentar laudo fundamentado, com" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "p4", some 3⟩, rules := [{ kind := .permission, who := "cotistas", what := "integralizar cotas em dinheiro, títulos, imóveis, móveis ou direitos", quote := "integralização das cotas poderá ser realizada" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "p5", some 4⟩, rules := [{ kind := .effect, who := "cotistas", what := "não responder por obrigações do FGP além da subscrição", quote := "não respondendo os cotistas por qualquer" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "p6", some 5⟩, rules := [{ kind := .procedure, who := "Presidente da República", what := "autorizar integralização com bens sem licitação mediante proposta", refs := [⟨BrLaw.S.lei_11.cat, 79, "lei-11079-2004", some 17, "16", "p4", some 3⟩], quote := "autorização específica do Presidente da República" }] },

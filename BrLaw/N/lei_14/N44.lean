@@ -249,7 +249,7 @@ noncomputable def c_lei_14899_2024_4 : Coverage :=
 noncomputable def c_lei_14899_2024_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 899, "lei-14899-2024", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 899, "lei-14899-2024", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 899, "lei-14899-2024", some 5, "6", "", none⟩, rules := [{ kind := .definition, who := "Estados e Distrito Federal", what := "habilitados ao recebimento dos recursos federais", cond := ["aprovarem planos de metas no prazo"], when := "no prazo de 1 ano", refs := [⟨BrLaw.S.lei_14.cat, 899, "lei-14899-2024", some 1, "2", "p2", some 1⟩], quote := "serão considerados habilitados ao recebimento dos" }] }] }
 
 noncomputable def c_lei_14899_2024_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 899, "lei-14899-2024", some 6, "7", "", none⟩, lo := 0, hi := 0,
@@ -324,8 +324,8 @@ noncomputable def c_lei_14902_2024_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p1", some 4⟩, rules := [{ kind := .procedure, who := "Poder Executivo federal", what := "considerar criterios quantitativos e qualitativos nos requisitos", refs := [⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "", none⟩], quote := "considerará critérios quantitativos e qualitativos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p2", some 5⟩, rules := [{ kind := .duty, who := "fabricante e importador", what := "comprovar cumprimento dos requisitos perante o MDIC", refs := [⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "", none⟩], quote := "será comprovado perante o Ministério do" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p3", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p3/I", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p3/II", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p3/I", some 7⟩, rules := [{ kind := .duty, who := "fabricante ou importador de veículos", what := "obter previamente CAT e código no Renavam perante a Senatran", quote := "do Certificado de Adequação à Legislação" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p3/II", some 8⟩, rules := [{ kind := .duty, who := "fabricante ou importador de veículos", what := "obter previamente LCVM junto ao Ibama", quote := "da Licença para Uso da Configuração" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p4", some 9⟩, rules := [{ kind := .duty, who := "Poder Executivo federal", what := "estabelecer requisitos de pegada de carbono", when := "a partir de 2027", refs := [⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "", none⟩], quote := "serão estabelecidos requisitos obrigatórios relacionados à" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p5", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 1, "2", "p5/I", some 11⟩, rules := [{ kind := .definition, who := "ciclo do tanque à roda", what := "analise de ciclo de vida de emissoes operacionais", quote := "ciclo do tanque à roda: análise de" }] },
@@ -341,7 +341,7 @@ noncomputable def c_lei_14902_2024_1 : Coverage :=
 noncomputable def c_lei_14902_2024_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 2, "3", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 2, "3", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 2, "3", "I/a", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 2, "3", "I/b", some 2⟩, rules := [] },
@@ -480,7 +480,7 @@ noncomputable def c_lei_14902_2024_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 14, "15", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 14, "15", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 14, "15", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 14, "15", "I", some 0⟩, rules := [{ kind := .right, who := "pessoa jurídica habilitada", what := "usufruir créditos financeiros sobre dispêndios em P&D no País", cond := ["atender aos requisitos desta Seção"], quote := "dispêndios em pesquisa e desenvolvimento realizados" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 14, "15", "II", some 1⟩, rules := [{ kind := .right, who := "pessoa jurídica habilitada", what := "usufruir créditos por investimentos em produção tecnológica", quote := "investimentos em produção tecnológica realizados no" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 14, "15", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 902, "lei-14902-2024", some 14, "15", "p1/I", some 3⟩, rules := [{ kind := .duty, who := "pessoa jurídica interessada", what := "estar habilitada na forma das Seções I e II", quote := "estar habilitada na forma da Seção" }] },
@@ -865,7 +865,7 @@ noncomputable def c_lei_14903_2024_13 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 903, "lei-14903-2024", some 13, "14", "", none⟩, rules := [{ kind := .procedure, who := "administração pública", what := "depositar recursos em conta específica indicada", quote := "serão depositados pela administração pública" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 903, "lei-14903-2024", some 13, "14", "p1", some 0⟩, rules := [{ kind := .exemption, who := "conta em instituição pública", what := "isentar-se de tarifas bancárias", refs := [⟨BrLaw.S.lei_14.cat, 903, "lei-14903-2024", some 13, "14", "", none⟩], quote := "será isenta de tarifas bancárias" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 903, "lei-14903-2024", some 13, "14", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 903, "lei-14903-2024", some 13, "14", "p2", some 1⟩, rules := [{ kind := .permission, who := "agente cultural", what := "prever valores de tarifa bancária no plano de trabalho", cond := ["conta em instituição financeira privada"], quote := "poderão ser previstos no plano de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 903, "lei-14903-2024", some 13, "14", "p3", some 2⟩, rules := [{ kind := .duty, who := "administração pública", what := "acionar banco por tarifa indevida sem punir agente", quote := "deverá acioná-la para devolução" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 903, "lei-14903-2024", some 13, "14", "p4", some 3⟩, rules := [{ kind := .right, who := "agente cultural", what := "solicitar conversão para desembolso único ou alteração", quote := "poderá solicitar que haja conversão" }] }] }
 

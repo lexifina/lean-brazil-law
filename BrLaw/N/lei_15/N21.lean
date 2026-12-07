@@ -214,7 +214,7 @@ noncomputable def c_lei_15367_2026_85 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 85, "85", "", none⟩, rules := [{ kind := .establishment, who := "Poder Executivo", what := "compor o Quadro Suplementar do Ministério da Educação", exc := ["ocupantes dos cargos do art. 84 § 13"], refs := [⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 84, "84", "", none⟩, ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 84, "84", "p13", some 14⟩], quote := "comporão o Quadro Suplementar do Ministério" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 85, "85", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 85, "85", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 85, "85", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 85, "85", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "cargos vagos de nível superior e intermediário", what := "serão transformados conforme denominações e atribuições", exc := ["abrangidas pelo inciso I"], refs := [⟨BrLaw.S.lei_13.cat, 328, "lei-13328-2016", some 18, "53", "", none⟩], quote := "as respectivas denominações e atribuições" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 85, "85", "p2", some 3⟩, rules := [{ kind := .duty, who := "Ministério da Educação", what := "implementar o Quadro Suplementar em até 90 dias", refs := [⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 85, "85", "", none⟩], quote := "terá prazo de até 90 (noventa)" }] }] }
 
 noncomputable def c_lei_15367_2026_86 : Coverage :=
@@ -402,7 +402,7 @@ noncomputable def c_lei_15367_2026_111 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 111, "111", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 111, "111", "", none⟩, rules := [{ kind := .effect, who := "nomeação para Reitor do Instituto Federal do Sertão Paraibano", what := "ser em caráter pro tempore", quote := "cargo de Reitor do Instituto Federal" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 111, "111", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 111, "111", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 111, "111", "p1/I", some 1⟩, rules := [{ kind := .right, who := "docente ativo permanente de instituição tecnológica doutor com 5 anos de exercício", what := "ser nomeado Reitor pro tempore da instituição", quote := "possuir o título de doutor; ou" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 111, "111", "p1/II", some 2⟩, rules := [{ kind := .right, who := "docente Classe C4 ou Titular com 5 anos de exercício", what := "ser nomeado Reitor pro tempore da instituição", quote := "estar posicionado na Classe C, nível" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 367, "lei-15367-2026", some 111, "111", "p2", some 3⟩, rules := [{ kind := .duty, who := "comunidade escolar", what := "realizar consulta para indicação de Reitor em até 5 anos", when := "até 30/03/2031", quote := "deverá ser realizada no prazo de" }] }] }

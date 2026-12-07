@@ -33,7 +33,7 @@ noncomputable def c_lei_67_1935_3 : Coverage :=
 noncomputable def c_lei_67_1935_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 121, "lei-67-1935", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 121, "lei-67-1935", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 121, "lei-67-1935", some 4, "5", "", none⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "entregar imediatamente prestação de janeiro da dotação orçamentária ao Senado Federal", refs := [⟨BrLaw.S.lei_0.cat, 121, "lei-67-1935", some 4, "5", "", none⟩], quote := "será immediatamente entregue á mesma Casa" }] }] }
 
 noncomputable def c_lei_67_1935_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 121, "lei-67-1935", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -353,7 +353,7 @@ noncomputable def c_lei_100_1935_2 : Coverage :=
 noncomputable def c_lei_100_1935_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 186, "lei-100-1935", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 186, "lei-100-1935", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 186, "lei-100-1935", some 3, "4", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "despender até cem contos de réis", amt := "até 100:000$000 réis", quote := "autorizado a dispender até a quantia" }] }] }
 
 noncomputable def c_lei_100_1935_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 186, "lei-100-1935", some 4, "5", "", none⟩, lo := 0, hi := 0,

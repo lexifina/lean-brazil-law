@@ -371,7 +371,7 @@ noncomputable def c_lei_3132_1957_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 136, "lei-3132-1957", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 136, "lei-3132-1957", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 136, "lei-3132-1957", some 0, "1", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 136, "lei-3132-1957", some 0, "1", "a", some 0⟩, rules := [{ kind := .permission, who := "contribuinte do montepio civil dos funcionários públicos", what := "legar a pensão a que fizer jus às filhas", cond := ["não tiver sucessores legais", "não haja feito adoção"], quote := "às filhas casadas, viúvas ou desquitadas" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 136, "lei-3132-1957", some 0, "1", "b", some 1⟩, rules := [{ kind := .permission, who := "contribuinte do montepio civil federal", what := "legar a pensão aos netos órfãos de pai e mãe", cond := ["não tiver sucessores da lei", "não haja feito adoção"], quote := "aos netos, órfãos de pai" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 136, "lei-3132-1957", some 0, "1", "c", some 2⟩, rules := [{ kind := .permission, who := "contribuinte do montepio civil federal", what := "legar a pensão às irmãs solteiras viúvas ou desquitadas", cond := ["não tiver sucessores da lei", "não haja feito adoção"], quote := "às irmãs solteiras, viúvas ou" }] }] }
 
@@ -548,7 +548,7 @@ noncomputable def c_lei_3137_1957_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 11, "12", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 11, "12", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 11, "12", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 11, "12", "a", some 0⟩, rules := [{ kind := .exemption, who := "sal destinado ao mercado externo", what := "fica excluído do regime de cotas sujeito a controle", quote := "ao mercado externo;" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 11, "12", "b", some 1⟩, rules := [{ kind := .exemption, who := "indústrias de transformação de sal", what := "exclusão do regime de cotas sob controle do IBS", quote := "às indústrias de transformação, de" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 11, "12", "pu", some 2⟩, rules := [{ kind := .power, who := "Instituto Brasileiro do Sal", what := "estabelecer temporariamente restrições para garantir abastecimento interno", quote := "O I.B.S. poderá estabelecer, temporàriamente," }] }] }
 
@@ -619,7 +619,7 @@ noncomputable def c_lei_3137_1957_18 : Coverage :=
 noncomputable def c_lei_3137_1957_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 19, "20", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 19, "20", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 19, "20", "", none⟩, rules := [{ kind := .effect, who := "incorreções ou omissões do auto", what := "não acarretam nulidade do auto de infração", cond := ["constarem elementos suficientes para determinar infração e infrator"], quote := "de forma alguma lhe acarretarão a nulidade" }] }] }
 
 noncomputable def c_lei_3137_1957_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 141, "lei-3137-1957", some 20, "21", "", none⟩, lo := 0, hi := 0,

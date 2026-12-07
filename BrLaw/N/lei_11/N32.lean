@@ -119,7 +119,7 @@ noncomputable def c_lei_11641_2008_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 641, "lei-11641-2008", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 641, "lei-11641-2008", some 2, "3", "", none⟩, rules := [{ kind := .duty, who := "UFCSPA", what := "organizar estrutura e funcionamento segundo legislação, estatuto e regimento", quote := "organizará sua estrutura e forma de" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 641, "lei-11641-2008", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 641, "lei-11641-2008", some 2, "3", "pu", some 0⟩, rules := [{ kind := .effect, who := "UFCSPA", what := "reger-se por estatuto e regimento geral da FFFCMPA", exc := ["aprovados estatuto e regimento geral"], quote := "será regida pelo estatuto e regimento" }] }] }
 
 noncomputable def c_lei_11641_2008_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 641, "lei-11641-2008", some 3, "4", "", none⟩, lo := 0, hi := 1,
@@ -522,7 +522,7 @@ noncomputable def c_lei_11652_2008_14 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 652, "lei-11652-2008", some 14, "15", "p1/X", some 10⟩, rules := [{ kind := .establishment, who := "membro do Comitê Editorial", what := "um representante dos cursos superiores de Educação", amt := "1 membro", quote := "representante dos cursos superiores de Educação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 652, "lei-11652-2008", some 14, "15", "p1/XI", some 11⟩, rules := [{ kind := .establishment, who := "membro do Comitê Editorial", what := "um representante dos empregados da EBC", amt := "1 membro", quote := "representante dos empregados da EBC." }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 652, "lei-11652-2008", some 14, "15", "p2", some 12⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 652, "lei-11652-2008", some 14, "15", "p2/I", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 652, "lei-11652-2008", some 14, "15", "p2/I", some 13⟩, rules := [{ kind := .prohibition, who := "Comitê Editorial de Programação", what := "parente até terceiro grau de membro da Diretoria não pode ser indicado", quote := "pessoa que tenha vínculo de parentesco" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 652, "lei-11652-2008", some 14, "15", "p2/II", some 14⟩, rules := [{ kind := .prohibition, who := "entidade indicadora", what := "indicar agente eletivo ou comissionado exclusivo da federação", quote := "agente público detentor de cargo eletivo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 652, "lei-11652-2008", some 14, "15", "p3", some 15⟩, rules := [{ kind := .duty, who := "composição do Comitê", what := "conter ao menos um representante de cada região brasileira", amt := "ao menos 1 por região", quote := "Cada uma das regiões do Brasil" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 652, "lei-11652-2008", some 14, "15", "p4", some 16⟩, rules := [{ kind := .establishment, who := "membros do Comitê", what := "mandato de dois anos sem recondução", amt := "mandato de 2 anos", quote := "terão mandato de dois anos, vedada" }] },
@@ -848,7 +848,7 @@ noncomputable def c_lei_11668_2008_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 668, "lei-11668-2008", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 668, "lei-11668-2008", some 4, "5", "", none⟩, rules := [{ kind := .prohibition, who := "mesma pessoa jurídica", what := "explorar mais de 2 franquias postais", amt := "2 franquias postais", quote := "É vedada a uma mesma pessoa" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 668, "lei-11668-2008", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 668, "lei-11668-2008", some 4, "5", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "sócios de pessoas jurídicas franqueadas", what := "explorar mais de duas franquias postais, direta ou indiretamente", refs := [⟨BrLaw.S.lei_11.cat, 668, "lei-11668-2008", some 4, "5", "", none⟩], quote := "A vedação de que trata o caput" }] }] }
 
 noncomputable def c_lei_11668_2008_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 668, "lei-11668-2008", some 5, "6", "", none⟩, lo := 0, hi := 4,

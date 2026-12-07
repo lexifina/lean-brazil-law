@@ -750,7 +750,7 @@ noncomputable def c_lei_8018_1990_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 18, "lei-8018-1990", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 18, "lei-8018-1990", some 2, "3", "I", some 0⟩, rules := [{ kind := .effect, who := "Certificados de Privatização", what := "corrigir valor por 100% da correção monetária | until: primeira oferta de ações de empresa pública", quote := "valor de face será corrigido por" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 18, "lei-8018-1990", some 2, "3", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 18, "lei-8018-1990", some 2, "3", "II", some 1⟩, rules := [{ kind := .effect, who := "Certificados de Privatização", what := "reduzir correção em um ponto percentual ao mês sucessivamente", when := "a partir da primeira oferta", amt := "prazo máximo de 40 meses", quote := "o percentual da correção monetária a" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 18, "lei-8018-1990", some 2, "3", "III", some 2⟩, rules := [{ kind := .effect, who := "Certificados de Privatização", what := "restringir variação mensal a 60% da correção", when := "a partir do fim dos quarenta meses", quote := "variação mensal do valor dos certificados" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 18, "lei-8018-1990", some 2, "3", "pu", some 3⟩, rules := [{ kind := .definition, who := "correção monetária", what := "variação do Bônus do Tesouro Nacional Fiscal", quote := "correção monetária será medida pela variação" }] }] }
 
@@ -779,7 +779,8 @@ noncomputable def c_lei_8019_1990_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 19, "lei-8019-1990", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 19, "lei-8019-1990", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "arrecadação do PIS e Pasep", what := "cobrir integralmente necessidades do Fundo Amparo Trabalhador", refs := [⟨BrLaw.S.lei_7.cat, 998, "lei-7998-1990", some 21, "10", "", none⟩], quote := "destinada, a cada ano, à cobertura" },
-        { kind := .purpose, who := "arrecadação de CBS e Pasep", what := "cobrir integralmente necessidades do FAT", amt := "18% da CBS", refs := [⟨BrLaw.S.lei_7.cat, 998, "lei-7998-1990", some 21, "10", "", none⟩], quote := "destinada, a cada ano, à cobertura" }] }] }
+        { kind := .purpose, who := "arrecadação de CBS e Pasep", what := "cobrir integralmente necessidades do FAT", amt := "18% da CBS", refs := [⟨BrLaw.S.lei_7.cat, 998, "lei-7998-1990", some 21, "10", "", none⟩], quote := "destinada, a cada ano, à cobertura" },
+        { kind := .purpose, who := "União", what := "destinar receitas ao Fundo de Amparo ao Trabalhador", amt := "18% da CBS e Pasep", refs := [⟨BrLaw.S.lei_7.cat, 998, "lei-7998-1990", some 21, "10", "", none⟩], quote := "será destinada, a cada ano, à" }] }] }
 
 noncomputable def c_lei_8019_1990_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 19, "lei-8019-1990", some 1, "1", "", none⟩, lo := 0, hi := 0,

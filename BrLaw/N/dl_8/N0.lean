@@ -420,7 +420,7 @@ noncomputable def c_dl_8159_1945_1 : Coverage :=
 noncomputable def c_dl_8159_1945_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 155, "dl-8159-1945", some 2, "3", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 155, "dl-8159-1945", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 155, "dl-8159-1945", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_8.cat, 155, "dl-8159-1945", some 2, "3", "a", some 0⟩, rules := [{ kind := .permission, who := "subtenentes e sargentos com medalha de campanha", what := "ingresso nos quadros de oficiais após conclusão de cursos", quote := "o ingresso nos quadro de oficiais" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 155, "dl-8159-1945", some 2, "3", "b", some 1⟩, rules := [{ kind := .permission, who := "subtenentes e sargentos com medalha de campanha", what := "permanência nas fileiras até idade limite", quote := "a permanência nas fileiras, até a" }] }] }
 

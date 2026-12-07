@@ -660,7 +660,7 @@ noncomputable def c_lei_429_1937_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 840, "lei-429-1937", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 840, "lei-429-1937", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "pessoal da Polícia Militar do DF e Território do Acre", what := "estender o regime do montepio militar do Exército", quote := "Fica extensivo ao pessoal da Polícia" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 840, "lei-429-1937", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 840, "lei-429-1937", some 0, "1", "pu", some 0⟩, rules := [{ kind := .right, who := "Corpo de Bombeiros do Distrito Federal", what := "regime do montepio militar do Exército com as obrigações correspondentes", quote := "Desse mesmo benefício gozará o Corpo" }] }] }
 
 noncomputable def c_lei_429_1937_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 840, "lei-429-1937", some 1, "2", "", none⟩, lo := 0, hi := 0,

@@ -409,7 +409,7 @@ noncomputable def c_lei_492_1937_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 964, "lei-492-1937", some 26, "27", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 964, "lei-492-1937", some 26, "27", "", none⟩, rules := [{ kind := .right, who := "credor", what := "prosseguir na excussão penhorando outros bens", cond := ["venda amigável for insuficiente"], quote := "assiste ao credor o direito" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 964, "lei-492-1937", some 26, "27", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 964, "lei-492-1937", some 26, "27", "p1", some 0⟩, rules := [{ kind := .procedure, who := "autoridade judicial", what := "proceder ao cancelamento da transcrição por mandado judicial", cond := ["insuficiência e prosseguimento da excussão"], quote := "Procede-se, nesse caso, ao cancelamento" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 964, "lei-492-1937", some 26, "27", "p2", some 1⟩, rules := [{ kind := .duty, who := "endossante", what := "prestar contas da execução em juízo", cond := ["excussão for de cédula pignoratícia"], quote := "endossante prestará, em juizo, contas" }] }] }
 
 noncomputable def c_lei_492_1937_27 : Coverage :=
@@ -469,18 +469,18 @@ noncomputable def c_lei_494_1948_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "a", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "IV", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "V", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "VI", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "VII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "VIII", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "IX", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "X", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "XI", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "XII", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "I", some 1⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, I", what := "isentas do imposto de consumo", quote := "telhas e os tijolos fabricados à" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "II", some 2⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, II", what := "isentas do imposto de consumo", amt := "até Cr$ 100,00 por unidade", quote := "aparelhos indispensáveis à instalação sanitária" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "III", some 3⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, III", what := "isentas do imposto de consumo", quote := "areia, o barro e a cal" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "IV", some 4⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, IV", what := "isentas do imposto de consumo", quote := "madeira simplesmente serrada e aparelhada" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "V", some 5⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, V", what := "isentas do imposto de consumo", quote := "fossas céticas ou liquefatoras" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "VI", some 6⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, VI", what := "isentas do imposto de consumo", amt := "até Cr$ 15,00 por unidade", quote := "fechaduras, dobradiças, ferrolhos, torneiras" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "VII", some 7⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, VII", what := "isentas do imposto de consumo", amt := "até Cr$ 3,00 por unidade", quote := "Copos para água até Cr$ 3,00" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "VIII", some 8⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, VIII", what := "isentas do imposto de consumo", amt := "até Cr$ 5,00 por unidade", quote := "Peças de talheres com cabo de" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "IX", some 9⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, IX", what := "isentas do imposto de consumo", amt := "até Cr$ 20,00 por unidade", quote := "Panelas de qualquer tipo, chaleiras" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "X", some 10⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, X", what := "isentas do imposto de consumo", amt := "até Cr$ 60,00, por unidade", quote := "Cadeiras, bancos e cavaletes de preço" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "XI", some 11⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, XI", what := "isentas do imposto de consumo", amt := "até Cr$ 100,00 por unidade", quote := "Berços para crianças, camas, mesas" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "XII", some 12⟩, rules := [{ kind := .exemption, who := "mercadorias da alínea a, XII", what := "isentas do imposto de consumo", amt := "até Cr$ 250,00 por unidade", quote := "Carrinhos-berços, armários, guarda-roupas, guarda-louças" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "XII/b", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "I", some 14⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 2, "3", "III", some 15⟩, rules := [], read := false },
@@ -542,7 +542,7 @@ noncomputable def c_lei_494_1948_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 9, "10", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 9, "10", "", none⟩, rules := [{ kind := .amendment, who := "Decreto-lei nº 7.404/1945", what := "incluir tecidos de linho para redução de 30%", amt := "30%", quote := "Inclua-se em a Nota 2ª à" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 9, "10", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 9, "10", "pu", some 0⟩, rules := [{ kind := .effect, who := "contribuinte", what := "reduzir imposto em 50%", cond := ["unidades vendidas entre Cr$ 700,00 e 1.500,00"], amt := "50%", quote := "a redução do impôsto fica elevada a 50%" }] }] }
 
 noncomputable def c_lei_494_1948_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 969, "lei-494-1948", some 10, "11", "", none⟩, lo := 0, hi := 1,
@@ -579,10 +579,10 @@ noncomputable def c_lei_498_1948_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "", none⟩, lo := 0, hi := 24,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "a", some 0⟩, rules := [{ kind := .effect, who := "usuário", what := "pagar tarifa de cartas-bilhetes locais", amt := "Cr$ 0,40", quote := "quarenta centavos" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "b", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "d", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "d", some 3⟩, rules := [{ kind := .effect, who := "usuário", what := "pagar tarifa de correspondência social local", amt := "Cr$ 0,20", quote := "vinte centavos" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "e", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "a", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 2, "3", "b", some 6⟩, rules := [], read := false },
@@ -847,7 +847,7 @@ noncomputable def c_lei_498_1948_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 33, "34", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 33, "34", "", none⟩, rules := [{ kind := .effect, who := "serviço de encomendas postais internacionais", what := "reger-se por acordos postais internacionais firmados", quote := "obedecerá às deposições dos acordos de" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 33, "34", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 33, "34", "pu", some 0⟩, rules := [{ kind := .effect, who := "administração postal", what := "calcular taxas com base no franco-ouro fixado", amt := "Cr$ 6,00", quote := "calculados na base do eqüivalente de Cr$6,00" }] }] }
 
 noncomputable def c_lei_498_1948_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 34, "35", "", none⟩, lo := 0, hi := 7,

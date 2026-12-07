@@ -4,6 +4,7 @@ import BrLaw.S.dl_1
 import BrLaw.S.dl_2
 import BrLaw.S.dl_5
 import BrLaw.S.lei_11
+import BrLaw.S.lei_5
 import BrLaw.S.lei_6
 import BrLaw.S.lei_7
 import BrLaw.S.lei_8
@@ -234,7 +235,7 @@ noncomputable def c_lei_8167_1991_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 167, "lei-8167-1991", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 167, "lei-8167-1991", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 167, "lei-8167-1991", some 0, "1", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 167, "lei-8167-1991", some 0, "1", "II", some 1⟩, rules := [{ kind := .right, who := "pessoa jurídica", what := "optar pela aplicação de parcelas do imposto em depósito para reinvestimento", when := "a partir do exercício de 1991", refs := [⟨BrLaw.S.lei_5.cat, 516, "lei-5508-1968", some 22, "23", "", none⟩], quote := "em depósito para reinvestimento, de que" }] }] }
 
 noncomputable def c_lei_8167_1991_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 167, "lei-8167-1991", some 2, "3", "", none⟩, lo := 0, hi := 4,

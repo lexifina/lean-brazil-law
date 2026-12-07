@@ -1,4 +1,5 @@
 import BrLaw.Kernel.Norm
+import BrLaw.S.adct_1
 import BrLaw.S.cf_1
 import BrLaw.S.dl_1
 import BrLaw.S.lc_0
@@ -104,7 +105,7 @@ noncomputable def c_lei_13481_2017_3 : Coverage :=
 noncomputable def c_lei_13482_2017_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 482, "lei-13482-2017", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 482, "lei-13482-2017", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 482, "lei-13482-2017", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "Lei nº 13.482/2017", what := "alterar Lei nº 10.893/2004 para divulgar valores de AFRMM e FMM", quote := "altera a Lei nº 10.893, de" }] }] }
 
 noncomputable def c_lei_13482_2017_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 482, "lei-13482-2017", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -543,7 +544,7 @@ noncomputable def c_lei_13494_2017_0 : Coverage :=
 noncomputable def c_lei_13494_2017_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 1, "2", "", none⟩, lo := 0, hi := 12,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 1, "2", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 1, "2", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 1, "2", "II", some 1⟩, rules := [{ kind := .effect, who := "devedor", what := "pagar 20% inicial e restante em 59 parcelas com 60% redução", amt := "mínimo 20% de entrada, até 59 parcelas, 60% redução", quote := "parcelamento do restante em até cinquenta" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 1, "2", "III", some 2⟩, rules := [{ kind := .effect, who := "devedor", what := "pagar 20% inicial e restante em 119 parcelas com 30% redução", amt := "mínimo 20% de entrada, até 119 parcelas, 30% redução", quote := "parcelamento do restante em até cento" }] },
@@ -624,7 +625,7 @@ noncomputable def c_lei_13494_2017_10 : Coverage :=
 noncomputable def c_lei_13494_2017_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 11, "12", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 11, "12", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 11, "12", "", none⟩, rules := [{ kind := .duty, who := "Poder Executivo federal", what := "estimar renúncia fiscal e aumento de arrecadação e incluir no PLOA", refs := [⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 4, "5", "", none⟩, ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 123, "113", "", none⟩, ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 1, "2", "", none⟩], quote := "estimará o montante da renúncia fiscal" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 11, "12", "pu", some 0⟩, rules := [{ kind := .effect, who := "beneficiário", what := "condicionar concessão de benefícios fiscais ao cumprimento do caput", refs := [⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 1, "2", "", none⟩, ⟨BrLaw.S.lei_13.cat, 494, "lei-13494-2017", some 11, "12", "", none⟩, ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 11, "12", "", none⟩], quote := "benefícios fiscais constantes do art. 2º" }] }] }
 
 noncomputable def c_lei_13494_2017_12 : Coverage :=

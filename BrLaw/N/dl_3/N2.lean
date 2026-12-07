@@ -383,7 +383,7 @@ noncomputable def c_dl_3438_1941_28 : Coverage :=
       { loc := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 28, "29", "p2", some 1⟩, rules := [{ kind := .procedure, who := "Serviço Regional", what := "convidar interessados mediante edital para instruir processo", when := "no prazo de 30 dias", quote := "Serviço Regional convidará os interessados, certos e" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 28, "29", "p3", some 2⟩, rules := [{ kind := .procedure, who := "chefe do Serviço Regional", what := "fixar linha e abrir prazo de impugnações", when := "prazo de 15 dias", quote := "chefe do Serviço Regional determinará a posição" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 28, "29", "p4", some 3⟩, rules := [{ kind := .duty, who := "chefe do Serviço Regional", what := "proferir decisão recorrendo de ofício ao Diretor", quote := "chefe do Serviço Regional proferirá a sua" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 28, "29", "p5", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 28, "29", "p5", some 4⟩, rules := [{ kind := .duty, who := "chefe do Serviço Regional", what := "notificar confrontante para desocupar ou aforar terreno", amt := "90 dias", quote := "fa-lo-á notificar, por carta" }] }] }
 
 noncomputable def c_dl_3438_1941_29 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 29, "30", "", none⟩, lo := 0, hi := 2,
@@ -442,7 +442,7 @@ noncomputable def c_dl_3438_1941_36 : Coverage :=
 noncomputable def c_dl_3438_1941_37 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 37, "38", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 37, "38", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 37, "38", "", none⟩, rules := [{ kind := .power, who := "Diretoria do Domínio da União", what := "baixar instruções e adotar modelos para aforamento", quote := "baixará instruções aos seus Serviços Regionais" }] }] }
 
 noncomputable def c_dl_3438_1941_38 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 438, "dl-3438-1941", some 38, "39", "", none⟩, lo := 0, hi := 0,

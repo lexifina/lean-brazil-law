@@ -86,7 +86,7 @@ noncomputable def c_lei_4357_1964_9 : Coverage :=
 noncomputable def c_lei_4357_1964_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 365, "lei-4357-1964", some 10, "11", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 365, "lei-4357-1964", some 10, "11", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 365, "lei-4357-1964", some 10, "11", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 365, "lei-4357-1964", some 10, "11", "a", some 0⟩, rules := [{ kind := .definition, who := "crime de apropriação indébita", what := "constituir-se pelo não recolhimento de IR retido na fonte", when := "após 90 dias dos prazos legais", quote := "das importâncias do Impôsto de Renda" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 365, "lei-4357-1964", some 10, "11", "b", some 1⟩, rules := [{ kind := .definition, who := "crime de apropriação indébita", what := "constituir-se por creditamento indevido de Imposto de Consumo", when := "após 90 dias dos prazos legais", quote := "do valor do Impôsto de Consumo" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 365, "lei-4357-1964", some 10, "11", "c", some 2⟩, rules := [{ kind := .definition, who := "crime de apropriação indébita", what := "constituir-se pelo não recolhimento de Imposto do Selo", when := "após 90 dias dos prazos legais", quote := "do valor do Impôsto do Sêlo" }] },
@@ -613,7 +613,7 @@ noncomputable def c_lei_4375_1964_11 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 11, "12", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 11, "12", "a", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 11, "12", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 11, "12", "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 11, "12", "c", some 2⟩, rules := [{ kind := .definition, who := "recrutamento", what := "abranger incorporação ou matrícula em reserva", quote := "incorporação ou matrícula nos Órgãos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 11, "12", "d", some 3⟩, rules := [], read := false }] }
 
 noncomputable def c_lei_4375_1964_12 : Coverage :=
@@ -732,7 +732,7 @@ noncomputable def c_lei_4375_1964_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 28, "28", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 28, "28", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 28, "28", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 28, "28", "a", some 0⟩, rules := [{ kind := .exemption, who := "inaptos em seleção ou inspeção", what := "ter isenção do Serviço Militar", cond := ["considerados irrecuperáveis para o Serviço Militar"], quote := "por incapacidade física ou mental definitiva" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 28, "28", "b", some 1⟩, rules := [{ kind := .exemption, who := "condenados por crime doloso expulsos ou moralmente incompatíveis", what := "isenção do Serviço Militar por incapacidade moral", when := "em tempo de paz", quote := "em tempo de paz, por incapacidade" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 28, "28", "pu", some 2⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "realizar reabilitação de incapazes ex officio ou a requerimento", quote := "A reabilitação dos incapazes poderá ser" }] }] }
 

@@ -9,14 +9,14 @@ open BrLaw
 noncomputable def c_lc_15_1973_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 14, "15", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 14, "15", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 14, "15", "p1", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 14, "15", "", none⟩, rules := [{ kind := .effect, who := "candidato", what := "considerar-se eleito Presidente da República", cond := ["obtiver maioria absoluta de votos"], quote := "Considerar-se-á eleito Presidente o candidato" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 14, "15", "p1", some 1⟩, rules := [{ kind := .procedure, who := "Colégio Eleitoral", what := "repetir votação e eleger por maioria simples", cond := ["nenhum candidato obtiver maioria absoluta"], when := "na terceira apuração", quote := "será esta repetida e a eleição" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 14, "15", "p2", some 2⟩, rules := [{ kind := .effect, who := "voto a candidato não registrado", what := "considerado nulo mas computado para efeito de quórum", quote := "Serão considerados nulos os votos dados" }] }] }
 
 noncomputable def c_lc_15_1973_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 15, "16", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 15, "16", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 15, "16", "", none⟩, rules := [{ kind := .effect, who := "candidato a Vice-Presidente", what := "considerar-se eleito em virtude da eleição do Presidente", quote := "O candidato a Vice-Presidente considerar-se-á eleito" }] }] }
 
 noncomputable def c_lc_15_1973_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 16, "17", "", none⟩, lo := 0, hi := 0,
@@ -41,13 +41,13 @@ noncomputable def c_lc_15_1973_19 : Coverage :=
 noncomputable def c_lc_15_1973_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 20, "21", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 20, "21", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 20, "21", "", none⟩, rules := [{ kind := .effect, who := "suplente de delegado", what := "ser convocado", cond := ["morte, ausência ou impedimento de delegado"], quote := "Dar-se-á a convocação de suplente" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 20, "21", "pu", some 0⟩, rules := [{ kind := .power, who := "Presidente do Senado Federal", what := "convocar suplente de delegado mediante comunicação de líder partidário ou delegado", quote := "A convocação de suplente será feita" }] }] }
 
 noncomputable def c_lc_15_1973_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 21, "22", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 21, "22", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 21, "22", "", none⟩, rules := [{ kind := .procedure, who := "Plenário do Colégio Eleitoral", what := "aplicar normas do Regimento Comum ou Regimentos das Casas", quote := "aplicam-se, no que couber, as" }] }] }
 
 noncomputable def c_lc_15_1973_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 22, "23", "", none⟩, lo := 0, hi := 0,
@@ -78,7 +78,7 @@ noncomputable def c_lc_16_1973_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 15, "lc-16-1973", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 15, "lc-16-1973", some 1, "2", "", none⟩, rules := [{ kind := .procedure, who := "beneficiário do PRORURAL", what := "habilita-se diretamente salvo moléstia ou impossibilidade admitindo procurador autorizado pelo FUNRURAL", quote := "A habilitação do trabalhador rural e" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 15, "lc-16-1973", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 15, "lc-16-1973", some 1, "2", "pu", some 0⟩, rules := [{ kind := .procedure, who := "beneficiário", what := "receber prestações pecuniárias diretamente", exc := ["moléstia contagiosa", "impossibilidade de locomoção", "ausência"], quote := "aplica-se ao recebimento das prestações pecuniárias" }] }] }
 
 noncomputable def c_lc_16_1973_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 15, "lc-16-1973", some 2, "3", "", none⟩, lo := 0, hi := 2,
@@ -494,7 +494,7 @@ noncomputable def c_lc_24_1975_11 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 23, "lc-24-1975", some 11, "12", "", none⟩, rules := [{ kind := .effect, who := "benefícios fiscais existentes", what := "manutenção até revogação ou alteração por outro", quote := "São mantidos os benefícios fiscais decorrentes" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 23, "lc-24-1975", some 11, "12", "p1", some 0⟩, rules := [{ kind := .effect, who := "benefícios fiscais ressalvados", what := "continuidade até termo ou adimplemento da condição", refs := [⟨BrLaw.S.dl_0.cat, 802, "dl-406-1968", some 2, "3", "p6", some 5⟩, ⟨BrLaw.S.dl_0.cat, 1650, "dl-834-1969", some 4, "5", "", none⟩], quote := "Continuam em vigor os benefícios fiscais" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 23, "lc-24-1975", some 11, "12", "p2", some 1⟩, rules := [{ kind := .effect, who := "outros benefícios estaduais", what := "revogados se não convalidados no primeiro convênio", when := "prazo de 90 dias da publicação", quote := "Quaisquer outros benefícios fiscais concedidos pela" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 23, "lc-24-1975", some 11, "12", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 23, "lc-24-1975", some 11, "12", "p3", some 2⟩, rules := [{ kind := .procedure, who := "representantes", what := "convalidar benefícios por aprovação de 2/3 dos presentes", refs := [⟨BrLaw.S.lc_0.cat, 23, "lc-24-1975", some 3, "4", "", none⟩], quote := "convalidação de que trata o parágrafo anterior" }] }] }
 
 noncomputable def c_lc_24_1975_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 23, "lc-24-1975", some 12, "13", "", none⟩, lo := 0, hi := 0,
@@ -543,7 +543,7 @@ noncomputable def c_lc_25_1975_3 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 3, "4", "IV", some 3⟩, rules := [{ kind := .effect, who := "Vereador", what := "remuneração máxima de 25% dos Deputados", amt := "25%", quote := "a 300.000 (trezentos mil) habitantes" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 3, "4", "V", some 4⟩, rules := [{ kind := .effect, who := "Vereador", what := "remuneração máxima de 35% dos Deputados", amt := "35%", quote := "a 500.000 (quinhentos mil) habitantes" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 3, "4", "VI", some 5⟩, rules := [{ kind := .effect, who := "Vereador", what := "remuneração máxima de 50% dos Deputados", amt := "50%", quote := "a 1.000.000 (hum milhão) de" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 3, "4", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 3, "4", "VII", some 6⟩, rules := [{ kind := .prohibition, who := "Município", what := "fixar remuneração de Vereador acima de 70% da de Deputado", scope := "Municípios com população superior a 1.000.000", quote := "mais de 1.000.000 (um milhão) de habitantes, 70%" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 3, "4", "VIII", some 7⟩, rules := [{ kind := .effect, who := "Vereador", what := "remuneração máxima de 50% dos Deputados", amt := "50%", quote := "Capitais com população até 1.000.000 (um" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 3, "4", "IX", some 8⟩, rules := [{ kind := .effect, who := "Vereador", what := "remuneração máxima de 70% dos Deputados", amt := "70%", quote := "Capitais com população de mais de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 3, "4", "X", some 9⟩, rules := [{ kind := .right, who := "Vereador", what := "remuneração mínima de 3% dos Deputados", amt := "3%", refs := [⟨BrLaw.S.lc_0.cat, 24, "lc-25-1975", some 6, "7", "", none⟩], quote := "remuneração mínima dos Vereadores será de" }] },

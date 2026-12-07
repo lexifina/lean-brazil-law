@@ -270,9 +270,9 @@ noncomputable def c_lei_14751_2023_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/IV", some 6⟩, rules := [{ kind := .effect, who := "polícias militares e corpos de bombeiros", what := "vinculam-se ao sistema de governança de segurança pública", quote := "vinculadas ao sistema de governança" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/V", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/V/a", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/V/b", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/V/c", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/V/d", some 11⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/V/b", some 9⟩, rules := [{ kind := .effect, who := "polícias militares e corpos de bombeiros militares", what := "integrar a Defesa Nacional", quote := "da Defesa Nacional" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/V/c", some 10⟩, rules := [{ kind := .effect, who := "polícias militares e corpos de bombeiros militares", what := "integrar o Sistema Nacional de Proteção e Defesa Civil", quote := "do Sistema Nacional de Proteção e" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 1, "2", "p3/V/d", some 11⟩, rules := [{ kind := .effect, who := "polícias militares e corpos de bombeiros militares", what := "integrar o Sistema Nacional do Meio Ambiente", quote := "do Sistema Nacional do Meio Ambiente" }] }] }
 
 noncomputable def c_lei_14751_2023_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 751, "lei-14751-2023", some 2, "3", "", none⟩, lo := 0, hi := 12,
@@ -832,7 +832,7 @@ noncomputable def c_lei_14754_2023_4 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 4, "5", "", none⟩, rules := [{ kind := .effect, who := "lucros apurados", what := "tributados em 31 de dezembro", when := "em 31 de dezembro", refs := [⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 1, "2", "", none⟩], quote := "serão tributados em 31 de dezembro" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 4, "5", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 4, "5", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 4, "5", "p1/I", some 1⟩, rules := [{ kind := .definition, who := "sociedade ou entidade controlada", what := "entidade com preponderância nas deliberações sociais ou maioria dos administradores", quote := "detiver, direta ou indiretamente, de forma" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 4, "5", "p1/II", some 2⟩, rules := [{ kind := .definition, who := "controladas", what := "entidades onde possuir mais de 50%", quote := "mais de 50% (cinquenta por cento)" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 4, "5", "p2", some 3⟩, rules := [{ kind := .definition, who := "cada classe", what := "considerada como uma entidade separada", refs := [⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 4, "5", "p1", some 0⟩], quote := "cada classe será considerada como uma entidade separada" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 754, "lei-14754-2023", some 4, "5", "p3", some 4⟩, rules := [] },

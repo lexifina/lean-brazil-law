@@ -91,19 +91,19 @@ noncomputable def c_lei_15199_2025_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "I", some 0⟩, rules := [{ kind := .purpose, who := "atividades e campanhas", what := "informar sobre riscos de automutilação e recursos", quote := "informar a população sobre os riscos" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "II", some 1⟩, rules := [{ kind := .purpose, who := "atividades e campanhas", what := "reduzir estigma associado a saúde mental", quote := "reduzir o estigma e os preconceitos" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "III", some 2⟩, rules := [{ kind := .purpose, who := "atividades e campanhas", what := "promover empatia e apoio a pessoas afetadas", quote := "promover a empatia, a compreensão" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 5, "6", "IV", some 3⟩, rules := [{ kind := .purpose, who := "atividades e campanhas", what := "estimular busca por ajuda profissional", quote := "estimular a busca por ajuda profissional" }] }] }
 
 noncomputable def c_lei_15199_2025_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "", none⟩, rules := [{ kind := .permission, who := "poder público", what := "apoiar e incentivar atividades educacionais sobre prevenção de automutilação", quote := "poderá apoiar e incentivar a realização" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "pu/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "pu/III", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "pu/I", some 1⟩, rules := [{ kind := .duty, who := "gestores", what := "iluminar prédios públicos com luzes de cor amarela", when := "durante a campanha Setembro Amarelo", quote := "iluminação de prédios públicos com luzes" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "pu/II", some 2⟩, rules := [{ kind := .duty, who := "gestores", what := "promover palestras, eventos e atividades educativas em saúde mental", when := "durante a campanha Setembro Amarelo", quote := "promoção de palestras, de eventos e" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 6, "7", "pu/III", some 3⟩, rules := [{ kind := .duty, who := "gestores", what := "veicular campanhas e disponibilizar informações sobre prevenção", when := "durante a campanha Setembro Amarelo", quote := "veiculação de campanhas na mídia e" }] }] }
 
 noncomputable def c_lei_15199_2025_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 199, "lei-15199-2025", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -120,20 +120,20 @@ noncomputable def c_lei_15201_2025_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "", none⟩, rules := [{ kind := .purpose, who := "PGB", what := "viabilizar análise de reconhecimento de direitos e realizar reavaliações", refs := [⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 77, "69", "", none⟩, ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 116, "101", "", none⟩, ⟨BrLaw.S.lei_8.cat, 742, "lei-8742-1993", some 29, "21", "", none⟩], quote := "tem como objetivo viabilizar a análise" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/I", some 1⟩, rules := [{ kind := .definition, who := "PGB", what := "abranger processos e serviços administrativos atrasados ou com prazo judicial expirado", quote := "processos e os serviços administrativos cujo" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/II", some 2⟩, rules := [{ kind := .definition, who := "PGB", what := "abranger avaliações sociais da avaliação biopsicossocial do BPC", quote := "avaliações sociais que compõem a" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III/a", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III/b", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III/c", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III/d", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III/a", some 4⟩, rules := [{ kind := .definition, who := "PGB", what := "abranger perícias em unidades sem oferta regular desse serviço", quote := "realizados nas unidades de atendimento da" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III/b", some 5⟩, rules := [{ kind := .definition, who := "PGB", what := "abranger perícias em unidades com agendamento superior a 30 dias", quote := "prazo máximo para agendamento seja" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III/c", some 6⟩, rules := [{ kind := .definition, who := "PGB", what := "abranger serviços médico-periciais com prazo judicial expirado", quote := "com prazo judicial expirado; e" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 1, "2", "pu/III/d", some 7⟩, rules := [{ kind := .definition, who := "PGB", what := "abranger perícias documentais após as 18h em dias úteis ou não úteis", quote := "relativos a análise documental, desde que" }] }] }
 
 noncomputable def c_lei_15201_2025_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 2, "3", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 2, "3", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 2, "3", "I", some 0⟩, rules := [{ kind := .permission, who := "servidores da Carreira do Seguro Social", what := "participar do PGB no âmbito de suas atribuições", quote := "servidores ocupantes de cargos integrantes da" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 2, "3", "II", some 1⟩, rules := [{ kind := .permission, who := "servidores das carreiras periciais federais", what := "participar do PGB no âmbito de suas atribuições", quote := "servidores ocupantes de cargos das carreiras" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 2, "3", "pu", some 2⟩, rules := [{ kind := .prohibition, who := "participantes do PGB", what := "afetar regularidade dos atendimentos e agendamentos nas agências da Previdência", quote := "não poderá afetar a regularidade dos" }] }] }
 
 noncomputable def c_lei_15201_2025_3 : Coverage :=
@@ -141,7 +141,7 @@ noncomputable def c_lei_15201_2025_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 3, "4", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 3, "4", "II", some 1⟩, rules := [{ kind := .establishment, who := "PGB", what := "instituir o PEPGB-PMF no valor de R$ 75,00", amt := "R$ 75,00", quote := "o Pagamento Extraordinário do Programa de" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 3, "4", "pu", some 2⟩, rules := [{ kind := .procedure, who := "INSS e Perícia Médica Federal", what := "pagar pagamentos extraordinários conforme tabela de correlação em ato conjunto", refs := [⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 5, "6", "", none⟩], quote := "serão pagos conforme tabela de correlação" }] }] }
 
 noncomputable def c_lei_15201_2025_4 : Coverage :=
@@ -152,8 +152,8 @@ noncomputable def c_lei_15201_2025_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 4, "5", "II", some 1⟩, rules := [{ kind := .effect, who := "PEPGB-INSS e PEPGB-PMF", what := "vedação de uso como base de cálculo para benefícios", quote := "não servirão de base de cálculo" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 4, "5", "III", some 2⟩, rules := [{ kind := .effect, who := "PEPGB-INSS e PEPGB-PMF", what := "exclusão da base de contribuição previdenciária do servidor", quote := "não integrarão a base de contribuição" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 4, "5", "IV", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 4, "5", "IV/a", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 4, "5", "IV/b", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 4, "5", "IV/a", some 4⟩, rules := [{ kind := .exemption, who := "servidor", what := "não receber PEPGB se pago adicional extraordinário ou noturno na hora", quote := "pagamento de adicional pela prestação de" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 4, "5", "IV/b", some 5⟩, rules := [{ kind := .exemption, who := "servidor", what := "não receber PEPGB na hipótese de compensação de horas", quote := "compensação de horas, inclusive por participação" }] }] }
 
 noncomputable def c_lei_15201_2025_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 5, "6", "", none⟩, lo := 0, hi := 6,
@@ -206,11 +206,11 @@ noncomputable def c_lei_15201_2025_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "I", some 0⟩, rules := [{ kind := .duty, who := "Coordenador do Comitê de Acompanhamento do PGB", what := "convocar reuniões", quote := "convocar reuniões" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "II", some 1⟩, rules := [{ kind := .duty, who := "Coordenador do Comitê de Acompanhamento do PGB", what := "providenciar a pauta das reuniões", quote := "providenciar a pauta das reuniões" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "III", some 2⟩, rules := [{ kind := .duty, who := "Coordenador do Comitê de Acompanhamento do PGB", what := "iniciar e encerrar as reuniões", quote := "iniciar e encerrar as reuniões" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "IV", some 3⟩, rules := [{ kind := .duty, who := "Coordenador do Comitê de Acompanhamento do PGB", what := "assinar e despachar comunicados, expedientes e demais atos", quote := "assinar e despachar os comunicados" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "V", some 4⟩, rules := [{ kind := .duty, who := "Coordenador do Comitê de Acompanhamento do PGB", what := "designar membro responsável e fixar prazo para execução", quote := "designar membro responsável para as atividades" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 201, "lei-15201-2025", some 10, "11", "pu", some 5⟩, rules := [{ kind := .duty, who := "Ministério da Previdência Social", what := "exercer a Secretaria Executiva do Comitê de Acompanhamento do PGB", quote := "Secretaria Executiva do Comitê de Acompanhamento" }] }] }
 
 noncomputable def c_lei_15201_2025_11 : Coverage :=
@@ -243,9 +243,9 @@ noncomputable def c_lei_15202_2025_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 1, "2", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 1, "2", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 1, "2", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 1, "2", "I", some 0⟩, rules := [{ kind := .purpose, who := "CNDB", what := "identificar professores das redes pública e privada de educação", quote := "identificar os professores das redes pública" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 1, "2", "II", some 1⟩, rules := [{ kind := .purpose, who := "CNDB", what := "promover valorização e reconhecimento dos professores", quote := "promover a valorização e o reconhecimento" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 1, "2", "III", some 2⟩, rules := [{ kind := .purpose, who := "CNDB", what := "facilitar acesso às prerrogativas decorrentes da condição de professor", quote := "facilitar o acesso às prerrogativas decorrentes" }] }] }
 
 noncomputable def c_lei_15202_2025_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 202, "lei-15202-2025", some 2, "3", "", none⟩, lo := 0, hi := 9,

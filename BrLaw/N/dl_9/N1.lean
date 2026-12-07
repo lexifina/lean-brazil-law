@@ -685,7 +685,7 @@ noncomputable def c_dl_9202_1946_2 : Coverage :=
 noncomputable def c_dl_9202_1946_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 202, "dl-9202-1946", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_9.cat, 202, "dl-9202-1946", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_9.cat, 202, "dl-9202-1946", some 3, "4", "", none⟩, rules := [{ kind := .procedure, who := "Poder Executivo", what := "designar funcionários da carreira de Diplomata mediante decreto", quote := "será feita decreto do Executivo" }] }] }
 
 noncomputable def c_dl_9202_1946_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 202, "dl-9202-1946", some 4, "5", "", none⟩, lo := 0, hi := 2,

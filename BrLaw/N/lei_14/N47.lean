@@ -311,7 +311,7 @@ noncomputable def c_lei_14947_2024_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 947, "lei-14947-2024", some 7, "8", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 947, "lei-14947-2024", some 7, "8", "", none⟩, rules := [{ kind := .duty, who := "BNDES, Banco do Brasil e Caixa", what := "apresentar anualmente relatório circunstanciado ao Comitê Gestor", quote := "Constitui obrigação do BNDES" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 947, "lei-14947-2024", some 7, "8", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 947, "lei-14947-2024", some 7, "8", "pu", some 0⟩, rules := [{ kind := .duty, who := "agentes financeiros do FIIS", what := "manter informações atualizadas sobre financiamentos em sítio eletrônico", refs := [⟨BrLaw.S.lei_14.cat, 947, "lei-14947-2024", some 7, "8", "", none⟩], quote := "Os agentes financeiros de que trata o caput" }] }] }
 
 noncomputable def c_lei_14947_2024_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 947, "lei-14947-2024", some 8, "8-A", "", none⟩, lo := 0, hi := 32,

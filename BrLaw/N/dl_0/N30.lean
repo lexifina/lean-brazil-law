@@ -94,7 +94,8 @@ noncomputable def c_dl_366_1938_13 : Coverage :=
 noncomputable def c_dl_366_1938_14 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 721, "dl-366-1938", some 14, "110", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 721, "dl-366-1938", some 14, "110", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 721, "dl-366-1938", some 14, "110", "", none⟩, rules := [{ kind := .effect, who := "sêlo de concessão", what := "fixação de cem réis por hectare para pesquisa", amt := "100 réis por hectare", quote := "sêlo de que trata o" },
+        { kind := .effect, who := "sêlo de concessão", what := "fixação de mil réis por hectare para lavra", amt := "1.000 réis por hectare", quote := "será de mil (1.000)" }] }] }
 
 noncomputable def c_dl_366_1938_15 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 721, "dl-366-1938", some 15, "111", "", none⟩, lo := 0, hi := 3,

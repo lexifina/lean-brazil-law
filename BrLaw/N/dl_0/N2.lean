@@ -100,12 +100,12 @@ noncomputable def c_dl_29_1966_1 : Coverage :=
 noncomputable def c_dl_29_1966_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 56, "dl-29-1966", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 56, "dl-29-1966", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 56, "dl-29-1966", some 2, "3", "", none⟩, rules := [{ kind := .permission, who := "órgãos e entidades da Administração Federal", what := "efetuar requisição, compra e pagamento de fretes aéreos", scope := "empresas brasileiras transportadoras ou agências registradas na EMBRATUR", quote := "só poderão ser efetuadas diretamente às empresas" }] }] }
 
 noncomputable def c_dl_29_1966_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 56, "dl-29-1966", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 56, "dl-29-1966", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 56, "dl-29-1966", some 3, "4", "", none⟩, rules := [{ kind := .duty, who := "órgãos e entidades da Administração Federal", what := "utilizar transporte aéreo em empresas nacionais", exc := ["ausência de conexões"], quote := "deverá ser feita em empresas nacionais" }] }] }
 
 noncomputable def c_dl_29_1966_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 56, "dl-29-1966", some 4, "5", "", none⟩, lo := 0, hi := 0,
@@ -328,7 +328,7 @@ noncomputable def c_dl_35_1937_0 : Coverage :=
 noncomputable def c_dl_35_1937_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 67, "dl-35-1937", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 67, "dl-35-1937", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 67, "dl-35-1937", some 1, "2", "", none⟩, rules := [{ kind := .power, who := "Departamento Nacional do Café", what := "verificar café saído e restituir diferença de taxa", quote := "Fica o Departamento Nacional do Café" }] }] }
 
 noncomputable def c_dl_35_1937_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 67, "dl-35-1937", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -382,7 +382,7 @@ noncomputable def c_dl_37_1966_10 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 10, "11", "", none⟩, rules := [{ kind := .duty, who := "titular de bem com isenção subjetiva", what := "recolher tributos e gravames ao transferir propriedade ou uso", quote := "transferência de propriedade ou uso, a qualquer" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 10, "11", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 10, "11", "pu/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 10, "11", "pu/I", some 1⟩, rules := [{ kind := .exemption, who := "bens transferidos a qualquer título", what := "dispensa de prévio recolhimento de tributos e gravames", cond := ["destinatário gozar de igual tratamento fiscal", "prévia decisão da autoridade aduaneira"], quote := "pessoa ou entidades que gozem de igual" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 10, "11", "pu/II", some 2⟩, rules := [{ kind := .exemption, who := "bens transferidos após cinco anos da concessão", what := "dispensa recolhimento prévio após cinco anos da outorga", quote := "decurso do prazo de 5 (cinco)" }] }] }
 
 noncomputable def c_dl_37_1966_11 : Coverage :=
@@ -533,7 +533,7 @@ noncomputable def c_dl_37_1966_26 : Coverage :=
 noncomputable def c_dl_37_1966_27 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 27, "28", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 27, "28", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 27, "28", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 27, "28", "I", some 0⟩, rules := [{ kind := .right, who := "sujeito passivo", what := "restituição do imposto pago a mais por erro de cálculo", quote := "quando apurado excesso no pagamento, decorrente" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 27, "28", "II", some 1⟩, rules := [{ kind := .right, who := "sujeito passivo", what := "restituição do imposto quando houver avaria ou extravio", quote := "quando houver dano ou avaria, perda" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 72, "dl-37-1966", some 27, "28", "p1", some 2⟩, rules := [{ kind := .procedure, who := "autoridade fiscal", what := "restituir de ofício tributos quando apurado excesso de pagamento", quote := "podendo processar-se de ofício, como" }] },

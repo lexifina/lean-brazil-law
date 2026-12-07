@@ -105,7 +105,7 @@ noncomputable def c_lei_12973_2014_19 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "p1", some 0⟩, rules := [{ kind := .permission, who := "sucessora", what := "deduzir valor de bem não transferido em quotas mensais", amt := "prazo mínimo de 5 anos", refs := [⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "", none⟩], quote := "poderá, para efeitos de apuração do lucro" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "p2", some 1⟩, rules := [{ kind := .effect, who := "despesa de depreciação, amortização ou exaustão", what := "condicionar dedutibilidade ao art. 13, III da Lei 9.249/1995", refs := [⟨BrLaw.S.lei_9.cat, 249, "lei-9249-1995", some 13, "13", "III", some 2⟩], quote := "está condicionada ao cumprimento da condição estabelecida" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "p3", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "p3/I", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "p3/I", some 3⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "utilizar o disposto neste artigo", cond := ["laudo não for elaborado tempestivamente"], refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 20, "20", "p3", some 8⟩], quote := "o laudo a que se refere" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "p3/II", some 4⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "não utilizar artigo se mais-valia for não identificável contabilmente", quote := "os valores que compõem o saldo da" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "p4", some 5⟩, rules := [{ kind := .effect, who := "laudo de mais-valia", what := "desconsiderar laudo que apresente vícios relevantes comprovados", quote := "O laudo de que trata o inciso" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 19, "20", "p5", some 6⟩, rules := [{ kind := .exemption, who := "participações adquiridas até 31/12/2013 ou 31/12/2014", what := "afastar vedação de falta de laudo conforme opção", refs := [⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 73, "75", "", none⟩], quote := "A vedação prevista no inciso I do" }] }] }
@@ -117,7 +117,7 @@ noncomputable def c_lei_12973_2014_20 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "p1", some 0⟩, rules := [{ kind := .permission, who := "sucessora", what := "diferir reconhecimento oferecendo quotas mensais à tributação", amt := "prazo máximo de 5 anos", refs := [⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "", none⟩], quote := "poderá, para efeitos de apuração do lucro" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "p2", some 1⟩, rules := [{ kind := .effect, who := "despesa de depreciação, amortização ou exaustão", what := "condicionar dedutibilidade ao art. 13, III da Lei 9.249/1995", refs := [⟨BrLaw.S.lei_9.cat, 249, "lei-9249-1995", some 13, "13", "III", some 2⟩], quote := "está condicionada ao cumprimento da condição estabelecida" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "p3", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "p3/I", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "p3/I", some 3⟩, rules := [{ kind := .effect, who := "saldo de menos-valia", what := "integrar custo de bens realizados em menor prazo", cond := ["laudo não for elaborado tempestivamente"], refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 20, "20", "p3", some 8⟩], quote := "laudo a que se refere o § 3º" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "p3/II", some 4⟩, rules := [{ kind := .effect, who := "menos-valia contábil", what := "integrar custo dos bens realizados em menor prazo", cond := ["menos-valia não puder ser identificada na contabilidade"], quote := "os valores que compõem o saldo da" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "p4", some 5⟩, rules := [{ kind := .effect, who := "laudo de menos-valia", what := "desconsiderar laudo com vícios relevantes comprovados", quote := "O laudo de que trata o inciso" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 20, "21", "p5", some 6⟩, rules := [{ kind := .exemption, who := "participações adquiridas até 31/12/2013 ou 31/12/2014", what := "afastar regra por falta de laudo conforme opção", refs := [⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 73, "75", "", none⟩], quote := "A vedação prevista no inciso I do" }] }] }
@@ -377,7 +377,7 @@ noncomputable def c_lei_12973_2014_55 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 55, "57", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 55, "57", "", none⟩, rules := [{ kind := .duty, who := "pessoa jurídica arrendadora", what := "computar contraprestação na base de PIS e Cofins", cond := ["arrendamento não sujeito à Lei 6099 de 1974", "houver transferência substancial de riscos e benefícios"], quote := "deverá ser computado na base" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 55, "57", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 55, "57", "pu", some 0⟩, rules := [{ kind := .permission, who := "pessoas jurídicas no regime não cumulativo", what := "descontar créditos de PIS/Pasep e Cofins sobre bens arrendados", quote := "poderão descontar créditos calculados sobre o" }] }] }
 
 noncomputable def c_lei_12973_2014_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 56, "58", "", none⟩, lo := 0, hi := 1,
@@ -414,7 +414,7 @@ noncomputable def c_lei_12973_2014_61 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 61, "63", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 61, "63", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 61, "63", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 61, "63", "I", some 0⟩, rules := [{ kind := .effect, who := "pagamento ou recebimento de ajustes", what := "não é liquidação ou baixa e submete-se ao regramento específico", scope := "instituições autorizadas pelo Banco Central", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 131, "110", "", none⟩], quote := "o art. 110 da Lei nº" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 61, "63", "II", some 1⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "afastar liquidação por ajustes e aplicar arts 32 e 33 da Lei 11051", refs := [⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 33, "32", "", none⟩, ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 34, "33", "", none⟩], quote := "no caso das demais pessoas" }] }] }
 
 noncomputable def c_lei_12973_2014_62 : Coverage :=
@@ -516,7 +516,7 @@ noncomputable def c_lei_12973_2014_76 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 76, "78", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 76, "78", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 76, "78", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 76, "78", "I", some 0⟩, rules := [{ kind := .definition, who := "situação impeditiva da consolidação", what := "estar em país sem acordo de troca de informações tributárias", quote := "estejam situadas em país com o qual" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 76, "78", "II", some 1⟩, rules := [{ kind := .prohibition, who := "controladora no Brasil", what := "consolidar lucros de investidas em paraíso fiscal ou regime privilegiado", refs := [⟨BrLaw.S.lei_9.cat, 430, "lei-9430-1996", some 38, "24", "", none⟩, ⟨BrLaw.S.lei_9.cat, 430, "lei-9430-1996", some 39, "24-A", "", none⟩], quote := "estejam localizadas em país ou" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 76, "78", "III", some 2⟩, rules := [{ kind := .prohibition, who := "controladora no Brasil", what := "consolidar lucros de investidas controladas por pessoa em regime fiscal privilegiado", refs := [⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 76, "78", "II", some 1⟩], quote := "sejam controladas, direta ou indiretamente" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 76, "78", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "controladora no Brasil", what := "consolidar lucros de investidas com renda ativa própria inferior a 80%", refs := [⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "", none⟩], quote := "tenham renda ativa própria inferior" }] },
@@ -586,7 +586,7 @@ noncomputable def c_lei_12973_2014_82 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 82, "83", "pu/II", some 2⟩, rules := [{ kind := .definition, who := "pessoa vinculada", what := "controlada ou coligada da pessoa jurídica", refs := [⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 250, "243", "p1", some 0⟩, ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 250, "243", "p2", some 1⟩], quote := "que seja caracterizada como sua controlada" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 82, "83", "pu/III", some 3⟩, rules := [{ kind := .definition, who := "pessoa vinculada", what := "pessoa jurídica sob controle comum", amt := ">= 10%", quote := "estiverem sob controle societário ou administrativo" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 82, "83", "pu/IV", some 4⟩, rules := [{ kind := .definition, who := "pessoa vinculada", what := "associada em consórcio ou condomínio", quote := "seja sua associada, na forma de" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 82, "83", "pu/V", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 82, "83", "pu/V", some 5⟩, rules := [{ kind := .definition, who := "pessoa vinculada à pessoa jurídica brasileira", what := "parente, afim, cônjuge ou companheiro de conselheiros, administradores ou controladores", quote := "a pessoa física que for parente ou afim" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 82, "83", "pu/VI", some 6⟩, rules := [{ kind := .definition, who := "pessoa vinculada", what := "pessoa jurídica em paraíso fiscal", refs := [⟨BrLaw.S.lei_9.cat, 430, "lei-9430-1996", some 38, "24", "", none⟩, ⟨BrLaw.S.lei_9.cat, 430, "lei-9430-1996", some 39, "24-A", "", none⟩], quote := "pessoa jurídica residente ou domiciliada em" }] }] }
 
 noncomputable def c_lei_12973_2014_83 : Coverage :=
@@ -594,8 +594,8 @@ noncomputable def c_lei_12973_2014_83 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "I/a", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "I/b", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "I/c", some 3⟩, rules := [{ kind := .definition, who := "renda ativa própria", what := "exclusão de receitas de dividendos", quote := "dividendos;" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "I/d", some 4⟩, rules := [{ kind := .definition, who := "renda ativa própria", what := "exclusão de receitas de participações societárias", quote := "participações societárias;" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 973, "lei-12973-2014", some 83, "84", "I/e", some 5⟩, rules := [{ kind := .definition, who := "renda ativa própria", what := "exclusão de receitas de aluguéis", quote := "aluguéis;" }] },

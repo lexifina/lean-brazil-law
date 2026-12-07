@@ -166,7 +166,7 @@ noncomputable def c_dl_8527_1945_409 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 409, "410", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 409, "410", "", none⟩, rules := [{ kind := .effect, who := "atuais distribuidores", what := "denominação alterada para Oficiais do Registo de Distribuição", quote := "Os atuais distribuidores passam a ter" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 409, "410", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 409, "410", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Corregedor", what := "renumerar ofícios de distribuição e apostilar títulos", quote := "O atual segundo terá a numeração" }] }] }
 
 noncomputable def c_dl_8527_1945_410 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 410, "411", "", none⟩, lo := 0, hi := 0,
@@ -366,14 +366,14 @@ noncomputable def c_dl_8530_1946_4 : Coverage :=
 noncomputable def c_dl_8530_1946_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 5, "7", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 5, "7", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 5, "7", "", none⟩, rules := [{ kind := .definition, who := "curso de regentes de ensino primário", what := "estruturação mínima em quatro séries anuais com disciplinas especificadas", quote := "curso de regentes de ensino primário" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 5, "7", "p1", some 0⟩, rules := [{ kind := .duty, who := "estabelecimento de ensino", what := "obedecer a programas específicos de técnicas e organização regional", quote := "obedecerá a programas específicos, que conduzam" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 5, "7", "p2", some 1⟩, rules := [{ kind := .duty, who := "curso normal regional em zonas de colonização", what := "ministrar noções do idioma de origem e cultura", scope := "zonas de colonização", quote := "dará ainda, nas duas últimas séries" }] }] }
 
 noncomputable def c_dl_8530_1946_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 6, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 6, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 6, "8", "", none⟩, rules := [{ kind := .definition, who := "curso de formação de professores primários", what := "estruturação mínima em três séries anuais com disciplinas especificadas", quote := "curso de formação de professores primários" }] }] }
 
 noncomputable def c_dl_8530_1946_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 524, "dl-8530-1946", some 7, "9", "", none⟩, lo := 0, hi := 0,

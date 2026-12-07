@@ -46,7 +46,7 @@ noncomputable def c_lei_10406_2002_336 : Coverage :=
 noncomputable def c_lei_10406_2002_337 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 337, "335", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 337, "335", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 337, "335", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 337, "335", "I", some 0⟩, rules := [{ kind := .right, who := "devedor", what := "consignar o pagamento", cond := ["credor recusar receber ou dar quitação"], quote := "credor não puder, ou, sem" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 337, "335", "II", some 1⟩, rules := [{ kind := .right, who := "devedor", what := "consignar o pagamento", cond := ["credor não receber no lugar tempo devidos"], quote := "se o credor não for, nem" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 337, "335", "III", some 2⟩, rules := [{ kind := .right, who := "devedor", what := "consignar o pagamento", cond := ["credor incapaz, ausente ou em lugar inacessível"], quote := "credor for incapaz de receber, for" }] },
@@ -555,7 +555,7 @@ noncomputable def c_lei_10406_2002_431 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 431, "428", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 431, "428", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 431, "428", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 431, "428", "I", some 0⟩, rules := [{ kind := .effect, who := "proposta", what := "deixa de ser obrigatória", cond := ["sem prazo a presente não aceita"], quote := "feita sem prazo a pessoa presente" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 431, "428", "II", some 1⟩, rules := [{ kind := .effect, who := "proposta", what := "deixar de ser obrigatória", cond := ["a ausente sem prazo decorrido tempo suficiente"], quote := "tempo suficiente para chegar a resposta" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 431, "428", "III", some 2⟩, rules := [{ kind := .effect, who := "proposta", what := "deixar de ser obrigatória", cond := ["a ausente sem resposta no prazo dado"], quote := "não tiver sido expedida a resposta" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 431, "428", "IV", some 3⟩, rules := [{ kind := .effect, who := "proposta", what := "deixar de ser obrigatória", cond := ["retratação chegar antes ou simultaneamente"], quote := "chegar ao conhecimento da outra parte" }] }] }

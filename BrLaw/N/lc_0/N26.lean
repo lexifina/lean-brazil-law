@@ -6,6 +6,7 @@ import BrLaw.S.lc_0
 import BrLaw.S.lei_10
 import BrLaw.S.lei_4
 import BrLaw.S.lei_5
+import BrLaw.S.lei_8
 
 namespace BrLaw.N.lc_0.N26
 open BrLaw
@@ -53,7 +54,7 @@ noncomputable def c_lc_214_2025_408 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 408, "381", "p1/I", some 9⟩, rules := [{ kind := .effect, who := "crédito presumido de estoque", what := "restrição a bens novos para revenda ou insumo", quote := "somente se aplica a bens novos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 408, "381", "p1/II", some 10⟩, rules := [{ kind := .exemption, who := "produtos com alíquota zero ou isenção", what := "exclusão do direito ao crédito presumido sobre estoque", quote := "não se aplica aos produtos cuja" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 408, "381", "p1/III", some 11⟩, rules := [{ kind := .exemption, who := "bens de uso e consumo pessoal", what := "exclusão do direito ao crédito presumido sobre estoque", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 57, "57", "", none⟩], quote := "não se aplica aos bens considerados" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 408, "381", "p1/IV", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 408, "381", "p1/IV", some 12⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 408, "381", "p1/IV/a", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 408, "381", "p1/IV/b", some 14⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 408, "381", "p2", some 15⟩, rules := [{ kind := .power, who := "Poder Executivo da União", what := "disciplinar verificação e inventário do estoque de 01/01/2027", quote := "disciplinará a forma de verificação do" }] },
@@ -376,9 +377,9 @@ noncomputable def c_lc_214_2025_435 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "sujeito passivo", what := "não recolher CBS", cond := ["mesma situação configure fatos geradores previstos", "até 31 de dezembro de 2026"], quote := "não será exigida a CBS" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II/a", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II/b", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II/c", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II/d", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II/b", some 4⟩, rules := [{ kind := .duty, who := "sujeito passivo", what := "recolher PIS/Pasep conforme o caso", cond := ["mesmo fato até 2026 e a partir de 2027"], quote := "Contribuição para o PIS/Pasep" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II/c", some 5⟩, rules := [{ kind := .duty, who := "sujeito passivo", what := "recolher Cofins-Importação conforme o caso", cond := ["mesmo fato até 2026 e a partir de 2027"], quote := "Cofins - Importação" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II/d", some 6⟩, rules := [{ kind := .duty, who := "sujeito passivo", what := "recolher PIS/Pasep-Importação conforme o caso", cond := ["mesmo fato até 2026 e a partir de 2027"], quote := "Contribuição para o PIS/Pasep - Importação" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p2", some 7⟩, rules := [{ kind := .effect, who := "sujeito passivo", what := "exigir CBS e afastar contribuições sociais", cond := ["apuração por regimes dos arts. 485-487"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1", some 0⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 519, "485", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 521, "487", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p1/II", some 2⟩], quote := "Não se aplicará o disposto no § 1º" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p3", some 8⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 435, "408", "p3/I", some 9⟩, rules := [{ kind := .definition, who := "fato gerador de PIS/Pasep e Cofins", what := "auferimento da receita pelo regime de competência", cond := ["operações até 31/12/2026 sob regime caixa"], quote := "considerar-se-á ocorrido o fato gerador" }] },
@@ -562,7 +563,7 @@ noncomputable def c_lc_214_2025_452 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 452, "425", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 452, "425", "I", some 0⟩, rules := [{ kind := .duty, who := "transportador", what := "pagar Imposto Seletivo como responsável", cond := ["produtos desacompanhados de documentação fiscal idônea"], quote := "o transportador, em relação aos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 452, "425", "II", some 1⟩, rules := [{ kind := .duty, who := "possuidor ou detentor", what := "pagar Imposto Seletivo como responsável", cond := ["produtos para venda/industrialização sem documentação idônea"], quote := "o possuidor ou detentor, em" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 452, "425", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 452, "425", "III", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 452, "425", "III/a", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 452, "425", "III/b", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 452, "425", "III/c", some 5⟩, rules := [] },
@@ -719,7 +720,8 @@ noncomputable def c_lc_214_2025_471 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 471, "444", "p3", some 2⟩, rules := [{ kind := .right, who := "importador no regime regular", what := "apropriar créditos integrais de IBS incidente na importação", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 471, "444", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 56, "56", "", none⟩], quote := "é garantida a apropriação e a" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 471, "444", "p4", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 471, "444", "p4/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 471, "444", "p4/II", some 5⟩, rules := [{ kind := .duty, who := "importador", what := "recolher IBS deduzido com acréscimos legais cabíveis", cond := ["não comprovação de ingresso do bem"], quote := "não se comprove o ingresso do bem" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 471, "444", "p4/II", some 5⟩, rules := [{ kind := .duty, who := "importador", what := "recolher IBS deduzido com acréscimos legais cabíveis", cond := ["não comprovação de ingresso do bem"], quote := "não se comprove o ingresso do bem" },
+        { kind := .duty, who := "importador", what := "recolher IBS deduzido com acréscimos legais", cond := ["não comprovado ingresso no estabelecimento de destino"], quote := "não se comprove o ingresso" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 471, "444", "p4/II", some 6⟩, rules := [], read := false }] }
 
 noncomputable def c_lc_214_2025_472 : Coverage :=
@@ -814,50 +816,50 @@ noncomputable def c_lc_214_2025_480 : Coverage :=
 noncomputable def c_lc_214_2025_481 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "", none⟩, rules := [{ kind := .effect, who := "alíquotas do IPI", what := "ficarem reduzidas a zero para determinados produtos", when := "a partir de 1º de janeiro de 2027", amt := "0%, < 6.5%", quote := "as alíquotas do IPI ficam reduzidas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "p1", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "p1/I", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "p2", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "p3", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "p2", some 5⟩, rules := [{ kind := .exemption, who := "produtos de tecnologia da informação e comunicação", what := "exclusão da redução a zero das alíquotas de IPI", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "", none⟩, ⟨BrLaw.S.lei_8.cat, 248, "lei-8248-1991", some 16, "16-A", "", none⟩], quote := "não alcança os produtos enquadrados" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 481, "454", "p3", some 6⟩, rules := [{ kind := .duty, who := "Poder Executivo da União", what := "divulgar lista dos produtos com IPI reduzido a zero", refs := [⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 137, "126", "III/a", some 5⟩], quote := "O Poder Executivo da União divulgará" }] }] }
 
 noncomputable def c_lc_214_2025_482 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II/b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II/c", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II/d", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "p1", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "p2", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "I", some 0⟩, rules := [{ kind := .effect, who := "crédito presumido de CBS", what := "aplicar percentual do art. 450, § 2º, I para bens sem similar", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 477, "450", "", none⟩], quote := "o crédito presumido de CBS" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II", some 1⟩, rules := [{ kind := .effect, who := "alíquota do IPI", what := "ser de no mínimo 6,5% para bens sem similar", amt := ">= 6.5%", quote := "a alíquota do IPI será" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II/a", some 2⟩, rules := [{ kind := .effect, who := "majoração da alíquota de IPI", what := "limitar-se a no máximo 30 pontos percentuais", amt := "<= 30 pontos percentuais", quote := "majoração da alíquota será de, no máximo" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II/b", some 3⟩, rules := [{ kind := .prohibition, who := "chefe do Poder Executivo da União", what := "fixar alíquota restabelecida inferior a 6,5%", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II", some 1⟩], quote := "não poderá ser inferior à prevista" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II/c", some 4⟩, rules := [{ kind := .prohibition, who := "Poder Executivo da União", what := "reduzir ou restabelecer alíquota antes de 60 meses", when := "antes de 60 meses", quote := "não poderá ser efetivada antes" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II/d", some 5⟩, rules := [{ kind := .duty, who := "Poder Executivo da União", what := "reduzir alíquota gradualmente até cinco pontos percentuais por ano", amt := "<= 5 pontos percentuais por ano", quote := "deverá ser feita de forma gradual" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "p1", some 6⟩, rules := [{ kind := .right, who := "produtores de bens com similar nacional na ZFM", what := "obter incentivos tributários desta Lei exceto incisos I e II", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "I", some 0⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II", some 1⟩], quote := "ficam assegurados os incentivos tributários" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "p2", some 7⟩, rules := [{ kind := .effect, who := "condições do inciso II e alíneas", what := "aplicar-se a produtos da ZFM com alíquota positiva de IPI", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 482, "455", "II", some 1⟩], quote := "Aplicam-se as condições previstas" }] }] }
 
 noncomputable def c_lc_214_2025_483 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 483, "456", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 483, "456", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 483, "456", "", none⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "considerar redução da arrecadação para fixar alíquotas de referência", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 471, "444", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 474, "447", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 476, "449", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 477, "450", "", none⟩], quote := "deverá ser considerada para fixação das" }] }] }
 
 noncomputable def c_lc_214_2025_484 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "", none⟩, rules := [{ kind := .permission, who := "Estado do Amazonas", what := "instituir contribuição de contrapartida semelhante às de 31 de dezembro de 2023", cond := ["destinadas ao ensino superior ou fomento"], refs := [⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 98, "92-B", "", none⟩], quote := "poderá instituir contribuição de contrapartida" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "I", some 0⟩, rules := [{ kind := .effect, who := "Estado do Amazonas", what := "fixar alíquota da contrapartida em 1,5% sobre faturamento", amt := "1,5%", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "", none⟩], quote := "percentual da contrapartida prevista no caput" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "II", some 1⟩, rules := [{ kind := .procedure, who := "Estado do Amazonas", what := "cobrar contrapartida a partir do ano de 2033", when := "a partir de 2033", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "", none⟩, ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 135, "124", "", none⟩, ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 144, "133", "", none⟩], quote := "será cobrada a partir do ano" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "IV", some 3⟩, rules := [{ kind := .effect, who := "Estado do Amazonas", what := "acrescer percentual em 1/45 por ano de 2034 a 2073", when := "de 2034 a 2073", amt := "1/45", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 484, "457", "", none⟩, ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 142, "131", "p1/III", some 3⟩], quote := "será acrescido à razão de 1/45" }] }] }
 
 noncomputable def c_lc_214_2025_485 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 485, "458", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 485, "458", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 485, "458", "", none⟩, rules := [{ kind := .effect, who := "benefícios deste Capítulo", what := "aplicar-se até a data estabelecida pelo art. 92-A do ADCT", refs := [⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 97, "92-A", "", none⟩], quote := "aplicam-se até a data estabelecida pelo" }] }] }
 
 noncomputable def c_lc_214_2025_486 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 486, "459", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 486, "459", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 486, "459", "", none⟩, rules := [{ kind := .effect, who := "áreas de livre comércio", what := "contemplar com regime favorecido", quote := "seguintes áreas de livre comércio ficam contempladas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 486, "459", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 486, "459", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 486, "459", "III", some 2⟩, rules := [] },
@@ -867,32 +869,32 @@ noncomputable def c_lc_214_2025_486 : Coverage :=
 noncomputable def c_lc_214_2025_487 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "p1", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "p2", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "I", some 0⟩, rules := [{ kind := .procedure, who := "pessoa jurídica comercial, de serviços ou industrial", what := "inscrever-se em cadastro específico da Suframa", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "II", some 1⟩], quote := "inscrição específica em cadastro da Superintendência" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "II", some 1⟩, rules := [{ kind := .procedure, who := "pessoa jurídica industrial incentivada", what := "inscrever-se e aprovar projeto técnico-econômico no CAS", exc := ["minérios do Capítulo 26 da NCM/SH"], quote := "inscrição específica e aprovação de projeto técnico-econômico" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "p1", some 2⟩, rules := [{ kind := .duty, who := "Suframa", what := "ouvir Poder Executivo do Estado onde localizada Área de Livre Comércio", quote := "deverá ser ouvido o Poder Executivo" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "p2", some 3⟩, rules := [{ kind := .power, who := "Suframa", what := "disciplinar critérios de preponderância de matéria-prima de origem regional", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "II", some 1⟩], quote := "Suframa disciplinará os critérios para caracterização" }] }] }
 
 noncomputable def c_lc_214_2025_488 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "", none⟩, rules := [{ kind := .effect, who := "contribuinte", what := "suspensão da incidência do IBS e CBS na importação de bem", cond := ["importação por indústria habilitada para processo produtivo"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "II", some 1⟩], quote := "Fica suspensa a incidência do IBS" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "afastada suspensão do IBS e CBS na importação", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 468, "441", "", none⟩], quote := "bens de que trata o art. 441" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p1/II", some 2⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "afastada suspensão do IBS e CBS na importação", exc := ["demonstrada necessidade ao desenvolvimento vinculado a projeto aprovado"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 57, "57", "", none⟩], quote := "bens de uso e consumo pessoal" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p2", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p2/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p2/II", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p3", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p2/II", some 5⟩, rules := [{ kind := .effect, who := "contribuinte", what := "conversão da suspensão do IBS e CBS em isenção", when := "após depreciação integral ou 48 meses no imobilizado", quote := "após a depreciação integral do bem" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p3", some 6⟩, rules := [{ kind := .duty, who := "importador", what := "recolher tributos suspensos com acréscimos cabíveis", cond := ["bens remetidos para fora da ALC antes da isenção"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 29, "29", "p2", some 1⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 56, "56", "", none⟩], quote := "o importador deverá recolher os tributos" }] }] }
 
 noncomputable def c_lc_214_2025_489 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "", none⟩, lo := 0, hi := 8,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "", none⟩, rules := [{ kind := .right, who := "contribuinte habilitado", what := "crédito presumido de IBS na importação de bem para revenda presencial", scope := "Área de Livre Comércio", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "", none⟩], quote := "Fica concedido ao contribuinte habilitado" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p1", some 0⟩, rules := [{ kind := .effect, who := "contribuinte", what := "crédito presumido calculado por percentual de 50% da alíquota do IBS", amt := "50% da alíquota do IBS", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "", none⟩], quote := "calculado mediante aplicação de percentual correspondente" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p2", some 1⟩, rules := [{ kind := .duty, who := "importador", what := "deduzir crédito presumido do valor do IBS devido na importação", quote := "deverá ser deduzido do valor do" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p3", some 2⟩, rules := [{ kind := .right, who := "importador", what := "apropriação e utilização dos créditos integrais de IBS pelo valor incidente", cond := ["sujeito ao regime regular do IBS"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 56, "56", "", none⟩], quote := "é garantida a apropriação e a" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p4", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p4/I", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p4/II", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "p4/II", some 6⟩, rules := [] }] }
@@ -900,95 +902,95 @@ noncomputable def c_lc_214_2025_489 : Coverage :=
 noncomputable def c_lc_214_2025_490 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩, rules := [{ kind := .effect, who := "contribuinte estabelecido na ALC", what := "alíquotas do IBS e CBS reduzidas a zero", cond := ["habilitado e sujeito ao regime regular ou Simples"], quote := "reduzidas a zero as alíquotas do IBS" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p1", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p2", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p3", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p4", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p1", some 2⟩, rules := [{ kind := .exemption, who := "operação com bens do art. 461, § 1º", what := "afasta redução a zero do IBS e da CBS", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 488, "461", "p1", some 0⟩], quote := "não se aplica às operações com bens" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p2", some 3⟩, rules := [{ kind := .right, who := "contribuinte sujeito ao regime regular", what := "apropriar e utilizar créditos das operações antecedentes", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 56, "56", "", none⟩], quote := "poderá apropriar e utilizar créditos relativos" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p3", some 4⟩, rules := [{ kind := .duty, who := "administração tributária", what := "instituir controles específicos de verificação de entrada", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩], quote := "Deverão ser instituídos controles específicos" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p4", some 5⟩, rules := [{ kind := .duty, who := "contribuinte", what := "recolher IBS e CBS devidos com acréscimos", cond := ["não comprovado ingresso no destino"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 29, "29", "p2", some 1⟩], quote := "deverá recolher o valor de IBS" }] }] }
 
 noncomputable def c_lc_214_2025_491 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "", none⟩, rules := [{ kind := .effect, who := "bens contemplados com alíquota zero", what := "incidência do IBS na entrada no estado", exc := ["destinados a indústria incentivada na ALC"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩], quote := "IBS incidirá sobre a entrada" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p1/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p1/III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p2", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p3", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p1/I", some 1⟩, rules := [{ kind := .definition, who := "contribuinte do IBS", what := "destinatário da operação do caput do art. 463", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩], quote := "contribuinte do IBS será o destinatário" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "base de cálculo do IBS", what := "valor da operação do caput do art. 463", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩], quote := "base de cálculo do imposto será o valor" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p1/III", some 3⟩, rules := [{ kind := .effect, who := "alíquota do IBS", what := "setenta por cento da alíquota da operação", amt := "70%", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩], quote := "cobrado mediante aplicação de alíquota correspondente" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p2", some 4⟩, rules := [{ kind := .right, who := "contribuinte", what := "apropriação e utilização de crédito do IBS pago", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 56, "56", "", none⟩], quote := "permitirá ao contribuinte a apropriação" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 491, "464", "p3", some 5⟩, rules := [{ kind := .right, who := "contribuinte", what := "apropriar crédito do IBS recolhido por falta de comprovação", exc := ["em relação aos acréscimos legais"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "p4", some 5⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 57, "57", "", none⟩], quote := "permitirá ao contribuinte a apropriação e utilização" }] }] }
 
 noncomputable def c_lc_214_2025_492 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "", none⟩, rules := [{ kind := .right, who := "adquirente habilitado em regime regular", what := "crédito presumido de IBS sobre bem com alíquota zero", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 490, "463", "", none⟩], quote := "concedido ao contribuinte sujeito ao regime regular" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "adquirente", what := "crédito presumido de sete inteiros e cinco décimos por cento", cond := ["bens do Sul ou Sudeste exceto ES"], amt := "7,5%", quote := "7,5% (sete inteiros e cinco décimos" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "adquirente", what := "crédito presumido de treze inteiros e cinco décimos por cento", cond := ["bens do Norte, Nordeste, Centro-Oeste ou ES"], amt := "13,5%", quote := "13,5% (treze inteiros e cinco décimos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p2", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p2/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p2/II", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p2/I", some 4⟩, rules := [{ kind := .duty, who := "adquirente", what := "estornar crédito presumido com acréscimos legais", cond := ["não comprovado ingresso na ALC no prazo"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 29, "29", "p2", some 1⟩], quote := "não se comprove o ingresso do bem" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "p2/II", some 5⟩, rules := [{ kind := .duty, who := "adquirente", what := "estornar crédito presumido sem acréscimos se tempestivo", cond := ["bem revendido ou transferido para fora da ALC"], quote := "bem seja revendido para fora da Área" }] }] }
 
 noncomputable def c_lc_214_2025_493 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 493, "466", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 493, "466", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 493, "466", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 493, "466", "", none⟩, rules := [{ kind := .effect, who := "alíquotas da CBS", what := "reduzem-se a zero", cond := ["operações com bem nacional ou serviços prestados fisicamente", "destinados a pessoa localizada na área"], scope := "Área de Livre Comércio", quote := "Ficam reduzidas a zero as alíquotas" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 493, "466", "pu", some 0⟩, rules := [{ kind := .right, who := "contribuinte", what := "apropriar e utilizar créditos de operações antecedentes", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 493, "466", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 56, "56", "", none⟩], quote := "poderá apropriar e utilizar os créditos" }] }] }
 
 noncomputable def c_lc_214_2025_494 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "", none⟩, rules := [{ kind := .right, who := "indústria habilitada no regime regular", what := "auferir créditos presumidos de CBS na destinação ao território nacional", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 487, "460", "II", some 1⟩], quote := "Fica concedido à indústria sujeita" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "p1", some 0⟩, rules := [{ kind := .effect, who := "crédito presumido", what := "calcula-se mediante aplicação de 6% sobre valor da operação", amt := "6%", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "", none⟩], quote := "O crédito presumido de que trata" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "p2/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "p3", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "p2/II", some 3⟩, rules := [{ kind := .exemption, who := "operações com bens do art. 441", what := "excluem-se da concessão de crédito presumido do caput", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 468, "441", "", none⟩], quote := "com bens de que trata o art." }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "p3", some 4⟩, rules := [{ kind := .right, who := "adquirente em regime regular", what := "apropriar integralmente créditos de CBS pelo valor incidente na operação", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 56, "56", "", none⟩], quote := "é garantida a apropriação integral dos créditos" }] }] }
 
 noncomputable def c_lc_214_2025_495 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 495, "468", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 495, "468", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 495, "468", "", none⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "compensar créditos presumidos com outros tributos ou ressarcir em dinheiro", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "", none⟩], quote := "vedada a compensação com outros tributos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 495, "468", "pu", some 0⟩, rules := [], read := false }] }
 
 noncomputable def c_lc_214_2025_496 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 496, "469", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 496, "469", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 496, "469", "", none⟩, rules := [{ kind := .duty, who := "partes relacionadas", what := "observar o disposto no art. 12 § 4º em todas operações", scope := "Capítulo II", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 12, "12", "p4", some 15⟩], quote := "observar-se-á o disposto no § 4º" }] }] }
 
 noncomputable def c_lc_214_2025_497 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 497, "470", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 497, "470", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 497, "470", "", none⟩, rules := [{ kind := .duty, who := "fixador das alíquotas de referência", what := "considerar redução da arrecadação decorrente dos benefícios e créditos presumidos", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 489, "462", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 492, "465", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 494, "467", "", none⟩], quote := "deverá ser considerada para fixação das alíquotas" }] }] }
 
 noncomputable def c_lc_214_2025_498 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "", none⟩, lo := 0, hi := 11,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "", none⟩, rules := [{ kind := .power, who := "Ministério da Fazenda e Comitê Gestor do IBS", what := "prever devolução de IBS e CBS a residente no exterior", when := "saída do território nacional", quote := "poderá prever que o valor do" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1/III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1/IV", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1/I", some 1⟩, rules := [{ kind := .procedure, who := "residente ou domiciliado no exterior", what := "restringir restituição a bens em bagagem acompanhada", quote := "será aplicada apenas aos bens adquiridos" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1/II", some 2⟩, rules := [{ kind := .procedure, who := "residente ou domiciliado no exterior", what := "restringir restituição a saídas por via aérea ou marítima", quote := "será aplicada apenas às saídas por" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1/III", some 3⟩, rules := [{ kind := .permission, who := "administração tributária", what := "exigir comprovação física do bem constante na bagagem", when := "no momento de sua saída", quote := "poderá ser solicitada a comprovação física" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p1/IV", some 4⟩, rules := [{ kind := .permission, who := "administração tributária", what := "descontar custos administrativos do montante da devolução", quote := "poderá ser descontada do montante da" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2/I", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2/II", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2/III", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2/IV", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2/V", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2/IV", some 9⟩, rules := [{ kind := .duty, who := "Ministério da Fazenda e Comitê Gestor do IBS", what := "regulamentar limite mínimo de devolução de US$ 1.000,00", amt := "US$ 1.000,00", quote := "ao limite da devolução, o qual" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 498, "471", "p2/V", some 10⟩, rules := [{ kind := .duty, who := "Ministério da Fazenda e Comitê Gestor do IBS", what := "regulamentar parâmetro do valor total adquirido por pessoa", quote := "à devolução, que terá como parâmetro" }] }] }
 
 noncomputable def c_lc_214_2025_499 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 499, "471-A", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 499, "471-A", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 499, "471-A", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 499, "471-A", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 499, "471-A", "", none⟩, rules := [{ kind := .establishment, who := "União, Estados, DF e Municípios", what := "instituir Programa Nacional de Conformidade Tributária (PNCT)", quote := "É instituído o Programa Nacional de" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 499, "471-A", "p1", some 0⟩, rules := [{ kind := .right, who := "contribuinte", what := "aderir voluntariamente ao PNCT cumprindo critérios regulamentares", quote := "A adesão ao PNCT será voluntária" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 499, "471-A", "p2", some 1⟩, rules := [{ kind := .power, who := "CGIBS e RFB", what := "regulamentar o PNCT por ato conjunto", quote := "O PNCT será regulamentado por ato" }] }] }
 
 noncomputable def c_lc_214_2025_500 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 500, "471-B", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 500, "471-B", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 500, "471-B", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 500, "471-B", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 500, "471-B", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 500, "471-B", "III", some 2⟩, rules := [] }] }
@@ -996,15 +998,15 @@ noncomputable def c_lc_214_2025_500 : Coverage :=
 noncomputable def c_lc_214_2025_501 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "", none⟩, lo := 0, hi := 8,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "pu", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "I", some 0⟩, rules := [{ kind := .permission, who := "PNCT", what := "prever prazo ampliado para obrigações acessórias", scope := "contribuintes participantes", quote := "prazo ampliado para cumprimento de obrigações" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "II", some 1⟩, rules := [{ kind := .permission, who := "PNCT", what := "prever priorização no ressarcimento de IBS e CBS", scope := "contribuintes participantes", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 39, "39", "p3/I", some 3⟩], quote := "priorização da análise de pedidos de" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "III", some 2⟩, rules := [{ kind := .permission, who := "PNCT", what := "prever redução de penalidades tributárias", scope := "contribuintes participantes", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 368, "341-H", "p1", some 4⟩], quote := "redução de penalidades por descumprimento de" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "IV", some 3⟩, rules := [{ kind := .permission, who := "PNCT", what := "prever análise prioritária de consultas tributárias", scope := "contribuintes participantes", quote := "análise prioritária das soluções de consulta" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "V", some 4⟩, rules := [{ kind := .permission, who := "PNCT", what := "prever redução de exigências documentais e procedimentos", scope := "contribuintes participantes", quote := "redução de exigências documentais e procedimentos" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "VI", some 5⟩, rules := [{ kind := .permission, who := "PNCT", what := "flexibilizar verificação de valor de mercado", scope := "contribuintes participantes", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 4, "5", "p7", some 31⟩], quote := "flexibilização da exigência de verificação do" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "VII", some 6⟩, rules := [{ kind := .permission, who := "PNCT", what := "prever outros incentivos estabelecidos em regulamento", scope := "contribuintes participantes", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 499, "471-A", "p2", some 1⟩], quote := "outros incentivos estabelecidos em regulamento de" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 501, "471-C", "pu", some 7⟩, rules := [{ kind := .effect, who := "contribuinte participante", what := "aplicar incisos II, III e V exclusivamente no PNCT", quote := "O disposto nos incisos II, III" }] }] }
 
 noncomputable def c_lc_214_2025_502 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 502, "471-D", "", none⟩, lo := 0, hi := 9,
@@ -1102,7 +1104,7 @@ noncomputable def c_lc_214_2025_508 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 508, "475", "p3", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 508, "475", "p3/I", some 8⟩, rules := [{ kind := .purpose, who := "Cesta Básica Nacional de Alimentos", what := "privilegiar alimentos in natura ou minimamente processados", quote := "privilegiar alimentos in natura ou minimamente" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 508, "475", "p3/II", some 9⟩, rules := [{ kind := .purpose, who := "Cesta Básica Nacional de Alimentos", what := "privilegiar alimentos consumidos majoritariamente por baixa renda", quote := "privilegiar alimentos consumidos majoritariamente pelas famílias" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 508, "475", "p4", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 508, "475", "p4", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 508, "475", "p4/I", some 11⟩, rules := [{ kind := .definition, who := "alimentos in natura ou minimamente processados", what := "produtos de plantas animais fungos sem adições modificadoras", quote := "alimentos in natura ou minimamente processados, aqueles" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 508, "475", "p4/II", some 12⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 508, "475", "p4/II/a", some 13⟩, rules := [{ kind := .definition, who := "alimentos consumidos majoritariamente por baixa renda", what := "alimentos com maior razão de despesa em famílias pobres", quote := "a participação da despesa com o respectivo" }] },
@@ -1252,7 +1254,7 @@ noncomputable def c_lc_214_2025_518 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 518, "484", "II", some 1⟩, rules := [{ kind := .effect, who := "operação de crédito para o CGIBS", what := "no valor de R$ 800.000.000,00", when := "em 2026", amt := "R$ 800.000.000,00", quote := "em 2026, no valor de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 518, "484", "III", some 2⟩, rules := [{ kind := .effect, who := "operação de crédito para o CGIBS", what := "no valor de R$ 1.200.000.000,00", when := "em 2027", amt := "R$ 1.200.000.000,00", quote := "em 2027, no valor de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 518, "484", "IV", some 3⟩, rules := [{ kind := .effect, who := "operação de crédito para o CGIBS", what := "no valor de R$ 1.200.000.000,00", when := "em 2028", amt := "R$ 1.200.000.000,00", quote := "em 2028, no valor de" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 518, "484", "p1", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 518, "484", "p1", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 518, "484", "p1/I", some 5⟩, rules := [{ kind := .procedure, who := "União", what := "distribuir financiamento de 2025 em parcelas mensais iguais até dezembro", when := "em 2025", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 517, "483", "p1/IV", some 8⟩], quote := "em 2025, de janeiro de 2025" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 518, "484", "p1/II", some 6⟩, rules := [{ kind := .procedure, who := "União", what := "distribuir financiamento de 2026 a 2028 em 12 parcelas mensais anuais", when := "de 2026 a 2028", quote := "de 2026 a 2028, em" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 518, "484", "p2", some 7⟩, rules := [{ kind := .duty, who := "União", what := "creditar parcelas mensais até o décimo dia de cada mês", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 517, "483", "p1/IV", some 8⟩], quote := "serão creditadas até o décimo dia" }] },

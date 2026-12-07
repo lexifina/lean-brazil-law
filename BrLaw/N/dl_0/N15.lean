@@ -1,6 +1,7 @@
 import BrLaw.Kernel.Norm
 import BrLaw.S.dl_0
 import BrLaw.S.dl_2
+import BrLaw.S.dl_5
 import BrLaw.S.lei_4
 
 namespace BrLaw.N.dl_0.N15
@@ -11,9 +12,9 @@ noncomputable def c_dl_157_1967_16 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "", none⟩, rules := [{ kind := .duty, who := "pessoas jurídicas", what := "manter demonstrativos da correção monetária em boa ordem", when := "a partir de 1º de setembro de 1966", refs := [⟨BrLaw.S.lei_4.cat, 365, "lei-4357-1964", some 2, "3", "", none⟩], quote := "deverão ser mantidos em boa ordem" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p1/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p1/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p1/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p1/a", some 1⟩, rules := [{ kind := .exemption, who := "pessoa jurídica", what := "dispensada de instruir declaração com desdobramento de despesas gerais", when := "no exercício financeiro de 1967", quote := "desdobramento, por natureza de gastos" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p1/b", some 2⟩, rules := [{ kind := .exemption, who := "pessoa jurídica", what := "dispensada de instruir declaração com relação de créditos incobráveis", when := "no exercício financeiro de 1967", quote := "relação discriminativa dos créditos considerados" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p1/c", some 3⟩, rules := [{ kind := .exemption, who := "sociedades que operam em seguros", what := "dispensada de instruir declaração com demonstrativos do art. 38", when := "no exercício financeiro de 1967", refs := [⟨BrLaw.S.dl_5.cat, 842, "dl-5844-1943", some 37, "38", "pu", some 5⟩], quote := "demonstrativos previstos no parágrafo único" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p2", some 4⟩, rules := [{ kind := .power, who := "Diretor do Imposto de Renda", what := "dispensar pessoas jurídicas de apresentar documentos contábeis", when := "a partir de 1968", quote := "poderá dispensar as pessoas jurídicas de" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 311, "dl-157-1967", some 16, "16", "p3", some 5⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "prestar informações e esclarecimentos quando exigidos", quote := "não dispensa a pessoa jurídica de" }] }] }
 
@@ -129,15 +130,15 @@ noncomputable def c_dl_161_1967_2 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "3", some 2⟩, rules := [{ kind := .effect, who := "Fundação IBGE", what := "assumir atribuições do Serviço Nacional de Recenseamento", quote := "o Serviço Nacional de Recenseamento" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "4", some 3⟩, rules := [{ kind := .effect, who := "Fundação IBGE", what := "assumir atribuições da Escola Nacional de Ciências Estatísticas", quote := "a Escala Nacional de Ciências Estatísticas" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "5", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "c", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "d", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "e", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "f", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "g", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "h", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "i", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "a", some 5⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "b", some 6⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "c", some 7⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "d", some 8⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "e", some 9⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "f", some 10⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "g", some 11⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "h", some 12⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "i", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "p1", some 14⟩, rules := [{ kind := .effect, who := "atribuições das Repartições Centrais Federais", what := "restringir transferência às relacionadas com estatísticas básicas", refs := [⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "", none⟩, ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 3, "4", "", none⟩], quote := "transferíveis à Fundação IBGE serão aquelas," }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "p2", some 15⟩, rules := [{ kind := .permission, who := "Fundação IBGE", what := "efetuar transferência de atribuições por etapas", refs := [⟨BrLaw.S.dl_0.cat, 319, "dl-161-1967", some 2, "3", "", none⟩], quote := "poderá ser feita por etapas, a" }] }] }
 

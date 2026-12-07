@@ -13,7 +13,7 @@ noncomputable def c_dl_602_1969_1 : Coverage :=
 noncomputable def c_dl_602_1969_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1188, "dl-602-1969", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 1188, "dl-602-1969", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1188, "dl-602-1969", some 2, "3", "", none⟩, rules := [{ kind := .commencement, who := "Decreto-lei nº 602/1969", what := "entrar em vigor na data de publicação", quote := "entrará em vigor na data da sua" }] }] }
 
 noncomputable def c_dl_603_1969_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1190, "dl-603-1969", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -420,7 +420,7 @@ noncomputable def c_dl_617_1969_1 : Coverage :=
 noncomputable def c_dl_618_1969_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1220, "dl-618-1969", some 0, "1", "", none⟩, lo := 0, hi := 25,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 1220, "dl-618-1969", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1220, "dl-618-1969", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1220, "dl-618-1969", some 0, "1", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1220, "dl-618-1969", some 0, "1", "I/1", some 1⟩, rules := [{ kind := .effect, who := "Projeto nº CD-607-67", what := "mantido veto total", quote := "Projeto nº CD-607-67, que cria" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1220, "dl-618-1969", some 0, "1", "I/2", some 2⟩, rules := [{ kind := .effect, who := "Projeto nº CD-315-67", what := "mantido veto total", quote := "Projeto nº CD-315-67, que cria" }] },

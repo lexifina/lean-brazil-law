@@ -30,7 +30,7 @@ noncomputable def c_dl_197_1938_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 1, "2", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 1, "2", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 1, "2", "a", some 0⟩, rules := [{ kind := .effect, who := "militares com vitaliciedade", what := "agregar ao quadro por inaptidão após um ano", amt := "1 ano", quote := "considerados inaptos para o serviço" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 1, "2", "b", some 1⟩, rules := [{ kind := .effect, who := "militar com vitaliciedade", what := "agregação por licença para trabalho na indústria particular", quote := "licença para dedicar-se a trabalho na" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 1, "2", "c", some 2⟩, rules := [{ kind := .effect, who := "militar com vitaliciedade", what := "agregação por licença particular superior a seis meses", quote := "licença maior de seis mêses, para" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 1, "2", "d", some 3⟩, rules := [{ kind := .effect, who := "militar com vitaliciedade", what := "agregação durante cumprimento de sentença penal entre 6m e 2a", exc := ["praças de pret"], quote := "Durante o cumprimento de sentença passada em" }] },
@@ -201,8 +201,8 @@ noncomputable def c_dl_197_1938_25 : Coverage :=
 noncomputable def c_dl_197_1938_26 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 26, "27", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 26, "27", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 26, "27", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 26, "27", "", none⟩, rules := [{ kind := .effect, who := "militar", what := "incorporação do dobro da licença-prêmio ao tempo de serviço", cond := ["desistir de gozar licença-prêmio"], quote := "incorporará ao seu tempo de" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 26, "27", "pu", some 0⟩, rules := [{ kind := .effect, who := "militar", what := "incorporação ex-officio do dobro da licença-prêmio na inatividade", when := "transferidos sem ter gozado licença", quote := "De igual modo se procederá" }] }] }
 
 noncomputable def c_dl_197_1938_27 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 389, "dl-197-1938", some 27, "28", "", none⟩, lo := 0, hi := 1,
@@ -620,11 +620,12 @@ noncomputable def c_dl_200_1967_38 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "", none⟩, lo := 0, hi := 70,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "", none⟩, rules := [{ kind := .definition, who := "áreas de competência ministerial", what := "matérias atribuídas a cada Ministério pelo artigo", quote := "Os assuntos que constituem a área" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "I", some 0⟩, rules := [{ kind := .definition, who := "Ministério da Justiça", what := "área de competência material descrita nos incisos", quote := "Ordem jurídica, nacionalidade, cidadania, direitos" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "I", some 0⟩, rules := [{ kind := .definition, who := "Ministério da Justiça", what := "área de competência material descrita nos incisos", quote := "Ordem jurídica, nacionalidade, cidadania, direitos" },
+        { kind := .power, who := "Ministério da Justiça e Negócios Interiores", what := "exercer competências sobre ordem jurídica, nacionalidade, cidadania e garantias constitucionais", quote := "Ordem jurídica, nacionalidade, cidadania, direitos" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "II", some 1⟩, rules := [{ kind := .power, who := "Ministério da Justiça e Negócios Interiores", what := "exercer competências sobre segurança interna e Polícia Federal", quote := "Segurança interna. Polícia Federal." }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "III", some 2⟩, rules := [{ kind := .power, who := "Ministério da Justiça e Negócios Interiores", what := "exercer competências sobre administração penitenciária", quote := "Administração penitenciária." }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "IV", some 3⟩, rules := [{ kind := .power, who := "Ministério da Justiça e Negócios Interiores", what := "exercer competências relativas ao Ministério Público", quote := "Ministério Público." }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "V", some 4⟩, rules := [{ kind := .power, who := "Ministério da Justiça e Negócios Interiores", what := "exercer competências sobre documentação, publicação e arquivo dos atos oficiais", quote := "Documentação, publicação e arquivo dos atos" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "I", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "II", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "III", some 7⟩, rules := [], read := false },
@@ -634,7 +635,7 @@ noncomputable def c_dl_200_1967_38 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "III", some 11⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "IV", some 12⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "V", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VI", some 14⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VI", some 14⟩, rules := [{ kind := .power, who := "Ministério do Planejamento e Coordenação Geral", what := "exercer competências sobre organização administrativa", quote := "Organização administrativa." }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "I", some 15⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "II", some 16⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "III", some 17⟩, rules := [], read := false },
@@ -651,8 +652,8 @@ noncomputable def c_dl_200_1967_38 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "IV", some 28⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "V", some 29⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VI", some 30⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VII", some 31⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VIII", some 32⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VII", some 31⟩, rules := [{ kind := .power, who := "Ministério da Agricultura", what := "exercer vigilância e defesa sanitária animal e vegetal", quote := "Vigilância e defesa sanitária animal e" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VIII", some 32⟩, rules := [{ kind := .power, who := "Ministério da Agricultura", what := "padronizar e inspecionar produtos vegetais, animais e de consumo agropecuário", quote := "Padronização e inspeção de produtos vegetais" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "I", some 33⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "II", some 34⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "III", some 35⟩, rules := [], read := false },
@@ -672,7 +673,7 @@ noncomputable def c_dl_200_1967_38 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VI", some 49⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VII", some 50⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "VIII", some 51⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "IX", some 52⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "IX", some 52⟩, rules := [{ kind := .power, who := "Ministério do Interior", what := "gerir programa nacional de habitação", quote := "Programa nacional de habitação." }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "I", some 53⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "II", some 54⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 396, "dl-200-1967", some 38, "39", "III", some 55⟩, rules := [], read := false },

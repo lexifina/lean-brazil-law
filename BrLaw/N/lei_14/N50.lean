@@ -52,14 +52,14 @@ noncomputable def c_lei_14989_2024_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "I", some 0⟩, rules := [{ kind := .power, who := "Ministério da Agricultura e Pecuária", what := "pagar diárias e passagens a integrantes do Suasa convocados", quote := "efetuar o pagamento de diárias" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "II", some 1⟩, rules := [{ kind := .power, who := "Ministério da Agricultura e Pecuária", what := "custear despesas com combustíveis de veículos oficiais utilizados", quote := "custear despesas com combustíveis de" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "pu", some 2⟩, rules := [{ kind := .right, who := "servidores e empregados estaduais, distritais e municipais", what := "receber diárias e passagens como colaboradores eventuais", refs := [⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 2, "3", "I", some 0⟩, ⟨BrLaw.S.lei_8.cat, 162, "lei-8162-1991", some 3, "4", "", none⟩], quote := "farão jus ao recebimento de" }] }] }
 
 noncomputable def c_lei_14989_2024_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 3, "4", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "alterar redação do § 1º do art. 3º da Lei nº 8.745/1993", refs := [⟨BrLaw.S.lei_8.cat, 745, "lei-8745-1993", some 2, "3", "p1", some 5⟩], quote := "O § 1º do art. 3º" }] }] }
 
 noncomputable def c_lei_14989_2024_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 989, "lei-14989-2024", some 4, "5", "", none⟩, lo := 0, hi := 0,
@@ -172,7 +172,7 @@ noncomputable def c_lei_14991_2024_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 991, "lei-14991-2024", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "modos de produção de instrumentos de samba", what := "reconhecimento como manifestações da cultura nacional", scope := "território nacional", quote := "Ficam reconhecidos como manifestações da" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 991, "lei-14991-2024", some 0, "1", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 991, "lei-14991-2024", some 0, "1", "pu/I", some 1⟩, rules := [{ kind := .definition, who := "instrumento musical de samba", what := "pandeiro", quote := "pandeiro" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 991, "lei-14991-2024", some 0, "1", "pu/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 991, "lei-14991-2024", some 0, "1", "pu/II", some 2⟩, rules := [{ kind := .definition, who := "tam-tam", what := "instrumento musical de samba abrangido pela Lei", quote := "tam-tam;" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 991, "lei-14991-2024", some 0, "1", "pu/III", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_14.cat, 991, "lei-14991-2024", some 0, "1", "pu/IV", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_14.cat, 991, "lei-14991-2024", some 0, "1", "pu/V", some 5⟩, rules := [{ kind := .definition, who := "instrumento musical de samba", what := "tamborim", quote := "tamborim" }] },

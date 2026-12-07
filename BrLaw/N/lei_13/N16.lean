@@ -102,7 +102,7 @@ noncomputable def c_lei_13123_2015_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 21, "22", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 21, "22", "", none⟩, rules := [{ kind := .duty, who := "usuário", what := "repartir benefícios equivalente a setenta e cinco por cento", amt := "75%", refs := [⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 18, "19", "II", some 1⟩], quote := "repartição de benefícios deverá ser equivalente" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 21, "22", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 21, "22", "pu", some 0⟩, rules := [{ kind := .power, who := "CGen", what := "delimitar critérios ou parâmetros de resultado ou efetividade", refs := [⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 21, "22", "", none⟩], quote := "CGen poderá delimitar critérios" }] }] }
 
 noncomputable def c_lei_13123_2015_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 22, "23", "", none⟩, lo := 0, hi := 0,
@@ -285,8 +285,8 @@ noncomputable def c_lei_13123_2015_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "I", some 0⟩, rules := [{ kind := .effect, who := "sanções administrativas", what := "assinatura do Termo suspende aplicação de sanções administrativas", cond := ["infração cometida até dia anterior à vigência"], quote := "a aplicação das sanções administrativas" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "II", some 1⟩, rules := [{ kind := .effect, who := "sanções aplicadas", what := "assinatura do Termo suspende exigibilidade das sanções aplicadas", quote := "a exigibilidade das sanções aplicadas" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "p1", some 2⟩, rules := [{ kind := .effect, who := "Termo de Compromisso", what := "constituir título executivo extrajudicial", quote := "Termo de Compromisso de que trata" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "p2", some 3⟩, rules := [{ kind := .effect, who := "prescrição", what := "suspender-se durante vigência do Termo", quote := "Suspende-se a prescrição durante o período" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 40, "41", "p3", some 4⟩, rules := [] },
@@ -773,7 +773,7 @@ noncomputable def c_lei_13139_2015_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 139, "lei-13139-2015", some 12, "12", "", none⟩, rules := [{ kind := .effect, who := "União", what := "débitos patrimoniais vencidos há 5 anos ou mais são remitidos", cond := ["exigibilidade suspensa ou regular", "débitos vencidos há 5 anos ou mais", "valor consolidado igual ou inferior ao limite"], when := "em 31 de dezembro de 2010", amt := "R$ 10.000,00", quote := "São remitidos os débitos de natureza patrimonial" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 139, "lei-13139-2015", some 12, "12", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 139, "lei-13139-2015", some 12, "12", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 139, "lei-13139-2015", some 12, "12", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 139, "lei-13139-2015", some 12, "12", "p1/II", some 2⟩, rules := [{ kind := .procedure, who := "limite do caput", what := "ser considerado por sujeito passivo separadamente", quote := "aos débitos administrados pela Secretaria do Patrimônio" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 139, "lei-13139-2015", some 12, "12", "p2", some 3⟩, rules := [{ kind := .exemption, who := "sujeito passivo", what := "remissão não enseja restituição de quantias já pagas", quote := "não implica restituição de quantias pagas" }] }] }
 
 noncomputable def c_lei_13139_2015_14 : Coverage :=

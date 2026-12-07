@@ -37,7 +37,7 @@ noncomputable def c_lei_5455_1968_5 : Coverage :=
 noncomputable def c_lei_5455_1968_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 463, "lei-5455-1968", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 463, "lei-5455-1968", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 463, "lei-5455-1968", some 7, "8", "", none⟩, rules := [{ kind := .power, who := "Banco Nacional de Habitação", what := "determinar limites em Unidades Padrão de Capital e regulamentar", quote := "poderão ser determinados em \"Unidades Padrão" }] }] }
 
 noncomputable def c_lei_5455_1968_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 463, "lei-5455-1968", some 8, "9", "", none⟩, lo := 0, hi := 2,
@@ -606,7 +606,7 @@ noncomputable def c_lei_5478_1968_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_5.cat, 486, "lei-5478-1968", some 1, "2", "", none⟩, rules := [{ kind := .procedure, who := "credor", what := "dirigir-se ao juiz instruindo o pedido com qualificação e necessidades", quote := "dirigir-se-á ao juiz competente, qualificando-se" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 486, "lei-5478-1968", some 1, "2", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 486, "lei-5478-1968", some 1, "2", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 486, "lei-5478-1968", some 1, "2", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 486, "lei-5478-1968", some 1, "2", "p1/II", some 2⟩, rules := [{ kind := .exemption, who := "credor de alimentos", what := "dispensar produção inicial de documentos probatórios", cond := ["estiverem em poder do obrigado ou terceiro"], quote := "quando estiverem em poder do obrigado" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 486, "lei-5478-1968", some 1, "2", "p2", some 3⟩, rules := [{ kind := .exemption, who := "documentos públicos", what := "isentar-se de reconhecimento de firma", quote := "ficam isentos de reconhecimento de firma" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 486, "lei-5478-1968", some 1, "2", "p3", some 4⟩, rules := [{ kind := .power, who := "juiz", what := "designar assistente judiciário ao credor que comparecer desacompanhado", quote := "juiz designará desde logo quem o" }] }] }
 

@@ -72,10 +72,10 @@ noncomputable def c_lei_14273_2021_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XX", some 19⟩, rules := [{ kind := .definition, who := "tráfego ferroviário", what := "fluxo dinâmico de material rodante em operação", quote := "tráfego ferroviário: fluxo de material rodante" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXI", some 20⟩, rules := [{ kind := .definition, who := "transporte ferroviário", what := "deslocamento de cargas ou passageiros sobre trilhos", quote := "transporte ferroviário: deslocamento de cargas ou" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII", some 21⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII/a", some 22⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII/b", some 23⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII/c", some 24⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII/d", some 25⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII/a", some 22⟩, rules := [{ kind := .definition, who := "trecho ferroviário", what := "extensão delimitada por pátios de carga ou descarga", quote := "pátios em que se realizam" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII/b", some 23⟩, rules := [{ kind := .definition, who := "trecho ferroviário", what := "extensão delimitada por pátios limítrofes da ferrovia", quote := "pátios limítrofes da ferrovia" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII/c", some 24⟩, rules := [{ kind := .definition, who := "trecho ferroviário", what := "extensão delimitada por pátios que permitam mudança de direção", quote := "pátios que permitam a mudança" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXII/d", some 25⟩, rules := [{ kind := .definition, who := "trecho ferroviário", what := "extensão delimitada por pátios que permitam interconexão de malhas", quote := "pátios que permitam a interconexão" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXIII", some 26⟩, rules := [{ kind := .definition, who := "usuário ferroviário", what := "pessoa contratante de serviços de transporte ferroviário", quote := "usuário ferroviário: pessoa física ou jurídica" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 2, "3", "XXIV", some 27⟩, rules := [{ kind := .definition, who := "usuário investidor", what := "pessoa que investe na infraestrutura sem outorga", quote := "usuário investidor: pessoa jurídica que venha" }] }] }
 
@@ -115,7 +115,7 @@ noncomputable def c_lei_14273_2021_5 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 5, "6", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 5, "6", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 5, "6", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 5, "6", "I/a", some 1⟩, rules := [{ kind := .definition, who := "exploração de ferrovias de cargas", what := "classificação quanto à espécie de cargas", quote := "de cargas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 5, "6", "I/b", some 2⟩, rules := [{ kind := .definition, who := "ferrovia de passageiros", what := "exploração de ferrovia quanto à espécie de passageiros", quote := "de passageiros;" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 5, "6", "II", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 5, "6", "II/a", some 4⟩, rules := [{ kind := .definition, who := "transportador vinculado", what := "exploração vinculada à gestão da infraestrutura ferroviária", quote := "vinculado à gestão da infraestrutura ferroviária;" }] },
@@ -360,12 +360,12 @@ noncomputable def c_lei_14273_2021_29 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "I", some 0⟩, rules := [{ kind := .effect, who := "outorga de autorização ferroviária", what := "extingue-se por advento do termo contratual", quote := "advento do termo contratual" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "II", some 1⟩, rules := [{ kind := .effect, who := "outorga de autorização de ferrovias", what := "extingue-se por cassação", quote := "cassação" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "III", some 2⟩, rules := [{ kind := .effect, who := "outorga de autorização de ferrovias", what := "extingue-se por caducidade", quote := "caducidade" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "IV", some 3⟩, rules := [{ kind := .effect, who := "outorga de autorização de ferrovias", what := "extingue-se por decaimento", quote := "decaimento" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "V", some 4⟩, rules := [{ kind := .effect, who := "outorga de autorização de ferrovias", what := "extingue-se por renúncia", quote := "renúncia" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "VI", some 5⟩, rules := [{ kind := .effect, who := "outorga de autorização de ferrovias", what := "extingue-se por anulação", quote := "anulação" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "VII", some 6⟩, rules := [{ kind := .effect, who := "outorga de autorização de ferrovias", what := "extingue-se por falência", quote := "falência" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "p1", some 7⟩, rules := [{ kind := .procedure, who := "poder público", what := "extinguir autorização mediante procedimento prévio com contraditório e ampla defesa", quote := "depende de procedimento prévio, garantidos o" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "p2", some 8⟩, rules := [{ kind := .permission, who := "agentes financiadores da ferrovia", what := "indicar empresa habilitada para assumir atividade ou transferi-la provisoriamente", when := "iniciado o processo de extinção", refs := [⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "II", some 1⟩, ⟨BrLaw.S.lei_14.cat, 273, "lei-14273-2021", some 29, "30", "VII", some 6⟩], quote := "podem indicar empresa técnica e operacionalmente" }] }] }
 
@@ -789,7 +789,7 @@ noncomputable def c_lei_14275_2021_8 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 275, "lei-14275-2021", some 8, "9", "", none⟩, rules := [{ kind := .permission, who := "mutuário do PNCF", what := "prorrogar vencimento das parcelas para 1 ano após última prestação", cond := ["condições econômicas prejudicadas pela Covid-19"], quote := "Fica autorizada a prorrogação para 1" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 275, "lei-14275-2021", some 8, "9", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 275, "lei-14275-2021", some 8, "9", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 275, "lei-14275-2021", some 8, "9", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "dívidas abrangidas pelo caput", what := "suspensão de encaminhamento e cobranças judiciais em curso", when := "durante o período do art. 1º", quote := "o encaminhamento para cobrança judicial" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 275, "lei-14275-2021", some 8, "9", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "prazo de prescrição das dívidas", what := "suspender o prazo de prescrição", when := "durante o período do art. 1º", quote := "o prazo de prescrição das dívidas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 275, "lei-14275-2021", some 8, "9", "p2", some 3⟩, rules := [{ kind := .right, who := "mutuário do PNCF", what := "manter bônus de adimplência rebate ou benefícios originais", quote := "fica garantida a manutenção de bônus" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 275, "lei-14275-2021", some 8, "9", "p3", some 4⟩, rules := [{ kind := .right, who := "mutuário do PNCF", what := "contratar novas operações no âmbito do crédito rural", quote := "não impede a contratação de novas" }] }] }

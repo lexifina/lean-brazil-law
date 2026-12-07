@@ -300,7 +300,7 @@ noncomputable def c_lei_8235_1991_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 235, "lei-8235-1991", some 0, "1", "III", some 2⟩, rules := [{ kind := .establishment, who := "Justiça Federal de Primeiro Grau da 3ª Região", what := "criação de cargos de Juiz Substituto", amt := "35 cargos", quote := "35 (trinta e cinco) para a" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 235, "lei-8235-1991", some 0, "1", "IV", some 3⟩, rules := [{ kind := .establishment, who := "Justiça Federal de Primeiro Grau da 4ª Região", what := "criação de cargos de Juiz Substituto", amt := "31 cargos", quote := "31 (trinta e um) para" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 235, "lei-8235-1991", some 0, "1", "V", some 4⟩, rules := [{ kind := .establishment, who := "Justiça Federal de Primeiro Grau da 5ª Região", what := "criação de cargos de Juiz Substituto", amt := "27 cargos", quote := "27 (vinte e sete) 5ª" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 235, "lei-8235-1991", some 0, "1", "pu", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 235, "lei-8235-1991", some 0, "1", "pu", some 5⟩, rules := [{ kind := .duty, who := "Tribunal Regional Federal", what := "redistribuir cargos garantindo um juiz federal e um substituto por vara", quote := "Cabe a cada Tribunal Regional Federal" }] }] }
 
 noncomputable def c_lei_8235_1991_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 235, "lei-8235-1991", some 1, "2", "", none⟩, lo := 0, hi := 0,

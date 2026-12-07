@@ -708,7 +708,7 @@ noncomputable def c_dl_2848_1940_97 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 97, "97", "", none⟩, rules := [{ kind := .duty, who := "juiz", what := "determinar internação ou tratamento ambulatorial se detenção", cond := ["agente for inimputável"], refs := [⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 25, "26", "", none⟩], quote := "juiz determinará sua internação" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 97, "97", "p1", some 0⟩, rules := [{ kind := .effect, who := "medida de segurança", what := "vigorar por tempo indeterminado com prazo mínimo", amt := "1 a 3 anos", quote := "será por tempo indeterminado, perdurando" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 97, "97", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 97, "97", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juízo da execução", what := "realizar perícia médica ao término do prazo e periodicamente", quote := "A perícia médica realizar-se-á ao" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 97, "97", "p3", some 2⟩, rules := [{ kind := .effect, who := "agente", what := "desinternação ou liberação condicional com restabelecimento se persistir periculosidade", when := "antes de 1 ano", quote := "desinternação, ou a liberação, será" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 97, "97", "p4", some 3⟩, rules := [{ kind := .power, who := "juiz", what := "determinar internação do agente em tratamento ambulatorial", cond := ["providência necessária para fins curativos"], quote := "poderá o juiz determinar a" }] }] }
 

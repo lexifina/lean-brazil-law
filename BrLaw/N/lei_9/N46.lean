@@ -607,7 +607,7 @@ noncomputable def c_lei_9964_2000_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 964, "lei-9964-2000", some 0, "1", "p2/I/a", some 3⟩, rules := [{ kind := .establishment, who := "representante da Secretaria da Receita Federal", what := "presidir o Comitê Gestor", quote := "Secretaria da Receita Federal, que o presidirá" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 964, "lei-9964-2000", some 0, "1", "p2/I/b", some 4⟩, rules := [{ kind := .establishment, who := "representante da PGFN", what := "integrar o Comitê Gestor", quote := "Procuradoria-Geral da Fazenda Nacional" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 964, "lei-9964-2000", some 0, "1", "p3", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 964, "lei-9964-2000", some 0, "1", "p3/I", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 964, "lei-9964-2000", some 0, "1", "p3/I", some 7⟩, rules := [{ kind := .exemption, who := "débitos da administração direta autárquica e fundacional", what := "excluídos do Refis", quote := "de órgãos da administração pública direta" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 964, "lei-9964-2000", some 0, "1", "p3/II", some 8⟩, rules := [{ kind := .exemption, who := "débitos relativos ao ITR", what := "não alcançar pelo Refis", quote := "relativos ao Imposto sobre a Propriedade" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 964, "lei-9964-2000", some 0, "1", "p3/III", some 9⟩, rules := [{ kind := .exemption, who := "débitos de pessoa jurídica cindida", what := "não alcançar pelo Refis", when := "a partir de 1º de outubro de 1999", quote := "relativos a pessoa jurídica cindida a" }] }] }
 

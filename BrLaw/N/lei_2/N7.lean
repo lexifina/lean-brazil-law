@@ -335,7 +335,7 @@ noncomputable def c_lei_2283_1954_5 : Coverage :=
 noncomputable def c_lei_2283_1954_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 290, "lei-2283-1954", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 290, "lei-2283-1954", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 290, "lei-2283-1954", some 6, "7", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "incluir vantagens no Código de Vencimentos e Vantagens dos Militares", quote := "Ficam incluídas entre as vantagens incorporáveis" }] }] }
 
 noncomputable def c_lei_2283_1954_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 290, "lei-2283-1954", some 7, "8", "", none⟩, lo := 0, hi := 0,

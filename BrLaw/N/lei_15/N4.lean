@@ -157,7 +157,7 @@ noncomputable def c_lei_15047_2024_125 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 47, "lei-15047-2024", some 125, "126", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 47, "lei-15047-2024", some 125, "126", "", none⟩, rules := [{ kind := .effect, who := "disposições do Capítulo IV", what := "aplicar-se a processos com instrução já iniciada", quote := "aplicam-se aos processos administrativos disciplinares" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 47, "lei-15047-2024", some 125, "126", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 47, "lei-15047-2024", some 125, "126", "pu", some 0⟩, rules := [{ kind := .commencement, who := "demais disposições", what := "aplicar-se imediatamente sem prejuízo da validade anterior", quote := "As demais disposições desta Lei aplicam-se" }] }] }
 
 noncomputable def c_lei_15047_2024_126 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 47, "lei-15047-2024", some 126, "127", "", none⟩, lo := 0, hi := 0,

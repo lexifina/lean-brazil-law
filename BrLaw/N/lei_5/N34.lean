@@ -104,7 +104,7 @@ noncomputable def c_lei_5821_1972_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 3, "4", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 3, "4", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 3, "4", "a", some 0⟩, rules := [{ kind := .effect, who := "promoções", what := "efetuadas pelo critério de antiguidade", quote := "antiguidade" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 3, "4", "b", some 1⟩, rules := [{ kind := .effect, who := "promoção", what := "efetua-se por merecimento", quote := "merecimento;" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 3, "4", "c", some 2⟩, rules := [{ kind := .effect, who := "promoção", what := "efetua-se por escolha", quote := "escolha; ou ainda," }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 3, "4", "d", some 3⟩, rules := [{ kind := .effect, who := "promoção", what := "efetua-se por bravura", quote := "por bravura; e" }] },
@@ -173,7 +173,7 @@ noncomputable def c_lei_5821_1972_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "a", some 0⟩, rules := [{ kind := .definition, who := "requisitos essenciais", what := "condições de acesso como interstício e exigências peculiares", quote := "Condição de acesso: I) interstício" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "b", some 1⟩, rules := [{ kind := .duty, who := "oficial concorrente", what := "possuir conceito profissional", quote := "Conceito profissional" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "c", some 2⟩, rules := [{ kind := .duty, who := "oficial concorrente", what := "possuir conceito moral", quote := "Conceito moral" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "p1", some 3⟩, rules := [{ kind := .duty, who := "Capitão-de-Mar-e-Guerra ou Coronel", what := "permanecer no quadro sem ocupar vaga", cond := ["impossibilitado de ascender por falta de curso"], quote := "permanecerá em seu Corpo, Quadro, Arma" }] },
@@ -200,7 +200,7 @@ noncomputable def c_lei_5821_1972_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 17, "18", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 17, "18", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 17, "18", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 17, "18", "a", some 0⟩, rules := [{ kind := .right, who := "oficial", what := "ser ressarcido da preterição", cond := ["tiver solução favorável a recurso interposto"], quote := "tiver solução favorável a recurso interposto" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 17, "18", "b", some 1⟩, rules := [{ kind := .right, who := "oficial preterido", what := "ser ressarcido cessada situação de prisioneiro desaparecido", quote := "cessar sua situação de prisioneiro de guerra" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 17, "18", "c", some 2⟩, rules := [{ kind := .right, who := "oficial preterido", what := "ser ressarcido se absolvido ou impronunciado", quote := "for absolvido ou impronunciado no processo" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 17, "18", "d", some 3⟩, rules := [{ kind := .right, who := "oficial preterido", what := "ser ressarcido se justificado em Conselho", quote := "for justificado em Conselho de Justificação" }] },
@@ -257,7 +257,7 @@ noncomputable def c_lei_5821_1972_22 : Coverage :=
 noncomputable def c_lei_5821_1972_23 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 23, "24", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 23, "24", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 23, "24", "", none⟩, rules := [{ kind := .power, who := "Presidente da República", what := "efetuar promoção por escolha dentre integrantes da lista", quote := "é feita pelo Presidente da República" }] }] }
 
 noncomputable def c_lei_5821_1972_24 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 24, "25", "", none⟩, lo := 0, hi := 0,
@@ -336,10 +336,15 @@ noncomputable def c_lei_5821_1972_33 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "a", some 0⟩, rules := [{ kind := .procedure, who := "Comissão de Promoções de Oficiais", what := "elaborar Quadro de Acesso por Escolha para primeiro general", refs := [⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "", none⟩], quote := "elaborará os Quadros de Acesso por Escolha" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "II", some 1⟩, rules := [{ kind := .procedure, who := "Almirantado e Alto Comando", what := "elaborar listas com cinco para primeira e dois subsequente", amt := "5 oficiais primeira vaga, 2 oficial vaga subsequente", quote := "selecionará 5 (cinco) oficiais para a primeira" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "II", some 1⟩, rules := [{ kind := .procedure, who := "Almirantado e Alto Comando", what := "elaborar listas com cinco para primeira e dois subsequente", amt := "5 oficiais primeira vaga, 2 oficial vaga subsequente", quote := "selecionará 5 (cinco) oficiais para a primeira" },
+        { kind := .procedure, who := "Almirantado ou Alto Comando", what := "elaborar listas de escolha selecionando oficiais para primeiro posto de oficial-general", amt := "5 oficiais primeira vaga, 2 subsequente", quote := "elaborará as listas de escolha" },
+        { kind := .procedure, who := "Almirantado ou Alto Comando", what := "elaborar listas de escolha selecionando oficiais-generais para segundo posto", amt := "3 primeira vaga, 2 subsequente", quote := "elaborará as listas de escolha" },
+        { kind := .procedure, who := "Almirantado ou Alto Comando", what := "elaborar listas de escolha selecionando oficiais-generais para terceiro posto", amt := "3 primeira vaga, 2 subsequente", quote := "elaborará as listas de escolha" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "II/b", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "I", some 3⟩, rules := [{ kind := .procedure, who := "Comissão de Promoção de Oficiais", what := "organizar por antiguidade QAE para segundo posto de general", refs := [⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "a", some 0⟩], quote := "organizará, por ordem de antiguidade, os" },
-        { kind := .procedure, who := "Comissão de Promoções de Oficiais", what := "organizar QAE para terceiro posto de general por antiguidade", refs := [⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "a", some 0⟩], quote := "organizará, por ordem de antiguidade, os" }] },
+        { kind := .procedure, who := "Comissão de Promoções de Oficiais", what := "organizar QAE para terceiro posto de general por antiguidade", refs := [⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "a", some 0⟩], quote := "organizará, por ordem de antiguidade, os" },
+        { kind := .procedure, who := "Comissão de Promoção de Oficiais", what := "relacionar oficiais-generais e organizar Quadros de Acesso por Escolha", refs := [⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "a", some 0⟩], quote := "relacionará os nomes dos oficiais-generais" },
+        { kind := .procedure, who := "Comissão de Promoções de Oficiais", what := "relacionar oficiais-generais do segundo posto e organizar Quadros de Acesso", refs := [⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 14, "15", "a", some 0⟩], quote := "relacionará os nomes dos oficiais-generais" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "II", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "II/c", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 837, "lei-5821-1972", some 33, "34", "I", some 6⟩, rules := [], read := false },
@@ -501,19 +506,19 @@ noncomputable def c_lei_5825_1972_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/c", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/c", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/b", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/c", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/d", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/e", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/b", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/c", some 4⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 5⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/b", some 6⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/c", some 7⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 8⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/b", some 9⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/c", some 10⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/d", some 11⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/e", some 12⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "I/a", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 841, "lei-5825-1972", some 0, "1", "pu", some 14⟩, rules := [{ kind := .permission, who := "Fundação Instituto Brasileiro de Geografia e Estatística - IBGE", what := "aplicar autorização à medida que julgada oportuna", quote := "É facultado ao IBGE aplicar essa" }] }] }
 
 noncomputable def c_lei_5825_1972_1 : Coverage :=

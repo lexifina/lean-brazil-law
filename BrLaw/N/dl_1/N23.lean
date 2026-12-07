@@ -23,7 +23,7 @@ noncomputable def c_dl_1269_1973_3 : Coverage :=
 noncomputable def c_dl_1269_1973_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 534, "dl-1269-1973", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 534, "dl-1269-1973", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 534, "dl-1269-1973", some 4, "5", "", none⟩, rules := [{ kind := .power, who := "Conselho Monetário Nacional", what := "fixar limite do valor declarado das mercadorias recebidas", quote := "poderá fixar o limite do valor declarado" }] }] }
 
 noncomputable def c_dl_1269_1973_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 534, "dl-1269-1973", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -33,7 +33,7 @@ noncomputable def c_dl_1269_1973_5 : Coverage :=
 noncomputable def c_dl_1270_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 536, "dl-1270-1973", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 536, "dl-1270-1973", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 536, "dl-1270-1973", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "taxa de previdência sobre tarifas de luz", what := "ser reduzida de 3% para 1%", when := "a partir de 1º de junho de 1973", amt := "de 3% para 1%", refs := [⟨BrLaw.S.dl_0.cat, 1273, "dl-645-1969", some 0, "1", "p2", some 1⟩], quote := "Fica reduzida de 3% (três por cento)" }] }] }
 
 noncomputable def c_dl_1270_1973_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 536, "dl-1270-1973", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -397,7 +397,7 @@ noncomputable def c_dl_1295_1973_4 : Coverage :=
 noncomputable def c_dl_1296_1973_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 588, "dl-1296-1973", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 588, "dl-1296-1973", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 588, "dl-1296-1973", some 1, "2", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "alterar em até 40% as alíquotas fixadas neste Decreto-lei", amt := "até 40%", refs := [⟨BrLaw.S.dl_0.cat, 120, "dl-61-1966", some 0, "1", "", none⟩], quote := "de alterar em até 40% as alíquotas" }] }] }
 
 noncomputable def c_dl_1296_1973_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 588, "dl-1296-1973", some 2, "3", "", none⟩, lo := 0, hi := 0,

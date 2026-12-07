@@ -687,7 +687,7 @@ noncomputable def c_lei_15040_2024_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 40, "lei-15040-2024", some 54, "55", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 40, "lei-15040-2024", some 54, "55", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 40, "lei-15040-2024", some 54, "55", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 40, "lei-15040-2024", some 54, "55", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 40, "lei-15040-2024", some 54, "55", "II", some 1⟩, rules := [{ kind := .duty, who := "seguradora", what := "incluir no documento probatório nome do segurado e do beneficiário", quote := "o nome do segurado e, caso distinto" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 40, "lei-15040-2024", some 54, "55", "III", some 2⟩, rules := [{ kind := .duty, who := "seguradora", what := "incluir no documento probatório nome do estipulante", quote := "o nome do estipulante" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 40, "lei-15040-2024", some 54, "55", "IV", some 3⟩, rules := [{ kind := .duty, who := "seguradora", what := "incluir no documento probatório vigência e modo de sua determinação", quote := "o dia e o horário do início" }] },

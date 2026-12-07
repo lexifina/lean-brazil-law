@@ -674,7 +674,7 @@ noncomputable def c_lei_1338_1951_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 350, "lei-1338-1951", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_1.cat, 350, "lei-1338-1951", some 1, "2", "", none⟩, rules := [{ kind := .right, who := "oficiais graduados por esta Lei", what := "gozar direitos, honras e precedência de efetivo", exc := ["vencimentos"], quote := "cabem todos os direitos, honras" }] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 350, "lei-1338-1951", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 350, "lei-1338-1951", some 1, "2", "pu", some 0⟩, rules := [{ kind := .right, who := "oficiais graduados por esta Lei", what := "auferir direitos conferidos aos efetivos", cond := ["transferidos para a Reserva ou reformados"], quote := "Quando transferidos para a Reserva, ou" }] }] }
 
 noncomputable def c_lei_1338_1951_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 350, "lei-1338-1951", some 2, "3", "", none⟩, lo := 0, hi := 0,

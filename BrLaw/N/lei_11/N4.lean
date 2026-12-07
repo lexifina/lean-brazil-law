@@ -384,7 +384,7 @@ noncomputable def c_lei_11101_2005_47 : Coverage :=
 noncomputable def c_lei_11101_2005_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 48, "41", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 48, "41", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 48, "41", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 48, "41", "I", some 0⟩, rules := [{ kind := .establishment, who := "classe I de credores", what := "instituir classe de créditos trabalhistas e acidentários", quote := "titulares de créditos derivados da legislação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 48, "41", "II", some 1⟩, rules := [{ kind := .establishment, who := "classe II de credores", what := "instituir classe de créditos com garantia real", quote := "titulares de créditos com garantia real" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 48, "41", "III", some 2⟩, rules := [{ kind := .establishment, who := "classe III de credores", what := "instituir classe de créditos quirografários, privilegiados e subordinados", quote := "titulares de créditos quirografários, com privilégio" }] },
@@ -494,7 +494,7 @@ noncomputable def c_lei_11101_2005_59 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 59, "50", "p2", some 19⟩, rules := [{ kind := .duty, who := "plano de recuperação", what := "conservar variação cambial do crédito estrangeiro", exc := ["credor titular aprovar previsão diversa"], quote := "variação cambial será conservada como parâmetro" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 59, "50", "p3", some 20⟩, rules := [{ kind := .exemption, who := "terceiro credor, investidor ou administrador", what := "sucessão ou responsabilidade por dívidas", quote := "Não haverá sucessão ou responsabilidade por" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 59, "50", "p4", some 21⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 59, "50", "p4/I", some 22⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 59, "50", "p4/I", some 22⟩, rules := [{ kind := .procedure, who := "pessoa jurídica em recuperação judicial", what := "observar Lei nº 10.522/2002 no parcelamento", quote := "o disposto na Lei nº 10.522" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 59, "50", "p4/II", some 23⟩, rules := [{ kind := .effect, who := "parcelamento de IRPJ e CSLL", what := "limite pela mediana do alongamento do plano", quote := "utilização, como limite, da mediana de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 59, "50", "p5", some 24⟩, rules := [{ kind := .duty, who := "juízo", what := "readequar limite de alongamento do parcelamento", cond := ["alteração superveniente do plano"], refs := [⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 59, "50", "p4/II", some 23⟩], quote := "será readequado na hipótese de alteração" }] }] }
 
@@ -506,8 +506,8 @@ noncomputable def c_lei_11101_2005_60 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 60, "50-A", "II", some 1⟩, rules := [{ kind := .exemption, who := "ganho da redução da dívida", what := "não sujeição ao limite percentual de compensação", cond := ["renegociação de dívidas na recuperação judicial"], exc := ["pu"], refs := [⟨BrLaw.S.lei_8.cat, 981, "lei-8981-1995", some 46, "42", "", none⟩, ⟨BrLaw.S.lei_8.cat, 981, "lei-8981-1995", some 62, "58", "", none⟩], quote := "não se sujeitará ao limite percentual" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 60, "50-A", "III", some 2⟩, rules := [{ kind := .effect, who := "despesas com obrigações do plano", what := "dedutibilidade do lucro real e CSLL", cond := ["não objeto de dedução anterior"], exc := ["pu"], quote := "serão consideradas dedutíveis na determinação do" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 60, "50-A", "pu", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 60, "50-A", "pu/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 60, "50-A", "pu/II", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 60, "50-A", "pu/I", some 4⟩, rules := [{ kind := .exemption, who := "devedor", what := "afastar benefícios do caput para dívida com pessoa jurídica vinculada", quote := "pessoa jurídica que seja controladora" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 60, "50-A", "pu/II", some 5⟩, rules := [{ kind := .exemption, who := "devedor", what := "afastar benefícios do caput para dívida com pessoa física vinculada", quote := "pessoa física que seja acionista controladora" }] }] }
 
 noncomputable def c_lei_11101_2005_61 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 61, "51", "", none⟩, lo := 0, hi := 24,
@@ -636,8 +636,8 @@ noncomputable def c_lei_11101_2005_70 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "", none⟩, rules := [{ kind := .power, who := "juiz", what := "conceder recuperação judicial do devedor", cond := ["cumpridas exigências desta Lei", "plano sem objeção ou aprovado"], refs := [⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 66, "55", "", none⟩, ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 52, "45", "", none⟩, ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 68, "56-A", "", none⟩], quote := "o juiz concederá a recuperação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "plano de recuperação", what := "obter maioria do valor total dos créditos presentes", quote := "voto favorável de credores que representem" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "plano de recuperação", what := "obter aprovação conforme quantitativo de classes com credores votantes", refs := [⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 52, "45", "", none⟩], quote := "aprovação de 3 (três) das classes" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p1/III", some 3⟩, rules := [{ kind := .power, who := "juiz", what := "conceder recuperação judicial", cond := ["obtido voto mais de um terço"], refs := [⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 52, "45", "p1", some 0⟩, ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 52, "45", "p2", some 1⟩], quote := "o voto favorável de mais de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p2", some 4⟩, rules := [{ kind := .prohibition, who := "juiz", what := "conceder recuperação com base no parágrafo primeiro", cond := ["plano implicar tratamento diferenciado entre credores"], refs := [⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p1", some 0⟩], quote := "somente poderá ser concedida com base" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 70, "58", "p3", some 5⟩, rules := [{ kind := .procedure, who := "juiz", what := "intimar eletronicamente MP e Fazendas Públicas", when := "da decisão que conceder recuperação judicial", quote := "serão intimados eletronicamente o Ministério Público" }] }] }
@@ -739,7 +739,7 @@ noncomputable def c_lei_11101_2005_83 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 83, "68", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 83, "68", "", none⟩, rules := [{ kind := .power, who := "Fazendas Públicas e INSS", what := "deferir parcelamento de créditos tributários e previdenciários", quote := "poderão deferir, nos termos da legislação" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 83, "68", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 83, "68", "pu", some 0⟩, rules := [{ kind := .right, who := "microempresas e empresas de pequeno porte", what := "obter prazos vinte por cento superiores de parcelamento", amt := "20%", quote := "farão jus a prazos 20%" }] }] }
 
 noncomputable def c_lei_11101_2005_84 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 84, "69", "", none⟩, lo := 0, hi := 1,
@@ -898,7 +898,7 @@ noncomputable def c_lei_11101_2005_106 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 106, "78", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 106, "78", "", none⟩, rules := [{ kind := .procedure, who := "pedidos de falência", what := "sujeitar a distribuição obrigatória por ordem", quote := "sujeitos a distribuição obrigatória, respeitada a" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 106, "78", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 106, "78", "pu", some 0⟩, rules := [{ kind := .procedure, who := "autor", what := "distribuir ações por dependência ao juízo da falência", quote := "sujeitas a distribuição por dependência" }] }] }
 
 noncomputable def c_lei_11101_2005_107 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 101, "lei-11101-2005", some 107, "79", "", none⟩, lo := 0, hi := 0,

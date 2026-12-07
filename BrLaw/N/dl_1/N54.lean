@@ -634,7 +634,7 @@ noncomputable def c_dl_1733_1979_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1460, "dl-1733-1979", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1460, "dl-1733-1979", some 1, "2", "", none⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "diferir parcela da variação cambial que exceder ORTN", quote := "poderá diferir, na determinação do lucro" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1460, "dl-1733-1979", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1460, "dl-1733-1979", some 1, "2", "pu", some 0⟩, rules := [{ kind := .effect, who := "parcela diferida", what := "ser computada no lucro real proporcionalmente", refs := [⟨BrLaw.S.dl_1.cat, 1460, "dl-1733-1979", some 2, "3", "", none⟩], quote := "parcela diferida será computada" }] }] }
 
 noncomputable def c_dl_1733_1979_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1460, "dl-1733-1979", some 2, "3", "", none⟩, lo := 0, hi := 0,

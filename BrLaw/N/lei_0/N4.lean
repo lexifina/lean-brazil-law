@@ -383,7 +383,7 @@ noncomputable def c_lei_128_1935_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 241, "lei-128-1935", some 5, "6", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 241, "lei-128-1935", some 5, "6", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "Abrir crédito no Ministério da Fazenda para despesas de cunhagem", amt := "2.600:000$000", quote := "autorizado a abrir, pelo Ministerio da" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 241, "lei-128-1935", some 5, "6", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 241, "lei-128-1935", some 5, "6", "pu", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "realizar operações de crédito necessárias à execução", amt := "até 2.600:000$000 réis", quote := "fazer as operações de crédito necessárias" }] }] }
 
 noncomputable def c_lei_128_1935_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 241, "lei-128-1935", some 6, "7", "", none⟩, lo := 0, hi := 0,

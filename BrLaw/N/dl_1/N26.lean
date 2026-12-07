@@ -192,8 +192,10 @@ noncomputable def c_dl_1346_1939_6 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "I/a", some 1⟩, rules := [{ kind := .power, who := "Câmara de Justiça do Trabalho", what := "conciliar e julgar dissídios coletivos supra-regionais originariamente", quote := "conciliar e julgar os dissídios coletivos" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "I/b", some 2⟩, rules := [{ kind := .power, who := "Câmara de Justiça do Trabalho", what := "estender decisões proferidas em dissídios coletivos", quote := "extender, na forma prevista em lei" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "I/a", some 1⟩, rules := [{ kind := .power, who := "Câmara de Justiça do Trabalho", what := "conciliar e julgar dissídios coletivos supra-regionais originariamente", quote := "conciliar e julgar os dissídios coletivos" },
+        { kind := .power, who := "Câmara de Justiça do Trabalho", what := "conciliar e julgar dissídios coletivos que excedam jurisdição regional", quote := "conciliar e julgar os dissídios coletivos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "I/b", some 2⟩, rules := [{ kind := .power, who := "Câmara de Justiça do Trabalho", what := "estender decisões proferidas em dissídios coletivos", quote := "extender, na forma prevista em lei" },
+        { kind := .power, who := "Câmara de Justiça do Trabalho", what := "extender decisões proferidas em dissídios coletivos", quote := "extender, na forma prevista em lei" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "I/c", some 3⟩, rules := [{ kind := .power, who := "Câmara de Justiça do Trabalho", what := "estender contratos coletivos a toda a categoria", quote := "extender a toda a categoria, e" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "I/d", some 4⟩, rules := [{ kind := .power, who := "Câmara de Justiça do Trabalho", what := "rever decisões próprias originariamente", quote := "rever as suas próprias decisões" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 687, "dl-1346-1939", some 6, "8", "I/e", some 5⟩, rules := [{ kind := .power, who := "Câmara de Justiça do Trabalho", what := "impor multas e outras penalidades originariamente", quote := "impor multas e outras penalidades" }] },
@@ -759,7 +761,7 @@ noncomputable def c_dl_1351_1939_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 697, "dl-1351-1939", some 4, "5", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 697, "dl-1351-1939", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 697, "dl-1351-1939", some 4, "5", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 697, "dl-1351-1939", some 4, "5", "a", some 0⟩, rules := [{ kind := .permission, who := "chefe militar da colônia", what := "aceitar reservistas como colonos", quote := "reservistas do Exército, da Armada" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 697, "dl-1351-1939", some 4, "5", "b", some 1⟩, rules := [{ kind := .permission, who := "chefe militar da colônia", what := "aceitar trabalhadores nacionais como colonos", quote := "trabalhadores nacionais" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 697, "dl-1351-1939", some 4, "5", "c", some 2⟩, rules := [{ kind := .permission, who := "chefe militar da colônia", what := "aceitar flagelados como colonos", quote := "flagelados" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 697, "dl-1351-1939", some 4, "5", "d", some 3⟩, rules := [], read := false },

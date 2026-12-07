@@ -165,7 +165,7 @@ noncomputable def c_dl_9826_1946_10 : Coverage :=
       { loc := ⟨BrLaw.S.dl_9.cat, 823, "dl-9826-1946", some 10, "11", "", none⟩, rules := [{ kind := .prohibition, who := "pessoa física ou jurídica", what := "adquirir carvão nacional não destinado ao consumo próprio", quote := "Nenhuma pessoa natural ou jurídica poderá" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 823, "dl-9826-1946", some 10, "11", "p1", some 0⟩, rules := [{ kind := .right, who := "beneficiador de carvão", what := "consumir tipo especial e vender os demais pelo anexo 2", quote := "Se da produção, por beneficiamento, de" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 823, "dl-9826-1946", some 10, "11", "p2", some 1⟩, rules := [{ kind := .power, who := "Ministério da Viação e Obras Públicas", what := "estabelecer cota de moinha a briquetar e preço de venda", quote := "O Ministério da Viação e Obras" }] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 823, "dl-9826-1946", some 10, "11", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_9.cat, 823, "dl-9826-1946", some 10, "11", "p3", some 2⟩, rules := [{ kind := .power, who := "Ministério da Viação e Obras Públicas", what := "autorizar cessão de carvão de um consumidor a outro", quote := "autorizar a cessão do carvão" }] }] }
 
 noncomputable def c_dl_9826_1946_11 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 823, "dl-9826-1946", some 11, "12", "", none⟩, lo := 0, hi := 0,

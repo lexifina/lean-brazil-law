@@ -265,7 +265,7 @@ noncomputable def c_dl_1202_1972_0 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 401, "dl-1202-1972", some 0, "1", "d", some 3⟩, rules := [{ kind := .effect, who := "retribuições de empregados e funções celetistas", what := "majoradas em 20%", amt := "20%", quote := "dos ocupantes de empregos e funções integrantes" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 401, "dl-1202-1972", some 0, "1", "e", some 4⟩, rules := [{ kind := .effect, who := "funcionários transferidos da União para o Acre", what := "vencimentos majorados em 20% compensados aumentos estaduais", amt := "20%", quote := "dos funcionários transferidos da União para o Estado" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 401, "dl-1202-1972", some 0, "1", "f", some 5⟩, rules := [{ kind := .effect, who := "funcionários da RFFSA", what := "vencimentos e salários majorados em 20%", amt := "20%", quote := "dos funcionários da Rêde Ferroviária Federal" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 401, "dl-1202-1972", some 0, "1", "pu", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 401, "dl-1202-1972", some 0, "1", "pu", some 6⟩, rules := [{ kind := .effect, who := "magistratura e membros do TCU", what := "aplica-se o reajustamento aos vencimentos e vantagens", quote := "O reajustamento concedido por êste artigo" }] }] }
 
 noncomputable def c_dl_1202_1972_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 401, "dl-1202-1972", some 1, "2", "", none⟩, lo := 0, hi := 3,

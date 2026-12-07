@@ -411,7 +411,7 @@ noncomputable def c_dl_67_1966_43 : Coverage :=
 noncomputable def c_dl_67_1966_44 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 132, "dl-67-1966", some 44, "45", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 132, "dl-67-1966", some 44, "45", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 132, "dl-67-1966", some 44, "45", "", none⟩, rules := [{ kind := .appropriation, who := "União", what := "entregar dotações orçamentárias às empresas especificadas", when := "exercícios de 1966 e 1967", amt := "Cr$ 40.000.000.000", quote := "serão entregues à Companhia de Navegação" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 132, "dl-67-1966", some 44, "45", "pu", some 0⟩, rules := [{ kind := .procedure, who := "CNLB e ERNC", what := "incorporar saldos ao capital ou aplicar em novas inversões", cond := ["dotações superiores aos deficits"], quote := "saldos serão incorporados ao capital" }] }] }
 
 noncomputable def c_dl_67_1966_45 : Coverage :=

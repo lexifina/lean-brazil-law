@@ -66,7 +66,7 @@ noncomputable def c_dl_1001_1969_8 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 8, "9", "III/c", some 11⟩, rules := [{ kind := .definition, who := "crimes militares em tempo de paz", what := "crimes de civil/reserva contra militar em formatura ou manobras", quote := "contra militar em formatura, ou durante" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 8, "9", "III/d", some 12⟩, rules := [{ kind := .definition, who := "crimes militares em tempo de paz", what := "crimes de civil/reserva contra militar em serviço requisitado", quote := "ainda que fora do lugar sujeito à" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 8, "9", "p1", some 14⟩, rules := [{ kind := .effect, who := "crimes dolosos contra a vida de civil por militar", what := "competência do Tribunal do Júri", exc := ["p2"], quote := "serão da competência do Tribunal do" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 8, "9", "p2", some 15⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 8, "9", "p2", some 15⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 8, "9", "p2/I", some 16⟩, rules := [{ kind := .effect, who := "crime doloso contra a vida de civil", what := "competência da Justiça Militar da União", cond := ["em atribuições do Presidente da República ou Defesa"], quote := "do cumprimento de atribuições que lhes" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 8, "9", "p2/II", some 17⟩, rules := [{ kind := .effect, who := "crime doloso contra a vida de civil", what := "competência da Justiça Militar da União", cond := ["em ação de segurança de instituição militar"], quote := "de ação que envolva a segurança" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 8, "9", "p2/III", some 18⟩, rules := [{ kind := .effect, who := "crime doloso contra a vida de civil", what := "competência da Justiça Militar da União", cond := ["em atividade militar, GLO, paz ou subsidiária"], quote := "de atividade de natureza militar, de operação" }] },
@@ -510,7 +510,7 @@ noncomputable def c_dl_1001_1969_84 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 84, "84", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 84, "84", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 84, "84", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 84, "84", "I", some 0⟩, rules := [{ kind := .definition, who := "requisito do sursis", what := "não haver sofrido condenação irrecorrível por crime a pena privativa de liberdade", exc := ["disposto no § 1º do art. 71"], refs := [⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 70, "71", "", none⟩], quote := "condenação irrecorrível por outro crime" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 84, "84", "II", some 1⟩, rules := [{ kind := .permission, who := "juiz", what := "suspender pena se circunstâncias pessoais e motivos autorizarem", quote := "culpabilidade, os antecedentes, a conduta social" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 84, "84", "p1", some 3⟩, rules := [{ kind := .exemption, who := "pena acessória e medida de segurança", what := "excluir-se da suspensão ou permitir medida não detentiva", quote := "suspensão não se estende à pena" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 84, "84", "p2", some 4⟩, rules := [{ kind := .permission, who := "juiz", what := "suspender pena não superior a 4 anos", cond := ["condenado maior de 70 anos ou razões de saúde"], amt := "4 a 6 anos suspensão, pena max 4 anos", quote := "execução da pena privativa de liberdade" }] }] }
@@ -524,7 +524,7 @@ noncomputable def c_dl_1001_1969_86 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 86, "86", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 86, "86", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 86, "86", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 86, "86", "I", some 0⟩, rules := [{ kind := .definition, who := "causa de revogação obrigatória", what := "ser condenado irrecorrivelmente por crime doloso", quote := "condenado por crime doloso" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 86, "86", "II", some 1⟩, rules := [{ kind := .effect, who := "suspensão condicional", what := "revogar-se se não reparado o dano injustificadamente", quote := "não efetua, sem motivo justificado, a" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 86, "86", "p1", some 3⟩, rules := [{ kind := .permission, who := "juiz", what := "revogar suspensão por descumprimento de obrigação ou falta disciplinar", quote := "suspensão também pode ser revogada se" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 86, "86", "p2", some 4⟩, rules := [{ kind := .power, who := "juiz", what := "prorrogar período de prova até o máximo em revogação facultativa", quote := "juiz pode, ao invés de decretá-la" }] },
@@ -539,7 +539,7 @@ noncomputable def c_dl_1001_1969_88 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 88, "88", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 88, "88", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 88, "88", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 88, "88", "I", some 0⟩, rules := [{ kind := .prohibition, who := "juiz", what := "conceder suspensão condicional da pena", cond := ["crime cometido em tempo de guerra"], quote := "ao condenado por crime cometido" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 88, "88", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 88, "88", "II/a", some 2⟩, rules := [{ kind := .exemption, who := "condenado por crimes militares específicos", what := "não receber suspensão condicional em tempo de paz", quote := "por crime contra a segurança nacional" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 88, "88", "II/b", some 3⟩, rules := [{ kind := .exemption, who := "condenado pelos crimes referidos", what := "não receber suspensão condicional em tempo de paz", refs := [⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 160, "160", "", none⟩, ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 161, "161", "", none⟩, ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 162, "162", "", none⟩, ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 235, "235", "", none⟩, ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 291, "291", "", none⟩], quote := "pelos crimes previstos nos arts. 160" }] }] }
@@ -549,7 +549,7 @@ noncomputable def c_dl_1001_1969_89 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 89, "89", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 89, "89", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 89, "89", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 89, "89", "I/a", some 1⟩, rules := [{ kind := .definition, who := "requisito do livramento condicional", what := "cumprimento de metade da pena se primário", quote := "metade da pena, se primário" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 89, "89", "I/b", some 2⟩, rules := [{ kind := .permission, who := "juiz", what := "conceder livramento condicional após dois terços a reincidente", cond := ["pena igual ou superior a dois anos", "cumprir dois terços"], amt := "pena min 2 anos", quote := "dois terços, se reincidente" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 89, "89", "II", some 3⟩, rules := [{ kind := .permission, who := "juiz", what := "conceder livramento condicional se reparado o dano", exc := ["impossibilidade de fazê-lo"], quote := "tenha reparado, salvo impossibilidade de fazê-lo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 89, "89", "III", some 4⟩, rules := [{ kind := .permission, who := "juiz", what := "conceder livramento condicional com base em conduta e prognose positiva", quote := "boa conduta durante a execução da" }] },
@@ -671,7 +671,7 @@ noncomputable def c_dl_1001_1969_109 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 109, "109", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 109, "109", "I", some 0⟩, rules := [{ kind := .effect, who := "condenação criminal militar", what := "tornar certa obrigação de reparar o dano", quote := "tornar certa a obrigação de reparar" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 109, "109", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 109, "109", "II/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 109, "109", "II/a", some 2⟩, rules := [{ kind := .effect, who := "instrumentos do crime", what := "perderem-se em favor da Fazenda Pública se porte/uso for ilícito", exc := ["direito do lesado ou terceiro de boa-fé"], quote := "dos instrumentos do crime" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 109, "109", "II/b", some 3⟩, rules := [{ kind := .effect, who := "Fazenda Pública", what := "perder em seu favor produto ou proveito do crime", exc := ["direito do lesado ou terceiro de boa-fé"], quote := "produto do crime ou de qualquer" }] }] }
 
 noncomputable def c_dl_1001_1969_110 : Coverage :=
@@ -746,9 +746,9 @@ noncomputable def c_dl_1001_1969_119 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "I", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "ordenar confisco de coisas ilícitas", quote := "cujo fabrico, alienação, uso, porte" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "II", some 1⟩, rules := [{ kind := .duty, who := "juiz", what := "ordenar confisco de bens das forças armadas", quote := "pertencendo às fôrças armadas ou" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "III", some 2⟩, rules := [{ kind := .duty, who := "juiz", what := "ordenar confisco de coisas abandonadas ou ocultas", quote := "abandonadas, ocultas ou desaparecidas" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 119, "119", "pu", some 3⟩, rules := [{ kind := .right, who := "lesado ou terceiro de boa-fé", what := "ter ressalvado seu direito", quote := "É ressalvado o direito do lesado" }] }] }
 
 noncomputable def c_dl_1001_1969_120 : Coverage :=

@@ -108,7 +108,7 @@ noncomputable def c_lei_7210_1984_18 : Coverage :=
 noncomputable def c_lei_7210_1984_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 19, "18-A", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 19, "18-A", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 19, "18-A", "", none⟩, rules := [{ kind := .duty, who := "poder público", what := "implantar ensino médio regular ou supletivo nos presídios", quote := "será implantado nos presídios" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 19, "18-A", "p1", some 0⟩, rules := [{ kind := .duty, who := "sistemas estadual e municipal de ensino", what := "integrar ensino aos presos com apoio da União", quote := "ensino ministrado aos presos e presas" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 19, "18-A", "p2", some 1⟩, rules := [{ kind := .duty, who := "sistemas de ensino", what := "oferecer cursos supletivos de jovens e adultos", quote := "sistemas de ensino oferecerão aos presos" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 19, "18-A", "p3", some 2⟩, rules := [{ kind := .duty, who := "entes federados", what := "incluir presos em programas de educação a distância", quote := "incluirão em seus programas de educação" }] }] }
@@ -133,7 +133,7 @@ noncomputable def c_lei_7210_1984_23 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 23, "21-A", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 23, "21-A", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 23, "21-A", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 23, "21-A", "I", some 0⟩, rules := [{ kind := .duty, who := "censo penitenciário", what := "apurar nível de escolaridade dos presos", quote := "nível de escolaridade dos presos" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 23, "21-A", "II", some 1⟩, rules := [{ kind := .duty, who := "censo penitenciário", what := "apurar cursos fundamental e médio e alunos atendidos", quote := "existência de cursos nos níveis fundamental" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 23, "21-A", "III", some 2⟩, rules := [{ kind := .duty, who := "censo penitenciário", what := "apurar cursos profissionais e presos atendidos", quote := "implementação de cursos profissionais em nível" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 23, "21-A", "IV", some 3⟩, rules := [{ kind := .duty, who := "censo penitenciário", what := "apurar existência de bibliotecas e condições do acervo", quote := "existência de bibliotecas e as condições" }] },
@@ -149,17 +149,17 @@ noncomputable def c_lei_7210_1984_25 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "I", some 0⟩, rules := [{ kind := .duty, who := "serviço de assistência social", what := "conhecer resultados dos diagnósticos ou exames", quote := "conhecer os resultados dos diagnósticos ou" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "II", some 1⟩, rules := [{ kind := .duty, who := "serviço de assistência social", what := "relatar por escrito problemas enfrentados pelo assistido ao diretor", quote := "relatar, por escrito, ao diretor" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "III", some 2⟩, rules := [{ kind := .duty, who := "serviço de assistência social", what := "acompanhar resultado de permissões e saídas temporárias", quote := "acompanhar o resultado das permissões de" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "VII", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "IV", some 3⟩, rules := [{ kind := .duty, who := "serviço de assistência social", what := "promover no estabelecimento recreação pelos meios disponíveis", quote := "promover, no estabelecimento, pelos meios" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "V", some 4⟩, rules := [{ kind := .duty, who := "serviço de assistência social", what := "promover orientação do assistido na fase final e do liberando", quote := "promover a orientação do assistido" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "VI", some 5⟩, rules := [{ kind := .duty, who := "serviço de assistência social", what := "providenciar obtenção de documentos, benefícios previdenciários e seguro de acidente", quote := "providenciar a obtenção de documentos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 25, "23", "VII", some 6⟩, rules := [{ kind := .duty, who := "serviço de assistência social", what := "orientar e amparar família do preso, internado e vítima", cond := ["necessário"], quote := "orientar e amparar, quando necessário" }] }] }
 
 noncomputable def c_lei_7210_1984_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 26, "24", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 26, "24", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 26, "24", "", none⟩, rules := [{ kind := .right, who := "presos e internados", what := "receber assistência religiosa, participar de serviços e possuir livros religiosos", quote := "A assistência religiosa, com liberdade" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 26, "24", "p1", some 0⟩, rules := [{ kind := .duty, who := "estabelecimento penal", what := "disponibilizar local apropriado para cultos religiosos", quote := "estabelecimento haverá local apropriado para os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 26, "24", "p2", some 1⟩, rules := [{ kind := .prohibition, who := "autoridade penitenciária", what := "obrigar preso ou internado a participar de culto", quote := "poderá ser obrigado a participar de" }] }] }
 
@@ -168,15 +168,15 @@ noncomputable def c_lei_7210_1984_27 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 27, "25", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 27, "25", "I", some 0⟩, rules := [{ kind := .right, who := "egresso", what := "receber orientação e apoio à reintegração social", quote := "orientação e apoio para reintegrá-lo à" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 27, "25", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 27, "25", "II", some 1⟩, rules := [{ kind := .duty, who := "poder público", what := "conceder alojamento e alimentação em estabelecimento adequado", cond := ["necessário"], amt := "pelo prazo de dois meses", quote := "concessão, se necessário, de alojamento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 27, "25", "pu", some 2⟩, rules := [{ kind := .power, who := "autoridade competente", what := "prorrogar alojamento e alimentação por comprovação de empenho", amt := "1 vez", quote := "prazo estabelecido no inciso II poderá" }] }] }
 
 noncomputable def c_lei_7210_1984_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 28, "26", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 28, "26", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 28, "26", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 28, "26", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 28, "26", "I", some 0⟩, rules := [{ kind := .definition, who := "egresso", what := "liberado definitivo pelo prazo de um ano da saída", amt := "prazo de um ano", quote := "liberado definitivo, pelo prazo de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 28, "26", "II", some 1⟩, rules := [{ kind := .definition, who := "egresso", what := "liberado condicional durante período de prova", quote := "liberado condicional, durante o período" }] }] }
 
 noncomputable def c_lei_7210_1984_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 29, "27", "", none⟩, lo := 0, hi := 0,
@@ -186,14 +186,14 @@ noncomputable def c_lei_7210_1984_29 : Coverage :=
 noncomputable def c_lei_7210_1984_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 30, "28", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 30, "28", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 30, "28", "", none⟩, rules := [{ kind := .purpose, who := "trabalho do condenado", what := "ter finalidade educativa e produtiva", quote := "terá finalidade educativa e produtiva" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 30, "28", "p1", some 0⟩, rules := [{ kind := .duty, who := "administração penitenciária", what := "aplicar precauções de segurança e higiene no trabalho", quote := "Aplicam-se à organização e aos métodos" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 30, "28", "p2", some 1⟩, rules := [{ kind := .exemption, who := "trabalho do preso", what := "não se sujeitar ao regime da CLT", quote := "não está sujeito ao regime da" }] }] }
 
 noncomputable def c_lei_7210_1984_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 31, "29", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 31, "29", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 31, "29", "", none⟩, rules := [{ kind := .right, who := "preso", what := "receber remuneração pelo trabalho", amt := ">= 3/4 do salário mínimo", quote := "O trabalho do preso será remunerado" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 31, "29", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 31, "29", "p1/a", some 1⟩, rules := [{ kind := .duty, who := "produto da remuneração", what := "indenizar danos causados pelo crime", cond := ["determinados judicialmente e não reparados por outros"], quote := "indenização dos danos causados pelo crime" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 31, "29", "p1/b", some 2⟩, rules := [{ kind := .duty, who := "produto da remuneração", what := "atender à assistência à família", quote := "assistência à família" }] },
@@ -210,13 +210,13 @@ noncomputable def c_lei_7210_1984_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 33, "31", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 33, "31", "", none⟩, rules := [{ kind := .duty, who := "condenado a pena privativa de liberdade", what := "trabalhar conforme suas aptidões e capacidade", quote := "condenado à pena privativa de liberdade" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 33, "31", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 33, "31", "pu", some 0⟩, rules := [{ kind := .exemption, who := "preso provisório", what := "não obrigatoriedade do trabalho e execução interna", scope := "interior do estabelecimento", quote := "Para o preso provisório, o trabalho" }] }] }
 
 noncomputable def c_lei_7210_1984_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 34, "32", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 34, "32", "", none⟩, rules := [{ kind := .duty, who := "autoridade penitenciária", what := "considerar habilitação condição pessoal necessidades e mercado", quote := "atribuição do trabalho deverão ser levadas" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 34, "32", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 34, "32", "p1", some 0⟩, rules := [{ kind := .duty, who := "administração", what := "limitar artesanato sem expressão econômica", exc := ["regiões de turismo"], quote := "Deverá ser limitado, tanto quanto possível" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 34, "32", "p2", some 1⟩, rules := [{ kind := .right, who := "maior de 60 anos", what := "solicitar ocupação adequada à sua idade", amt := "60 anos", quote := "maiores de sessenta anos poderão solicitar" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 34, "32", "p3", some 2⟩, rules := [{ kind := .prohibition, who := "doente ou deficiente físico", what := "exercer atividade não apropriada ao seu estado", quote := "somente exercerão atividades apropriadas ao seu" }] }] }
 
@@ -244,19 +244,19 @@ noncomputable def c_lei_7210_1984_38 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 38, "36", "", none⟩, rules := [{ kind := .permission, who := "preso em regime fechado", what := "prestar trabalho externo em serviços ou obras", quote := "trabalho externo será admissível para os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 38, "36", "p1", some 0⟩, rules := [{ kind := .effect, who := "presos na obra", what := "limitar o número em até dez por cento", amt := "<= 10%", quote := "limite máximo do número de presos" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 38, "36", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 38, "36", "p2", some 1⟩, rules := [{ kind := .duty, who := "órgão da administração, entidade ou empresa empreiteira", what := "remunerar o trabalho externo do preso", quote := "Caberá ao órgão da administração, à" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 38, "36", "p3", some 2⟩, rules := [{ kind := .duty, who := "tomador de serviço privado", what := "obter consentimento expresso do preso para trabalho", quote := "prestação de trabalho a entidade privada" }] }] }
 
 noncomputable def c_lei_7210_1984_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 39, "37", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 39, "37", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 39, "37", "", none⟩, rules := [{ kind := .power, who := "direção do estabelecimento", what := "autorizar trabalho externo após cumprimento de um sexto", cond := ["aptidão, disciplina e responsabilidade", "cumprimento mínimo de um sexto"], amt := ">= 1/6 da pena", quote := "prestação de trabalho externo, a ser" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 39, "37", "pu", some 0⟩, rules := [{ kind := .duty, who := "direção do estabelecimento", what := "revogar autorização de trabalho externo por falta", quote := "Revogar-se-á a autorização de trabalho" }] }] }
 
 noncomputable def c_lei_7210_1984_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 40, "38", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 40, "38", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 40, "38", "", none⟩, rules := [{ kind := .duty, who := "condenado", what := "submeter-se às normas de execução da pena", quote := "Cumpre ao condenado, além das obrigações" }] }] }
 
 noncomputable def c_lei_7210_1984_41 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "", none⟩, lo := 0, hi := 11,
@@ -266,13 +266,13 @@ noncomputable def c_lei_7210_1984_41 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "II", some 1⟩, rules := [{ kind := .duty, who := "condenado", what := "obedecer ao servidor e respeitar qualquer pessoa", quote := "obediência ao servidor e respeito a" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "III", some 2⟩, rules := [{ kind := .duty, who := "condenado", what := "manter urbanidade e respeito com demais condenados", quote := "urbanidade e respeito no trato com" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "IV", some 3⟩, rules := [{ kind := .duty, who := "condenado", what := "manter conduta oposta a motins ou fugas", quote := "conduta oposta aos movimentos individuais ou" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "V", some 4⟩, rules := [{ kind := .duty, who := "condenado", what := "executar trabalho, tarefas e ordens recebidas", quote := "execução do trabalho, das tarefas e" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "VI", some 5⟩, rules := [{ kind := .duty, who := "condenado", what := "submeter-se à sanção disciplinar imposta", quote := "submissão à sanção disciplinar imposta" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "VII", some 6⟩, rules := [{ kind := .duty, who := "condenado", what := "indenizar a vítima ou seus sucessores", quote := "indenização à vitima ou aos seus" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "VIII", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "VIII", some 7⟩, rules := [{ kind := .duty, who := "condenado", what := "indenizar Estado das despesas de manutenção", cond := ["possível"], quote := "indenização ao Estado, quando possível, das" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "IX", some 8⟩, rules := [{ kind := .duty, who := "condenado", what := "cuidar da higiene pessoal e da cela", quote := "higiene pessoal e asseio da cela" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "X", some 9⟩, rules := [{ kind := .duty, who := "condenado", what := "conservar objetos de uso pessoal", quote := "conservação dos objetos de uso pessoal" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "pu", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "pu", some 10⟩, rules := [{ kind := .effect, who := "preso provisório", what := "aplicação dos deveres deste artigo no que couber", quote := "Aplica-se ao preso provisório, no" }] }] }
 
 noncomputable def c_lei_7210_1984_42 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 42, "40", "", none⟩, lo := 0, hi := 0,
@@ -288,17 +288,17 @@ noncomputable def c_lei_7210_1984_43 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "III", some 2⟩, rules := [{ kind := .right, who := "preso", what := "ter cobertura da previdência social", quote := "previdência social" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "IV", some 3⟩, rules := [{ kind := .right, who := "preso", what := "constituir pecúlio", quote := "constituição de pecúlio" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "V", some 4⟩, rules := [{ kind := .right, who := "preso", what := "ter proporcionalidade de trabalho descanso e recreação", quote := "proporcionalidade na distribuição do tempo para" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "VI", some 5⟩, rules := [{ kind := .right, who := "preso", what := "exercer atividades profissionais, intelectuais, artísticas e desportivas anteriores", cond := ["compatíveis com a execução da pena"], quote := "exercício das atividades profissionais" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "VII", some 6⟩, rules := [{ kind := .right, who := "preso", what := "receber assistência material, à saúde, jurídica, educacional, social e religiosa", quote := "assistência material, à saúde" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "VIII", some 7⟩, rules := [{ kind := .right, who := "preso", what := "receber proteção contra sensacionalismo", quote := "proteção contra qualquer forma de sensacionalismo" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "IX", some 8⟩, rules := [{ kind := .right, who := "preso", what := "ter entrevista pessoal e reservada com advogado", quote := "entrevista pessoal e reservada com o" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "X", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "X", some 9⟩, rules := [{ kind := .right, who := "preso", what := "receber visita do cônjuge, companheira, parentes e amigos", when := "em dias determinados", quote := "visita do cônjuge, da companheira" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "XI", some 10⟩, rules := [{ kind := .right, who := "preso", what := "ter chamamento nominal", quote := "chamamento nominal" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "XII", some 11⟩, rules := [{ kind := .right, who := "preso", what := "ter igualdade de tratamento", exc := ["exigências da individualização da pena"], quote := "igualdade de tratamento salvo quanto às" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "XIII", some 12⟩, rules := [{ kind := .right, who := "preso", what := "ter audiência especial com o diretor", quote := "audiência especial com o diretor do" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "XIV", some 13⟩, rules := [{ kind := .right, who := "preso", what := "representar e peticionar a autoridade", quote := "representação e petição a qualquer autoridade" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "XV", some 14⟩, rules := [{ kind := .right, who := "preso", what := "manter contato exterior por correspondência e leitura", quote := "contato com o mundo exterior por" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "XVI", some 15⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "XVI", some 15⟩, rules := [{ kind := .right, who := "preso", what := "receber anualmente atestado de pena a cumprir", quote := "atestado de pena a cumprir" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "p1", some 17⟩, rules := [{ kind := .power, who := "juiz da execução penal", what := "suspender ou restringir direitos dos incisos indicados", quote := "poderão ser suspensos ou restringidos mediante" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 43, "41", "p2", some 18⟩, rules := [{ kind := .prohibition, who := "condenado por crime contra a mulher", what := "usufruir de visita íntima ou conjugal", refs := [⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 122, "121-A", "p1", some 0⟩], quote := "não poderá usufruir do direito" }] }] }
 
@@ -350,13 +350,13 @@ noncomputable def c_lei_7210_1984_50 : Coverage :=
 noncomputable def c_lei_7210_1984_51 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 51, "47", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 51, "47", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 51, "47", "", none⟩, rules := [{ kind := .power, who := "autoridade administrativa", what := "exercer o poder disciplinar na execução da pena privativa de liberdade", quote := "O poder disciplinar, na execução" }] }] }
 
 noncomputable def c_lei_7210_1984_52 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 52, "48", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 52, "48", "", none⟩, rules := [{ kind := .power, who := "autoridade administrativa", what := "exercer poder disciplinar na pena restritiva direitos", quote := "poder disciplinar será exercido pela autoridade" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 52, "48", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 52, "48", "pu", some 0⟩, rules := [{ kind := .duty, who := "autoridade administrativa", what := "representar ao juiz da execução nas faltas graves", quote := "Nas faltas graves, a autoridade representará" }] }] }
 
 noncomputable def c_lei_7210_1984_53 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 53, "49", "", none⟩, lo := 0, hi := 1,
@@ -370,21 +370,21 @@ noncomputable def c_lei_7210_1984_54 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "I", some 0⟩, rules := [{ kind := .penalty, who := "condenado a pena privativa de liberdade", what := "responder por incitar ou subverter disciplina", quote := "incitar ou participar de movimento para" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "III", some 2⟩, rules := [{ kind := .penalty, who := "condenado à pena privativa de liberdade", what := "comete falta grave por possuir indevidamente instrumento ofensivo", quote := "possuir, indevidamente, instrumento capaz" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "IV", some 3⟩, rules := [{ kind := .penalty, who := "condenado a pena privativa de liberdade", what := "responder por provocar acidente de trabalho", quote := "provocar acidente de trabalho" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "V", some 4⟩, rules := [{ kind := .penalty, who := "condenado à pena privativa de liberdade", what := "comete falta grave por descumprir condições no regime aberto", quote := "descumprir, no regime aberto" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "VI", some 5⟩, rules := [{ kind := .penalty, who := "condenado a pena privativa de liberdade", what := "responder por desobedecer ao servidor ou ordens", refs := [⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "II", some 1⟩, ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "V", some 4⟩], quote := "inobservar os deveres previstos nos incisos" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "VII", some 6⟩, rules := [{ kind := .penalty, who := "condenado à pena privativa de liberdade", what := "comete falta grave por possuir, usar ou fornecer aparelho de comunicação", quote := "tiver em sua posse, utilizar ou fornecer" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "VIII", some 7⟩, rules := [{ kind := .penalty, who := "condenado a pena privativa de liberdade", what := "responder por recusa à identificação genética", quote := "recusar submeter-se ao procedimento de" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "IX", some 8⟩, rules := [{ kind := .penalty, who := "condenado por violência doméstica", what := "responder por aproximação vedada da vítima", quote := "se aproximar da residência ou do" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "pu", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 54, "50", "pu", some 9⟩, rules := [{ kind := .effect, who := "preso provisório", what := "sujeita-se às regras de falta grave do artigo no que couber", quote := "O disposto neste artigo aplica-se" }] }] }
 
 noncomputable def c_lei_7210_1984_55 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 55, "51", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 55, "51", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 55, "51", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 55, "51", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 55, "51", "I", some 0⟩, rules := [{ kind := .penalty, who := "condenado à pena restritiva de direitos", what := "comete falta grave por descumprir injustificadamente a restrição imposta", quote := "descumprir, injustificadamente, a restrição" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 55, "51", "II", some 1⟩, rules := [{ kind := .penalty, who := "condenado à pena restritiva de direitos", what := "comete falta grave por retardar injustificadamente o cumprimento da obrigação", quote := "retardar, injustificadamente, o cumprimento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 55, "51", "III", some 2⟩, rules := [{ kind := .penalty, who := "condenado a pena restritiva de direitos", what := "responder por desrespeito ou inexecução do trabalho", refs := [⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "II", some 1⟩, ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 41, "39", "V", some 4⟩], quote := "inobservar os deveres previstos nos incisos" }] }] }
 
 noncomputable def c_lei_7210_1984_56 : Coverage :=

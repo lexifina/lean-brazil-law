@@ -550,7 +550,7 @@ noncomputable def c_lei_15485_2026_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 485, "lei-15485-2026", some 10, "11", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 485, "lei-15485-2026", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 485, "lei-15485-2026", some 10, "11", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 485, "lei-15485-2026", some 10, "11", "I", some 0⟩, rules := [{ kind := .revocation, who := "ato normativo", what := "revoga dispositivos da Lei nº 13.703/2018", quote := "os §§ 1º, 2º e 5º" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 485, "lei-15485-2026", some 10, "11", "II", some 1⟩, rules := [{ kind := .revocation, who := "ordem jurídica", what := "revoga art. 19, § 1º da Lei nº 13.103/2015", quote := "o § 1º do art. 19" }] }] }
 
 noncomputable def c_lei_15485_2026_11 : Coverage :=
@@ -733,7 +733,7 @@ noncomputable def c_lei_15492_2026_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 492, "lei-15492-2026", some 5, "6", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 492, "lei-15492-2026", some 5, "6", "", none⟩, rules := [{ kind := .penalty, who := "gestor escolar ou autoridade competente", what := "pagar multa e capacitar-se em inclusão educacional", cond := ["recusar matrícula de aluno com Tourette"], amt := "3 a 20 salários mínimos", quote := "será punido com multa de" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 492, "lei-15492-2026", some 5, "6", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 492, "lei-15492-2026", some 5, "6", "pu", some 0⟩, rules := [{ kind := .penalty, who := "gestor escolar ou autoridade competente", what := "sujeição a perda do cargo", cond := ["em caso de reincidência apurada administrativamente e após ações educativas"], quote := "poderá haver a perda do cargo" }] }] }
 
 noncomputable def c_lei_15492_2026_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 492, "lei-15492-2026", some 6, "7", "", none⟩, lo := 0, hi := 0,

@@ -468,7 +468,7 @@ noncomputable def c_lei_1301_1950_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 310, "lei-1301-1950", some 32, "33", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_1.cat, 310, "lei-1301-1950", some 32, "33", "", none⟩, rules := [{ kind := .right, who := "parte agravada", what := "requerer apresentação do feito em mesa", when := "em cinco dias da publicação", quote := "poderá requerer, no prazo de cinco" }] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 310, "lei-1301-1950", some 32, "33", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 310, "lei-1301-1950", some 32, "33", "pu", some 0⟩, rules := [{ kind := .procedure, who := "prolator do despacho", what := "relatar recurso e lavrar acórdão conforme o resultado", exc := ["nas Câmaras isoladas"], quote := "Relatará o recurso o prolator" }] }] }
 
 noncomputable def c_lei_1301_1950_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 310, "lei-1301-1950", some 33, "34", "", none⟩, lo := 0, hi := 0,

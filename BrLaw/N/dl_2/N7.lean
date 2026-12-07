@@ -75,7 +75,7 @@ noncomputable def c_dl_2141_1940_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 6, "7", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 6, "7", "", none⟩, rules := [{ kind := .duty, who := "Serviço Nacional de Recenseamento", what := "estender propaganda do Recenseamento a todo território nacional", quote := "deverá ser extensiva a todo" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 6, "7", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 6, "7", "pu", some 0⟩, rules := [{ kind := .effect, who := "participação efetiva na publicidade censitária", what := "considerar serviço relevante ao País", quote := "será considerada serviço relevante ao País" }] }] }
 
 noncomputable def c_dl_2141_1940_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 7, "8", "", none⟩, lo := 0, hi := 1,
@@ -120,9 +120,12 @@ noncomputable def c_dl_2141_1940_12 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "", none⟩, rules := [{ kind := .procedure, who := "Serviço Nacional de Recenseamento", what := "incluir indagações sobre comércio nos questionários do Censo Comercial", quote := "Os questionários do Censo Comercial" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/a", some 1⟩, rules := [{ kind := .procedure, who := "Serviço Nacional de Recenseamento", what := "indagar caracteres jurídicos e ramos de empresa comercial", quote := "a cada empresa - o tipo" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/b", some 2⟩, rules := [{ kind := .procedure, who := "Serviço Nacional de Recenseamento", what := "indagar transportes, valores e duração do trabalho do estabelecimento", quote := "a cada estabelecimento - os caracteres" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/c", some 3⟩, rules := [{ kind := .procedure, who := "Serviço Nacional de Recenseamento", what := "indagar capitais, administração, pessoal e despesas de empresas comerciais", quote := "a ambos, empresa e estabelecimento" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/a", some 1⟩, rules := [{ kind := .procedure, who := "Serviço Nacional de Recenseamento", what := "indagar caracteres jurídicos e ramos de empresa comercial", quote := "a cada empresa - o tipo" },
+        { kind := .duty, who := "questionário geral", what := "indagar de cada empresa tipo econômico, forma jurídica, classe e ramos", quote := "a cada empresa - o tipo econômico" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/b", some 2⟩, rules := [{ kind := .procedure, who := "Serviço Nacional de Recenseamento", what := "indagar transportes, valores e duração do trabalho do estabelecimento", quote := "a cada estabelecimento - os caracteres" },
+        { kind := .duty, who := "questionário geral", what := "indagar caracteres, transporte, mercadorias, vendas e duração do trabalho", quote := "a cada estabelecimento - os caracteres gerais" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/c", some 3⟩, rules := [{ kind := .procedure, who := "Serviço Nacional de Recenseamento", what := "indagar capitais, administração, pessoal e despesas de empresas comerciais", quote := "a ambos, empresa e estabelecimento" },
+        { kind := .duty, who := "questionário geral", what := "indagar capitais, administração, pessoal empregado e despesas de 1939", quote := "a ambos, empresa e estabelecimento, discriminadamente" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/a", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/b", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 12, "13", "p1/c", some 6⟩, rules := [], read := false },
@@ -489,7 +492,8 @@ noncomputable def c_dl_2141_1940_59 : Coverage :=
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 59, "60", "7", some 6⟩, rules := [{ kind := .power, who := "Delegado Regional", what := "promover instalação de Comissões Censitárias", quote := "Promover a constituição e a instalação" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 59, "60", "8", some 7⟩, rules := [{ kind := .power, who := "Delegado Regional", what := "convocar e presidir reuniões da Comissão", quote := "Convocar e presidir as reuniões da" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 59, "60", "9", some 8⟩, rules := [{ kind := .duty, who := "Delegado Regional", what := "articular-se com a Divisão de Publicidade", quote := "Articular-se com a Divisão de Publicidade" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 59, "60", "30", some 9⟩, rules := [{ kind := .duty, who := "Delegado Regional", what := "simplificar burocracia e seguir normas centrais", quote := "Imprimir cunho eminentemente prático aos serviços" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 59, "60", "30", some 9⟩, rules := [{ kind := .duty, who := "Delegado Regional", what := "simplificar burocracia e seguir normas centrais", quote := "Imprimir cunho eminentemente prático aos serviços" },
+        { kind := .duty, who := "Delegado Regional do Serviço Nacional de Recenseamento", what := "imprimir cunho prático aos serviços administrativos", quote := "Imprimir cunho eminentemente prático aos serviços" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 59, "60", "11", some 10⟩, rules := [{ kind := .duty, who := "Delegado Regional", what := "providenciar pagamentos e evitar ônus remuneratórios", quote := "Providenciar, de estrito acordo eom as" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 59, "60", "13", some 11⟩, rules := [{ kind := .duty, who := "Delegado Regional", what := "descontar penalidades pecuniárias e indenizações devidas", quote := "Descontar, das remunerações devidas aos empregados" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 59, "60", "14", some 12⟩, rules := [{ kind := .power, who := "Delegado Regional", what := "examinar e visar comprovantes de despesas", quote := "Examinar e visar todos os comprovantes" }] },
@@ -716,7 +720,8 @@ noncomputable def c_dl_2141_1940_86 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 86, "87", "", none⟩, rules := [{ kind := .penalty, who := "infratores", what := "sujeição a penas por infrações censitárias", quote := "Constituem infrações, passíveis de aplicação" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 86, "87", "1", some 0⟩, rules := [{ kind := .penalty, who := "pessoa física", what := "detenção pessoal até 24 horas por recusa", cond := ["pessoa física cometer recusa"], quote := "Recusa formal de prestação de" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 86, "87", "b", some 1⟩, rules := [{ kind := .penalty, who := "pessoa jurídica", what := "multa condicional de duzentos mil réis", cond := ["pessoa jurídica cometer recusa"], amt := "200$0 a 5:000$0", quote := "sendo o infrator pessoa jurídica," }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 86, "87", "b", some 1⟩, rules := [{ kind := .penalty, who := "pessoa jurídica", what := "multa condicional de duzentos mil réis", cond := ["pessoa jurídica cometer recusa"], amt := "200$0 a 5:000$0", quote := "sendo o infrator pessoa jurídica," },
+        { kind := .penalty, who := "infrator pessoa jurídica", what := "pagar multa condicional revogável em 48 horas", cond := ["recusar informação ou silenciar sistematicamente"], amt := "200$0 a 5:000$0", quote := "sendo o infrator pessoa jurídica, multa" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 86, "87", "b/2", some 2⟩, rules := [{ kind := .penalty, who := "infrator", what := "penalidade por sonegação falsidade ou termos evasivos", quote := "Sonegação, falsidade ou emprego de" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 86, "87", "b", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_2.cat, 281, "dl-2141-1940", some 86, "87", "b/3", some 4⟩, rules := [{ kind := .penalty, who := "pessoa jurídica", what := "multa patrimonial por recusa de colaboração", amt := "1:000$0 a 5:000$0", quote := "Recusa, por parte de empresas" }] },

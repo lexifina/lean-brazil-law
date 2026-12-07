@@ -274,7 +274,7 @@ noncomputable def c_dl_8308_1945_28 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 303, "dl-8308-1945", some 28, "29", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 303, "dl-8308-1945", some 28, "29", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 303, "dl-8308-1945", some 28, "29", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 303, "dl-8308-1945", some 28, "29", "a", some 0⟩, rules := [{ kind := .power, who := "Comissão de Planejamento", what := "estudar e elaborar projeto de reestruturação administrativa do DCT", quote := "de reestruturação administrativa do Departamento dos" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 303, "dl-8308-1945", some 28, "29", "b", some 1⟩, rules := [{ kind := .power, who := "Comissão de Planejamento", what := "estudar e elaborar projetos de regulamentos de pessoal, material e contabilidade", quote := "de regulamentos de pessoal, de material" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 303, "dl-8308-1945", some 28, "29", "c", some 2⟩, rules := [{ kind := .power, who := "Comissão de Planejamento", what := "estudar e elaborar projetos de discriminação-tipo da despesa do DCT", quote := "de discriminação - tipo da despesa" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 303, "dl-8308-1945", some 28, "29", "d", some 3⟩, rules := [{ kind := .power, who := "Comissão de Planejamento", what := "estudar e elaborar projetos de reorganização do quadro de pessoal", quote := "de reorganização e reestruturação do quadro" }] },
@@ -621,7 +621,7 @@ noncomputable def c_dl_8393_1945_23 : Coverage :=
       { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 23, "24", "d", some 3⟩, rules := [{ kind := .prohibition, who := "Universidade do Brasil", what := "dispensar concurso de títulos e de provas para docentes efetivos", quote := "Universidade não poderá, dispensar o concurso" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 23, "24", "e", some 4⟩, rules := [{ kind := .permission, who := "qualquer pessoa", what := "exercer docência-livre sem constituir acumulação vedada por lei", quote := "exercício da docência-livre não constitui acumulação" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 23, "24", "f", some 5⟩, rules := [{ kind := .definition, who := "Reitoria", what := "órgão central competente para atos de gestão acadêmica e orçamentária", quote := "Reitoria será o órgão central da" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 23, "24", "g", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 23, "24", "g", some 6⟩, rules := [{ kind := .duty, who := "Reitor", what := "designar Diretor de estabelecimento dentre eleitos em lista tríplice", cond := ["aprovado previamente pelo Presidente da República"], quote := "a direção de cada um dos" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 23, "24", "h", some 7⟩, rules := [{ kind := .duty, who := "Faculdades e Escolas", what := "organizar-se em departamentos e constituir quadros docentes de carreira", quote := "Faculdades e Escolas serão organizadas em" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 23, "24", "i", some 8⟩, rules := [{ kind := .power, who := "Reitor", what := "designar chefe de departamento dentre catedráticos sob proposta do diretor", quote := "departamentos serão dirigidos por um chefe" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 23, "24", "j", some 9⟩, rules := [{ kind := .power, who := "unidades universitárias", what := "definir e regular regime de tempo integral para docentes", quote := "unidades definirão e regularão o regime" }] }] }
@@ -655,12 +655,12 @@ noncomputable def c_dl_8393_1945_28 : Coverage :=
 noncomputable def c_dl_8393_1945_29 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 29, "30", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 29, "30", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 29, "30", "", none⟩, rules := [{ kind := .effect, who := "Universidade do Brasil", what := "rege-se pelos Decretos 19.851 e 19.852 e Lei 452", exc := ["contrariem determinações deste decreto-lei"], when := "até decretado o Estatuto", quote := "regerá pelos Decretos nº 19.851" }] }] }
 
 noncomputable def c_dl_8393_1945_30 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 30, "31", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 30, "31", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 387, "dl-8393-1945", some 30, "31", "", none⟩, rules := [{ kind := .commencement, who := "este Decreto-lei", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data" }] }] }
 
 noncomputable def c_dl_8394_1945_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 388, "dl-8394-1945", some 0, "1", "", none⟩, lo := 0, hi := 0,

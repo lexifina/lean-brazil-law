@@ -107,7 +107,7 @@ noncomputable def c_lei_12658_2012_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 658, "lei-12658-2012", some 3, "4", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 658, "lei-12658-2012", some 3, "4", "", none⟩, rules := [{ kind := .effect, who := "cargos previstos nesta Lei", what := "condicionar criação a autorização orçamentária e dotação suficiente", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 192, "169", "p1", some 1⟩], quote := "criação dos cargos prevista nesta Lei" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 658, "lei-12658-2012", some 3, "4", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 658, "lei-12658-2012", some 3, "4", "pu", some 0⟩, rules := [{ kind := .duty, who := "lei orçamentária", what := "constar saldo de autorização e dotação no exercício correspondente", cond := ["recursos suficientes somente para provimento parcial"], quote := "o saldo da autorização e das respectivas dotações" }] }] }
 
 noncomputable def c_lei_12658_2012_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 658, "lei-12658-2012", some 4, "5", "", none⟩, lo := 0, hi := 0,
@@ -143,7 +143,7 @@ noncomputable def c_lei_12659_2012_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 659, "lei-12659-2012", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 659, "lei-12659-2012", some 2, "3", "", none⟩, rules := [{ kind := .effect, who := "cargos e funções", what := "condicionar criação a autorização orçamentária e dotação suficiente", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 192, "169", "p1", some 1⟩], quote := "criação dos cargos e funções prevista" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 659, "lei-12659-2012", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 659, "lei-12659-2012", some 2, "3", "pu", some 0⟩, rules := [{ kind := .duty, who := "lei orçamentária", what := "constar saldo de autorização e dotação no exercício correspondente", cond := ["recursos suficientes somente para provimento parcial"], quote := "o saldo da autorização e das respectivas dotações" }] }] }
 
 noncomputable def c_lei_12659_2012_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 659, "lei-12659-2012", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -169,7 +169,7 @@ noncomputable def c_lei_12660_2012_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 660, "lei-12660-2012", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 660, "lei-12660-2012", some 2, "3", "", none⟩, rules := [{ kind := .effect, who := "cargos previstos nesta Lei", what := "condicionar criação a autorização orçamentária e dotação suficiente", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 192, "169", "p1", some 1⟩], quote := "criação dos cargos prevista nesta Lei" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 660, "lei-12660-2012", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 660, "lei-12660-2012", some 2, "3", "pu", some 0⟩, rules := [{ kind := .duty, who := "lei orçamentária", what := "constar saldo de autorização e dotação no exercício correspondente", cond := ["recursos suficientes somente para provimento parcial"], quote := "o saldo da autorização e das respectivas dotações" }] }] }
 
 noncomputable def c_lei_12660_2012_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 660, "lei-12660-2012", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -195,7 +195,7 @@ noncomputable def c_lei_12661_2012_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 661, "lei-12661-2012", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 661, "lei-12661-2012", some 2, "3", "", none⟩, rules := [{ kind := .effect, who := "cargos previstos nesta Lei", what := "condicionar criação a autorização orçamentária e dotação suficiente", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 192, "169", "p1", some 1⟩], quote := "criação dos cargos prevista nesta Lei" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 661, "lei-12661-2012", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 661, "lei-12661-2012", some 2, "3", "pu", some 0⟩, rules := [{ kind := .duty, who := "lei orçamentária", what := "constar saldo de autorização e dotação no exercício correspondente", cond := ["recursos suficientes somente para provimento parcial"], quote := "o saldo da autorização e das respectivas dotações" }] }] }
 
 noncomputable def c_lei_12661_2012_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 661, "lei-12661-2012", some 3, "4", "", none⟩, lo := 0, hi := 0,

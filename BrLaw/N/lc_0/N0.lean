@@ -622,20 +622,20 @@ noncomputable def c_lc_13_1972_2 : Coverage :=
 noncomputable def c_lc_13_1972_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 12, "lc-13-1972", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 12, "lc-13-1972", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 12, "lc-13-1972", some 3, "4", "", none⟩, rules := [{ kind := .commencement, who := "Lei Complementar nº 13/1972", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_lc_14_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "União", what := "estabelece regiões metropolitanas de oito capitais", quote := "Ficam estabelecidas, na forma do art." }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p5", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p6", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p7", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p8", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p1", some 0⟩, rules := [{ kind := .definition, who := "região metropolitana de São Paulo", what := "compor-se dos Municípios expressamente enumerados", quote := "constitui-se dos Municípios de: São Paulo" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p2", some 1⟩, rules := [{ kind := .definition, who := "região metropolitana de Belo Horizonte", what := "compor-se dos Municípios expressamente enumerados", quote := "constitui-se dos Municípios de: Belo Horizonte" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p3", some 2⟩, rules := [{ kind := .definition, who := "região metropolitana de Porto Alegre", what := "compor-se dos Municípios expressamente enumerados", quote := "constitui-se dos Municípios de: Porto Alegre" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p4", some 3⟩, rules := [{ kind := .definition, who := "região metropolitana de Recife", what := "compor-se dos Municípios expressamente enumerados", quote := "constitui-se dos Municípios de: Recife" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p5", some 4⟩, rules := [{ kind := .definition, who := "região metropolitana de Salvador", what := "compor-se dos Municípios expressamente enumerados", quote := "constitui-se dos Municípios de Salvador, Camaçari" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p6", some 5⟩, rules := [{ kind := .definition, who := "região metropolitana de Curitiba", what := "compor-se dos Municípios expressamente enumerados", quote := "constitui-se dos Municípios de: Curitiba" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p7", some 6⟩, rules := [{ kind := .definition, who := "região metropolitana de Belém", what := "compor-se dos Municípios de Belém e Ananindeua", quote := "constitui-se dos Municípios de: Belém" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p8", some 7⟩, rules := [{ kind := .definition, who := "região metropolitana de Fortaleza", what := "compor-se dos Municípios expressamente enumerados", quote := "constitui-se dos municípios de: Fortaleza" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 0, "1", "p9", some 8⟩, rules := [{ kind := .effect, who := "salário mínimo", what := "é igual ao vigente na Capital do respectivo Estado", scope := "Municípios de região metropolitana", quote := "O valor do salário mínimo nos" }] }] }
 
 noncomputable def c_lc_14_1973_1 : Coverage :=
@@ -643,7 +643,7 @@ noncomputable def c_lc_14_1973_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 1, "2", "", none⟩, rules := [{ kind := .establishment, who := "lei estadual", what := "cria Conselho Deliberativo e Conselho Consultivo em cada Região Metropolitana", quote := "Haverá em cada Região Metropolitana um" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 1, "2", "p1", some 0⟩, rules := [{ kind := .establishment, who := "Governador do Estado", what := "nomeia membros do Conselho Deliberativo na forma estabelecida", quote := "O Conselho Deliberativo contará em sua" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 1, "2", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 1, "2", "p2", some 1⟩, rules := [{ kind := .effect, who := "Conselho Consultivo", what := "compor-se de um representante de cada Município integrante", quote := "O Conselho Consultivo compor-se-á de um representante" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 13, "lc-14-1973", some 1, "2", "p3", some 2⟩, rules := [{ kind := .duty, who := "Estado", what := "prover despesas de manutenção dos Conselhos Deliberativo e Consultivo", quote := "Incumbe ao Estado prover, a expensas" }] }] }
 
 noncomputable def c_lc_14_1973_2 : Coverage :=
@@ -692,7 +692,7 @@ noncomputable def c_lc_15_1973_0 : Coverage :=
 noncomputable def c_lc_15_1973_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 1, "2", "", none⟩, rules := [{ kind := .definition, who := "Colégio Eleitoral", what := "compor-se de membros do Congresso Nacional e delegados estaduais", quote := "O Colégio Eleitoral compor-se-á dos membros" }] }] }
 
 noncomputable def c_lc_15_1973_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -710,13 +710,13 @@ noncomputable def c_lc_15_1973_4 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "I", some 0⟩, rules := [{ kind := .procedure, who := "Deputado Estadual", what := "vota em oito nomes", scope := "sede da Assembléia Legislativa", quote := "cada deputado votará em oito nomes" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "II", some 1⟩, rules := [{ kind := .effect, who := "candidato mais votado", what := "ser eleito delegado ou suplente da Assembléia", amt := "6 delegados, 2 suplentes", quote := "considerar-se-ão eleitos delegados da Assembléia" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "III", some 2⟩, rules := [{ kind := .procedure, who := "Assembléia Legislativa", what := "resolve empate na eleição de delegados em favor do mais idoso", quote := "havendo empate, resolver-se-á em favor" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "IV", some 3⟩, rules := [{ kind := .duty, who := "Líder de bancada", what := "proclamar resultado da votação e comunicá-lo imediatamente ao Presidente", quote := "terminada a apuração, o Líder da" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "V", some 4⟩, rules := [{ kind := .procedure, who := "Assembléia Legislativa", what := "realiza votação em reunião pública com observador do TRE", quote := "a votação será feita em reunião" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "pu", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "pu/I", some 6⟩, rules := [{ kind := .procedure, who := "Deputado Estadual", what := "vota em quatro nomes na hipótese de bancadas iguais", cond := ["hipótese do parágrafo único do art. 4º"], quote := "cada deputado votará em quatro nomes" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "pu/II", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 4, "5", "pu/II", some 7⟩, rules := [{ kind := .effect, who := "candidato votado", what := "ser eleito delegado ou suplente de cada Partido", amt := "3 delegados", quote := "considerar-se-ão eleitos delegados da Assembléia" }] }] }
 
 noncomputable def c_lc_15_1973_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -733,7 +733,7 @@ noncomputable def c_lc_15_1973_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 7, "8", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 7, "8", "", none⟩, rules := [{ kind := .duty, who := "Mesa do Senado Federal", what := "publicar composição do Colégio Eleitoral no Diário Oficial até 5 dezembro", when := "até 5 de dezembro", quote := "publicará, até 5 de dezembro, no" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 7, "8", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 7, "8", "p1", some 0⟩, rules := [{ kind := .effect, who := "candidato de chapa mais votada", what := "considerar-se eleito Delegado", quote := "Considerar-se-ão eleitos Delegados os candidatos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 7, "8", "p2", some 1⟩, rules := [{ kind := .effect, who := "candidato a delegado", what := "menos votados da chapa mais votada são suplentes", quote := "Os menos votados da chapa, a" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 7, "8", "p3", some 2⟩, rules := [{ kind := .duty, who := "Mesa da Assembléia Legislativa", what := "comunicar nomes e qualificação de Delegados e suplentes ao Senado", when := "em 5 dias", quote := "comunicará à Mesa do Senado Federal os" }] }] }
 
@@ -749,7 +749,7 @@ noncomputable def c_lc_15_1973_9 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 9, "10", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 9, "10", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 9, "10", "III", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 9, "10", "pu", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 9, "10", "pu", some 3⟩, rules := [{ kind := .procedure, who := "candidato escolhido", what := "filiar-se ao Partido", cond := ["não estiver filiado ao Partido"], when := "no prazo de 8 dias", quote := "ser-lhe-á aberto o prazo de 8" }] }] }
 
 noncomputable def c_lc_15_1973_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 10, "11", "", none⟩, lo := 0, hi := 0,
@@ -764,7 +764,7 @@ noncomputable def c_lc_15_1973_11 : Coverage :=
 noncomputable def c_lc_15_1973_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 12, "13", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 12, "13", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 12, "13", "", none⟩, rules := [{ kind := .procedure, who := "Colégio Eleitoral", what := "reunir-se na sede do Congresso Nacional", when := "a 15 de janeiro", scope := "sede do Congresso Nacional", quote := "Colégio Eleitoral reunir-se-á na sede" }] }] }
 
 noncomputable def c_lc_15_1973_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 14, "lc-15-1973", some 13, "14", "", none⟩, lo := 0, hi := 0,

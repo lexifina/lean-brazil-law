@@ -215,7 +215,8 @@ noncomputable def c_lei_8213_1991_105 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 105, "91", "", none⟩, rules := [{ kind := .right, who := "beneficiário", what := "auxílio para tratamento ou exame fora do domicílio", quote := "auxílio para tratamento ou exame" },
         { kind := .right, who := "beneficiário em reabilitação profissional", what := "receber auxílio para tratamento ou exame fora do domicílio", quote := "Será concedido, no caso de habilitação" },
-        { kind := .right, who := "beneficiário", what := "receber auxílio para tratamento ou exame fora do domicílio", cond := ["habilitação e reabilitação profissional"], quote := "Será concedido, no caso de habilitação" }] }] }
+        { kind := .right, who := "beneficiário", what := "receber auxílio para tratamento ou exame fora do domicílio", cond := ["habilitação e reabilitação profissional"], quote := "Será concedido, no caso de habilitação" },
+        { kind := .right, who := "beneficiário", what := "receber auxílio para tratamento ou exame fora do domicílio", cond := ["caso de habilitação e reabilitação profissional"], quote := "auxílio para tratamento ou exame fora do" }] }] }
 
 noncomputable def c_lei_8213_1991_106 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 106, "91", "", none⟩, lo := 0, hi := 0,

@@ -54,7 +54,7 @@ noncomputable def c_dl_3689_1941_658 : Coverage :=
 noncomputable def c_dl_3689_1941_659 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 659, "618", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 659, "618", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 659, "618", "", none⟩, rules := [{ kind := .power, who := "Tribunais de Apelação", what := "estabelecer normas complementares em regimento interno", quote := "regimentos dos Tribunais de Apelação estabelecerão" }] }] }
 
 noncomputable def c_dl_3689_1941_660 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 660, "619", "", none⟩, lo := 0, hi := 0,
@@ -473,7 +473,7 @@ noncomputable def c_dl_3689_1941_731 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 731, "689", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 731, "689", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 731, "689", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 731, "689", "I", some 0⟩, rules := [{ kind := .effect, who := "condenado solvente", what := "converter multa em detenção ou prisão simples", cond := ["condenado solvente frustrar pagamento"], amt := "dez mil-réis por dia", quote := "se o condenado solvente frustrar" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 731, "689", "II", some 1⟩, rules := [{ kind := .effect, who := "juiz", what := "converter multa em detenção ou prisão", cond := ["parcelas autorizadas não forem pagas"], amt := "dez mil-réis por dia", quote := "não forem pagas pelo condenado solvente" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 731, "689", "p1", some 2⟩, rules := [{ kind := .procedure, who := "juiz", what := "proceder conversão de ofício ou admitir", quote := "procederá de ofício ou a requerimento" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 731, "689", "p2", some 3⟩, rules := [{ kind := .duty, who := "juiz", what := "expedir mandado ou aditamento à guia", when := "transitada em julgado a decisão", quote := "ordenará a expedição de mandado de" }] },
@@ -483,7 +483,7 @@ noncomputable def c_dl_3689_1941_732 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 732, "690", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 732, "690", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 732, "690", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 732, "690", "I", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "tornar sem efeito a conversão", cond := ["condenado pagar a multa"], quote := "pagar a multa" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 732, "690", "II", some 1⟩, rules := [{ kind := .duty, who := "juiz", what := "tornar sem efeito a conversão", cond := ["condenado prestar caução asseguradora do pagamento"], quote := "prestar caução real ou fidejussória que" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 732, "690", "pu", some 2⟩, rules := [{ kind := .duty, who := "juiz", what := "ouvir Ministério Público em dois dias", when := "antes de homologada a caução", amt := "dois dias", quote := "será ouvido o Ministério Público dentro" }] }] }
 
@@ -585,7 +585,7 @@ noncomputable def c_dl_3689_1941_749 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 749, "707", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 749, "707", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 749, "707", "I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 749, "707", "I", some 2⟩, rules := [{ kind := .effect, who := "suspensão condicional da pena", what := "ser revogada", cond := ["condenado irrecorrivelmente a pena privativa liberdade"], quote := "é condenado, por sentença irrecorrível" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 749, "707", "II", some 3⟩, rules := [{ kind := .duty, who := "juiz", what := "revogar a suspensão condicional da pena", cond := ["beneficiário frustrar multa ou não reparar dano injustificadamente"], quote := "frustra, embora solvente, o pagamento da" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 749, "707", "pu", some 4⟩, rules := [{ kind := .power, who := "juiz", what := "revogar suspensão, advertir beneficiário, exacerbar condições ou prorrogar período", cond := ["beneficiário descumprir obrigações ou sofrer condenação não privativa de liberdade"], quote := "poderá revogar a suspensão, se o" }] }] }
 

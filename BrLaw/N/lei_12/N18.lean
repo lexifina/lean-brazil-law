@@ -311,7 +311,7 @@ noncomputable def c_lei_12414_2011_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 2, "3", "p2/IV", some 5⟩, rules := [{ kind := .definition, who := "informações de fácil compreensão", what := "em sentido comum que assegurem pleno conhecimento dos dados", quote := "aquelas em sentido comum que assegurem ao" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 2, "3", "p3", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 2, "3", "p3/I", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 2, "3", "p3/II", some 8⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 2, "3", "p3/II", some 8⟩, rules := [{ kind := .prohibition, who := "gestores de bancos de dados", what := "anotar informações sensíveis de cunho pessoal, social ou convicções", quote := "informações sensíveis, assim consideradas aquelas" }] }] }
 
 noncomputable def c_lei_12414_2011_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 3, "4", "", none⟩, lo := 0, hi := 17,
@@ -391,7 +391,7 @@ noncomputable def c_lei_12414_2011_8 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 8, "8", "IV", some 3⟩, rules := [{ kind := .duty, who := "fonte", what := "atualizar e corrigir informações enviadas em até 10 dias", amt := "10 dias", quote := "atualizar e corrigir informações enviadas aos gestores" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 8, "8", "V", some 4⟩, rules := [{ kind := .duty, who := "fonte", what := "manter registros adequados para verificar informações enviadas", quote := "manter os registros adequados para verificar informações" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 8, "8", "VI", some 5⟩, rules := [{ kind := .duty, who := "fonte", what := "fornecer dados isonomicamente a todos os gestores solicitantes", quote := "fornecer informações sobre o cadastrado, em bases" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 8, "8", "pu", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 8, "8", "pu", some 6⟩, rules := [{ kind := .prohibition, who := "fontes", what := "estabelecer políticas ou realizar operações que impeçam transmissão de informações", quote := "É vedado às fontes estabelecer políticas" }] }] }
 
 noncomputable def c_lei_12414_2011_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 414, "lei-12414-2011", some 9, "9", "", none⟩, lo := 0, hi := 4,

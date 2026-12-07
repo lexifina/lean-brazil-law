@@ -69,7 +69,7 @@ noncomputable def c_lei_6768_1979_8 : Coverage :=
 noncomputable def c_lei_6768_1979_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 768, "lei-6768-1979", some 9, "10", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 768, "lei-6768-1979", some 9, "10", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 768, "lei-6768-1979", some 9, "10", "", none⟩, rules := [{ kind := .commencement, who := "Lei nº 6.768/1979", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_6768_1979_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 768, "lei-6768-1979", some 10, "11", "", none⟩, lo := 0, hi := 0,
@@ -596,7 +596,8 @@ noncomputable def c_lei_6784_1980_7 : Coverage :=
 noncomputable def c_lei_6784_1980_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 784, "lei-6784-1980", some 8, "9", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 784, "lei-6784-1980", some 8, "9", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 784, "lei-6784-1980", some 8, "9", "", none⟩, rules := [{ kind := .right, who := "justificante", what := "ampla defesa e prazo de 5 dias para oferecer razões escritas", when := "após interrogatório", quote := "Ao justificante é assegurada ampla defesa" },
+        { kind := .duty, who := "Conselho de Justificação", what := "fornecer ao justificante o libelo acusatório detalhado", quote := "devendo o Conselho de Justificação fornecer-lhe" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 784, "lei-6784-1980", some 8, "9", "p1", some 0⟩, rules := [{ kind := .duty, who := "justificante", what := "comparecer a todas as sessões exceto deliberação do relatório", exc := ["sessão secreta de deliberação"], quote := "O justificante deve estar presente a" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 784, "lei-6784-1980", some 8, "9", "p2", some 1⟩, rules := [{ kind := .right, who := "justificante", what := "requerer produção de provas admitidas no CPPM", quote := "requerer a produção, perante o" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 784, "lei-6784-1980", some 8, "9", "p3", some 2⟩, rules := [{ kind := .procedure, who := "autoridade policial-militar ou judiciária local", what := "cumprir carta precatória para realização de provas", quote := "As provas, a serem realizadas mediante" }] }] }

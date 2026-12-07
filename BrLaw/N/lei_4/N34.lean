@@ -639,9 +639,9 @@ noncomputable def c_lei_4725_1965_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 2, "3", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 2, "3", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 2, "3", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 2, "3", "c", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 2, "3", "a", some 0⟩, rules := [{ kind := .effect, who := "Serviço de Estatística e Previdência do Trabalho", what := "órgão cuja colaboração pode ser solicitada", quote := "Serviço de Estatística e Previdência do Trabalho" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 2, "3", "b", some 1⟩, rules := [{ kind := .effect, who := "Conselho Nacional de Política Salarial", what := "órgão cuja colaboração pode ser solicitada", quote := "Conselho Nacional de Política Salarial" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 2, "3", "c", some 2⟩, rules := [{ kind := .effect, who := "Departamento Nacional de Emprêgo e Salários", what := "órgão cuja colaboração pode ser solicitada", quote := "Departamento Nacional de Emprêgo e Salários" }] }] }
 
 noncomputable def c_lei_4725_1965_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 3, "4", "", none⟩, lo := 0, hi := 1,
@@ -662,7 +662,7 @@ noncomputable def c_lei_4725_1965_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 5, "6", "", none⟩, rules := [{ kind := .effect, who := "recursos das decisões em dissídios coletivos", what := "terem efeito meramente devolutivo", quote := "terão efeito meramente devolutivo" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 5, "6", "p1", some 0⟩, rules := [{ kind := .power, who := "Presidente do Tribunal Superior do Trabalho", what := "dar efeito suspensivo ao recurso", quote := "poderá dar efeito suspensivo ao recurso" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 5, "6", "p2", some 1⟩, rules := [{ kind := .duty, who := "Tribunal ad quem", what := "julgar o recurso", when := "no prazo de 60 dias improrrogàvelmente", quote := "deverá julgar o recurso no prazo de" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 5, "6", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 5, "6", "p3", some 2⟩, rules := [{ kind := .effect, who := "salários ou vantagens pagos", what := "não sujeitos a restituição com provimento do recurso", quote := "não importará na restituição dos salários" }] }] }
 
 noncomputable def c_lei_4725_1965_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 738, "lei-4725-1965", some 7, "8", "", none⟩, lo := 0, hi := 1,
@@ -743,7 +743,7 @@ noncomputable def c_lei_4728_1965_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 4, "5", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 4, "5", "I", some 0⟩, rules := [{ kind := .definition, who := "sistema de distribuição no mercado de capitais", what := "abrange Bolsas de Valores e sociedades corretoras membros", quote := "Bôlsas de Valôres e das sociedades corretoras" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 4, "5", "II", some 1⟩, rules := [{ kind := .definition, who := "sistema de distribuição no mercado de capitais", what := "abrange instituições financeiras autorizadas a nele operar", quote := "instituições financeiras autorizadas a operar no mercado" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 4, "5", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 4, "5", "III", some 2⟩, rules := [{ kind := .definition, who := "sistema de distribuição de títulos ou valores mobiliários", what := "abrange sociedades autorizadas à subscrição ou distribuição de títulos", refs := [⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 11, "11", "", none⟩], quote := "sociedades ou emprêsas que tenham por objeto a subscrição" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 4, "5", "IV", some 3⟩, rules := [{ kind := .definition, who := "sistema de distribuição no mercado de capitais", what := "abrange intermediadoras registradas de distribuição de títulos mobiliários", refs := [⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 12, "12", "", none⟩], quote := "que tenham por objeto atividade de intermediação" }] }] }
 
 noncomputable def c_lei_4728_1965_5 : Coverage :=
@@ -784,7 +784,7 @@ noncomputable def c_lei_4728_1965_9 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 9, "9-A", "I", some 0⟩, rules := [{ kind := .power, who := "Banco Central do Brasil", what := "disciplinar constituição e funcionamento de corretoras e distribuidoras", quote := "disciplinar as condições de constituição e de" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 9, "9-A", "II", some 1⟩, rules := [{ kind := .power, who := "Banco Central do Brasil", what := "autorizar e supervisionar corretoras de valores, câmbio e distribuidoras", quote := "autorizar a constituição e o funcionamento e" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 9, "9-A", "pu", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 9, "9-A", "pu/I", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 9, "9-A", "pu/I", some 3⟩, rules := [{ kind := .effect, who := "legislação referente a instituições financeiras", what := "aplica-se às sociedades corretoras e distribuidoras", quote := "às sociedades corretoras de títulos e" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 9, "9-A", "pu/II", some 4⟩, rules := [{ kind := .effect, who := "administradores e membros estatutários das sociedades corretoras e distribuidoras", what := "sujeitar-se à legislação de instituições financeiras", quote := "aos administradores e aos membros da diretoria" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 741, "lei-4728-1965", some 9, "9-A", "pu/III", some 5⟩, rules := [{ kind := .effect, who := "auditores independentes das sociedades corretoras e distribuidoras", what := "sujeitar-se à legislação de instituições financeiras", quote := "pessoas físicas e jurídicas e aos administradores" }] }] }
 

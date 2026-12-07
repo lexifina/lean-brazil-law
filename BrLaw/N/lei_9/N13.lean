@@ -389,7 +389,7 @@ noncomputable def c_lei_9393_1996_10 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 10, "10", "p1/V/d", some 21⟩, rules := [{ kind := .definition, who := "modalidade de área utilizada", what := "servido para atividades granjeira e aqüícola", quote := "servido para exploração de atividades" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 10, "10", "p1/V/e", some 22⟩, rules := [{ kind := .definition, who := "modalidade de área utilizada", what := "objeto de implantação de projeto técnico", refs := [⟨BrLaw.S.lei_8.cat, 629, "lei-8629-1993", some 7, "7", "", none⟩], quote := "sido o objeto de implantação" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 10, "10", "p1/VI", some 23⟩, rules := [{ kind := .definition, who := "Grau de Utilização - GU", what := "percentual de área utilizada sobre aproveitável | formula: GU = área efetivamente utilizada / área aproveitável", quote := "Grau de Utilização - GU, a" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 10, "10", "p2", some 24⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 10, "10", "p2", some 24⟩, rules := [{ kind := .duty, who := "contribuinte", what := "fazer constar do DIAT informações determinantes do GU", quote := "permitam determinar o GU deverão constar" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 10, "10", "p3", some 25⟩, rules := [{ kind := .power, who := "SRF", what := "fixar índices e dispensar imóveis indicados", quote := "Os índices a que se referem" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 10, "10", "p3/a", some 26⟩, rules := [{ kind := .exemption, who := "SRF", what := "dispensa índices a imóveis sob limite", cond := ["Amazônia Ocidental ou Pantanal"], amt := "inferior a 1.000 ha", quote := "1.000 ha, se localizados" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 10, "10", "p3/b", some 27⟩, rules := [{ kind := .exemption, who := "SRF", what := "dispensa índices a imóveis sob limite", cond := ["Polígono das Secas ou Amazônia Oriental"], amt := "inferior a 500 ha", quote := "500 ha, se localizados" }] },
@@ -484,7 +484,7 @@ noncomputable def c_lei_9393_1996_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 22, "22", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 22, "22", "", none⟩, rules := [{ kind := .effect, who := "valor da terra nua", what := "limitar-se ao VTN declarado para depósito judicial", cond := ["desapropriação de imóvel rural"], refs := [⟨BrLaw.S.lc_0.cat, 75, "lc-76-1993", some 5, "6", "I", some 0⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 207, "184", "", none⟩, ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 14, "14", "", none⟩], quote := "não poderá ser superior ao VTN" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 22, "22", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 22, "22", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "não reduzir imposto nem restituir importâncias já recolhidas", cond := ["desapropriação por valor inferior ao declarado"], quote := "não autorizará a redução do imposto" }] }] }
 
 noncomputable def c_lei_9393_1996_23 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 393, "lei-9393-1996", some 23, "23", "", none⟩, lo := 0, hi := 0,
@@ -533,7 +533,7 @@ noncomputable def c_lei_9394_1996_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 3, "4", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 3, "4", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 3, "4", "I/a", some 1⟩, rules := [{ kind := .duty, who := "Estado", what := "garantir pré-escola gratuita e obrigatória", amt := "4 a 17 anos", quote := "pré-escola" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .duty, who := "Estado", what := "garantir educação básica gratuita no ensino fundamental", amt := "4 a 17 anos", quote := "ensino fundamental" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 3, "4", "I/c", some 3⟩, rules := [{ kind := .duty, who := "Estado", what := "garantir educação básica obrigatória gratuita no ensino médio", amt := "4 a 17 anos", quote := "ensino médio" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 3, "4", "II", some 4⟩, rules := [{ kind := .duty, who := "Estado", what := "garantir educação infantil gratuita", amt := "até 5 anos de idade", quote := "educação infantil gratuita às crianças de" }] },
@@ -673,7 +673,7 @@ noncomputable def c_lei_9394_1996_14 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 14, "12", "IX", some 10⟩, rules := [{ kind := .duty, who := "estabelecimentos de ensino", what := "combater violências e bullying nas escolas", quote := "promover medidas de conscientização, de prevenção" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 14, "12", "X", some 11⟩, rules := [{ kind := .duty, who := "estabelecimentos de ensino", what := "promover ações voltadas à cultura de paz", quote := "estabelecer ações destinadas a promover a" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 14, "12", "XI", some 12⟩, rules := [{ kind := .duty, who := "estabelecimentos de ensino", what := "promover estratégias de prevenção e enfrentamento ao uso de drogas", quote := "promover ambiente escolar seguro, adotando estratégias" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 14, "12", "XII", some 13⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 14, "12", "XII", some 13⟩, rules := [{ kind := .duty, who := "estabelecimentos de ensino", what := "instituir Conselhos Escolares na forma da lei", refs := [⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 16, "14", "", none⟩], quote := "instituir, na forma da lei de" }] }] }
 
 noncomputable def c_lei_9394_1996_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 15, "13", "", none⟩, lo := 0, hi := 6,

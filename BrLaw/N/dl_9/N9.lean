@@ -86,7 +86,7 @@ noncomputable def c_dl_9711_1946_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 711, "dl-9711-1946", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 711, "dl-9711-1946", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "entrega de pneumáticos e câmaras", what := "efetivar-se após depósito do valor no BB", quote := "só se tornará efetiva depois de" }] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 711, "dl-9711-1946", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_9.cat, 711, "dl-9711-1946", some 1, "2", "pu", some 0⟩, rules := [{ kind := .effect, who := "importância depositada", what := "ficar à disposição da autoridade fiscal ou judicial competente", when := "até definitivo julgamento do processo", quote := "ficará à disposição da autoridade fiscal" }] }] }
 
 noncomputable def c_dl_9711_1946_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 711, "dl-9711-1946", some 2, "3", "", none⟩, lo := 0, hi := 0,

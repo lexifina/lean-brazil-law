@@ -385,7 +385,7 @@ noncomputable def c_lei_5615_1970_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 627, "lei-5615-1970", some 7, "6", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 627, "lei-5615-1970", some 7, "6", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 627, "lei-5615-1970", some 7, "6", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 627, "lei-5615-1970", some 7, "6", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 627, "lei-5615-1970", some 7, "6", "II", some 1⟩, rules := [{ kind := .establishment, who := "SERPRO", what := "integrar Diretor-Presidente na Administração básica", quote := "Diretor-Presidente" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 627, "lei-5615-1970", some 7, "6", "III", some 2⟩, rules := [{ kind := .establishment, who := "SERPRO", what := "integrar Diretor-Superintendente na Administração básica", quote := "Diretor-Superintendente" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 627, "lei-5615-1970", some 7, "6", "pu", some 3⟩, rules := [{ kind := .power, who := "Presidente da República", what := "estabelecer estruturação e atribuições da Administração básica", quote := "serão estabelecidos por decreto do Presidente" }] }] }
@@ -566,7 +566,7 @@ noncomputable def c_lei_5621_1970_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_5.cat, 633, "lei-5621-1970", some 5, "6", "IV", some 3⟩, rules := [{ kind := .definition, who := "organização judiciária", what := "organização, classificação, disciplina e atribuições dos serviços auxiliares", quote := "Organização, classificação, disciplina e atribuições" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 633, "lei-5621-1970", some 5, "6", "p1", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 633, "lei-5621-1970", some 5, "6", "p1/I", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 633, "lei-5621-1970", some 5, "6", "p1/II", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 633, "lei-5621-1970", some 5, "6", "p1/II", some 6⟩, rules := [{ kind := .exemption, who := "regimentos internos dos Tribunais", what := "excluir elaboração de regimentos internos", quote := "elaboração dos regimentos internos dos Tribunais" }] }] }
 
 noncomputable def c_lei_5621_1970_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 633, "lei-5621-1970", some 6, "7", "", none⟩, lo := 0, hi := 0,

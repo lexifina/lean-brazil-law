@@ -70,7 +70,7 @@ noncomputable def c_lei_7184_1984_0 : Coverage :=
 noncomputable def c_lei_7184_1984_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 184, "lei-7184-1984", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 184, "lei-7184-1984", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 184, "lei-7184-1984", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entrar em vigor na data de publicação", quote := "entra em vigor na data" }] }] }
 
 noncomputable def c_lei_7184_1984_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 184, "lei-7184-1984", some 2, "3", "", none⟩, lo := 0, hi := 0,

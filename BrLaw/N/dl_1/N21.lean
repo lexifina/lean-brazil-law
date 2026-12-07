@@ -433,7 +433,7 @@ noncomputable def c_dl_1237_1939_96 : Coverage :=
 noncomputable def c_dl_1237_1939_97 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 470, "dl-1237-1939", some 97, "99", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 470, "dl-1237-1939", some 97, "99", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 470, "dl-1237-1939", some 97, "99", "", none⟩, rules := [{ kind := .duty, who := "repartições públicas e associações sindicais", what := "fornecer informações e dados necessários à instrução", quote := "são obrigadas a fornecer aos" }] }] }
 
 noncomputable def c_dl_1237_1939_98 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 470, "dl-1237-1939", some 98, "100", "", none⟩, lo := 0, hi := 0,
@@ -713,7 +713,7 @@ noncomputable def c_dl_1248_1972_4 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 4, "5", "a", some 0⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "pagar tributos e benefícios se não exportar mercadoria em um ano", when := "1 ano", quote := "não se efetivar a exportação após decorrido" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 4, "5", "b", some 1⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "assumir tributos e benefícios fiscais auferidos em caso de revenda interna", quote := "revenda das mercadorias no mercado interno" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 4, "5", "c", some 2⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "assumir tributos e benefícios fiscais auferidos em caso de destruição", quote := "destruição das mercadorias" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 4, "5", "p1", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 4, "5", "p1", some 3⟩, rules := [{ kind := .effect, who := "Imposto sobre a Renda", what := "aplica-se maior alíquota PJ sobre 10% do preço", amt := "10%", refs := [⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 0, "1", "", none⟩], quote := "calcular-se-á o Imposto sobre a Renda" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 4, "5", "p2", some 4⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "recolher créditos tributários devidos no prazo de 15 dias do fato", when := "15 dias", quote := "efetuado no prazo de 15 (quinze)" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 4, "5", "p3", some 5⟩, rules := [{ kind := .effect, who := "mercadoria depositada", what := "condicionar retorno ao mercado interno ao prévio pagamento dos tributos devidos", quote := "condicionada ao prévio recolhimento dos créditos" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 493, "dl-1248-1972", some 4, "5", "p4", some 6⟩, rules := [{ kind := .effect, who := "mercadoria depositada", what := "presumir abandono da mercadoria não exportada no prazo de um ano", quote := "considera-se abandonada a mercadoria na forma" }] }] }

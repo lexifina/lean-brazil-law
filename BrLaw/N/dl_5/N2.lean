@@ -178,7 +178,7 @@ noncomputable def c_dl_5452_1943_182 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 182, "135", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 182, "135", "", none⟩, rules := [{ kind := .duty, who := "empregador", what := "avisar concessão de férias por escrito com trinta dias de antecedência", amt := "no mínimo 30 dias", quote := "participada, por escrito, ao empregado, com" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 182, "135", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 182, "135", "p1", some 0⟩, rules := [{ kind := .prohibition, who := "empregado", what := "entrar em gozo de férias sem apresentar CTPS", quote := "não poderá entrar no gozo das" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 182, "135", "p2", some 1⟩, rules := [{ kind := .duty, who := "empregador", what := "anotar concessão de férias no registro de empregados", quote := "anotada no livro ou nas fichas" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 182, "135", "p3", some 2⟩, rules := [{ kind := .effect, who := "anotação de férias", what := "efetuar em sistemas digitais dispensando anotações manuais", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 47, "29", "p7", some 10⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 182, "135", "p1", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 182, "135", "p2", some 1⟩], quote := "anotação será feita nos sistemas a" }] }] }
 
@@ -194,13 +194,13 @@ noncomputable def c_dl_5452_1943_184 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 184, "137", "", none⟩, rules := [{ kind := .penalty, who := "empregador", what := "pagar remuneração em dobro quando descumprido prazo concessivo", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 181, "134", "", none⟩], quote := "pagará em dobro a respectiva remuneração" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 184, "137", "p1", some 0⟩, rules := [{ kind := .right, who := "empregado", what := "ajuizar reclamação para fixação judicial da época de férias", quote := "poderá ajuizar reclamação pedindo a" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 184, "137", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 184, "137", "p2", some 1⟩, rules := [{ kind := .effect, who := "juiz", what := "cominar pena diária devida ao empregado", amt := "5% do salário mínimo da região", quote := "sentença cominará pena diária de 5%" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 184, "137", "p3", some 2⟩, rules := [{ kind := .procedure, who := "autoridade judiciária", what := "remeter cópia de sentença transitada ao órgão trabalhista", quote := "Cópia da decisão judicial transitada em" }] }] }
 
 noncomputable def c_dl_5452_1943_185 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 185, "138", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 185, "138", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 185, "138", "", none⟩, rules := [{ kind := .prohibition, who := "empregado", what := "prestar serviços a outro empregador durante férias", exc := ["obrigado por contrato de trabalho mantido anteriormente"], quote := "não poderá prestar serviços a outro" }] }] }
 
 noncomputable def c_dl_5452_1943_186 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 186, "139", "", none⟩, lo := 0, hi := 4,
@@ -332,7 +332,8 @@ noncomputable def c_dl_5452_1943_208 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 208, "159", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 208, "159", "", none⟩, rules := [{ kind := .power, who := "Ministro do Trabalho", what := "autorizar delegação de fiscalização ou orientação por convênio", quote := "poderão ser delegadas a outros órgãos" },
-        { kind := .power, who := "Ministro do Trabalho", what := "delegar fiscalização ou orientação sobre segurança e medicina", quote := "poderão ser delegadas a outros órgãos" }] }] }
+        { kind := .power, who := "Ministro do Trabalho", what := "delegar fiscalização ou orientação sobre segurança e medicina", quote := "poderão ser delegadas a outros órgãos" },
+        { kind := .power, who := "Ministro do Trabalho", what := "delegar atribuições de fiscalização ou orientação por convênio", quote := "poderão ser delegadas a outros órgãos" }] }] }
 
 noncomputable def c_dl_5452_1943_209 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 209, "159", "", none⟩, lo := 0, hi := 0,
@@ -344,13 +345,16 @@ noncomputable def c_dl_5452_1943_210 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 210, "160", "", none⟩, rules := [{ kind := .duty, who := "estabelecimento", what := "obter prévia inspeção e aprovação para iniciar atividades", quote := "Nenhum estabelecimento poderá iniciar suas atividades" },
         { kind := .prohibition, who := "estabelecimento", what := "iniciar atividades sem prévia inspeção e aprovação regional", quote := "Nenhum estabelecimento poderá iniciar suas atividades" },
-        { kind := .prohibition, who := "estabelecimento", what := "iniciar atividades sem prévia inspeção e aprovação", quote := "Nenhum estabelecimento poderá iniciar suas atividades" }] },
+        { kind := .prohibition, who := "estabelecimento", what := "iniciar atividades sem prévia inspeção e aprovação", quote := "Nenhum estabelecimento poderá iniciar suas atividades" },
+        { kind := .prohibition, who := "estabelecimento", what := "iniciar atividades sem prévia inspeção e aprovação regional", quote := "Nenhum estabelecimento poderá iniciar suas atividades" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 210, "160", "p1", some 2⟩, rules := [{ kind := .duty, who := "empresa", what := "comunicar prontamente modificação substancial à Delegacia Regional", quote := "empresa fica obrigada a comunicar, prontamente" },
         { kind := .duty, who := "empresa", what := "comunicar prontamente modificações substanciais para realização de nova inspeção", quote := "Nova inspeção deverá ser feita quando" },
-        { kind := .duty, who := "empresa", what := "fazer nova inspeção e comunicar modificação substancial", quote := "Nova inspeção deverá ser feita" }] },
+        { kind := .duty, who := "empresa", what := "fazer nova inspeção e comunicar modificação substancial", quote := "Nova inspeção deverá ser feita" },
+        { kind := .duty, who := "empresa", what := "comunicar prontamente modificação substancial para nova inspeção", quote := "Nova inspeção deverá ser feita quando" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 210, "160", "p2", some 3⟩, rules := [{ kind := .permission, who := "empresas", what := "solicitar prévia aprovação de projetos à Delegacia Regional", quote := "facultado às empresas solicitar prévia aprovação" },
         { kind := .permission, who := "empresa", what := "solicitar aprovação prévia dos projetos de construção e instalações", quote := "facultado às empresas solicitar prévia aprovação" },
-        { kind := .permission, who := "empresa", what := "solicitar prévia aprovação dos projetos de construção", quote := "É facultado às empresas solicitar prévia" }] }] }
+        { kind := .permission, who := "empresa", what := "solicitar prévia aprovação dos projetos de construção", quote := "É facultado às empresas solicitar prévia" },
+        { kind := .permission, who := "empresa", what := "solicitar prévia aprovação de projetos de construção e instalações", quote := "facultado às empresas solicitar prévia aprovação" }] }] }
 
 noncomputable def c_dl_5452_1943_211 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 211, "160", "", none⟩, lo := 0, hi := 2,
@@ -420,7 +424,7 @@ noncomputable def c_dl_5452_1943_219 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 219, "168", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 219, "168", "III", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 219, "168", "p1", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 219, "168", "p1/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 219, "168", "p1/a", some 4⟩, rules := [{ kind := .power, who := "Ministério do Trabalho", what := "baixar instruções sobre exames exigíveis por ocasião da demissão", quote := "por ocasião da demissão" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 219, "168", "p1/b", some 5⟩, rules := [{ kind := .power, who := "Ministério do Trabalho", what := "baixar instruções para exames complementares exigíveis", quote := "complementares" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 219, "168", "p2", some 6⟩, rules := [{ kind := .power, who := "médico", what := "exigir outros exames complementares para apurar capacidade", quote := "exames complementares poderão ser exigidos, a" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 219, "168", "p3", some 7⟩, rules := [{ kind := .power, who := "Ministério do Trabalho", what := "fixar periodicidade dos exames médicos conforme o risco", quote := "estabelecerá, de acordo com o risco" }] },
@@ -488,7 +492,7 @@ noncomputable def c_dl_5452_1943_239 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 239, "182", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 239, "182", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 239, "182", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 239, "182", "I", some 0⟩, rules := [{ kind := .power, who := "Ministério do Trabalho", what := "estabelecer normas sobre precauções e equipamentos na movimentação de materiais", quote := "as precauções de segurança na movimentação" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 239, "182", "II", some 1⟩, rules := [{ kind := .power, who := "Ministério do Trabalho", what := "estabelecer normas sobre manuseio e armazenagem", quote := "as exigências similares relativas ao manuseio" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 239, "182", "III", some 2⟩, rules := [{ kind := .power, who := "Ministério do Trabalho", what := "estabelecer normas de rotulagem e advertências", quote := "a obrigatoriedade de indicação de carga" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 239, "182", "pu", some 3⟩, rules := [{ kind := .effect, who := "transporte de pessoas nos locais de trabalho", what := "sujeitar-se às regras de transporte de materiais", scope := "nos locais de trabalho", quote := "aplicam-se, também, no que couber" }] }] }
@@ -513,7 +517,7 @@ noncomputable def c_dl_5452_1943_245 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 245, "187", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 245, "187", "", none⟩, rules := [{ kind := .duty, who := "empregador", what := "dotar caldeiras e recipientes de dispositivos de segurança", quote := "deverão dispor de válvula e outros" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 245, "187", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 245, "187", "pu", some 4⟩, rules := [{ kind := .power, who := "Ministério do Trabalho", what := "expedir normas complementares sobre segurança de caldeiras, fornos e recipientes", quote := "expedirá normas complementares quanto à segurança" }] }] }
 
 noncomputable def c_dl_5452_1943_254 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 254, "191", "", none⟩, lo := 0, hi := 3,

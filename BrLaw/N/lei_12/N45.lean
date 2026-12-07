@@ -481,16 +481,16 @@ noncomputable def c_lei_12865_2013_41 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p8", some 9⟩, rules := [{ kind := .duty, who := "contribuinte", what := "calcular e recolher parcela provisória até consolidação", quote := "deve calcular e recolher mensalmente parcela" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p9", some 10⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "formular pedido de pagamento ou parcelamento", quote := "O pedido de pagamento ou parcelamento" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p10", some 11⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p10/I", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p10/II", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p10/I", some 12⟩, rules := [{ kind := .penalty, who := "sujeito passivo", what := "rescindir parcelamento e cancelar benefícios concedidos", cond := ["falta de pagamento de 3 parcelas"], quote := "de 3 (três) parcelas, consecutivas" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p10/II", some 13⟩, rules := [{ kind := .penalty, who := "sujeito passivo", what := "rescindir parcelamento e cancelar benefícios concedidos", cond := ["falta de até 2 prestações finais"], quote := "de até 2 (duas) prestações" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p11", some 14⟩, rules := [{ kind := .definition, who := "parcela inadimplida", what := "parcela parcialmente paga", quote := "É considerada inadimplida a parcela parcialmente" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p12", some 15⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p12/I", some 16⟩, rules := [{ kind := .effect, who := "Fazenda Nacional", what := "apurar valor original com restabelecimento de acréscimos", quote := "será efetuada a apuração do valor" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p12/II", some 17⟩, rules := [{ kind := .effect, who := "Fazenda Nacional", what := "deduzir do valor original apurado prestações pagas", quote := "serão deduzidas do valor referido no" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p13", some 18⟩, rules := [{ kind := .effect, who := "contribuinte", what := "aplicar normas de parcelamento da Lei 10522 ao parcelamento", quote := "Aplica-se ao parcelamento de que" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p14", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p14/I", some 20⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p14/II", some 21⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p14", some 19⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p14/I", some 20⟩, rules := [{ kind := .exemption, who := "parcelamento deste artigo", what := "afastar aplicação do § 1º art 3º", refs := [⟨BrLaw.S.lei_9.cat, 964, "lei-9964-2000", some 2, "3", "p1", some 6⟩], quote := "o § 1º do art. 3º" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p14/II", some 21⟩, rules := [{ kind := .exemption, who := "parcelamento deste artigo", what := "afastar aplicação do § 10 art 1º", refs := [⟨BrLaw.S.lei_10.cat, 684, "lei-10684-2003", some 0, "1", "p10", some 14⟩], quote := "o § 10 do art. 1º" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p15", some 22⟩, rules := [{ kind := .power, who := "RFB e PGFN", what := "regulamentar execução do parcelamento", quote := "editarão os atos necessários à execução" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 41, "39", "p16", some 23⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "excluir da tributação parcela de redução auferida", quote := "Não será computada na apuração da" }] }] }
 
@@ -524,7 +524,7 @@ noncomputable def c_lei_12865_2013_42 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 42, "40", "p15", some 23⟩, rules := [{ kind := .effect, who := "Fazenda Nacional", what := "aplicar normas de parcelamento da legislação federal", refs := [⟨BrLaw.S.lei_11.cat, 941, "lei-11941-2009", some 3, "4", "pu", some 0⟩], quote := "Aplica-se ao parcelamento de que" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 42, "40", "p16", some 24⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 42, "40", "p16/I", some 25⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 42, "40", "p16/II", some 26⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 42, "40", "p16/II", some 26⟩, rules := [{ kind := .exemption, who := "parcelamento", what := "afasta aplicação do § 10 do art. 1º", refs := [⟨BrLaw.S.lei_10.cat, 684, "lei-10684-2003", some 0, "1", "p10", some 14⟩], quote := "o § 10 do art. 1º da Lei" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 865, "lei-12865-2013", some 42, "40", "p17", some 27⟩, rules := [{ kind := .power, who := "Receita Federal e PGFN", what := "editar atos para execução do parcelamento", quote := "editarão os atos necessários à" }] }] }
 
 noncomputable def c_lei_12865_2013_43 : Coverage :=

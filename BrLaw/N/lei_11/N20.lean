@@ -403,7 +403,8 @@ noncomputable def c_lei_11357_2006_30 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 30, "17-A", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 30, "17-A", "I", some 0⟩, rules := [{ kind := .right, who := "titular de cargo do art. 12", what := "perceber GTEMA calculada conforme art. 17 § 3º", cond := ["investido em comissão DAS níveis 1 a 3"], refs := [⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 29, "17", "p3", some 4⟩], quote := "perceberá a respectiva gratificação de desempenho" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 30, "17-A", "II", some 1⟩, rules := [{ kind := .right, who := "titular de cargo do art. 12", what := "perceber GTEMA com pontuação individual máxima somada à institucional", cond := ["investido em CNE ou comissão DAS 4 a 6"], quote := "perceberá a respectiva gratificação de desempenho" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 30, "17-A", "II", some 1⟩, rules := [{ kind := .right, who := "titular de cargo do art. 12", what := "perceber GTEMA com pontuação individual máxima somada à institucional", cond := ["investido em CNE ou comissão DAS 4 a 6"], quote := "perceberá a respectiva gratificação de desempenho" },
+        { kind := .right, who := "titular investido em CNE ou DAS 6, 5, 4 ou equivalente", what := "perceber GTEMA calculada pela pontuação máxima individual somada à institucional", quote := "perceberá a respectiva gratificação de desempenho" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 30, "17-A", "II", some 2⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 30, "17-A", "p1", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 30, "17-A", "p1/I", some 5⟩, rules := [{ kind := .effect, who := "avaliação institucional", what := "a do órgão de maior tempo de exercício", quote := "a do órgão ou entidade onde" }] },
@@ -773,7 +774,7 @@ noncomputable def c_lei_11357_2006_81 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 81, "40", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 81, "40", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 81, "40", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 81, "40", "II", some 1⟩, rules := [{ kind := .establishment, who := "FNDE", what := "estruturar Carreira de Suporte Técnico ao Financiamento e Execução", scope := "FNDE", quote := "Suporte Técnico ao Financiamento e Execução" }] }] }
 
 noncomputable def c_lei_11357_2006_82 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 82, "40-A", "", none⟩, lo := 0, hi := 3,

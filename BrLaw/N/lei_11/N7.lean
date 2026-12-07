@@ -122,7 +122,7 @@ noncomputable def c_lei_11123_2005_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 123, "lei-11123-2005", some 3, "4", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 123, "lei-11123-2005", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 123, "lei-11123-2005", some 3, "4", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 123, "lei-11123-2005", some 3, "4", "I", some 0⟩, rules := [{ kind := .duty, who := "administração pública", what := "observar disponibilidade orçamentária e financeira para a despesa", cond := ["houver antecipação da GIPAS"], quote := "a existência de disponibilidade orçamentária e financeira" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 123, "lei-11123-2005", some 3, "4", "II", some 1⟩, rules := [{ kind := .duty, who := "administração pública", what := "compensar a antecipação nos pagamentos das gratificações no mesmo exercício financeiro", quote := "compensação da antecipação concedida nos pagamentos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 123, "lei-11123-2005", some 3, "4", "pu", some 2⟩, rules := [{ kind := .duty, who := "administração pública", what := "compensar saldo remanescente nos valores devidos mensalmente no exercício seguinte", cond := ["impossibilidade de compensação integral no mesmo exercício"], refs := [⟨BrLaw.S.lei_11.cat, 123, "lei-11123-2005", some 3, "4", "II", some 1⟩], quote := "saldo remanescente deverá ser compensado nos" }] }] }
 

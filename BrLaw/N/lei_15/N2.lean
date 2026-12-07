@@ -679,7 +679,7 @@ noncomputable def c_lei_15042_2024_13 : Coverage :=
 noncomputable def c_lei_15042_2024_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 42, "lei-15042-2024", some 14, "15", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_15.cat, 42, "lei-15042-2024", some 14, "15", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 42, "lei-15042-2024", some 14, "15", "", none⟩, rules := [{ kind := .power, who := "Comissão de Valores Mobiliários", what := "determinar escrituração de ativos e créditos em instituições autorizadas", refs := [⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 35, "34", "p2", some 1⟩], quote := "poderá determinar que, para fins de" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 42, "lei-15042-2024", some 14, "15", "p1", some 0⟩, rules := [{ kind := .power, who := "escriturador", what := "registrar titularidade averbações e ônus sobre ativos internalizados", quote := "Compete ao escriturador realizar o registro" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 42, "lei-15042-2024", some 14, "15", "p2", some 1⟩, rules := [{ kind := .power, who := "órgão gestor", what := "disciplinar interoperabilidade entre registros do escriturador e Central", quote := "disciplinará a interoperabilidade dos registros do" }] }] }
 

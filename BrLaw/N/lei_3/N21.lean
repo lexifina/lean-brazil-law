@@ -206,7 +206,7 @@ noncomputable def c_lei_3765_1960_45 : Coverage :=
 noncomputable def c_lei_3766_1960_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 783, "lei-3766-1960", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 783, "lei-3766-1960", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 783, "lei-3766-1960", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "José Augusto de Azevedo", what := "tem relevada prescrição do direito à reforma por incapacidade física", quote := "E relevada a prescrição do direito" }] }] }
 
 noncomputable def c_lei_3766_1960_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 783, "lei-3766-1960", some 1, "2", "", none⟩, lo := 0, hi := 0,

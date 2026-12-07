@@ -37,37 +37,37 @@ Left out, with the reason (`data/excluded.jsonl`):
 
 - Structure: every article and dispositivo with its status; each bucket's index is proved by the kernel (`#index_complete`) to list exactly the acts declared in it.
 - References: 60,576 cross-references, each proved by `decide +kernel` to name a dispositivo that exists and is in force.
-- Rules: 273,621 typed `Norm` rules, each quoting its words exactly; coverage of 307,757 dispositivos in force is proved; 7,327 of them have no reading (their reading failed its checks twice) and are marked `read := false`.
-- Faults: 10,012, of which 1,773 are proved in Lean.
+- Rules: 278,071 typed `Norm` rules, each quoting its words exactly; coverage of 307,757 dispositivos in force is proved; 2,900 of them have no reading (no reading passed its checks in three tries) and are marked `read := false`.
+- Faults: 10,183, of which 1,773 are proved in Lean.
 
 ## Faults
 
 | Family | Kind | Proved | Mechanical | Reading | Total |
 |---|---|---:|---:|---:|---:|
 | reference | refToInactive | 1,527 | 0 | 0 | 1,527 |
-| reference | wrongReference | 17 | 0 | 245 | 262 |
+| reference | wrongReference | 17 | 0 | 249 | 266 |
 | reference | danglingRef | 46 | 0 | 12 | 58 |
-| numbering | duplicateDesignation | 72 | 0 | 2 | 74 |
+| numbering | duplicateDesignation | 72 | 0 | 3 | 75 |
 | numbering | designationGap | 6 | 0 | 6 | 12 |
-| wording | wrongWord | 0 | 0 | 1,334 | 1,334 |
-| wording | missingWord | 0 | 0 | 315 | 315 |
-| wording | punctuation | 105 | 0 | 102 | 207 |
-| wording | extraWord | 0 | 0 | 133 | 133 |
+| wording | wrongWord | 0 | 0 | 1,388 | 1,388 |
+| wording | missingWord | 0 | 0 | 327 | 327 |
+| wording | punctuation | 105 | 0 | 121 | 226 |
+| wording | extraWord | 0 | 0 | 137 | 137 |
 | wording | figureSlip | 0 | 0 | 57 | 57 |
-| logic | contradiction | 0 | 0 | 22 | 22 |
-| logic | invertedRule | 0 | 0 | 13 | 13 |
+| logic | contradiction | 0 | 0 | 23 | 23 |
+| logic | invertedRule | 0 | 0 | 14 | 14 |
 | logic | impossibleRule | 0 | 0 | 13 | 13 |
 | logic | gap | 0 | 0 | 1 | 1 |
-| outdated | expired | 0 | 0 | 4,496 | 4,496 |
-| outdated | staleName | 0 | 389 | 1,099 | 1,488 |
+| outdated | expired | 0 | 0 | 4,527 | 4,527 |
+| outdated | staleName | 0 | 389 | 1,143 | 1,532 |
 
 Families and kinds as in lean-us-law. Attributes in `results/`: `cause` (why a reference fails: revoked 1,452, vetoed
 57, lapsed 18, wrong year 17) and `shape` (the form a fault takes: its own term has ended 2,005, old currency 389,
 parentheses 105, parágrafo único beside numbered parágrafos 16, lone § 1º 6, and the class of a slip in figures).
 
 Who wrote the words (`words_by`, `words_how`, `words_year`; `data/attribution.jsonl`), from Planalto's notes beside each
-dispositivo ("Incluído pela …", "Redação dada pela …"): 8,915 faults sit in an act's own words, 573 in words a
-later act rewrote and 524 in words a later act inserted. Of the 1,527 references to something no longer in force,
+dispositivo ("Incluído pela …", "Redação dada pela …"): 9,047 faults sit in an act's own words, 595 in words a
+later act rewrote and 541 in words a later act inserted. Of the 1,527 references to something no longer in force,
 69 were written after their target had ended, so were broken when written, and 47 in the year it ended
 (`target_ended_by`, `target_ended_year`).
 
@@ -79,10 +79,10 @@ later act rewrote and 524 in words a later act inserted. Of the 1,527 references
 | Structure | 147 | 33 index checks |
 | References | 152 | 152 |
 | Rules | 970 | 1,435 |
-| Faults | 26 | 553 |
+| Faults | 26 | 562 |
 | Test | 1 | 3 |
 | Imports (`BrLaw.lean` and one per layer) | 5 | 0 |
-| **all** | **1,305** | **2,150** |
+| **all** | **1,305** | **2,159** |
 
 Each catalogue bucket's index is checked by `#index_complete`, which fails the build if the index and the acts declared
 in the bucket differ. Every theorem is closed by `decide +kernel` (or a short proof in the kernel), save the one theorem
@@ -94,7 +94,8 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 - Fresh-code re-check of proved faults: 797 of 800 confirmed from the official pages by separate code (`tools/recheck.py`, 8 random samples). The 3 others were read by hand against the official pages and hold: each cites a provision Planalto prints only as "(Revogado)" or that was renumbered (CF art. 105, parágrafo único, now § 1º; Lei 11.101/2005, art. 6º, § 7º, replaced by §§ 7º-A and 7º-B), which the re-check code does not read as a label.
 - Hand check of logic faults: 30 drawn at random and read against the official text; 27 hold, a precision of 90%. Notes in `data/screen.jsonl` and the `screen_note` column.
 - Secondary review of all 50 logic faults against the official text: 45 hold, 3 are not faults, 2 are doubtful;
-  `data/secondary-review/`. The 3 left the lists on 7 December 2026.
+  `data/secondary-review/`. The 3 left the lists on 7 December 2026. The 2 logic faults found since, in the third
+  reading of 7 December 2026, have had no secondary review.
 - The mutation tests, the re-check and the broken references, tab by tab: `tests/mechanical-test-results.html`.
 
 ## Narrowings
@@ -106,11 +107,19 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 - A reference is checked only when its target can be read without doubt (act, article and dispositivo named in the words); references to an act by name alone, or to "the previous article", are left unchecked.
 - A revocation by a provisional measure that was not converted into law is treated as having lost its effect.
 - A provision whose own term has ended is left out only when the second reading confirmed the end date; a reference to it is not counted as a fault.
-- 7,327 dispositivos in force have no rules: their reading did not pass the checks (exact quotes, known places) in two tries.
+- 2,900 dispositivos in force have no rules: no reading passed the checks (exact quotes, known places) in three tries,
+  the third with the whole article.
 - Wording, logic and outdated faults come from reading one article at a time; a term defined elsewhere can make one of them wrong. The hand check above measures this.
 
 ## Changes
 
+- **Third reading of the unread dispositivos** (7 December 2026). The 7,327 dispositivos in force that no reading had
+  accounted for were read again, each with its whole article; only the rules and faults for those dispositivos were
+  kept (`data/rules/fill.jsonl`, part "3"). 4,427 now have rules (4,450 more, 278,071 in all);
+  2,900 remain unread. The reading reported 282 faults that quote their words; the second reading confirmed
+  243 (`data/rules/verify.jsonl`), and 171 of them are faults not listed before, each placed in a kind by two
+  readings that agreed. 25 of the confirmed faults are provisions whose own term has ended; they wait for the next
+  rebuild of the structure, which marks such provisions expired, and are not in `verify.jsonl` yet. Faults: 10,012 to 10,183.
 - **Who wrote the words; references an act makes to what it ends** (7 December 2026). `tools/attribute.py` reads
   Planalto's notes on each fault's dispositivo and names the act that wrote its words, and for a reference to something
   no longer in force the act that ended its target (`data/attribution.jsonl`; columns `words_by`, `words_how`,

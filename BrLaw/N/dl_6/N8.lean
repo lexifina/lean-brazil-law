@@ -120,7 +120,7 @@ noncomputable def c_dl_6887_1944_158 : Coverage :=
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 158, "160", "", none⟩, rules := [{ kind := .effect, who := "Território do Acre", what := "manter divisão administrativa e judiciária anterior", scope := "Território do Acre", quote := "continua a ter a divisão administrativa" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 158, "160", "p1", some 0⟩, rules := [{ kind := .definition, who := "comarcas do Território do Acre", what := "divisão das comarcas de Rio Branco, Sena Madureira e outras", scope := "Território do Acre", quote := "As comarcas são as seguintes" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 158, "160", "p2", some 1⟩, rules := [{ kind := .establishment, who := "primeira seção judiciária do Território do Acre", what := "criação da seção com comarcas especificadas", scope := "Território do Acre", quote := "constituem uma seção judiciária, sob" }] },
-      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 158, "160", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 158, "160", "p3", some 2⟩, rules := [{ kind := .establishment, who := "comarca de Sena Madureira", what := "constituir segunda seção judiciária", quote := "constitui uma seção judiciária, sob" }] },
       { loc := ⟨BrLaw.S.dl_6.cat, 886, "dl-6887-1944", some 158, "160", "p4", some 3⟩, rules := [{ kind := .establishment, who := "terceira seção judiciária do Território do Acre", what := "criação da seção com Cruzeiro do Sul e Tarauacá", scope := "Território do Acre", quote := "constituem uma seção judiciária, sob a designação de terceira" }] }] }
 
 noncomputable def c_dl_6887_1944_159 : Coverage :=

@@ -738,7 +738,7 @@ noncomputable def c_lei_6377_1976_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 377, "lei-6377-1976", some 1, "2", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 377, "lei-6377-1976", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 377, "lei-6377-1976", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 377, "lei-6377-1976", some 1, "2", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 377, "lei-6377-1976", some 1, "2", "I/a", some 1⟩, rules := [{ kind := .effect, who := "Departamento Nacional da Produção Mineral", what := "manifestação sobre possibilidade e restrições se não utilizáveis", quote := "quando não utilizáveis em suas obras" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 377, "lei-6377-1976", some 1, "2", "I/b", some 2⟩, rules := [{ kind := .effect, who := "Departamento Nacional da Produção Mineral", what := "manifestação sobre possibilidade e restrições se não prejudicar", quote := "quando a exploração destas substâncias não prejudicar" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 377, "lei-6377-1976", some 1, "2", "II", some 3⟩, rules := [{ kind := .duty, who := "Departamento Nacional da Produção Mineral", what := "ouvir previamente Itaipu sobre pedidos de outras substâncias", quote := "pedidos de autorização de pesquisa e de concessão" }] },

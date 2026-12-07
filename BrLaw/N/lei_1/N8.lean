@@ -408,7 +408,7 @@ noncomputable def c_lei_1376_1951_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 388, "lei-1376-1951", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_1.cat, 388, "lei-1376-1951", some 1, "2", "", none⟩, rules := [{ kind := .procedure, who := "Exército", what := "realizar completamento dos quadros progressivamente em 5 anos", when := "a partir de 1951", refs := [⟨BrLaw.S.lei_1.cat, 388, "lei-1376-1951", some 0, "1", "", none⟩], quote := "será realizado progressivamente, num prazo" }] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 388, "lei-1376-1951", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 388, "lei-1376-1951", some 1, "2", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Exército", what := "realizar promoções em quatro partes iguais nos meses indicados", when := "em janeiro, abril, julho e outubro", quote := "As promoções decorrentes dos aumentos previstos" }] }] }
 
 noncomputable def c_lei_1376_1951_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 388, "lei-1376-1951", some 2, "3", "", none⟩, lo := 0, hi := 0,

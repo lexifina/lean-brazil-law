@@ -53,7 +53,7 @@ noncomputable def c_dl_3689_1941_379 : Coverage :=
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 379, "352", "IV", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 379, "352", "V", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 379, "352", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 379, "352", "VII", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 379, "352", "VII", some 6⟩, rules := [{ kind := .duty, who := "escrivão e juiz", what := "subscrever e rubricar o mandado", quote := "subscrição do escrivão e a rubrica" }] }] }
 
 noncomputable def c_dl_3689_1941_380 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 380, "353", "", none⟩, lo := 0, hi := 0,

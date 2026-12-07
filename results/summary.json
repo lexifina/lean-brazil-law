@@ -1,16 +1,16 @@
 {
- "faults": 10012,
+ "faults": 10183,
  "by_family": {
-  "reference": 1847,
-  "numbering": 86,
-  "wording": 2046,
-  "outdated": 5984,
-  "logic": 49
+  "reference": 1851,
+  "numbering": 87,
+  "wording": 2135,
+  "outdated": 6059,
+  "logic": 51
  },
  "by_basis": {
   "proved": 1773,
   "mechanical": 389,
-  "reading": 7850
+  "reading": 8021
  },
  "featured": 5,
  "rows": [
@@ -35,8 +35,8 @@
    "kind": "wrongReference",
    "proved": 17,
    "mechanical": 0,
-   "reading": 245,
-   "all": 262
+   "reading": 249,
+   "all": 266
   },
   {
    "family": "numbering",
@@ -51,16 +51,16 @@
    "kind": "duplicateDesignation",
    "proved": 72,
    "mechanical": 0,
-   "reading": 2,
-   "all": 74
+   "reading": 3,
+   "all": 75
   },
   {
    "family": "wording",
    "kind": "extraWord",
    "proved": 0,
    "mechanical": 0,
-   "reading": 133,
-   "all": 133
+   "reading": 137,
+   "all": 137
   },
   {
    "family": "wording",
@@ -75,32 +75,32 @@
    "kind": "missingWord",
    "proved": 0,
    "mechanical": 0,
-   "reading": 315,
-   "all": 315
+   "reading": 327,
+   "all": 327
   },
   {
    "family": "wording",
    "kind": "punctuation",
    "proved": 105,
    "mechanical": 0,
-   "reading": 102,
-   "all": 207
+   "reading": 121,
+   "all": 226
   },
   {
    "family": "wording",
    "kind": "wrongWord",
    "proved": 0,
    "mechanical": 0,
-   "reading": 1334,
-   "all": 1334
+   "reading": 1388,
+   "all": 1388
   },
   {
    "family": "logic",
    "kind": "contradiction",
    "proved": 0,
    "mechanical": 0,
-   "reading": 22,
-   "all": 22
+   "reading": 23,
+   "all": 23
   },
   {
    "family": "logic",
@@ -123,24 +123,24 @@
    "kind": "invertedRule",
    "proved": 0,
    "mechanical": 0,
-   "reading": 13,
-   "all": 13
+   "reading": 14,
+   "all": 14
   },
   {
    "family": "outdated",
    "kind": "expired",
    "proved": 0,
    "mechanical": 0,
-   "reading": 4496,
-   "all": 4496
+   "reading": 4527,
+   "all": 4527
   },
   {
    "family": "outdated",
    "kind": "staleName",
    "proved": 0,
    "mechanical": 389,
-   "reading": 1099,
-   "all": 1488
+   "reading": 1143,
+   "all": 1532
   }
  ]
 }

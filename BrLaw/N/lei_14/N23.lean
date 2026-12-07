@@ -45,7 +45,7 @@ noncomputable def c_lei_14459_2022_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 459, "lei-14459-2022", some 2, "2-B", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 459, "lei-14459-2022", some 2, "2-B", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 459, "lei-14459-2022", some 2, "2-B", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 459, "lei-14459-2022", some 2, "2-B", "I", some 0⟩, rules := [{ kind := .procedure, who := "Ministério da Defesa", what := "comunicar a condição de EED", quote := "a condição de EED" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 459, "lei-14459-2022", some 2, "2-B", "II", some 1⟩, rules := [{ kind := .duty, who := "Ministério da Defesa", what := "comunicar perda da condição de EED à junta comercial", quote := "a perda da condição de EED" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 459, "lei-14459-2022", some 2, "2-B", "III", some 2⟩, rules := [{ kind := .duty, who := "Ministério da Defesa", what := "comunicar declaração ministerial de nulidade de atos registrais", quote := "a declaração de nulidade, por ato" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 459, "lei-14459-2022", some 2, "2-B", "pu", some 3⟩, rules := [] },

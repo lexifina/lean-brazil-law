@@ -180,7 +180,7 @@ noncomputable def c_dl_82_1966_33 : Coverage :=
 noncomputable def c_dl_82_1966_34 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 34, "35", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 34, "35", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 34, "35", "", none⟩, rules := [{ kind := .permission, who := "interessados", what := "recolher imposto com base em valor declarado", quote := "poderá ser recolhido de acôrdo com" }] }] }
 
 noncomputable def c_dl_82_1966_35 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 35, "36", "", none⟩, lo := 0, hi := 0,
@@ -388,7 +388,7 @@ noncomputable def c_dl_82_1966_63 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 63, "64", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 63, "64", "", none⟩, rules := [{ kind := .duty, who := "gráfica e contribuinte", what := "obter prévia autorização fazendária para impressão de notas fiscais", quote := "A impressão de notas-fiscais dependerá de" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 63, "64", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 63, "64", "pu", some 0⟩, rules := [{ kind := .duty, who := "emprêsa tipográfica", what := "manter livro próprio para registro das notas fiscais impressas", quote := "serão obrigadas a manter livro próprio" }] }] }
 
 noncomputable def c_dl_82_1966_64 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 64, "65", "", none⟩, lo := 0, hi := 0,
@@ -667,7 +667,7 @@ noncomputable def c_dl_82_1966_107 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 107, "107", "I/c", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 107, "107", "I/d", some 11⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 107, "107", "I/e", some 12⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 107, "107", "I/f", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 107, "107", "I/f", some 13⟩, rules := [{ kind := .effect, who := "Fisco", what := "calcular taxa para veículos de carga acima de 20000 quilos", quote := "capacidade de mais de 20.000 quilos" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 107, "107", "II", some 14⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 107, "107", "II/a", some 15⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 107, "107", "II/b", some 16⟩, rules := [] },

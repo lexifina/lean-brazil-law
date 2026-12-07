@@ -44,8 +44,8 @@ noncomputable def c_lei_11233_2005_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "I", some 0⟩, rules := [{ kind := .effect, who := "40 cargos de Analista Técnico-Administrativo", what := "são automaticamente transpostos para o Plano Especial de Cargos da Cultura", quote := "40 (quarenta) cargos de nível superior" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "II", some 1⟩, rules := [{ kind := .effect, who := "243 cargos de Agente Administrativo", what := "são automaticamente transpostos para o Plano Especial de Cargos da Cultura", quote := "243 (duzentos e quarenta três) cargos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "p1", some 2⟩, rules := [{ kind := .effect, who := "concursos públicos de 2009", what := "válidos para ingresso no Plano Especial", quote := "são válidos para o ingresso nos cargos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "p2", some 3⟩, rules := [{ kind := .effect, who := "enquadramento dos servidores", what := "automático salvo manifestação irretratável em 30 dias", refs := [⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "II", some 1⟩], quote := "dar-se-á automaticamente, salvo manifestação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "p3", some 4⟩, rules := [{ kind := .effect, who := "servidores que optarem pelo PGPE", what := "permanecem no PGPE sem vantagens do Plano", refs := [⟨BrLaw.S.lei_11.cat, 233, "lei-11233-2005", some 1, "1-A", "p2", some 3⟩], quote := "permanecerão no Plano Geral de Cargos" }] }] }
@@ -543,7 +543,7 @@ noncomputable def c_lei_11265_2006_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 4, "5", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 4, "5", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 4, "5", "I", some 0⟩, rules := [{ kind := .duty, who := "responsável por promoção comercial", what := "incluir destaque obrigatório sobre aleitamento materno até 2 anos", refs := [⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 1, "2", "II", some 1⟩, ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 1, "2", "III", some 2⟩], quote := "para produtos referidos nos incisos II e" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 4, "5", "II", some 1⟩, rules := [{ kind := .duty, who := "promotor comercial", what := "incluir destaque obrigatório de amamentação e introdução de novos alimentos", refs := [⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 1, "2", "IV", some 3⟩], quote := "O Ministério da Saúde informa: após" }] }] }
 
 noncomputable def c_lei_11265_2006_5 : Coverage :=
@@ -582,7 +582,7 @@ noncomputable def c_lei_11265_2006_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 9, "10", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 9, "10", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 9, "10", "I", some 0⟩, rules := [{ kind := .prohibition, who := "fabricante", what := "utilizar representações gráficas desnecessárias salvo marca sem imagens humanas", quote := "utilizar fotos, desenhos ou outras" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 9, "10", "II", some 1⟩, rules := [{ kind := .prohibition, who := "fabricante ou importador", what := "sugerir forte semelhança do produto com leite materno na rotulagem", quote := "utilizar denominações ou frases com o" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 9, "10", "III", some 2⟩, rules := [{ kind := .prohibition, who := "fabricante ou importador", what := "induzir dúvida quanto à capacidade de amamentação das mães", quote := "utilizar frases ou expressões que induzam" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 9, "10", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "fabricante ou importador", what := "utilizar expressões que identifiquem produto como mais adequado à infância", quote := "utilizar expressões ou denominações que identifiquem" }] },
@@ -596,7 +596,7 @@ noncomputable def c_lei_11265_2006_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 10, "11", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 10, "11", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 10, "11", "I", some 0⟩, rules := [{ kind := .prohibition, who := "fabricante", what := "utilizar representações gráficas desnecessárias salvo marca sem imagens humanas", quote := "utilizar fotos, desenhos ou outras" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 10, "11", "II", some 1⟩, rules := [{ kind := .prohibition, who := "fabricante ou importador", what := "usar frases que sugiram forte semelhança com leite materno", quote := "utilizar denominações ou frases com o" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 10, "11", "III", some 2⟩, rules := [{ kind := .prohibition, who := "fabricante ou importador", what := "induzir dúvida sobre capacidade materna de amamentar no rótulo", quote := "utilizar frases ou expressões que induzam" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 265, "lei-11265-2006", some 10, "11", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "fabricante ou importador", what := "identificar produto como mais adequado à alimentação infantil", quote := "utilizar expressões ou denominações que identifiquem" }] },

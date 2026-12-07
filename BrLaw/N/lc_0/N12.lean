@@ -54,7 +54,7 @@ noncomputable def c_lc_101_2000_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 45, "43", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 45, "43", "", none⟩, rules := [{ kind := .duty, who := "entes da Federação", what := "depositar disponibilidades de caixa nos termos do art. 164, § 3º", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 178, "164", "p3", some 2⟩], quote := "disponibilidades de caixa dos entes da" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 45, "43", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 45, "43", "p1", some 0⟩, rules := [{ kind := .duty, who := "gestor de regime de previdência social", what := "depositar disponibilidades em conta separada e aplicar em condições de mercado", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 276, "249", "", none⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 277, "250", "", none⟩], quote := "ficarão depositadas em conta separada das" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 45, "43", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 45, "43", "p2/I", some 2⟩, rules := [{ kind := .prohibition, who := "gestor de regime de previdência", what := "aplicar recursos em títulos estaduais, municipais ou ações controladas", quote := "títulos da dívida pública estadual e" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 45, "43", "p2/II", some 3⟩, rules := [{ kind := .prohibition, who := "gestor de regime de previdência", what := "conceder empréstimos a segurados, Poder Público ou controladas", quote := "empréstimos, de qualquer natureza, aos segurados" }] }] }
@@ -130,7 +130,8 @@ noncomputable def c_lc_101_2000_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 54, "51", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 54, "51", "", none⟩, rules := [{ kind := .duty, who := "Poder Executivo da União", what := "promover consolidação e divulgação nacional das contas anteriores", when := "até 30 de junho", quote := "promoverá, até o dia trinta de" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 54, "51", "p1", some 0⟩, rules := [{ kind := .duty, who := "Estados e Municípios", what := "encaminhar contas ao Poder Executivo da União", when := "até 30 de abril", quote := "encaminharão suas contas ao Poder Executivo" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 54, "51", "p1", some 0⟩, rules := [{ kind := .duty, who := "Estados e Municípios", what := "encaminhar contas ao Poder Executivo da União", when := "até 30 de abril", quote := "encaminharão suas contas ao Poder Executivo" },
+        { kind := .duty, who := "Estados e Municípios", what := "encaminhar contas ao Poder Executivo da União", when := "até 30 de abril", quote := "encaminharão suas contas ao Poder Executivo" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 54, "51", "p1", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 54, "51", "p2", some 4⟩, rules := [{ kind := .penalty, who := "Poder ou órgão do art. 20", what := "vedação a transferências voluntárias e operações de crédito", cond := ["descumpridos prazos previstos neste artigo"], exc := ["destinadas ao pagamento da dívida mobiliária"], refs := [⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 20, "20", "", none⟩], quote := "descumprimento dos prazos previstos neste artigo" }] }] }
 
@@ -162,7 +163,7 @@ noncomputable def c_lc_101_2000_56 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 56, "53", "p1/II", some 7⟩, rules := [{ kind := .duty, who := "responsável pela elaboração do RREO", what := "demonstrar projeções atuariais dos regimes de previdência social", when := "no último bimestre do exercício", quote := "projeções atuariais dos regimes de previdência" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 56, "53", "p1/III", some 8⟩, rules := [{ kind := .duty, who := "responsável pela elaboração do RREO", what := "demonstrar variação patrimonial e alienação de ativos", when := "no último bimestre do exercício", quote := "variação patrimonial, evidenciando a alienação" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 56, "53", "p2", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 56, "53", "p2/I", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 56, "53", "p2/I", some 10⟩, rules := [{ kind := .duty, who := "responsável pela elaboração do Relatório Resumido", what := "apresentar justificativas da limitação de empenho", quote := "da limitação de empenho" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 56, "53", "p2/II", some 11⟩, rules := [{ kind := .duty, who := "responsável pela elaboração do RREO", what := "apresentar justificativas da frustração de receitas e combate", cond := ["houver frustração de receitas"], quote := "frustração de receitas, especificando as medidas" }] }] }
 
 noncomputable def c_lc_101_2000_57 : Coverage :=
@@ -189,7 +190,7 @@ noncomputable def c_lc_101_2000_58 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 58, "55", "III", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 58, "55", "III/a", some 8⟩, rules := [{ kind := .duty, who := "titular de Poder ou órgão", what := "demonstrar montante das disponibilidades de caixa em 31 de dezembro", when := "no último quadrimestre", quote := "montante das disponibilidades de caixa em" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 58, "55", "III/b", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 58, "55", "III/b/1", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 58, "55", "III/b/1", some 10⟩, rules := [{ kind := .duty, who := "titular de Poder ou órgão", what := "demonstrar inscrição em Restos a Pagar de despesas liquidadas", when := "no último quadrimestre", quote := "liquidadas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 58, "55", "III/b/2", some 11⟩, rules := [{ kind := .duty, who := "titular de Poder ou órgão", what := "demonstrar despesas empenhadas inscritas pelo art. 41, II", when := "no último quadrimestre", quote := "empenhadas e não liquidadas, inscritas por" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 58, "55", "III/b/3", some 12⟩, rules := [{ kind := .duty, who := "titular de Poder ou órgão", what := "demonstrar despesas inscritas até o limite da disponibilidade", when := "no último quadrimestre", quote := "empenhadas e não liquidadas, inscritas até" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 58, "55", "III/b/4", some 13⟩, rules := [{ kind := .duty, who := "titular de Poder ou órgão", what := "demonstrar despesas não inscritas e empenhos cancelados", when := "no último quadrimestre", quote := "não inscritas por falta de disponibilidade" }] },
@@ -328,7 +329,7 @@ noncomputable def c_lc_101_2000_72 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 72, "68", "", none⟩, rules := [{ kind := .establishment, who := "Fundo do Regime Geral de Previdência Social", what := "criar fundo vinculado ao Ministério da Previdência para prover recursos previdenciários", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 277, "250", "", none⟩], quote := "é criado o Fundo do Regime Geral de Previdência" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 72, "68", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 72, "68", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 72, "68", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "Fundo do Regime Geral de Previdência Social", what := "integra bens móveis, imóveis, valores e rendas do INSS", quote := "bens móveis e imóveis, valores e" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 72, "68", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "Fundo do Regime Geral de Previdência Social", what := "integrar bens e direitos adjudicados ou vinculados por lei", quote := "bens e direitos que, a qualquer título, lhe sejam" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 72, "68", "p1/III", some 3⟩, rules := [{ kind := .effect, who := "Fundo do Regime Geral de Previdência Social", what := "integrar receita das contribuições sociais do art. 195, I, a, e II, da CF", quote := "receita das contribuições sociais para a seguridade social" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 72, "68", "p1/IV", some 4⟩, rules := [{ kind := .effect, who := "Fundo do Regime Geral de Previdência Social", what := "integrar produto da liquidação de bens e ativos de devedores previdenciários", quote := "produto da liquidação de bens e ativos de pessoa" }] },
@@ -482,7 +483,7 @@ noncomputable def c_lc_105_2001_0 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 0, "1", "p1/XIII", some 13⟩, rules := [{ kind := .definition, who := "instituições financeiras", what := "outras sociedades consideradas pelo Conselho Monetário Nacional", quote := "outras sociedades que, em razão da natureza" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 0, "1", "p2", some 14⟩, rules := [{ kind := .duty, who := "empresas de factoring", what := "obedecer às normas de sigilo aplicáveis às instituições financeiras", quote := "obedecerão às normas aplicáveis às instituições" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 0, "1", "p3", some 15⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 0, "1", "p3/I", some 16⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 0, "1", "p3/I", some 16⟩, rules := [{ kind := .exemption, who := "instituições financeiras", what := "trocar informações cadastrais entre si", quote := "a troca de informações entre instituições" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 0, "1", "p3/II", some 17⟩, rules := [{ kind := .exemption, who := "instituições financeiras", what := "fornecer informações de cheques sem fundos e inadimplentes a entidades de crédito", quote := "o fornecimento de informações constantes de cadastro" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 0, "1", "p3/III", some 18⟩, rules := [{ kind := .exemption, who := "instituições financeiras", what := "fornecer informações do art. 11, § 2º, da Lei 9.311/1996", refs := [⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 10, "11", "p2", some 1⟩], quote := "o fornecimento das informações de que trata" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 0, "1", "p3/IV", some 19⟩, rules := [{ kind := .exemption, who := "instituições financeiras", what := "comunicar às autoridades a prática de ilícitos e operações criminosas", quote := "a comunicação, às autoridades competentes, da" }] },
@@ -580,7 +581,7 @@ noncomputable def c_lc_105_2001_8 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 8, "9", "", none⟩, rules := [{ kind := .duty, who := "Bacen e CVM", what := "informar crimes de ação pública e enviar documentos ao Ministério Público", cond := ["verificarem crime ou indícios em suas atribuições"], quote := "informarão ao Ministério Público, juntando à" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 8, "9", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Presidentes do Bacen e da CVM", what := "efetuar comunicação ao Ministério Público", when := "até 15 dias do recebimento do processo", quote := "no prazo máximo de quinze dias" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 8, "9", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 8, "9", "p2", some 1⟩, rules := [{ kind := .duty, who := "Banco Central do Brasil e CVM", what := "comunicar aos órgãos públicos competentes irregularidades e ilícitos administrativos verificados", refs := [⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 8, "9", "", none⟩], quote := "comunicarão aos órgãos públicos competentes as" }] }] }
 
 noncomputable def c_lc_105_2001_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 104, "lc-105-2001", some 9, "10", "", none⟩, lo := 0, hi := 1,

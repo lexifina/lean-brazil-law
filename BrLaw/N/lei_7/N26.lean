@@ -336,7 +336,7 @@ noncomputable def c_lei_7497_1986_1 : Coverage :=
 noncomputable def c_lei_7497_1986_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 497, "lei-7497-1986", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 497, "lei-7497-1986", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 497, "lei-7497-1986", some 2, "3", "", none⟩, rules := [{ kind := .duty, who := "integrante da Categoria Funcional de Biomédico", what := "prestar no mínimo 40 horas semanais de trabalho", amt := "min 40 horas semanais", quote := "prestação mínima de 40" }] }] }
 
 noncomputable def c_lei_7497_1986_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 497, "lei-7497-1986", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -546,7 +546,7 @@ noncomputable def c_lei_7499_1986_2 : Coverage :=
 noncomputable def c_lei_7502_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 502, "lei-7502-1986", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 502, "lei-7502-1986", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 502, "lei-7502-1986", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "instituir Programas de Apoio à Produção Nacional do Leite", quote := "autorizado a instituir Programas de Apoio" }] }] }
 
 noncomputable def c_lei_7502_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 502, "lei-7502-1986", some 1, "2", "", none⟩, lo := 0, hi := 1,

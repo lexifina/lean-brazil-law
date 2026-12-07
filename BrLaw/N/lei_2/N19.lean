@@ -311,7 +311,7 @@ noncomputable def c_lei_2800_1956_30 : Coverage :=
       { loc := ⟨BrLaw.S.lei_2.cat, 819, "lei-2800-1956", some 30, "31", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_2.cat, 819, "lei-2800-1956", some 30, "31", "a", some 0⟩, rules := [{ kind := .effect, who := "Conselho Regional de Química", what := "receber três quartos da taxa de carteiras", quote := "três quartos (3/4) da renda proveniente" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 819, "lei-2800-1956", some 30, "31", "b", some 1⟩, rules := [{ kind := .effect, who := "Conselho Regional de Química", what := "receber três quartos da anuidade de renovação", quote := "três quartos (3/4) da anuidade de" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 819, "lei-2800-1956", some 30, "31", "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 819, "lei-2800-1956", some 30, "31", "c", some 2⟩, rules := [{ kind := .effect, who := "Conselho Regional de Química", what := "ter como renda 3/4 das multas aplicadas", amt := "3/4 das multas", quote := "três quartos (3/4) das multas" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 819, "lei-2800-1956", some 30, "31", "d", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_2.cat, 819, "lei-2800-1956", some 30, "31", "e", some 4⟩, rules := [{ kind := .effect, who := "Conselho Regional de Química", what := "receber subvenções deferidas pelos Governos", quote := "subvenções dos Governos" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 819, "lei-2800-1956", some 30, "31", "f", some 5⟩, rules := [{ kind := .effect, who := "Conselho Regional de Química", what := "receber três quartos da renda de certidões", quote := "três quartos (3/4) da renda de certidões" }] }] }
@@ -440,7 +440,7 @@ noncomputable def c_lei_2803_1956_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 822, "lei-2803-1956", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 822, "lei-2803-1956", some 2, "3", "", none⟩, rules := [{ kind := .duty, who := "Governo do Estado de Pernambuco", what := "aplicar Cr$20.000.000,00 em cooperativas de crédito para pequenos agricultores", amt := "Cr$ 20.000.000,00", quote := "aplicará a importância de Cr$20.000.000,00" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 822, "lei-2803-1956", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 822, "lei-2803-1956", some 2, "3", "pu", some 0⟩, rules := [{ kind := .duty, who := "Governo do Estado de Pernambuco", what := "empregar vinte milhões em açudagem e dez milhões em abastecimento", amt := "Cr$ 20.000.000,00; Cr$ 10.000.000,00; 50%", scope := "Estado de Pernambuco", quote := "empregará na pequena açudagem" }] }] }
 
 noncomputable def c_lei_2803_1956_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 822, "lei-2803-1956", some 3, "4", "", none⟩, lo := 0, hi := 0,

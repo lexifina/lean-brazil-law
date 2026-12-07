@@ -78,10 +78,10 @@ noncomputable def c_lei_6766_1979_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p4", some 3⟩, rules := [{ kind := .definition, who := "lote", what := "terreno servido de infraestrutura atendendo índices urbanísticos", quote := "Considera-se lote o terreno servido de" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p5", some 4⟩, rules := [{ kind := .definition, who := "infra-estrutura básica dos parcelamentos", what := "equipamentos de águas, iluminação, esgoto, água, energia, vias", quote := "A infra-estrutura básica dos parcelamentos é" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6/I", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6/II", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6/III", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6/IV", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6/I", some 6⟩, rules := [{ kind := .definition, who := "infra-estrutura básica em ZHIS", what := "vias de circulação", scope := "ZHIS", quote := "vias de circulação" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6/II", some 7⟩, rules := [{ kind := .definition, who := "infra-estrutura básica em ZHIS", what := "escoamento das águas pluviais", scope := "ZHIS", quote := "escoamento das águas pluviais" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6/III", some 8⟩, rules := [{ kind := .definition, who := "infra-estrutura básica em ZHIS", what := "rede para o abastecimento de água potável", scope := "ZHIS", quote := "rede para o abastecimento de" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p6/IV", some 9⟩, rules := [{ kind := .definition, who := "infra-estrutura básica em ZHIS", what := "soluções para esgotamento sanitário e energia elétrica domiciliar", scope := "ZHIS", quote := "soluções para o esgotamento sanitário" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p7", some 10⟩, rules := [{ kind := .permission, who := "interessado", what := "constituir lote autônomo ou integrante de condomínio", quote := "lote poderá ser constituído sob a forma" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p8", some 11⟩, rules := [{ kind := .definition, who := "loteamento de acesso controlado", what := "loteamento com controle de acesso vedado barrar identificados", refs := [⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 1, "2", "p1", some 0⟩], quote := "Constitui loteamento de acesso controlado a modalidade" }] }] }
 
@@ -100,7 +100,8 @@ noncomputable def c_lei_6766_1979_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 3, "3", "", none⟩, rules := [{ kind := .permission, who := "interessado", what := "parcelar solo para fins urbanos", cond := ["em zonas urbanas, de expansão ou urbanização específica"], quote := "Somente será admitido o parcelamento do solo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 3, "3", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 3, "3", "pu/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 3, "3", "pu/I", some 1⟩, rules := [{ kind := .prohibition, who := "interessado", what := "parcelar em terrenos alagadiços e sujeitos a inundações", exc := ["tomadas providências para escoamento das águas"], quote := "em terrenos alagadiços e sujeitos" },
+        { kind := .prohibition, who := "interessado", what := "parcelar em terrenos aterrados com material nocivo à saúde", exc := ["previamente saneados"], quote := "Il - em terrenos que tenham sido" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 3, "3", "pu/III", some 2⟩, rules := [{ kind := .prohibition, who := "interessado", what := "parcelar terrenos com declividade a partir de 30%", exc := ["atendidas exigências específicas das autoridades competentes"], quote := "terrenos com declividade igual ou superior a" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 3, "3", "pu/IV", some 3⟩, rules := [{ kind := .prohibition, who := "interessado", what := "parcelar em condições geológicas não aconselháveis", quote := "terrenos onde as condições geológicas não aconselham" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 3, "3", "pu/V", some 4⟩, rules := [{ kind := .prohibition, who := "interessado", what := "parcelar em áreas ecológicas ou com poluição insuportável", exc := ["até a sua correção"], quote := "áreas de preservação ecológica ou naquelas onde" }] }] }
@@ -231,7 +232,7 @@ noncomputable def c_lei_6766_1979_18 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 18, "18", "I", some 0⟩, rules := [{ kind := .duty, who := "loteador", what := "apresentar título de propriedade ou matrícula", exc := ["ressalvado o disposto nos §§ 4º e 5º"], quote := "título de propriedade do imóvel ou certidão" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 18, "18", "II", some 1⟩, rules := [{ kind := .duty, who := "loteador", what := "apresentar histórico dos títulos dos últimos vinte anos", quote := "histórico dos títulos de propriedade do imóvel" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 18, "18", "III", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 18, "18", "III/a", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 18, "18", "III/a", some 3⟩, rules := [{ kind := .duty, who := "loteador", what := "apresentar certidões negativas de tributos incidentes sobre o imóvel", quote := "de tributos federais, estaduais e municipais" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 18, "18", "III/b", some 4⟩, rules := [{ kind := .duty, who := "loteador", what := "apresentar certidões negativas de ações reais do imóvel", quote := "de ações reais referentes ao imóvel" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 18, "18", "III/c", some 5⟩, rules := [{ kind := .duty, who := "loteador", what := "apresentar certidões negativas de ações penais específicas", quote := "de ações penais com respeito ao crime" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 18, "18", "IV", some 6⟩, rules := [] },
@@ -438,7 +439,7 @@ noncomputable def c_lei_6766_1979_40 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 40, "32-A", "IV", some 3⟩, rules := [{ kind := .permission, who := "loteador", what := "descontar débitos tributários, condominiais e custos rescisórios", quote := "os débitos de impostos sobre a" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 40, "32-A", "V", some 4⟩, rules := [{ kind := .permission, who := "loteador", what := "descontar comissão de corretagem integrante do preço", quote := "a comissão de corretagem, desde que" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 40, "32-A", "p1", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 40, "32-A", "p1/I", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 40, "32-A", "p1/I", some 6⟩, rules := [{ kind := .procedure, who := "loteador", what := "pagar restituição em até 12 parcelas mensais", cond := ["loteamentos com obras em andamento"], when := "até 180 dias após prazo de conclusão", quote := "em loteamentos com obras em andamento" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 40, "32-A", "p1/II", some 7⟩, rules := [{ kind := .procedure, who := "loteador", what := "pagar restituição em até 12 parcelas", cond := ["obras concluídas"], amt := "até 12 parcelas, carência até 12 meses", quote := "no prazo máximo de 12 (doze)" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 40, "32-A", "p2", some 8⟩, rules := [{ kind := .prohibition, who := "oficial de registro", what := "registrar nova venda sem início de restituição", exc := ["adquirente não localizado ou omisso"], refs := [⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 39, "32", "", none⟩], quote := "Somente será efetuado registro do contrato" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 766, "lei-6766-1979", some 40, "32-A", "p3", some 9⟩, rules := [{ kind := .exemption, who := "alienação fiduciária", what := "afasta procedimento aos contratos sob tal garantia", quote := "não se aplica aos contratos e" }] }] }
@@ -825,10 +826,10 @@ noncomputable def c_lei_6767_1979_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "I", some 0⟩, rules := [{ kind := .effect, who := "filiado", what := "cancelar automaticamente a filiação partidária", cond := ["morte"], quote := "de morte" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "II", some 1⟩, rules := [{ kind := .effect, who := "filiado", what := "cancelar automaticamente a filiação partidária", cond := ["perda dos direitos políticos"], quote := "de perda dos direitos políticos" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "III", some 2⟩, rules := [{ kind := .effect, who := "filiado", what := "cancelar automaticamente a filiação partidária", cond := ["expulsão"], quote := "de expulsão" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 34, "69", "IV", some 3⟩, rules := [{ kind := .effect, who := "filiado", what := "cancelar automaticamente a filiação partidária", cond := ["filiação a outro partido"], quote := "de filiação a outro partido" }] }] }
 
 noncomputable def c_lei_6767_1979_35 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 35, "72", "", none⟩, lo := 0, hi := 1,
@@ -872,7 +873,8 @@ noncomputable def c_lei_6767_1979_41 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 41, "114", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 41, "114", "", none⟩, rules := [{ kind := .penalty, who := "partido político", what := "ter cancelado o registro se não apresentar atas eleitorais", quote := "Cancelar-se-á, ainda, o registro do" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 41, "114", "pu", some 0⟩, rules := [{ kind := .duty, who := "Tribunal Superior Eleitoral", what := "processar de ofício cancelamento do registro partidário", when := "no prazo de 15 dias", quote := "Tribunal Superior Eleitoral, de ofício, no" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 41, "114", "pu", some 0⟩, rules := [{ kind := .duty, who := "Tribunal Superior Eleitoral", what := "processar de ofício cancelamento do registro partidário", when := "no prazo de 15 dias", quote := "Tribunal Superior Eleitoral, de ofício, no" },
+        { kind := .procedure, who := "Tribunal Superior Eleitoral", what := "processar cancelamento de ofício do registro", when := "no prazo de 15 dias", quote := "processará o cancelamento do registro" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 41, "114", "pu", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 41, "114", "pu", some 2⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_6.cat, 767, "lei-6767-1979", some 41, "114", "pu", some 3⟩, rules := [], read := false },

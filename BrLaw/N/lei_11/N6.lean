@@ -79,7 +79,7 @@ noncomputable def c_lei_11101_2005_260 : Coverage :=
 noncomputable def c_lei_11102_2005_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 0, "1", "", none⟩, rules := [{ kind := .permission, who := "Caixa Econômica Federal", what := "arrecadar e alienar em hasta pública os diamantes brutos", quote := "fica autorizada, em caráter excepcional" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 0, "1", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Caixa Econômica Federal", what := "realizar procedimento de arrecadação em 15 dias da publicação", when := "no prazo de 15 dias da publicação", amt := "15 dias", refs := [⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 0, "1", "", none⟩], quote := "terá a duração de quinze dias" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 0, "1", "p2", some 1⟩, rules := [{ kind := .permission, who := "indígenas Cintas-Largas ou suas associações", what := "entregar diamantes à Caixa Econômica Federal diretamente ou via associação", refs := [⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 0, "1", "", none⟩], quote := "poderá ser efetuada diretamente pelos indígenas" }] }] }
 
@@ -101,7 +101,7 @@ noncomputable def c_lei_11102_2005_2 : Coverage :=
 noncomputable def c_lei_11102_2005_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 3, "4", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 3, "4", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 3, "4", "", none⟩, rules := [{ kind := .permission, who := "Caixa Econômica Federal", what := "contratar leiloeiro público para alienação em suas dependências", quote := "Caixa Econômica Federal fica autorizada" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 102, "lei-11102-2005", some 3, "4", "pu", some 0⟩, rules := [{ kind := .permission, who := "Caixa Econômica Federal", what := "efetuar alienação em um ou mais leilões conforme mercado", quote := "podendo ser efetuada em um ou" }] }] }
 
 noncomputable def c_lei_11102_2005_4 : Coverage :=
@@ -598,9 +598,9 @@ noncomputable def c_lei_11107_2005_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "XI/e", some 15⟩, rules := [{ kind := .duty, who := "protocolo de intenções", what := "explicitar critérios técnicos para cálculo, reajuste ou revisão tarifária", quote := "critérios técnicos para cálculo do valor das" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "XII", some 16⟩, rules := [{ kind := .duty, who := "protocolo de intenções", what := "assegurar direito do contratante adimplente de exigir cumprimento contratual", quote := "direito de qualquer dos contratantes, quando adimplente" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p1", some 17⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p1/I", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p1/II", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p1/IV", some 21⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p1/I", some 18⟩, rules := [{ kind := .definition, who := "área de atuação do consórcio público", what := "soma dos territórios dos Municípios consorciados", cond := ["consórcio só Municípios ou Estado e Municípios nele"], quote := "dos Municípios, quando o consórcio público" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p1/II", some 19⟩, rules := [{ kind := .definition, who := "área de atuação do consórcio público", what := "soma dos territórios dos Estados e DF consorciados", cond := ["consórcio com mais Estados ou Estados e DF"], quote := "dos Estados ou dos Estados e" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p1/IV", some 21⟩, rules := [{ kind := .definition, who := "área de atuação do consórcio público", what := "soma dos territórios dos Municípios e do DF", cond := ["consórcio constituído por DF e Municípios"], quote := "dos Municípios e do Distrito Federal" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p2", some 23⟩, rules := [{ kind := .right, who := "ente da Federação consorciado", what := "ter 1 voto na assembleia geral do consórcio", amt := "1 voto", quote := "sendo assegurado 1 (um) voto a" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p3", some 24⟩, rules := [{ kind := .effect, who := "cláusula do contrato de consórcio", what := "nulidade da previsão de contribuições financeiras determinadas", exc := ["doações, bens ou cessões vinculadas à gestão associada"], quote := "É nula a cláusula do contrato de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 107, "lei-11107-2005", some 3, "4", "p4", some 25⟩, rules := [{ kind := .permission, who := "entes consorciados ou conveniados", what := "ceder servidores ao consórcio público", quote := "poderão ceder-lhe servidores, na forma e" }] },
@@ -847,7 +847,7 @@ noncomputable def c_lei_11116_2005_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 116, "lei-11116-2005", some 4, "5", "p6", some 9⟩, rules := [{ kind := .exemption, who := "receitas de biodiesel importado", what := "inaplicabilidade de coeficientes de redução diferenciados", refs := [⟨BrLaw.S.lei_11.cat, 116, "lei-11116-2005", some 4, "5", "p1", some 0⟩], quote := "O disposto no § 1º deste artigo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 116, "lei-11116-2005", some 4, "5", "p7", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 116, "lei-11116-2005", some 4, "5", "p7/I", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 116, "lei-11116-2005", some 4, "5", "p7/II", some 12⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 116, "lei-11116-2005", some 4, "5", "p7/II", some 12⟩, rules := [{ kind := .prohibition, who := "Poder Executivo", what := "fixar coeficientes gerando alíquotas superiores às do caput", refs := [⟨BrLaw.S.lei_11.cat, 116, "lei-11116-2005", some 3, "4", "", none⟩], quote := "às alíquotas previstas no caput do art. 4º" }] }] }
 
 noncomputable def c_lei_11116_2005_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 116, "lei-11116-2005", some 5, "6", "", none⟩, lo := 0, hi := 0,

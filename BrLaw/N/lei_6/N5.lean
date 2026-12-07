@@ -616,8 +616,10 @@ noncomputable def c_lei_6036_1974_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "I", some 0⟩, rules := [{ kind := .definition, who := "Ministério do Trabalho", what := "área de trabalho, organização profissional, sindical e fiscalização", quote := "Trabalho; organização profissional e sindical; fiscalização" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "II", some 1⟩, rules := [{ kind := .definition, who := "Ministério do Trabalho", what := "área de mercado de trabalho e política de emprego", quote := "Mercado de trabalho,política de emprego" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "I", some 0⟩, rules := [{ kind := .definition, who := "Ministério do Trabalho", what := "área de trabalho, organização profissional, sindical e fiscalização", quote := "Trabalho; organização profissional e sindical; fiscalização" },
+        { kind := .establishment, who := "Ministério do Trabalho", what := "áreas de trabalho, organização profissional e fiscalização", quote := "Trabalho; organização profissional e sindical; fiscalização" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "II", some 1⟩, rules := [{ kind := .definition, who := "Ministério do Trabalho", what := "área de mercado de trabalho e política de emprego", quote := "Mercado de trabalho,política de emprego" },
+        { kind := .establishment, who := "Ministério do Trabalho", what := "áreas de mercado de trabalho e emprego", quote := "Mercado de trabalho,política de emprego" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "III", some 2⟩, rules := [{ kind := .definition, who := "Ministério do Trabalho", what := "área de política salarial", quote := "Política salarial" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "IV", some 3⟩, rules := [{ kind := .definition, who := "Ministério do Trabalho", what := "área de política de imigração", quote := "Política de imigração" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 36, "lei-6036-1974", some 1, "2", "V", some 4⟩, rules := [{ kind := .definition, who := "Ministério do Trabalho", what := "área de colaboração com MPT junto à Justiça do Trabalho", quote := "Colaboração com o Ministério Público junto" }] },

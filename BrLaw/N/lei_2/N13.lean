@@ -17,9 +17,9 @@ noncomputable def c_lei_2550_1955_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "", none⟩, rules := [{ kind := .effect, who := "transferência de título eleitoral", what := "admitir apenas se atendidas exigências cumulativas", quote := "só será admitida satisfeitas as seguintes" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "a", some 0⟩, rules := [{ kind := .procedure, who := "eleitor", what := "apresentar requerimento no cartório do novo domicílio até prazo estipulado", quote := "entrada do requerimento no cartório eleitoral" }] },
+      { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "b", some 1⟩, rules := [{ kind := .procedure, who := "eleitor", what := "aguardar transcurso mínimo de 1 ano da inscrição primitiva", quote := "transcorrência pelo menos de 1 (um)" }] },
+      { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "c", some 2⟩, rules := [{ kind := .procedure, who := "eleitor", what := "comprovar residência mínima de 3 meses no novo domicílio", quote := "residência mínima de 3 (três) meses" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 9, "10", "pu", some 3⟩, rules := [{ kind := .exemption, who := "servidor público e familiar", what := "dispensar prazos de domicílio eleitoral na remoção", quote := "O disposto nas letras b e" }] }] }
 
 noncomputable def c_lei_2550_1955_10 : Coverage :=
@@ -384,7 +384,7 @@ noncomputable def c_lei_2550_1955_68 : Coverage :=
       { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 68, "69", "p2", some 1⟩, rules := [{ kind := .power, who := "juiz eleitoral", what := "exigir suprimento, esclarecimento ou complementação de prova", quote := "exigir que o alistando supra, esclareça" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 68, "69", "p3", some 2⟩, rules := [{ kind := .power, who := "juiz eleitoral", what := "determinar comparecimento para verificar pessoalmente alfabetização", cond := ["dúvida ou impugnação quanto à alfabetização"], quote := "determinará o juiz o comparecimento do" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 68, "69", "p4", some 3⟩, rules := [{ kind := .duty, who := "juiz eleitoral", what := "entregar título eleitoral deferido ao eleitor ou a delegado partidário", when := "no prazo de 5 dias", refs := [⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 67, "68", "p2", some 1⟩], quote := "entregue, pelo juiz ou pelo escrivão" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 68, "69", "p5", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 68, "69", "p5", some 4⟩, rules := [{ kind := .duty, who := "escrivão eleitoral", what := "fixar edital e publicar relação dos títulos entregues", when := "diàriamente", quote := "fixará edital à porta do cartório" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 68, "69", "p6", some 5⟩, rules := [{ kind := .duty, who := "delegado de partido", what := "entregar títulos aos eleitores", when := "no prazo de 30 dias", quote := "terá o delegado de partido o prazo" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 68, "69", "p7", some 6⟩, rules := [{ kind := .duty, who := "delegado de partido", what := "devolver ao juízo títulos e recibos não entregues", when := "até 15 dias antes do pleito", quote := "devolverá ao juízo os títulos e" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 565, "lei-2550-1955", some 68, "69", "p8", some 7⟩, rules := [{ kind := .right, who := "alistando", what := "interpor recurso contra indeferimento de inscrição", when := "no prazo de 3 dias", quote := "caberá recurso interponível pelo alistando" }] },

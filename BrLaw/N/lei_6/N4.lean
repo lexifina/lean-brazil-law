@@ -452,7 +452,7 @@ noncomputable def c_lei_6024_1974_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 9, "10", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 9, "10", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 9, "10", "a", some 0⟩, rules := [{ kind := .definition, who := "declaração dos ex-administradores", what := "dados dos administradores e membros do Conselho Fiscal anteriores", quote := "do nome, nacionalidade, estado civil e" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 9, "10", "b", some 1⟩, rules := [{ kind := .duty, who := "ex-administradores", what := "entregar declaração dos mandatos outorgados em nome da instituição", when := "dentro de 5 dias da posse", quote := "dos mandatos que, porventura, tenham outorgado" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 9, "10", "c", some 2⟩, rules := [{ kind := .duty, who := "ex-administradores", what := "entregar declaração dos bens imóveis e móveis fora do estabelecimento", when := "dentro de 5 dias da posse", quote := "dos bens imóveis, assim como dos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 9, "10", "d", some 3⟩, rules := [{ kind := .duty, who := "ex-administradores", what := "entregar declaração de participação societária de cada administrador ou conselheiro", when := "dentro de 5 dias da posse", quote := "da participação que, porventura, cada administrador" }] }] }
@@ -461,7 +461,7 @@ noncomputable def c_lei_6024_1974_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 10, "11", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 10, "11", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 10, "11", "a", some 0⟩, rules := [{ kind := .definition, who := "relatório do interventor", what := "exame da escrituração, aplicação de fundos e situação econômico-financeira", quote := "exame da escrituração, da aplicação dos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 10, "11", "b", some 1⟩, rules := [{ kind := .duty, who := "interventor", what := "apresentar relatório com indicação comprovada de atos ou omissões danosos", when := "dentro de 60 dias da posse", quote := "indicação, devidamente comprovada, dos atos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 10, "11", "c", some 2⟩, rules := [{ kind := .duty, who := "interventor", what := "apresentar proposta justificada de providências convenientes à instituição", when := "dentro de 60 dias da posse", quote := "proposta justificada da adoção das providências" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 24, "lei-6024-1974", some 10, "11", "pu", some 3⟩, rules := [{ kind := .permission, who := "interventor", what := "propor ao BACEN qualquer providência necessária e urgente antes do relatório", quote := "proponha ao Banco Central do Brasil" }] }] }

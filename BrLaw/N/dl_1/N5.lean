@@ -95,7 +95,7 @@ noncomputable def c_dl_1002_1969_212 : Coverage :=
 noncomputable def c_dl_1002_1969_213 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 213, "213", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 213, "213", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 213, "213", "", none⟩, rules := [{ kind := .power, who := "autoridade judiciária militar", what := "fornecer recursos arbitrados para manutenção do acusado", quote := "poderão ser fornecidos recursos, arbitrados pela" }] }] }
 
 noncomputable def c_dl_1002_1969_214 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 214, "214", "", none⟩, lo := 0, hi := 2,

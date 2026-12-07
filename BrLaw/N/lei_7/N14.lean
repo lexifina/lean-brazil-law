@@ -574,7 +574,7 @@ noncomputable def c_lei_7289_1984_67 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 67, "66", "", none⟩, rules := [{ kind := .definition, who := "licença", what := "autorização temporária de afastamento total do serviço", quote := "Licença é a autorização para afastamento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 67, "66", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 67, "66", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 67, "66", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "policial-militar", what := "ter modalidade de licença especial", quote := "especial" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 67, "66", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "policial-militar", what := "poder obter licença para interesse particular", quote := "para tratar de interesse particular;" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 67, "66", "p1/III", some 3⟩, rules := [{ kind := .effect, who := "policial-militar", what := "poder obter licença para saúde familiar", quote := "tratamento de saúde de pessoa da família" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 67, "66", "p1/IV", some 4⟩, rules := [{ kind := .effect, who := "policial-militar", what := "poder obter licença para própria saúde", quote := "para tratamento de saúde própria." }] },
@@ -642,7 +642,7 @@ noncomputable def c_lei_7289_1984_75 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 75, "74", "", none⟩, rules := [{ kind := .power, who := "legislação peculiar", what := "fixar modelos descrição e regras dos uniformes", quote := "uso dos uniformes com seus distintivos" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 75, "74", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 75, "74", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 75, "74", "p1/I", some 1⟩, rules := [{ kind := .prohibition, who := "policial-militar", what := "usar uniforme em manifestação de caráter político-partidário", quote := "em manifestação de caráter político-partidário" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 75, "74", "p1/II", some 2⟩, rules := [{ kind := .prohibition, who := "policial-militar", what := "usar uniforme no exterior fora de missão oficial", exc := ["expressamente determinado ou autorizado"], quote := "no estrangeiro, quando em atividade não" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 75, "74", "p1/III", some 3⟩, rules := [{ kind := .prohibition, who := "policial-militar inativo", what := "usar uniformes", exc := ["solenidades comemorativas ou sociais mediante autorização"], quote := "Na inatividade, salvo para comparecer a" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 75, "74", "p2", some 4⟩, rules := [{ kind := .power, who := "Comandante-Geral da Polícia Militar", what := "proibir definitivamente inativo de usar uniformes", cond := ["conduta ofensiva à dignidade da classe"], quote := "definitivamente proibidos de usar uniformes por" }] }] }
@@ -775,8 +775,8 @@ noncomputable def c_lei_7289_1984_91 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 91, "90", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 91, "90", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 91, "90", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 91, "90", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 91, "90", "I", some 0⟩, rules := [{ kind := .right, who := "policial-militar", what := "passar para reserva remunerada a pedido", quote := "a pedido; ou" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 91, "90", "II", some 1⟩, rules := [{ kind := .effect, who := "policial-militar", what := "passar para reserva remunerada ex officio", quote := "ex officio." }] }] }
 
 noncomputable def c_lei_7289_1984_92 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 92, "91", "", none⟩, lo := 0, hi := 9,
@@ -868,7 +868,7 @@ noncomputable def c_lei_7289_1984_97 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "I", some 0⟩, rules := [{ kind := .effect, who := "policial-militar", what := "sobrevir incapacidade definitiva", quote := "ferimento recebido em operações policiais-militares" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "II", some 1⟩, rules := [{ kind := .definition, who := "incapacidade definitiva", what := "sobrevir de enfermidade contraída em operações ou ordem pública", quote := "enfermidade contraída em operações policiais-militares ou" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "III", some 2⟩, rules := [{ kind := .definition, who := "incapacidade definitiva", what := "sobrevir decorrente de acidente em serviço", quote := "acidente em serviço" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "IV", some 3⟩, rules := [{ kind := .definition, who := "incapacidade definitiva", what := "sobrevir de doença em tempo de paz com relação ao serviço", quote := "doença, moléstia ou enfermidade adquirida em" }] },
@@ -887,7 +887,7 @@ noncomputable def c_lei_7289_1984_99 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 99, "98", "", none⟩, rules := [{ kind := .effect, who := "policial-militar da ativa incapaz", what := "reformar com soldo do grau hierárquico imediato ao da ativa", cond := ["incapacidade decorrente do art. 96, I e II"], refs := [⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "", none⟩], quote := "será reformado com remuneração calculada com" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 99, "98", "p1", some 0⟩, rules := [{ kind := .effect, who := "policial-militar inválido", what := "reformar com soldo do grau imediato", cond := ["incapaz nos itens III, IV e V do art. 96 e inválido"], refs := [⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 97, "96", "", none⟩], quote := "Aplica-se o disposto neste artigo aos casos" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 99, "98", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 99, "98", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 99, "98", "p2/I", some 2⟩, rules := [{ kind := .definition, who := "grau hierárquico imediato", what := "Primeiro-Tenente PM para Aspirante-a-Oficial PM e Subtenente PM", quote := "o de Primeiro-Tenente PM, para Aspirante-a-Oficial" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 99, "98", "p2/II", some 3⟩, rules := [{ kind := .definition, who := "grau hierárquico imediato", what := "Segundo-Tenente PM para Primeiro, Segundo e Terceiro-Sargento PM", quote := "o de Segundo-Tenente PM, para Primeiro-Sargento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 99, "98", "p2/III", some 4⟩, rules := [{ kind := .definition, who := "grau hierárquico imediato", what := "Terceiro-Sargento PM para Cabo PM e demais Praças do Quadro", refs := [⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 15, "15", "", none⟩], quote := "o de Terceiro-Sargento PM, para Cabo" }] },
@@ -914,7 +914,7 @@ noncomputable def c_lei_7289_1984_102 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 102, "101", "", none⟩, rules := [{ kind := .right, who := "beneficiários de PM alienado mental", what := "receber remuneração enquanto pendente curatela se cuidarem dignamente dele", quote := "terá remuneração paga aos seus beneficiários desde" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 102, "101", "p1", some 0⟩, rules := [{ kind := .duty, who := "beneficiários, parentes ou responsáveis", what := "providenciar interdição judicial junto ao MP em até 60 dias", when := "até 60 dias do ato de reforma", quote := "deverá ser providenciada junto ao Ministério" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 102, "101", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 102, "101", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 102, "101", "p2/I", some 2⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 102, "101", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "Polícia Militar", what := "providenciar interdição e internação se descumpridas condições de tratamento", quote := "não forem satisfeitas as condições de tratamento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 102, "101", "p3", some 4⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "tramitar processo sumário de interdição com laudo médico corporativo sem custas", quote := "terão andamento sumário, serão instruídos com" }] }] }
@@ -932,7 +932,7 @@ noncomputable def c_lei_7289_1984_104 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 104, "103", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 104, "103", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 104, "103", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 104, "103", "I", some 0⟩, rules := [{ kind := .effect, who := "Oficial", what := "sofrer demissão da Polícia Militar a pedido", quote := "A pedido; e" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 289, "lei-7289-1984", some 104, "103", "III", some 1⟩, rules := [{ kind := .effect, who := "Oficial PM", what := "sofrer demissão ex officio", quote := "ex officio" }] }] }
 
 noncomputable def c_lei_7289_1984_105 : Coverage :=

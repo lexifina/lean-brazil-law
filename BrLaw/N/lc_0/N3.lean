@@ -187,7 +187,8 @@ noncomputable def c_lc_35_1979_100 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 34, "lc-35-1979", some 100, "101", "p3", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 34, "lc-35-1979", some 100, "101", "p3/a", some 3⟩, rules := [{ kind := .power, who := "Seções especializadas", what := "processar e julgar embargos infringentes ou de divergência de suas Turmas", quote := "embargos infringentes ou de divergência das" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 34, "lc-35-1979", some 100, "101", "p3/b", some 4⟩, rules := [{ kind := .power, who := "Seções especializadas", what := "processar e julgar conflitos de jurisdição da área temática", quote := "conflitos de jurisdição relativamente às matérias" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 34, "lc-35-1979", some 100, "101", "p3/c", some 5⟩, rules := [{ kind := .power, who := "Seções especializadas", what := "uniformizar jurisprudência em divergência entre Turmas", quote := "uniformização da jurisprudência, quando ocorrer" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 34, "lc-35-1979", some 100, "101", "p3/c", some 5⟩, rules := [{ kind := .power, who := "Seções especializadas", what := "uniformizar jurisprudência em divergência entre Turmas", quote := "uniformização da jurisprudência, quando ocorrer" },
+        { kind := .power, who := "Seções especializadas", what := "processar e julgar uniformização da jurisprudência", quote := "a uniformização da jurisprudência, quando ocorrer" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 34, "lc-35-1979", some 100, "101", "p3/d", some 6⟩, rules := [{ kind := .power, who := "Seções especializadas", what := "processar e julgar mandados de segurança contra Juiz de Direito", quote := "mandados de segurança contra ato de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 34, "lc-35-1979", some 100, "101", "p3/c", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lc_0.cat, 34, "lc-35-1979", some 100, "101", "p4", some 8⟩, rules := [{ kind := .power, who := "Tribunal Pleno ou órgão especial", what := "julgar feitos que excedam a competência da Seção especializada", quote := "cabendo ao Tribunal Pleno, ou ao" }] }] }
@@ -674,7 +675,7 @@ noncomputable def c_lc_40_1981_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 16, "17", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 16, "17", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 16, "17", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 16, "17", "I", some 0⟩, rules := [{ kind := .effect, who := "membro do Ministério Público", what := "perderá o cargo por condenação penal com abuso", cond := ["condenação privativa por abuso de poder", "após dois anos efetivo exercício"], quote := "se condenados à pena privativa de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 16, "17", "II", some 1⟩, rules := [{ kind := .effect, who := "membros do Ministério Público estadual", what := "perda do cargo por condenação a reclusão ou detenção fixadas ou PAD", when := "após dois anos de exercício", refs := [⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 22, "23", "II", some 1⟩, ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 22, "23", "III", some 2⟩, ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 22, "23", "IV", some 3⟩, ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 22, "23", "V", some 4⟩, ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 22, "23", "VI", some 5⟩], quote := "se condenados por outro crime à" }] }] }
 
 noncomputable def c_lc_40_1981_18 : Coverage :=
@@ -766,8 +767,8 @@ noncomputable def c_lc_40_1981_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 28, "29", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 28, "29", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 28, "29", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 28, "29", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 28, "29", "I", some 0⟩, rules := [{ kind := .penalty, who := "membro do Ministério Público", what := "demissão em caso de falta grave no estágio", cond := ["falta grave antes de findo estágio"], quote := "em caso de falta grave, enquanto" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 28, "29", "II", some 1⟩, rules := [{ kind := .penalty, who := "membro do Ministério Público", what := "demissão nos casos do art 23 incisos II a VI", refs := [⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 22, "23", "", none⟩], quote := "nos casos previstos nos incisos lI" }] }] }
 
 noncomputable def c_lc_40_1981_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 29, "30", "", none⟩, lo := 0, hi := 2,

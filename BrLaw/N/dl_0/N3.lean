@@ -816,7 +816,7 @@ noncomputable def c_dl_38_1937_18 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 73, "dl-38-1937", some 18, "19", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 73, "dl-38-1937", some 18, "19", "a", some 0⟩, rules := [{ kind := .duty, who := "coronel", what := "possuir curso de estado-maior ou revisão pós-Missão", quote := "possuir o curso de estado-maior ou de revisão" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 73, "dl-38-1937", some 18, "19", "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 73, "dl-38-1937", some 18, "19", "b", some 1⟩, rules := [{ kind := .duty, who := "coroneis", what := "exercer comando em corpo de tropa", amt := "2 anos", quote := "ter exercido funções de comando" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 73, "dl-38-1937", some 18, "19", "c", some 2⟩, rules := [{ kind := .duty, who := "coronel", what := "demonstrar caráter, comando, cultura e conceito elevados", quote := "ter demonstrado possuir inteireza de caráter" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 73, "dl-38-1937", some 18, "19", "d", some 3⟩, rules := [{ kind := .duty, who := "coronel", what := "exercer função de estado-maior por 2 anos", amt := "2 anos", quote := "ter exercido função de estado maior, durante dois anos" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 73, "dl-38-1937", some 18, "19", "e", some 4⟩, rules := [{ kind := .duty, who := "coronel", what := "servir em estado-maior ou comando nas Regiões indicadas", quote := "em uma das seguintes Regiões Militares" }] },

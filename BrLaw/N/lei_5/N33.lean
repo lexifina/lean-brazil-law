@@ -91,7 +91,7 @@ noncomputable def c_lei_5802_1972_0 : Coverage :=
 noncomputable def c_lei_5802_1972_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 818, "lei-5802-1972", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 818, "lei-5802-1972", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 818, "lei-5802-1972", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "Lei nº 5.802/1972", what := "entrar em vigor na data de sua publicação", quote := "entrará em vigor na data de" }] }] }
 
 noncomputable def c_lei_5802_1972_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 818, "lei-5802-1972", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -360,7 +360,7 @@ noncomputable def c_lei_5809_1972_18 : Coverage :=
 noncomputable def c_lei_5809_1972_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 19, "18", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 19, "18", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 19, "18", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 19, "18", "I", some 0⟩, rules := [{ kind := .effect, who := "servidor", what := "perder indenização de representação ao encerrar atividades por término", refs := [⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 9, "10", "p2", some 1⟩], quote := "passa o cargo ou encerra suas atividades" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 19, "18", "III", some 1⟩, rules := [{ kind := .effect, who := "servidor", what := "perder indenização de representação quando entrar em licença especial", quote := "entra em licença especial, e" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 19, "18", "IV", some 2⟩, rules := [{ kind := .effect, who := "servidor", what := "perder indenização quando cessado ou suspenso o vencimento", refs := [⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 12, "13", "pu", some 0⟩], quote := "cessa ou é suspenso seu direito" }] }] }
@@ -380,7 +380,7 @@ noncomputable def c_lei_5809_1972_21 : Coverage :=
 noncomputable def c_lei_5809_1972_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 22, "21", "", none⟩, lo := 0, hi := 10,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 22, "21", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 22, "21", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 22, "21", "I", some 0⟩, rules := [{ kind := .right, who := "servidor", what := "receber 10% da indenização de representação para esposa", amt := "10%", quote := "10% (dez por cento) de seu" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 22, "21", "I/a", some 1⟩, rules := [{ kind := .definition, who := "dependente", what := "filho menor de 21 ou estudante até 24", quote := "filho, menor de 21 (vinte e" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 22, "21", "I/b", some 2⟩, rules := [{ kind := .definition, who := "dependente", what := "filha solteira sem remuneração", quote := "filha solteira, que não receba remuneração" }] },
@@ -430,9 +430,9 @@ noncomputable def c_lei_5809_1972_26 : Coverage :=
 noncomputable def c_lei_5809_1972_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 27, "26", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 27, "26", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 27, "26", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 27, "26", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 27, "26", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 27, "26", "I/a", some 1⟩, rules := [{ kind := .exemption, who := "servidor", what := "sem direito à ajuda de custo quando removido a pedido", quote := "a pedido" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 825, "lei-5809-1972", some 27, "26", "I/b", some 2⟩, rules := [{ kind := .prohibition, who := "servidor movimentado para licença", what := "receber ajuda de custo de exterior", quote := "de sede no exterior para o Brasil" }] }] }
 
 noncomputable def c_lei_5809_1972_28 : Coverage :=
@@ -739,7 +739,7 @@ noncomputable def c_lei_5811_1972_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 827, "lei-5811-1972", some 8, "9", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 827, "lei-5811-1972", some 8, "9", "", none⟩, rules := [{ kind := .right, who := "empregado", what := "percepção de indenização por alteração prejudicial de regime", cond := ["iniciativa do empregador", "alteração de regime"], quote := "ser-lhe-á assegurado o direito à percepção" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 827, "lei-5811-1972", some 8, "9", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 827, "lei-5811-1972", some 8, "9", "pu", some 0⟩, rules := [{ kind := .effect, who := "indenização", what := "média das vantagens dos últimos 12 meses por ano trabalhado", cond := ["por ano ou fração igual ou superior a 6 meses"], amt := "média das vantagens nos últimos 12 meses", quote := "corresponderá a um só pagamento igual" }] }] }
 
 noncomputable def c_lei_5811_1972_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 827, "lei-5811-1972", some 9, "10", "", none⟩, lo := 0, hi := 1,

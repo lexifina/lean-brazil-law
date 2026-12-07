@@ -213,7 +213,7 @@ noncomputable def c_dl_1608_1939_960 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 960, "960", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 960, "960", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 960, "960", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 960, "960", "I", some 0⟩, rules := [{ kind := .permission, who := "juízo", what := "repetir a avaliação", cond := ["provar erro ou dolo dos avaliadores"], quote := "se se provar erro ou dolo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 960, "960", "II", some 1⟩, rules := [{ kind := .prohibition, who := "juízo", what := "não repetir a avaliação", exc := ["verificar-se ônus ou defeito nos bens"], quote := "se, entre a data da avaliação" }] }] }
 
 noncomputable def c_dl_1608_1939_961 : Coverage :=
@@ -645,13 +645,13 @@ noncomputable def c_dl_1608_1939_1031 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1031, "1031", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1031, "1031", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1031, "1031", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1031, "1031", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1031, "1031", "II", some 1⟩, rules := [{ kind := .prohibition, who := "analfabetos", what := "ser árbitros", quote := "os analfabetos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1031, "1031", "III", some 2⟩, rules := [{ kind := .prohibition, who := "estrangeiros", what := "ser árbitros", quote := "os estrangeiros" }] }] }
 
 noncomputable def c_dl_1608_1939_1032 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1032, "1032", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1032, "1032", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1032, "1032", "", none⟩, rules := [{ kind := .duty, who := "árbitros", what := "declarar se aceitam a nomeação", when := "no prazo de dez dias", quote := "deverão declarar, no prazo de" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1032, "1032", "pu", some 0⟩, rules := [{ kind := .procedure, who := "juiz", what := "convocar substituto em caso de falta de árbitro", quote := "será convocado o substituto" }] }] }
 
 noncomputable def c_dl_1608_1939_1033 : Coverage :=
@@ -756,8 +756,8 @@ noncomputable def c_dl_1608_1939_1046 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1046, "1046", "", none⟩, rules := [{ kind := .right, who := "parte", what := "interpor apelação da sentença de homologação", quote := "Caberá recurso de apelação da sentença" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1046, "1046", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1046, "1046", "pu/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1046, "1046", "pu/b", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1046, "1046", "pu/a", some 1⟩, rules := [{ kind := .effect, who := "compromisso arbitral", what := "extinguir-se", cond := ["negada a homologação com fundamento no art. anterior, I"], quote := "caso em que se extinguirá" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 1046, "1046", "pu/b", some 2⟩, rules := [{ kind := .power, who := "Tribunal", what := "aplicar o direito à espécie", cond := ["negada a homologação com fundamento no art. anterior, IV"], quote := "Tribunal aplicará o direito à" }] }] }
 
 noncomputable def all : List Coverage := [c_dl_1608_1939_927, c_dl_1608_1939_928, c_dl_1608_1939_929, c_dl_1608_1939_930, c_dl_1608_1939_931, c_dl_1608_1939_932, c_dl_1608_1939_933, c_dl_1608_1939_934, c_dl_1608_1939_935, c_dl_1608_1939_936, c_dl_1608_1939_937, c_dl_1608_1939_938, c_dl_1608_1939_939, c_dl_1608_1939_940, c_dl_1608_1939_941, c_dl_1608_1939_942, c_dl_1608_1939_943, c_dl_1608_1939_944, c_dl_1608_1939_945, c_dl_1608_1939_946, c_dl_1608_1939_947, c_dl_1608_1939_948, c_dl_1608_1939_949, c_dl_1608_1939_950, c_dl_1608_1939_951, c_dl_1608_1939_952, c_dl_1608_1939_953, c_dl_1608_1939_954, c_dl_1608_1939_955, c_dl_1608_1939_956, c_dl_1608_1939_957, c_dl_1608_1939_958, c_dl_1608_1939_959, c_dl_1608_1939_960, c_dl_1608_1939_961, c_dl_1608_1939_962, c_dl_1608_1939_963, c_dl_1608_1939_964, c_dl_1608_1939_965, c_dl_1608_1939_966, c_dl_1608_1939_967, c_dl_1608_1939_968, c_dl_1608_1939_969, c_dl_1608_1939_970, c_dl_1608_1939_971, c_dl_1608_1939_972, c_dl_1608_1939_973, c_dl_1608_1939_974, c_dl_1608_1939_975, c_dl_1608_1939_976, c_dl_1608_1939_977, c_dl_1608_1939_978, c_dl_1608_1939_979, c_dl_1608_1939_980, c_dl_1608_1939_981, c_dl_1608_1939_982, c_dl_1608_1939_983, c_dl_1608_1939_984, c_dl_1608_1939_985, c_dl_1608_1939_986, c_dl_1608_1939_987, c_dl_1608_1939_988, c_dl_1608_1939_989, c_dl_1608_1939_990, c_dl_1608_1939_991, c_dl_1608_1939_992, c_dl_1608_1939_993, c_dl_1608_1939_994, c_dl_1608_1939_995, c_dl_1608_1939_996, c_dl_1608_1939_997, c_dl_1608_1939_998, c_dl_1608_1939_999, c_dl_1608_1939_1000, c_dl_1608_1939_1001, c_dl_1608_1939_1002, c_dl_1608_1939_1003, c_dl_1608_1939_1004, c_dl_1608_1939_1005, c_dl_1608_1939_1006, c_dl_1608_1939_1007, c_dl_1608_1939_1008, c_dl_1608_1939_1009, c_dl_1608_1939_1010, c_dl_1608_1939_1011, c_dl_1608_1939_1012, c_dl_1608_1939_1013, c_dl_1608_1939_1014, c_dl_1608_1939_1015, c_dl_1608_1939_1016, c_dl_1608_1939_1017, c_dl_1608_1939_1018, c_dl_1608_1939_1019, c_dl_1608_1939_1020, c_dl_1608_1939_1021, c_dl_1608_1939_1022, c_dl_1608_1939_1023, c_dl_1608_1939_1024, c_dl_1608_1939_1025, c_dl_1608_1939_1026, c_dl_1608_1939_1027, c_dl_1608_1939_1028, c_dl_1608_1939_1029, c_dl_1608_1939_1030, c_dl_1608_1939_1031, c_dl_1608_1939_1032, c_dl_1608_1939_1033, c_dl_1608_1939_1034, c_dl_1608_1939_1035, c_dl_1608_1939_1036, c_dl_1608_1939_1037, c_dl_1608_1939_1038, c_dl_1608_1939_1039, c_dl_1608_1939_1040, c_dl_1608_1939_1041, c_dl_1608_1939_1042, c_dl_1608_1939_1043, c_dl_1608_1939_1044, c_dl_1608_1939_1045, c_dl_1608_1939_1046]
 /-- Every rule sits on a dispositivo that exists, every place it cites exists, and every dispositivo in force is accounted for (one theorem per group of about 300 items). -/

@@ -423,7 +423,7 @@ noncomputable def c_lei_4021_1961_10 : Coverage :=
 noncomputable def c_lei_4021_1961_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 21, "lei-4021-1961", some 11, "12", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 21, "lei-4021-1961", some 11, "12", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 21, "lei-4021-1961", some 11, "12", "", none⟩, rules := [{ kind := .duty, who := "leiloeiros", what := "declarar pagamento, prazos e dados dos compradores ao comitente", when := "até cinco dias depois do leilão", quote := "leiloeiros são obrigados a declarar sempre" }] }] }
 
 noncomputable def c_lei_4021_1961_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 21, "lei-4021-1961", some 12, "13", "", none⟩, lo := 0, hi := 3,
@@ -488,7 +488,7 @@ noncomputable def c_lei_4022_1961_3 : Coverage :=
 noncomputable def c_lei_4024_1961_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 24, "lei-4024-1961", some 5, "6", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 24, "lei-4024-1961", some 5, "6", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 24, "lei-4024-1961", some 5, "6", "", none⟩, rules := [{ kind := .power, who := "Ministério da Educação e do Desporto", what := "formular e avaliar a política nacional de educação", quote := "formular e avaliar a política nacional" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 24, "lei-4024-1961", some 5, "6", "p1", some 1⟩, rules := [{ kind := .procedure, who := "Ministério da Educação e do Desporto", what := "contar com a colaboração do Conselho Nacional", quote := "contará com a colaboração do Conselho" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 24, "lei-4024-1961", some 5, "6", "p2", some 2⟩, rules := [{ kind := .right, who := "conselheiros", what := "receber transporte, diárias e jetons de presença", cond := ["quando convocados"], quote := "farão jus a transporte, diárias" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 24, "lei-4024-1961", some 5, "6", "p3", some 3⟩, rules := [{ kind := .establishment, who := "legislador", what := "regular ensino militar por lei especial", quote := "O ensino militar será regulado por lei" }] }] }

@@ -351,17 +351,17 @@ noncomputable def c_dl_4766_1942_64 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "I", some 0⟩, rules := [{ kind := .power, who := "Justiça Militar", what := "processar e julgar crimes dos arts. 2º a 20", refs := [⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 1, "2", "", none⟩, ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 19, "20", "", none⟩], quote := "crimes definidos nos arts. 2º a" }] },
+      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "II", some 1⟩, rules := [{ kind := .power, who := "Justiça Militar", what := "processar crimes que comprometam operações militares ou segurança externa", refs := [⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 45, "46", "", none⟩, ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 50, "51", "", none⟩], quote := "quando comprometam ou possam comprometer" }] },
+      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "III", some 2⟩, rules := [{ kind := .power, who := "Justiça Militar", what := "processar crimes desta lei praticados em zona de operações", quote := "quando praticados em zona declarada de" }] },
+      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "IV", some 3⟩, rules := [{ kind := .power, who := "Justiça Militar", what := "processar crimes com reclusão praticados em zona de operações", quote := "punidos pelo Código Penal com a" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 64, "65", "pu", some 4⟩, rules := [{ kind := .effect, who := "juiz militar", what := "impor penas do Código Penal", exc := ["lei penal militar cominar pena mais grave"], quote := "serão impostas as penas estabelecidas" }] }] }
 
 noncomputable def c_dl_4766_1942_65 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 65, "66", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 65, "66", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 65, "66", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 65, "66", "I", some 0⟩, rules := [{ kind := .power, who := "Tribunal de Segurança Nacional", what := "processar crimes definidos nos arts. 21 a 45", refs := [⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 20, "21", "", none⟩, ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 44, "45", "", none⟩], quote := "os crimes definidos nos arts. 21" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 65, "66", "II", some 1⟩, rules := [{ kind := .effect, who := "crimes dos arts. 46 a 49", what := "consideram-se da competência do TSN", exc := ["previstos no n. II do artigo anterior"], refs := [⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 45, "46", "", none⟩, ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 48, "49", "", none⟩], quote := "fora dos casos previstos no n." }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 65, "66", "III", some 2⟩, rules := [{ kind := .effect, who := "crimes dos arts. 50 e 51", what := "consideram-se da competência do TSN", cond := ["relacionados ao art. 1º do DL 431/1938"], exc := ["previstos no n. II do artigo anterior"], refs := [⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 49, "50", "", none⟩, ⟨BrLaw.S.dl_4.cat, 763, "dl-4766-1942", some 50, "51", "", none⟩], quote := "fora dos casos previstos no n." }] }] }
 

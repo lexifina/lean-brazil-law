@@ -112,7 +112,7 @@ noncomputable def c_lei_14874_2024_61 : Coverage :=
 noncomputable def c_lei_14874_2024_62 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 62, "63", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 62, "63", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 62, "63", "", none⟩, rules := [{ kind := .effect, who := "Lei nº 14.874/2024", what := "aplicar-se às pesquisas com seres humanos em todas as áreas", quote := "aplicar-se-ão às pesquisas com seres" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 62, "63", "pu", some 0⟩, rules := [{ kind := .power, who := "autoridade regulamentadora", what := "dispor sobre especificidades de pesquisas em ciências humanas", quote := "Regulamento disporá sobre eventuais especificidades" }] }] }
 
 noncomputable def c_lei_14874_2024_63 : Coverage :=

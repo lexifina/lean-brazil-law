@@ -596,7 +596,7 @@ noncomputable def c_dl_1681_1939_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 1, "2", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 1, "2", "I", some 0⟩, rules := [{ kind := .exemption, who := "remetente ou portador", what := "não submeter cartas acima de dois quilos ao monopólio postal", amt := "superior a 2 kgs.", quote := "As cartas e os objetos fechados" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 1, "2", "II", some 1⟩, rules := [{ kind := .exemption, who := "cartas abertas e cartões com mais de um ano", what := "exclusão do monopólio postal da União", quote := "As cartas abertas e os cartões" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 1, "2", "III", some 2⟩, rules := [{ kind := .exemption, who := "cartas e cartões franquiados e carimbados na origem", what := "exclusão do monopólio postal da União", exc := ["transporte como exploração industrial"], quote := "desde que esse transporte não se" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 1, "2", "IV", some 3⟩, rules := [{ kind := .exemption, who := "correspondência de mesmo signatário ou família por portador", what := "exclusão do monopólio postal da União", quote := "As cartas e os cartões postais" }] },
@@ -614,7 +614,7 @@ noncomputable def c_dl_1681_1939_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 2, "3", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 2, "3", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 2, "3", "a", some 0⟩, rules := [{ kind := .power, who := "Diretor Geral do DCT", what := "autorizar terceiros a vender selos e fórmulas postais", quote := "a vender selos e outras fórmulas" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 2, "3", "b", some 1⟩, rules := [{ kind := .power, who := "Diretor Geral dos Correios e Telégrafos", what := "autorizar terceiros quanto a máquinas e matrizes", quote := "fabricar, importar ou utilizar máquinas de" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 2, "3", "p1", some 2⟩, rules := [{ kind := .right, who := "União", what := "deter propriedade exclusiva das matrizes de estampar", quote := "Constituem propriedade exclusiva da União as" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1357, "dl-1681-1939", some 2, "3", "p2", some 3⟩, rules := [{ kind := .power, who := "Diretor Geral dos Correios e Telégrafos", what := "autorizar empresas de encomendas urgentes a transportar", quote := "poderá o Diretor Geral do Departamento" }] },

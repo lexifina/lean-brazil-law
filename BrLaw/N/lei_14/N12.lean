@@ -286,7 +286,7 @@ noncomputable def c_lei_14222_2021_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 15, "16", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 15, "16", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 15, "16", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 15, "16", "I", some 0⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "observar a gravidade da infração", quote := "a gravidade da infração" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 15, "16", "II", some 1⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "observar antecedentes do infrator ao aplicar sanções", quote := "os antecedentes do infrator quanto ao" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 15, "16", "III", some 2⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "observar a reincidência ao aplicar sanções administrativas", quote := "a reincidência;" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 15, "16", "IV", some 3⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "observar circunstâncias atenuantes e agravantes na fixação de multa", quote := "as circunstâncias atenuantes e agravantes, na" }] },
@@ -319,7 +319,7 @@ noncomputable def c_lei_14222_2021_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 18, "19", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 18, "19", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 18, "19", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 18, "19", "I", some 0⟩, rules := [{ kind := .power, who := "ANSN", what := "impor suspensão de atividades ou de instalação", quote := "suspensão de atividades ou do funcionamento" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 18, "19", "II", some 1⟩, rules := [{ kind := .permission, who := "ANSN", what := "impor interdição parcial ou total cautelar de estabelecimento", quote := "interdição, parcial ou total, de estabelecimento" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 18, "19", "III", some 2⟩, rules := [{ kind := .permission, who := "ANSN", what := "impor interdição ou apreensão cautelar de equipamentos e materiais", quote := "interdição ou apreensão de equipamentos e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 18, "19", "p1", some 3⟩, rules := [{ kind := .duty, who := "servidor da ANSN", what := "comunicar ocorrência de medida cautelar à ANSN em vinte-e-quatro horas", when := "no prazo de 24 horas", refs := [⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 18, "19", "", none⟩], quote := "comunicará a sua ocorrência à ANSN," }] },
@@ -358,7 +358,7 @@ noncomputable def c_lei_14222_2021_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 22, "23", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 22, "23", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 22, "23", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 22, "23", "I", some 0⟩, rules := [{ kind := .penalty, who := "infrator", what := "sofrer suspensão temporária de funcionamento de estabelecimento", cond := ["infrações graves"], quote := "nas infrações graves" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 22, "23", "II", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "suspensão temporária se multa máxima for menor que vantagem", quote := "nas situações em que a multa," }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 22, "23", "p1", some 2⟩, rules := [{ kind := .effect, who := "sanção de suspensão temporária", what := "ter prazos mínimo de 5 dias e máximo de 15 dias", when := "de 5 a 15 dias", quote := "prazos mínimo e máximo da sanção" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 22, "23", "p2", some 3⟩, rules := [{ kind := .penalty, who := "infrator reincidente", what := "suspensão temporária de funcionamento aplicada por 30 dias", when := "pelo prazo de 30 dias", refs := [⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 22, "23", "", none⟩], quote := "será aplicada pelo prazo de 30" }] }] }
@@ -367,7 +367,7 @@ noncomputable def c_lei_14222_2021_23 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 23, "24", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 23, "24", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 23, "24", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 23, "24", "I", some 0⟩, rules := [{ kind := .penalty, who := "infrator", what := "sofrer revogação de autorização ou de licenciamento", cond := ["infrações gravíssimas"], quote := "nas infrações gravíssimas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 23, "24", "II", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "revogação de licença por descumprimento de suspensão temporária cautelar", quote := "descumprimento da sanção de suspensão" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 23, "24", "III", some 2⟩, rules := [{ kind := .penalty, who := "infrator", what := "revogação de licença em reincidência de infração gravíssima", quote := "reincidência em infração gravíssima, na" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 23, "24", "pu", some 3⟩, rules := [{ kind := .penalty, who := "infrator reincidente", what := "impedimento de exercer atividades desta Lei por 5 anos", when := "pelo prazo de 5 anos", refs := [⟨BrLaw.S.lei_14.cat, 222, "lei-14222-2021", some 23, "24", "III", some 2⟩], quote := "impedido de exercer qualquer atividade de" }] }] }

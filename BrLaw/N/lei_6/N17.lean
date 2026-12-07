@@ -296,7 +296,7 @@ noncomputable def c_lei_6316_1975_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 316, "lei-6316-1975", some 1, "2", "", none⟩, rules := [{ kind := .establishment, who := "Conselho Federal", what := "compor-se de nove membros efetivos e suplentes", quote := "compor-se-á de 9 (nove) membros" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 316, "lei-6316-1975", some 1, "2", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Colégio Eleitoral", what := "eleger membros do Conselho Federal para mandato quadrienal", quote := "serão eleitos por um Colégio" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 316, "lei-6316-1975", some 1, "2", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 316, "lei-6316-1975", some 1, "2", "p2", some 1⟩, rules := [{ kind := .procedure, who := "Colégio Eleitoral", what := "reunir-se preliminarmente e realizar eleições 24 horas após sessão", quote := "realizando as eleições 24 (vinte" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 316, "lei-6316-1975", some 1, "2", "p3", some 2⟩, rules := [{ kind := .power, who := "Ministro do Trabalho", what := "baixar instruções reguladoras das eleições nos Conselhos", quote := "Competirá ao Ministro do Trabalho" }] }] }
 
 noncomputable def c_lei_6316_1975_2 : Coverage :=

@@ -436,7 +436,7 @@ noncomputable def c_lei_7456_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 456, "lei-7456-1986", some 0, "1", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 456, "lei-7456-1986", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 456, "lei-7456-1986", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 456, "lei-7456-1986", some 0, "1", "I", some 0⟩, rules := [{ kind := .establishment, who := "Distrito Federal", what := "cria a Secretaria da Cultura", quote := "Secretaria da Cultura - SC" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 456, "lei-7456-1986", some 0, "1", "II", some 1⟩, rules := [{ kind := .establishment, who := "Poder Executivo do Distrito Federal", what := "cria a Secretaria da Indústria, Comércio e Turismo", quote := "Secretaria da Indústria, Comércio e Turismo" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 456, "lei-7456-1986", some 0, "1", "III", some 2⟩, rules := [{ kind := .establishment, who := "Poder Executivo do Distrito Federal", what := "cria a Secretaria do Trabalho", quote := "Secretaria do Trabalho - STb;" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 456, "lei-7456-1986", some 0, "1", "IV", some 3⟩, rules := [{ kind := .establishment, who := "Poder Executivo do Distrito Federal", what := "cria a Secretaria de Comunicação Social", quote := "Secretaria de Comunicação Social - SCS." }] }] }

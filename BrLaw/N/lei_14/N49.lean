@@ -211,9 +211,9 @@ noncomputable def c_lei_14973_2024_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 37, "38", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 37, "38", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 37, "38", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 37, "38", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 37, "38", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 37, "38", "I", some 0⟩, rules := [{ kind := .power, who := "Ministro de Estado da Fazenda", what := "dispor sobre compartilhamento de dados com órgãos responsáveis", quote := "o compartilhamento de dados com os" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 37, "38", "II", some 1⟩, rules := [{ kind := .power, who := "Ministro de Estado da Fazenda", what := "dispor sobre fluxo de informações para classificação orçamentária", quote := "o fluxo para fornecimento das informações" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 37, "38", "III", some 2⟩, rules := [{ kind := .power, who := "Ministro de Estado da Fazenda", what := "dispor sobre outras questões procedimentais deste Capítulo", quote := "outras questões procedimentais necessárias à" }] }] }
 
 noncomputable def c_lei_14973_2024_38 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 38, "39", "", none⟩, lo := 0, hi := 3,
@@ -244,11 +244,11 @@ noncomputable def c_lei_14973_2024_42 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "I", some 0⟩, rules := [{ kind := .duty, who := "pessoa jurídica que usufruir benefício fiscal", what := "informar incentivos, renúncias, benefícios ou imunidades usufruídos", quote := "os incentivos, as renúncias, os" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "II", some 1⟩, rules := [{ kind := .duty, who := "pessoa jurídica usufrutuária de benefício fiscal", what := "informar o valor do crédito tributário correspondente", quote := "o valor do crédito tributário correspondente" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "p1", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "p1/I", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "p1/II", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "p1/I", some 3⟩, rules := [{ kind := .power, who := "Secretaria Especial da Receita Federal do Brasil", what := "estabelecer os benefícios fiscais a serem informados", quote := "os benefícios fiscais a serem informados" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "p1/II", some 4⟩, rules := [{ kind := .power, who := "Secretaria Especial da Receita Federal do Brasil", what := "estabelecer termos, prazo e condições das informações", quote := "os termos, o prazo e as" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "p2", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "p2/I", some 6⟩, rules := [{ kind := .duty, who := "beneficiário de benefício tributário", what := "atender requisitos de regularidade fiscal e de certidões indicadas", refs := [⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 59, "60", "", none⟩, ⟨BrLaw.S.lei_10.cat, 522, "lei-10522-2002", some 5, "6", "II", some 1⟩, ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 41, "27", "", none⟩], quote := "regularidade quanto ao disposto no art. 60" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 42, "43", "p2/II", some 7⟩, rules := [{ kind := .duty, who := "beneficiário de benefício tributário", what := "não ter sofrido sanções das leis de improbidade ambiental anticorrupção", refs := [⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 13, "12", "I", some 0⟩, ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 13, "12", "II", some 1⟩, ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 13, "12", "III", some 2⟩, ⟨BrLaw.S.lei_9.cat, 605, "lei-9605-1998", some 9, "10", "", none⟩, ⟨BrLaw.S.lei_12.cat, 846, "lei-12846-2013", some 20, "19", "IV", some 3⟩], quote := "inexistência de sanções a que se referem" }] },
@@ -271,22 +271,28 @@ noncomputable def c_lei_14973_2024_44 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "", none⟩, rules := [{ kind := .right, who := "titular de depósitos com cadastro desatualizado", what := "reclamar recursos somente até 30 dias após publicação da Lei", quote := "somente poderão ser reclamados junto às instituições" },
         { kind := .right, who := "titular de conta de depósito desatualizada", what := "reclamar recursos nas instituições depositárias", when := "até 30 dias após publicação da Lei", quote := "somente poderão ser reclamados junto às instituições" },
-        { kind := .right, who := "titular", what := "reclamar recursos não atualizados junto às instituições depositárias", when := "até 30 dias após publicação", quote := "somente poderão ser reclamados junto às" }] },
+        { kind := .right, who := "titular", what := "reclamar recursos não atualizados junto às instituições depositárias", when := "até 30 dias após publicação", quote := "somente poderão ser reclamados junto às" },
+        { kind := .right, who := "titular de recursos", what := "reclamar recursos não atualizados junto às instituições depositárias", when := "até 30 dias da lei", quote := "somente poderão ser reclamados junto" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "p1", some 0⟩, rules := [{ kind := .right, who := "reclamante", what := "obter liberação de recursos se satisfeitas exigências regulamentares do CMN", quote := "condicionada à satisfação, pelo reclamante, das" },
         { kind := .effect, who := "liberação de recursos de contas não atualizadas", what := "condicionar-se à satisfação de exigências da Resolução CMN", quote := "condicionada à satisfação, pelo reclamante, das" },
-        { kind := .effect, who := "titular", what := "condicionar liberação dos recursos ao cumprimento da Resolução CMN 4753", quote := "A liberação dos recursos de que" }] },
+        { kind := .effect, who := "titular", what := "condicionar liberação dos recursos ao cumprimento da Resolução CMN 4753", quote := "A liberação dos recursos de que" },
+        { kind := .effect, who := "liberação dos recursos", what := "condiciona-se à satisfação das exigências da Resolução CMN", quote := "é condicionada à satisfação" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "p2", some 1⟩, rules := [{ kind := .effect, who := "saldos não reclamados remanescentes", what := "passar ao domínio da União e compor receita primária", refs := [⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "", none⟩], quote := "passarão ao domínio da União e serão" },
         { kind := .effect, who := "saldos não reclamados remanescentes", what := "passar ao domínio da União e apropriar-se", when := "decorrido o prazo do caput", refs := [⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "", none⟩], quote := "passarão ao domínio da União e serão" },
-        { kind := .effect, who := "União", what := "transferir saldos não reclamados remanescentes ao domínio da União", refs := [⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "", none⟩], quote := "passarão ao domínio da União e" }] },
+        { kind := .effect, who := "União", what := "transferir saldos não reclamados remanescentes ao domínio da União", refs := [⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "", none⟩], quote := "passarão ao domínio da União e" },
+        { kind := .effect, who := "saldos não reclamados remanescentes", what := "passam ao domínio da União e apropriados pelo Tesouro Nacional", when := "decorrido o prazo do caput", refs := [⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "", none⟩], quote := "passarão ao domínio da União" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "p3", some 2⟩, rules := [{ kind := .duty, who := "Ministério da Fazenda", what := "publicar edital relacionando valores e estipulando prazo de 30 dias", quote := "providenciará a publicação, no Diário Oficial" },
         { kind := .duty, who := "Ministério da Fazenda", what := "publicar edital relacionando valores e estipulando prazo contestação", when := "apropriados os saldos pelo Tesouro Nacional", amt := "30 dias", quote := "Ministério da Fazenda providenciará a publicação," },
-        { kind := .duty, who := "Ministério da Fazenda", what := "publicar edital no DOU para contestação em 30 dias", when := "30 dias contados da publicação", quote := "providenciará a publicação, no Diário" }] },
+        { kind := .duty, who := "Ministério da Fazenda", what := "publicar edital no DOU para contestação em 30 dias", when := "30 dias contados da publicação", quote := "providenciará a publicação, no Diário" },
+        { kind := .duty, who := "Ministério da Fazenda", what := "publicar edital relacionando valores e estipulando 30 dias para contestação", when := "apropriados os saldos pelo Tesouro", quote := "providenciará a publicação, no Diário" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "p4", some 3⟩, rules := [{ kind := .right, who := "titular de depósito", what := "interpor recurso ao CMN com efeito suspensivo em 10 dias", when := "no prazo de 10 dias", quote := "cabe recurso, com efeito suspensivo, no" },
         { kind := .right, who := "interessado", what := "interpor recurso suspensivo ao CMN em 10 dias", when := "em 10 dias", amt := "10 dias", quote := "cabe recurso, com efeito suspensivo, no" },
-        { kind := .right, who := "interessado", what := "interpor recurso suspensivo ao CMN contra indeferimento de contestação", when := "no prazo de 10 dias", quote := "cabe recurso, com efeito suspensivo" }] },
+        { kind := .right, who := "interessado", what := "interpor recurso suspensivo ao CMN contra indeferimento de contestação", when := "no prazo de 10 dias", quote := "cabe recurso, com efeito suspensivo" },
+        { kind := .right, who := "titular", what := "interpor recurso com efeito suspensivo ao CMN", when := "no prazo de 10 dias", quote := "cabe recurso, com efeito suspensivo" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 44, "45", "p5", some 4⟩, rules := [{ kind := .effect, who := "valores recolhidos não contestados", what := "ficarem incorporados em definitivo ao Tesouro Nacional após prazo do edital", quote := "ficarão incorporados de forma definitiva ao Tesouro" },
         { kind := .effect, who := "valores recolhidos não contestados", what := "incorporar de forma definitiva ao Tesouro Nacional", when := "decorrido o prazo do § 3º", quote := "ficarão incorporados de forma definitiva ao Tesouro" },
-        { kind := .effect, who := "Tesouro Nacional", what := "incorporar definitivamente os valores recolhidos não contestados", quote := "ficarão incorporados de forma definitiva ao" }] }] }
+        { kind := .effect, who := "Tesouro Nacional", what := "incorporar definitivamente os valores recolhidos não contestados", quote := "ficarão incorporados de forma definitiva ao" },
+        { kind := .effect, who := "valores recolhidos não contestados", what := "incorporam-se de forma definitiva ao Tesouro Nacional", when := "decorrido prazo do § 3º", quote := "ficarão incorporados de forma definitiva" }] }] }
 
 noncomputable def c_lei_14973_2024_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 973, "lei-14973-2024", some 45, "45", "", none⟩, lo := 0, hi := 5,

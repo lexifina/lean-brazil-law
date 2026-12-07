@@ -150,7 +150,7 @@ noncomputable def c_lei_8852_1994_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 852, "lei-8852-1994", some 0, "1", "I/c", some 3⟩, rules := [{ kind := .definition, who := "vencimento básico", what := "salário básico estipulado para empregados públicos", quote := "o salário básico estipulado em planos" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 852, "lei-8852-1994", some 0, "1", "II", some 4⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma do vencimento básico com vantagens permanentes", quote := "a soma do vencimento básico com" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 852, "lei-8852-1994", some 0, "1", "III", some 5⟩, rules := [{ kind := .definition, who := "remuneração", what := "soma de vencimentos com adicionais individuais e outras vantagens", refs := [⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 68, "62", "", none⟩], quote := "como remuneração, a soma dos vencimentos" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 852, "lei-8852-1994", some 0, "1", "III/a", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 852, "lei-8852-1994", some 0, "1", "III/a", some 6⟩, rules := [{ kind := .exemption, who := "remuneração", what := "diárias não integram a remuneração", quote := "diárias;" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 852, "lei-8852-1994", some 0, "1", "III/b", some 7⟩, rules := [{ kind := .exemption, who := "ajuda de custo ou indenização de transporte", what := "exclusão do conceito de remuneração", quote := "ajuda de custo em razão de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 852, "lei-8852-1994", some 0, "1", "III/c", some 8⟩, rules := [{ kind := .exemption, who := "auxílio-fardamento", what := "exclusão do conceito de remuneração", quote := "auxílio-fardamento" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 852, "lei-8852-1994", some 0, "1", "III/d", some 9⟩, rules := [{ kind := .exemption, who := "gratificação de compensação orgânica", what := "exclusão do conceito de remuneração", quote := "gratificação de compensação orgânica, a que" }] },
@@ -528,7 +528,7 @@ noncomputable def c_lei_8860_1994_2 : Coverage :=
 noncomputable def c_lei_8861_1994_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 861, "lei-8861-1994", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 861, "lei-8861-1994", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 861, "lei-8861-1994", some 1, "2", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "altera dispositivos da Lei nº 8.212 de 1991", refs := [⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 11, "12", "", none⟩, ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 24, "25", "", none⟩], quote := "Os arts. 12 e 25 da" }] }] }
 
 noncomputable def c_lei_8861_1994_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 861, "lei-8861-1994", some 2, "3", "", none⟩, lo := 0, hi := 0,

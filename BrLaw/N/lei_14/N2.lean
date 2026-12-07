@@ -582,7 +582,7 @@ noncomputable def c_lei_14043_2020_3 : Coverage :=
 noncomputable def c_lei_14043_2020_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 4, "5", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 4, "5", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 4, "5", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 4, "5", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 4, "5", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 4, "5", "pu", some 2⟩, rules := [{ kind := .effect, who := "risco de inadimplemento e perdas", what := "ser suportado na proporção de 15% e 85%", refs := [⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 4, "5", "", none⟩], quote := "suportados na mesma proporção da participação" }] }] }
@@ -631,7 +631,7 @@ noncomputable def c_lei_14043_2020_8 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 8, "9", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 8, "9", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "recursos transferidos ao BNDES", what := "remunerar pela taxa média referencial Selic enquanto nas disponibilidades", quote := "taxa média referencial do Sistema Especial" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 8, "9", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "recursos transferidos ao BNDES", what := "remunerar pela taxa de juros de 3,75% ao ano", amt := "3,75% ao ano", quote := "taxa de juros de 3,75%" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 8, "9", "p2", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 8, "9", "p2", some 3⟩, rules := [{ kind := .effect, who := "aporte", what := "não transferir a propriedade dos recursos ao BNDES", refs := [⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 8, "9", "", none⟩], quote := "não transferirá a propriedade dos recursos" }] }] }
 
 noncomputable def c_lei_14043_2020_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 43, "lei-14043-2020", some 9, "10", "", none⟩, lo := 0, hi := 9,

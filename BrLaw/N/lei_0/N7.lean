@@ -282,7 +282,7 @@ noncomputable def c_lei_209_1948_8 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 404, "lei-209-1948", some 8, "9", "", none⟩, rules := [{ kind := .prohibition, who := "devedores", what := "alienar ou gravar quaisquer bens existentes", exc := ["com expresso consentimento dos credores"], when := "enquanto gozarem dos favores aqui previstos", quote := "os devedores não poderão alienar ou gravar" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 404, "lei-209-1948", some 8, "9", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 404, "lei-209-1948", some 8, "9", "p1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 404, "lei-209-1948", some 8, "9", "p1/a", some 1⟩, rules := [{ kind := .exemption, who := "devedores", what := "onerar bens para novos empréstimos ou penhor rural agro-pastoril", quote := "a oneração de bens para garantia" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 404, "lei-209-1948", some 8, "9", "p1/b", some 2⟩, rules := [{ kind := .exemption, who := "devedor", what := "vender bens imóveis com autorização judicial e rateio", quote := "a venda de bens imóveis, autorizada" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 404, "lei-209-1948", some 8, "9", "p1/c", some 3⟩, rules := [{ kind := .exemption, who := "devedor", what := "alienar ou gravar bens não especializados em garantia", refs := [⟨BrLaw.S.lei_0.cat, 404, "lei-209-1948", some 0, "1", "pu", some 0⟩], quote := "os bens não especializados em garantia real" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 404, "lei-209-1948", some 8, "9", "p1/d", some 4⟩, rules := [{ kind := .exemption, who := "devedor", what := "alienar bens sob penhor rural com consentimento", quote := "a alienação de bens gravados die penhor" }] },
@@ -536,7 +536,7 @@ noncomputable def c_lei_217_1948_4 : Coverage :=
 noncomputable def c_lei_217_1948_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "", none⟩, lo := 0, hi := 9,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "", none⟩, rules := [{ kind := .power, who := "Câmara dos Vereadores", what := "exercer o Poder Legislativo", quote := "O Poder Legislativo será exercido pela" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p1", some 0⟩, rules := [{ kind := .right, who := "brasileiros natos", what := "ser elegíveis para a Câmara de Vereadores", cond := ["no exercício dos direitos políticos", "maiores de 21 anos"], amt := "21 anos", quote := "Serão elegíveis para a Câmara os" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p2/a", some 2⟩, rules := [{ kind := .effect, who := "Chefes do Executivo e Ministros", what := "serem inelegíveis até seis meses após cessarem funções", amt := "6 meses", quote := "até seis meses depois de cessadas" }] },
@@ -544,7 +544,7 @@ noncomputable def c_lei_217_1948_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p2/c", some 4⟩, rules := [{ kind := .effect, who := "magistrados e chefes do Ministério Público", what := "serem inelegíveis para a Câmara de Vereadores", quote := "os magistrados, bem como os chefes" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p2/d", some 5⟩, rules := [{ kind := .effect, who := "servidores em função eleitoral temporária", what := "serem inelegíveis até três meses após cessar exercício", amt := "3 meses", quote := "até 3 meses depois de haver" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p2/e", some 6⟩, rules := [{ kind := .effect, who := "parentes do Prefeito até terceiro grau", what := "serem inelegíveis por seis meses após vacância", exc := ["se já tiverem exercido mandato anteriormente"], amt := "6 meses", quote := "parentes consanguíneos e afins, até o" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p2/f", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p2/f", some 7⟩, rules := [{ kind := .prohibition, who := "parentes de autoridades federais e locais", what := "eleger-se para a Câmara dos Vereadores", cond := ["em exercício ou sem desincompatibilização prévia"], quote := "os parente até 3º grau, inclusive" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 5, "6", "p3", some 8⟩, rules := [{ kind := .effect, who := "titulares efetivos ou interinos", what := "submeterem-se às regras de inelegibilidade de cargos", quote := "Os dispositivos do parágrafo precedente aplicar-se-ão" }] }] }
 
 noncomputable def c_lei_217_1948_6 : Coverage :=
@@ -741,7 +741,7 @@ noncomputable def c_lei_217_1948_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 29, "30", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 29, "30", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 29, "30", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 29, "30", "a", some 0⟩, rules := [{ kind := .definition, who := "atos do Prefeito contra a União ou DF", what := "crimes de responsabilidade", quote := "a existência da União ou do" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 29, "30", "b", some 1⟩, rules := [{ kind := .definition, who := "crimes de responsabilidade do Prefeito", what := "atos contra a Constituição ou Lei Orgânica", quote := "Constituição Federal ou a presente Lei" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 29, "30", "c", some 2⟩, rules := [{ kind := .definition, who := "crimes de responsabilidade do Prefeito", what := "atos contra livre exercício de poderes constitucionais", quote := "livre exercício das poderes constitucionais;" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 419, "lei-217-1948", some 29, "30", "d", some 3⟩, rules := [{ kind := .definition, who := "crimes de responsabilidade do Prefeito", what := "atos contra direitos políticos sociais ou individuais", quote := "gôzo ou exercício legal dos direitos" }] },

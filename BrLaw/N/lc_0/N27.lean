@@ -1007,7 +1007,7 @@ noncomputable def c_lc_220_2025_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 219, "lc-220-2025", some 39, "40", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 219, "lc-220-2025", some 39, "40", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 219, "lc-220-2025", some 39, "40", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 219, "lc-220-2025", some 39, "40", "I", some 0⟩, rules := [{ kind := .purpose, who := "União, Estados, DF e Municípios", what := "orientar financiamento para equidade na capacidade de financiamento", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 234, "211", "p1", some 0⟩], quote := "pela construção de equidade na capacidade" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 219, "lc-220-2025", some 39, "40", "II", some 1⟩, rules := [{ kind := .duty, who := "financiamento da educação básica", what := "oferecer padrão mínimo referenciado pelo CAQ", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 234, "211", "p7", some 6⟩], quote := "oferecer padrão mínimo de qualidade, referenciado" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 219, "lc-220-2025", some 39, "40", "III", some 2⟩, rules := [{ kind := .duty, who := "financiamento da educação básica", what := "universalizar acesso à educação básica obrigatória", quote := "universalizar o acesso à educação básica" }] }] }
 

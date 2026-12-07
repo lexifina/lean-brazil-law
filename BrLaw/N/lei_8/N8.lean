@@ -213,7 +213,7 @@ noncomputable def c_lei_8080_1990_9 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 80, "lei-8080-1990", some 9, "9", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 80, "lei-8080-1990", some 9, "9", "I", some 0⟩, rules := [{ kind := .power, who := "Ministério da Saúde", what := "exercer a direção do SUS no âmbito da União", scope := "União", quote := "no âmbito da União, pelo Ministério" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 80, "lei-8080-1990", some 9, "9", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 80, "lei-8080-1990", some 9, "9", "II", some 1⟩, rules := [{ kind := .power, who := "Secretaria de Saúde ou órgão equivalente", what := "exercer a direção do SUS nos Estados e DF", scope := "Estados e DF", quote := "respectiva Secretaria de Saúde ou órgão" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 80, "lei-8080-1990", some 9, "9", "III", some 2⟩, rules := [{ kind := .power, who := "Secretaria Municipal de Saúde ou equivalente", what := "exercer a direção do SUS no âmbito dos Municípios", scope := "Municípios", quote := "pela respectiva Secretaria de Saúde ou" }] }] }
 
 noncomputable def c_lei_8080_1990_10 : Coverage :=

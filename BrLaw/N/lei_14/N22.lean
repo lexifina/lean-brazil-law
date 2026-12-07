@@ -317,7 +317,7 @@ noncomputable def c_lei_14450_2022_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 450, "lei-14450-2022", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 450, "lei-14450-2022", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "poder público", what := "criar Programa Nacional de Navegação de Pacientes", quote := "Esta Lei cria o Programa Nacional" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 450, "lei-14450-2022", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 450, "lei-14450-2022", some 0, "1", "pu", some 0⟩, rules := [{ kind := .definition, who := "navegação", what := "procedimento de acompanhamento dos casos suspeitos ou confirmados", quote := "navegação é o procedimento de acompanhamento" }] }] }
 
 noncomputable def c_lei_14450_2022_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 450, "lei-14450-2022", some 1, "2", "", none⟩, lo := 0, hi := 7,
@@ -466,7 +466,7 @@ noncomputable def c_lei_14455_2022_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 455, "lei-14455-2022", some 1, "2", "p1/II/b", some 6⟩, rules := [{ kind := .effect, who := "saldo de prognósticos esportivos e quota fixa", what := "destinar 1,63% a entidades desportivas cedentes de direitos", amt := "1.63%", quote := "1,63% (um inteiro e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 455, "lei-14455-2022", some 1, "2", "p1/II/c", some 7⟩, rules := [{ kind := .effect, who := "saldo de prognósticos esportivos e quota fixa", what := "destinar até 95% para custeio e manutenção do operador", amt := "até 95%", quote := "95% (noventa e cinco por" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 455, "lei-14455-2022", some 1, "2", "p2", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 455, "lei-14455-2022", some 1, "2", "p2/I", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 455, "lei-14455-2022", some 1, "2", "p2/I", some 9⟩, rules := [{ kind := .duty, who := "FNS", what := "utilizar parcelas exclusivamente em prevenção combate e mitigação da Covid-19", when := "durante a Espin", quote := "de prevenção, de contenção, de combate" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 455, "lei-14455-2022", some 1, "2", "p2/II", some 10⟩, rules := [{ kind := .duty, who := "Embratur", what := "aplicar recursos exclusivamente na mitigação da Covid-19 no turismo", when := "durante Espin decorrente de SARS-CoV-2", quote := "de mitigação dos efeitos de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 455, "lei-14455-2022", some 1, "2", "p3", some 11⟩, rules := [{ kind := .effect, who := "valores dos prêmios não reclamados no prazo prescricional", what := "reverterem-se ao FNS ou à Embratur", quote := "serão revertidos, respectivamente, ao FNS" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 455, "lei-14455-2022", some 1, "2", "p4", some 12⟩, rules := [{ kind := .permission, who := "percentual para custeio e manutenção do agente operador", what := "variar desde que média anual atenda aos percentuais fixados", quote := "poderá variar, desde que a" }] },
@@ -688,7 +688,7 @@ noncomputable def c_lei_14457_2022_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 20, "21", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 20, "21", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 20, "21", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 20, "21", "I", some 0⟩, rules := [{ kind := .permission, who := "empregador e empregado", what := "optar por acordo individual", cond := ["não houver acordo ou convenção coletiva"], quote := "nos casos de empresas ou de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 20, "21", "II", some 1⟩, rules := [{ kind := .permission, who := "empregador e empregado", what := "optar por acordo individual se mais vantajoso que norma coletiva", quote := "se o acordo individual a ser" }] }] }
 
 noncomputable def c_lei_14457_2022_21 : Coverage :=
@@ -747,7 +747,7 @@ noncomputable def c_lei_14457_2022_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 28, "29", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 28, "29", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 28, "29", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 28, "29", "I", some 0⟩, rules := [{ kind := .definition, who := "beneficiárias pessoas naturais", what := "mulheres que exerçam atividade produtiva ou serviços", quote := "mulheres que exerçam alguma atividade produtiva" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 28, "29", "II", some 1⟩, rules := [{ kind := .effect, who := "operações de crédito do SIM Digital", what := "aplicar condições diferenciadas para microempreendedoras individuais do PNMPO", quote := "mulheres, na condição de pessoas naturais" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 28, "29", "p1", some 2⟩, rules := [{ kind := .effect, who := "valor máximo de microcrédito", what := "limitar-se a R$ 2.000,00 ou R$ 5.000,00 conforme o beneficiário", amt := "R$ 2.000,00 a R$ 5.000,00", quote := "corresponderá ao valor máximo de R$" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 28, "29", "p2", some 3⟩, rules := [{ kind := .effect, who := "taxas e prazos de microcrédito", what := "limitar juros a 85% do teto e prazo em até 30 meses", amt := "<= 85% do teto; <= 30 meses", quote := "A taxa de juros máxima será" }] },
@@ -762,7 +762,7 @@ noncomputable def c_lei_14457_2022_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 30, "31", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 30, "31", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 30, "31", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 30, "31", "I", some 0⟩, rules := [{ kind := .purpose, who := "Sistema Nacional de Emprego (Sine)", what := "priorizar mulheres com filhos de até 5 anos", quote := "que tenham filho, enteado ou guarda" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 30, "31", "II", some 1⟩, rules := [{ kind := .duty, who := "Sistema Nacional de Emprego", what := "implementar iniciativas de empregabilidade para mulheres chefes monoparentais", quote := "que sejam chefe de família monoparental" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 457, "lei-14457-2022", some 30, "31", "III", some 2⟩, rules := [{ kind := .duty, who := "Sistema Nacional de Emprego", what := "implementar iniciativas para mulheres com deficiência ou filhos com deficiência", quote := "com deficiência ou com filho com" }] }] }
 

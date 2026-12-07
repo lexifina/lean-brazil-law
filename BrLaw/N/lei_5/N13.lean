@@ -60,8 +60,10 @@ noncomputable def c_lei_5292_1967_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "p1", some 0⟩, rules := [{ kind := .effect, who := "voluntários", what := "ter prioridade de incorporação", quote := "Os voluntários, qualquer que seja" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "p2", some 1⟩, rules := [{ kind := .effect, who := "MFDV com adiamento de incorporação", what := "ter prioridade de incorporação", quote := "Os que tiverem obtido adiamento" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "p1", some 0⟩, rules := [{ kind := .effect, who := "voluntários", what := "ter prioridade de incorporação", quote := "Os voluntários, qualquer que seja" },
+        { kind := .effect, who := "voluntários", what := "ter prioridade de incorporação dentro das RM", cond := ["disponibilidades de MFDV excederem necessidades", "satisfeitas condições de seleção"], quote := "Os voluntários, qualquer que seja o" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "p2", some 1⟩, rules := [{ kind := .effect, who := "MFDV com adiamento de incorporação", what := "ter prioridade de incorporação", quote := "Os que tiverem obtido adiamento" },
+        { kind := .effect, who := "que obtiveram adiamento de incorporação", what := "ter prioridade de incorporação dentro das RM", cond := ["disponibilidades de MFDV excederem necessidades", "satisfeitas condições de seleção"], quote := "Os que tiverem obtido adiamento de" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "p3", some 2⟩, rules := [{ kind := .effect, who := "portadores de CR 3ª categoria ou CDI", what := "ter prioridade de incorporação", quote := "Os portadores do Certificado de" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "pu", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 296, "lei-5292-1967", some 18, "19", "p1", some 4⟩, rules := [], read := false },

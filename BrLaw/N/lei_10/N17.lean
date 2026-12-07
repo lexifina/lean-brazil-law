@@ -510,7 +510,7 @@ noncomputable def c_lei_10406_2002_952 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 952, "944", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 952, "944", "", none⟩, rules := [{ kind := .effect, who := "indenização", what := "medir-se pela extensão do dano", quote := "A indenização mede-se pela extensão" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 952, "944", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 952, "944", "pu", some 0⟩, rules := [{ kind := .power, who := "juiz", what := "reduzir equitativamente a indenização", cond := ["houver excessiva desproporção entre culpa e dano"], quote := "poderá o juiz reduzir, eqüitativamente" }] }] }
 
 noncomputable def c_lei_10406_2002_953 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 953, "945", "", none⟩, lo := 0, hi := 0,
@@ -622,7 +622,7 @@ noncomputable def c_lei_10406_2002_972 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 972, "964", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 972, "964", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 972, "964", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 972, "964", "I", some 0⟩, rules := [{ kind := .right, who := "credor de custas e despesas judiciais", what := "ter privilégio especial sobre coisa arrecadada liquidada", quote := "sobre a coisa arrecadada e liquidada" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 972, "964", "II", some 1⟩, rules := [{ kind := .right, who := "credor por despesas de salvamento", what := "privilégio especial sobre a coisa salvada", quote := "sobre a coisa salvada, o credor" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 972, "964", "III", some 2⟩, rules := [{ kind := .right, who := "credor por benfeitorias necessárias ou úteis", what := "privilégio especial sobre a coisa beneficiada", quote := "sobre a coisa beneficiada, o credor" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 972, "964", "IV", some 3⟩, rules := [{ kind := .right, who := "credor de materiais, dinheiro ou serviços edilícios", what := "privilégio especial sobre prédios e construções respectivos", quote := "sobre os prédios rústicos ou urbanos" }] },

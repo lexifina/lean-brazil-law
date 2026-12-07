@@ -66,7 +66,7 @@ noncomputable def c_lei_11428_2006_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 22, "23", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 22, "23", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 22, "23", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 22, "23", "I", some 0⟩, rules := [{ kind := .permission, who := "órgão ambiental competente", what := "autorizar corte de vegetação secundária em estágio médio", cond := ["necessário a utilidade pública, interesse social ou pesquisa"], scope := "Bioma Mata Atlântica", quote := "em caráter excepcional, quando necessários à" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 22, "23", "III", some 2⟩, rules := [{ kind := .permission, who := "órgão ambiental", what := "autorizar corte ou exploração de vegetação", cond := ["necessários à subsistência do pequeno produtor", "averbada reserva legal se couber"], exc := ["em áreas de preservação permanente"], scope := "Bioma Mata Atlântica", quote := "quando necessários ao pequeno produtor rural" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 22, "23", "IV", some 3⟩, rules := [{ kind := .permission, who := "órgão ambiental", what := "autorizar corte ou exploração de vegetação", scope := "Bioma Mata Atlântica", refs := [⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 30, "31", "p1", some 0⟩, ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 30, "31", "p2", some 1⟩], quote := "nos casos previstos nos §§ 1º" }] }] }
 
@@ -553,11 +553,11 @@ noncomputable def c_lei_11440_2006_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "V", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "I", some 0⟩, rules := [{ kind := .prohibition, who := "servidor do Serviço Exterior Brasileiro", what := "ser promovido", when := "em licença para interesses particulares", quote := "licença para o trato de interesses" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "II", some 1⟩, rules := [{ kind := .prohibition, who := "servidor do Serviço Exterior Brasileiro", what := "ser promovido", when := "em licença por afastamento do cônjuge", quote := "licença por motivo de afastamento do" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "III", some 2⟩, rules := [{ kind := .prohibition, who := "servidor do Serviço Exterior Brasileiro", what := "ser promovido", cond := ["doença não contraída em razão do serviço"], when := "em licença para trato de doença familiar", amt := "superior a 1 ano", quote := "licença para trato de doença em" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "servidor do Serviço Exterior Brasileiro", what := "ser promovido", when := "em licença extraordinária", quote := "licença extraordinária; e" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 9, "10", "V", some 4⟩, rules := [{ kind := .prohibition, who := "servidor do Serviço Exterior Brasileiro", what := "ser promovido", when := "investido em mandato eletivo com afastamento", quote := "investidura em mandato eletivo, cujo exercício" }] }] }
 
 noncomputable def c_lei_11440_2006_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 440, "lei-11440-2006", some 10, "11", "", none⟩, lo := 0, hi := 1,

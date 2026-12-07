@@ -204,8 +204,10 @@ noncomputable def c_lei_7471_1986_15 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "a", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "I", some 1⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Recife", what := "abranger Recife, Camaragibe, Olinda, São Lourenço e Fernando de Noronha", scope := "Recife e municípios vizinhos", quote := "Recife: o respectivo município e os" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "II", some 2⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Barreiros", what := "abranger Barreiros, Rio Formoso, São José, Sirinhaém, Jacuípe, Jundiá e Maragogi", scope := "Barreiros e municípios abrangidos", quote := "Barreiros: o respectivo município e os" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "I", some 1⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Recife", what := "abranger Recife, Camaragibe, Olinda, São Lourenço e Fernando de Noronha", scope := "Recife e municípios vizinhos", quote := "Recife: o respectivo município e os" },
+        { kind := .effect, who := "Junta de Recife", what := "abrange Recife, Camaragibe, Olinda, São Lourenço da Mata e Fernando de Noronha", scope := "6ª Região da Justiça do Trabalho", quote := "Recife: o respectivo município e os" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "II", some 2⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Barreiros", what := "abranger Barreiros, Rio Formoso, São José, Sirinhaém, Jacuípe, Jundiá e Maragogi", scope := "Barreiros e municípios abrangidos", quote := "Barreiros: o respectivo município e os" },
+        { kind := .effect, who := "Junta de Barreiros", what := "abrange Barreiros, Rio Formoso, São José da Coroa Grande, Sirinhaém, Jacuípe, Jundiá, Maragogi", scope := "6ª Região da Justiça do Trabalho", quote := "Barreiros: o respectivo município e os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "III", some 3⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Garanhuns", what := "abranger Garanhuns e municípios especificados", scope := "Garanhuns e municípios abrangidos", quote := "Garanhuns: o respectivo município e os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "IV", some 4⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Petrolina", what := "abranger Petrolina, Afrânio, Araripina, Ouricuri, Santa Maria e Trindade", scope := "Petrolina e municípios abrangidos", quote := "Petrolina: o respectivo município e os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 15, "16", "IV/b", some 5⟩, rules := [] },
@@ -228,7 +230,7 @@ noncomputable def c_lei_7471_1986_18 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 18, "19", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 18, "19", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 18, "19", "I", some 1⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Bacabal", what := "abranger Bacabal e municípios especificados", scope := "Bacabal e municípios abrangidos", quote := "Bacabal: o respectivo município e os" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 18, "19", "II", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 18, "19", "II", some 2⟩, rules := [{ kind := .effect, who := "Junta de Imperatriz", what := "abrange Imperatriz, Açailândia, Amarante do Maranhão, Estreito, João Lisboa, Montes Altos, Porto Franco e Sítio Novo", scope := "7ª Região da Justiça do Trabalho", quote := "Imperatriz: o respectivo município e os" }] }] }
 
 noncomputable def c_lei_7471_1986_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 19, "20", "", none⟩, lo := 0, hi := 0,
@@ -245,11 +247,11 @@ noncomputable def c_lei_7471_1986_21 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "I", some 0⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Cascavel", what := "abranger Cascavel e municípios especificados", scope := "Cascavel e municípios abrangidos", quote := "Cascavel: o respectivo município e os" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "II", some 1⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Foz do Iguaçu", what := "abrange o respectivo município e os municípios listados", scope := "9ª Região da Justiça do Trabalho", quote := "Foz do Iguaçu: o respectivo município" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "III", some 2⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Francisco Beltrão", what := "abranger Francisco Beltrão e municípios especificados", scope := "Francisco Beltrão e municípios abrangidos", quote := "Francisco Beltrão: o respectivo município" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "V", some 4⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Jacarezinho", what := "abranger Jacarezinho e municípios especificados", scope := "Jacarezinho e municípios abrangidos", quote := "Jacarezinho: o respectivo município e os" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "VII", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "VI", some 5⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Paranavaí", what := "abrange o respectivo município e os municípios listados", scope := "9ª Região da Justiça do Trabalho", quote := "Paranavaí: o respectivo município e os" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 21, "22", "VII", some 6⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Umuarama", what := "abrange o respectivo município e os municípios listados", scope := "9ª Região da Justiça do Trabalho", quote := "Umuarama: o respectivo município e os" }] }] }
 
 noncomputable def c_lei_7471_1986_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 22, "23", "", none⟩, lo := 0, hi := 0,
@@ -266,8 +268,9 @@ noncomputable def c_lei_7471_1986_24 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "a", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "I", some 1⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Goiânia", what := "abranger Goiânia e municípios especificados", scope := "Goiânia e municípios abrangidos", quote := "Goiânia: o respectivo município e os" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "I", some 1⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Goiânia", what := "abranger Goiânia e municípios especificados", scope := "Goiânia e municípios abrangidos", quote := "Goiânia: o respectivo município e os" },
+        { kind := .effect, who := "Junta de Conciliação e Julgamento de Goiânia", what := "abrange o respectivo município e os municípios listados", scope := "10ª Região da Justiça do Trabalho", quote := "Goiânia: o respectivo município e os" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "II", some 2⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Araguaína e de Catalão", what := "abrange os respectivos municípios e os listados", scope := "10ª Região da Justiça do Trabalho", quote := "Araguaína: o respectivo município e os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "IV", some 3⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Rio Verde", what := "abranger Rio Verde e municípios especificados", scope := "Rio Verde e municípios abrangidos", quote := "Rio Verde: o respectivo município e os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "IV/b", some 4⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Rondonópolis", what := "abranger Rondonópolis e municípios especificados", scope := "Rondonópolis e municípios abrangidos", quote := "Rondonópolis: o respectivo município e os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 24, "25", "IV/c", some 5⟩, rules := [] },
@@ -294,7 +297,7 @@ noncomputable def c_lei_7471_1986_28 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 28, "29", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 28, "29", "I", some 0⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Joinville", what := "abranger Joinville e municípios especificados", scope := "Joinville e municípios abrangidos", quote := "Joinville: o respectivo município e os" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 28, "29", "II", some 1⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de Mafra", what := "abranger Mafra e municípios especificados", scope := "Mafra e municípios abrangidos", quote := "Mafra: o respectivo município e os" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 28, "29", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 28, "29", "III", some 2⟩, rules := [{ kind := .effect, who := "Junta de Conciliação e Julgamento de São Miguel do Oeste", what := "abrange o respectivo município e os municípios listados", scope := "12ª Região da Justiça do Trabalho", quote := "São Miguel do Oeste: o respectivo" }] }] }
 
 noncomputable def c_lei_7471_1986_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 471, "lei-7471-1986", some 29, "30", "", none⟩, lo := 0, hi := 0,
@@ -492,7 +495,7 @@ noncomputable def c_lei_7479_1986_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 2, "3", "", none⟩, rules := [{ kind := .definition, who := "bombeiro militar", what := "militares do DF integrantes do CBMDF", refs := [⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 1, "2", "", none⟩], quote := "são militares do Distrito Federal e" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 2, "3", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 2, "3", "p1/I", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 2, "3", "p1/I/a", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 2, "3", "p1/I/a", some 10⟩, rules := [{ kind := .definition, who := "bombeiro-militar na ativa", what := "bombeiro-militar de carreira", quote := "os de carreira" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 2, "3", "p1/I/b", some 11⟩, rules := [{ kind := .definition, who := "bombeiro-militar na ativa", what := "bombeiro voluntário durante o prazo a servir", quote := "incluídos no Corpo de Bombeiros, voluntariamente" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 2, "3", "p1/I/c", some 12⟩, rules := [{ kind := .definition, who := "bombeiro-militar na ativa", what := "bombeiro da reserva remunerada convocado para serviço", quote := "convocados ou designados para o serviço" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 2, "3", "p1/I/d", some 13⟩, rules := [{ kind := .definition, who := "bombeiro-militar na ativa", what := "aluno de órgão de formação de bombeiros-militares", quote := "alunos de órgãos de formação de" }] },
@@ -574,8 +577,8 @@ noncomputable def c_lei_7479_1986_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "", none⟩, rules := [{ kind := .effect, who := "círculos hierárquicos e escala", what := "fixar-se nos parágrafos e quadros seguintes", quote := "fixados nos parágrafos e quadro seguintes" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "p1", some 0⟩, rules := [{ kind := .definition, who := "posto", what := "grau hierárquico do oficial conferido por ato do Governador e patente", quote := "Posto é o grau hierárquico" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "p2", some 1⟩, rules := [{ kind := .definition, who := "graduação", what := "grau hierárquico da praça conferido pelo Comandante-Geral da Corporação", quote := "Graduação é o grau hierárquico" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "p3", some 2⟩, rules := [{ kind := .definition, who := "praças especiais", what := "aspirantes-a-oficial BM e alunos do CFO", quote := "aspirantes-a-oficial BM e os alunos do" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "p4", some 3⟩, rules := [{ kind := .effect, who := "graus inicial e final de Quadros", what := "fixar-se separadamente para cada quadro", quote := "fixados, separadamente, para cada caso" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 479, "lei-7479-1986", some 14, "15", "p5", some 4⟩, rules := [{ kind := .duty, who := "bombeiro militar inativo", what := "observar abreviaturas de sua situação ao usar graduação", quote := "deverá observar as abreviaturas respectivas de" }] }] }

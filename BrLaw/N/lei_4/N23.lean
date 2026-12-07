@@ -97,7 +97,8 @@ noncomputable def c_lei_4502_1964_7 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 7, "8", "I", some 0⟩, rules := [{ kind := .exemption, who := "produtos estrangeiros importados por entes públicos imunes", what := "isentar do imposto nos limites do imposto de importação", quote := "importados pela União, Estados, Distrito Federal" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 7, "8", "II", some 1⟩, rules := [{ kind := .exemption, who := "produtos estrangeiros importados por missões diplomáticas", what := "isentar do imposto nos limites do imposto de importação", quote := "importados por missões diplomáticas e representações" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 7, "8", "III", some 2⟩, rules := [{ kind := .exemption, who := "bagagem de passageiros e imigrantes", what := "isentar do imposto nos limites do imposto de importação", quote := "constituírem a bagagem de passageiros e" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 7, "8", "V", some 3⟩, rules := [{ kind := .exemption, who := "produtos importados por sociedades de economia mista", what := "isentar nos termos expressos das leis pertinentes", quote := "importados pelas sociedades de economia mista, nos" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 7, "8", "V", some 3⟩, rules := [{ kind := .exemption, who := "produtos importados por sociedades de economia mista", what := "isentar nos termos expressos das leis pertinentes", quote := "importados pelas sociedades de economia mista, nos" },
+        { kind := .exemption, who := "produtos estrangeiros", what := "são isentos do imposto de consumo", quote := "importados pelas sociedades de economia mista" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 7, "8", "V", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 7, "8", "VI", some 5⟩, rules := [{ kind := .exemption, who := "produtos importados sob regime de drawback", what := "isentar nos limites aplicáveis ao imposto de importação", quote := "importados sob o regime de draw - back." }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 7, "8", "pu", some 6⟩, rules := [{ kind := .duty, who := "repartição ou funcionário aduaneiro", what := "entregar via visada da declaração de bagagem ao passageiro", quote := "será entregue ao passageiros ou integrante" }] }] }
@@ -108,7 +109,7 @@ noncomputable def c_lei_4502_1964_8 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 8, "9", "", none⟩, rules := [{ kind := .definition, who := "isenções do imposto", what := "referem-se ao produto e não ao produtor ou adquirente", exc := ["disposição expressa de lei"], quote := "isenções do impôsto se referem ao produto" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 8, "9", "p1", some 0⟩, rules := [{ kind := .effect, who := "responsável por desvio", what := "sujeitar ao imposto e penalidade por destinação diversa do produto", quote := "ficará o responsável pelo fato sujeito ao" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 8, "9", "p2", some 1⟩, rules := [{ kind := .permission, who := "sujeito passivo", what := "recolher tributo sem multa antes de mudar destinação após um ano", exc := ["comprovado intuito de fraude"], when := "após 1 ano do fato gerador", quote := "poderá o tributo ser recolhido sem multa" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 8, "9", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 8, "9", "p3", some 2⟩, rules := [{ kind := .effect, who := "isenções concedidas a empresas", what := "restringem-se a produtos para uso próprio", quote := "se restringem aos produtos por elas" }] }] }
 
 noncomputable def c_lei_4502_1964_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 9, "10", "", none⟩, lo := 0, hi := 3,
@@ -453,7 +454,7 @@ noncomputable def c_lei_4502_1964_60 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 60, "60", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 60, "60", "", none⟩, rules := [{ kind := .prohibition, who := "transportadores", what := "aceitar despachos ou transportar sem documentos", quote := "não poderão aceitar despachos ou" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 60, "60", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 60, "60", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "transportadores", what := "transportar produtos em desacordo ou com dados incompletos", quote := "A proibição estende-se aos casos" }] }] }
 
 noncomputable def c_lei_4502_1964_61 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 61, "61", "", none⟩, lo := 0, hi := 1,
@@ -813,9 +814,9 @@ noncomputable def c_lei_4502_1964_113 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "V/a", some 5⟩, rules := [{ kind := .power, who := "órgãos regionais do DRI", what := "Julgar em primeira instância processos fiscais e consultas", exc := ["falta pagamento despacho mercadoria estrangeira"], quote := "em primeira instância, através de seus órgãos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "V/b", some 6⟩, rules := [{ kind := .power, who := "órgão central do DRI", what := "Julgar em única instância consultas formuladas por órgãos centrais", quote := "em única instância, através de seu órgão" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "V/c", some 7⟩, rules := [{ kind := .power, who := "órgão central do DRI", what := "Julgar em última instância consultas julgadas em primeira", quote := "em segunda e última instância através de" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "p1", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "p2", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "p3", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "p1", some 8⟩, rules := [{ kind := .power, who := "regulamento", what := "fixar competência para preparo dos processos", quote := "preparo dos processos referidos no inciso" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "p2", some 9⟩, rules := [{ kind := .establishment, who := "Departamento de Rendas Internas", what := "contar com Delegacias e Inspetorias regionais e seccionais", quote := "contará, para o exercício de suas" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 113, "111", "p3", some 10⟩, rules := [{ kind := .effect, who := "serviços de competência do DRI", what := "passar a integrar o DRI conforme instalação dos órgãos", quote := "passarão a integrar o Departamento de" }] }] }
 
 noncomputable def c_lei_4502_1964_114 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 512, "lei-4502-1964", some 114, "112", "", none⟩, lo := 0, hi := 0,

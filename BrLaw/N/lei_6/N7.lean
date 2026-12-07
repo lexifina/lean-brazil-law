@@ -485,13 +485,15 @@ noncomputable def c_lei_6078_1974_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "VII", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "VII/a", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "VII/b", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p1", some 9⟩, rules := [{ kind := .effect, who := "ocupantes dos cargos transformados ou transpostos", what := "cessar pagamento das vantagens especificadas no artigo 2º", when := "vigência dos Atos de transformação ou transposição", quote := "cessará, para os respectivos ocupantes, o pagamento" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p2", some 10⟩, rules := [{ kind := .effect, who := "funcionários do Quadro Permanente do TRT 3ª", what := "aplicar absorção de vantagens à medida da transformação de cargos", refs := [⟨BrLaw.S.lei_4.cat, 352, "lei-4345-1964", some 9, "10", "", none⟩], quote := "Aplica-se o disposto neste artigo aos funcionários" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p1", some 9⟩, rules := [{ kind := .effect, who := "ocupantes dos cargos transformados ou transpostos", what := "cessar pagamento das vantagens especificadas no artigo 2º", when := "vigência dos Atos de transformação ou transposição", quote := "cessará, para os respectivos ocupantes, o pagamento" },
+        { kind := .effect, who := "ocupantes de cargos transpostos", what := "cessa o pagamento das vantagens especificadas", when := "vigência dos Atos de transformação ou transposição", quote := "cessará, para os respectivos ocupantes, o" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p2", some 10⟩, rules := [{ kind := .effect, who := "funcionários do Quadro Permanente do TRT 3ª", what := "aplicar absorção de vantagens à medida da transformação de cargos", refs := [⟨BrLaw.S.lei_4.cat, 352, "lei-4345-1964", some 9, "10", "", none⟩], quote := "Aplica-se o disposto neste artigo aos funcionários" },
+        { kind := .effect, who := "funcionários do Quadro Permanente", what := "aplica absorção de vantagens e calcula adicional", refs := [⟨BrLaw.S.lei_4.cat, 352, "lei-4345-1964", some 9, "10", "", none⟩], quote := "Aplica-se o disposto neste artigo aos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p1", some 11⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p2", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p3", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p4", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "pu", some 15⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p3", some 13⟩, rules := [{ kind := .procedure, who := "revisão de proventos", what := "depende de recursos e transposição dos ativos", quote := "A revisão dependerá da existência de recursos" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "p4", some 14⟩, rules := [{ kind := .commencement, who := "novos valores dos proventos", what := "devidos a partir da publicação do ato", when := "publicação do ato de revisão", quote := "serão devidos a partir da publicação do" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "pu", some 15⟩, rules := [{ kind := .power, who := "Tribunal Regional do Trabalho da 3ª Região", what := "cria funções do Grupo Direção e Assistência", refs := [⟨BrLaw.S.lc_0.cat, 9, "lc-10-1971", some 4, "5", "", none⟩, ⟨BrLaw.S.lei_6.cat, 78, "lei-6078-1974", some 0, "1", "", none⟩], quote := "As funções integrantes do Grupo - Direção" }] }] }
 
 noncomputable def c_lei_6079_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 79, "lei-6079-1974", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -549,7 +551,7 @@ noncomputable def c_lei_6080_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 80, "lei-6080-1974", some 0, "1", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 80, "lei-6080-1974", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 80, "lei-6080-1974", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 80, "lei-6080-1974", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "cargos de Atividades de Apoio Judiciário", what := "correspondem aos níveis e vencimentos da tabela", quote := "Grupo-Atividades de Apoio Judiciário TRT-7ª" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 80, "lei-6080-1974", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "cargos do Grupo-Serviços Auxiliares", what := "corresponder aos vencimentos fixados por nível", quote := "Grupos-Serviços Auxiliares TRT-7ª - SA-6" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 80, "lei-6080-1974", some 0, "1", "III", some 2⟩, rules := [{ kind := .effect, who := "cargos do Grupo-Serviços de Transporte Oficial e Portaria", what := "corresponder aos vencimentos fixados por nível", quote := "Grupo-Serviços de Transporte Oficial e Portaria" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 80, "lei-6080-1974", some 0, "1", "IV", some 3⟩, rules := [{ kind := .effect, who := "cargos do Grupo-Artesanato", what := "corresponder aos vencimentos fixados por nível", quote := "Grupo-Artesanato TRT-7ª - ART-5" }] },
@@ -678,7 +680,7 @@ noncomputable def c_lei_6082_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 82, "lei-6082-1974", some 0, "1", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 82, "lei-6082-1974", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 82, "lei-6082-1974", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 82, "lei-6082-1974", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "cargos do Grupo Atividades de Apoio Judiciário", what := "corresponder aos vencimentos fixados para os níveis TRE-AJ", quote := "Grupo - Atividades de Apoio Judiciário" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 82, "lei-6082-1974", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "cargos do Grupo-Serviços Auxiliares", what := "corresponder aos vencimentos fixados por nível", quote := "Grupo - Serviços Auxiliares TRE-SA-6" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 82, "lei-6082-1974", some 0, "1", "III", some 2⟩, rules := [{ kind := .effect, who := "cargos do Grupo-Serviços de Transporte Oficial e Portaria", what := "corresponder aos vencimentos fixados por nível", quote := "Grupo - Serviços de Transporte Oficial" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 82, "lei-6082-1974", some 0, "1", "IV", some 3⟩, rules := [{ kind := .effect, who := "cargos do Grupo-Artesanato", what := "corresponder aos vencimentos fixados por nível", quote := "Grupo - Artesanato TRE-ART-5" }] },

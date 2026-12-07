@@ -508,7 +508,7 @@ noncomputable def c_lei_13189_2015_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 189, "lei-13189-2015", some 7, "8", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 189, "lei-13189-2015", some 7, "8", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 189, "lei-13189-2015", some 7, "8", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 189, "lei-13189-2015", some 7, "8", "I", some 0⟩, rules := [{ kind := .effect, who := "empresa", what := "ser excluída do PSE e impedida de readesão", cond := ["descumprir acordo coletivo ou normas"], quote := "descumprir os termos do acordo coletivo" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 189, "lei-13189-2015", some 7, "8", "II", some 1⟩, rules := [{ kind := .penalty, who := "empresa que cometer fraude", what := "ser excluída do PSE e impedida de reingressar", quote := "cometer fraude no âmbito do PSE," }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 189, "lei-13189-2015", some 7, "8", "III", some 2⟩, rules := [{ kind := .penalty, who := "empresa condenada por escravidão ou trabalho infantil", what := "ser excluída do PSE e impedida de reingressar", quote := "for condenada por decisão judicial transitada" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 189, "lei-13189-2015", some 7, "8", "p1", some 3⟩, rules := [{ kind := .penalty, who := "empresa descumpridora ou fraudulenta", what := "restituir FAT com multa de 100% ou dobro", amt := "100% ou 200% em fraude", quote := "fica obrigada a restituir ao FAT" }] },

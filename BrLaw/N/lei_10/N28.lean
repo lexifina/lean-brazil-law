@@ -40,7 +40,7 @@ noncomputable def c_lei_10435_2002_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 435, "lei-10435-2002", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 435, "lei-10435-2002", some 2, "3", "", none⟩, rules := [{ kind := .procedure, who := "Universidade Federal de Itajubá", what := "organizar estrutura e funcionamento observando indissociabilidade entre ensino, pesquisa e extensão", quote := "organizará sua estrutura e forma de funcionamento" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 435, "lei-10435-2002", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 435, "lei-10435-2002", some 2, "3", "pu", some 0⟩, rules := [{ kind := .effect, who := "Universidade Federal de Itajubá", what := "regência pelo estatuto da antiga Escola Federal", exc := ["aprovado estatuto e regimento geral"], quote := "será regida pelo estatuto e regimento geral" }] }] }
 
 noncomputable def c_lei_10435_2002_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 435, "lei-10435-2002", some 3, "4", "", none⟩, lo := 0, hi := 1,
@@ -428,7 +428,7 @@ noncomputable def c_lei_10438_2002_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "", none⟩, lo := 0, hi := 18,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "I", some 0⟩, rules := [{ kind := .duty, who := "Aneel", what := "fixar áreas com atendimento sem ônus para o solicitante", quote := "áreas, progressivamente crescentes, em torno" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "II", some 1⟩, rules := [{ kind := .duty, who := "ANEEL", what := "fixar áreas com atendimento diferível sem ônus", quote := "áreas, progressivamente decrescentes, no interior" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "p1", some 2⟩, rules := [{ kind := .effect, who := "concessionária ou permissionária", what := "custear nova ligação ou aumento de carga fora dos incisos I e II", refs := [⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "I", some 0⟩, ⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "II", some 1⟩], quote := "será realizado à custa da concessionária" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 438, "lei-10438-2002", some 15, "14", "p2", some 3⟩, rules := [{ kind := .permission, who := "consumidor de qualquer classe", what := "contribuir para atendimento compensando diferença de custo", quote := "É facultado ao consumidor de qualquer classe" }] },
@@ -616,7 +616,7 @@ noncomputable def c_lei_10446_2002_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 446, "lei-10446-2002", some 0, "1", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 446, "lei-10446-2002", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 446, "lei-10446-2002", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 446, "lei-10446-2002", some 0, "1", "I", some 0⟩, rules := [{ kind := .power, who := "Departamento de Polícia Federal", what := "investigar sequestro, cárcere privado e extorsão mediante sequestro", cond := ["repercussão interestadual ou internacional", "agente motivado politicamente ou função pública da vítima"], refs := [⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 155, "148", "", none⟩, ⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 169, "159", "", none⟩], quote := "seqüestro, cárcere privado e extorsão" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 446, "lei-10446-2002", some 0, "1", "II", some 1⟩, rules := [{ kind := .power, who := "Departamento de Polícia Federal", what := "proceder à investigação de formação de cartel", cond := ["repercussão interestadual ou internacional"], refs := [⟨BrLaw.S.lei_8.cat, 137, "lei-8137-1990", some 3, "4", "", none⟩], quote := "formação de cartel (incisos I" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 446, "lei-10446-2002", some 0, "1", "III", some 2⟩, rules := [{ kind := .power, who := "Departamento de Polícia Federal", what := "proceder à investigação de violação a direitos humanos prevista em tratados internacionais", cond := ["repercussão interestadual ou internacional"], quote := "relativas à violação a direitos humanos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 446, "lei-10446-2002", some 0, "1", "IV", some 3⟩, rules := [{ kind := .power, who := "Departamento de Polícia Federal", what := "proceder à investigação de furto, roubo ou receptação de cargas interestaduais", cond := ["repercussão interestadual", "indícios de quadrilha em múltiplos Estados"], quote := "furto, roubo ou receptação de cargas" }] },
@@ -739,8 +739,8 @@ noncomputable def c_lei_10451_2002_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "I", some 0⟩, rules := [{ kind := .permission, who := "beneficiário importador ou adquirente", what := "transferir produtos pelo valor de aquisição sem pagar impostos", cond := ["após quatro anos do registro da DI ou NF"], quote := "para qualquer pessoa e a qualquer" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "II", some 1⟩, rules := [{ kind := .permission, who := "beneficiário importador ou adquirente", what := "transferir produtos sem impostos a qualquer tempo", cond := ["adquirente atende condições legais", "transferência aprovada pela RFB"], refs := [⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 9, "10", "", none⟩], quote := "a qualquer tempo e qualquer título" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "p1", some 2⟩, rules := [{ kind := .penalty, who := "beneficiário importador ou adquirente", what := "recolher impostos não pagos acrescidos de juros e multa", cond := ["transferência sem observância dos incisos I e II"], refs := [⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "I", some 0⟩, ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "II", some 1⟩], quote := "sujeitarão o beneficiário importador ou adquirente" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "p2", some 3⟩, rules := [{ kind := .effect, who := "adquirente do produto", what := "responder solidariamente pelos impostos e acréscimos legais", cond := ["descumpridas condições de transferência legal"], refs := [⟨BrLaw.S.lei_10.cat, 451, "lei-10451-2002", some 10, "11", "p1", some 2⟩], quote := "é responsável solidário pelo pagamento" }] }] }
 

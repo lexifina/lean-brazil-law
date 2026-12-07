@@ -94,11 +94,11 @@ noncomputable def c_lei_2308_1954_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "I", some 0⟩, rules := [{ kind := .effect, who := "imposto único", what := "alíquota fixa por kwh de luz", amt := "Cr$ 0,20 por kwh", quote := "Cr$ 0,20 (vinte centavos) por" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "II", some 1⟩, rules := [{ kind := .effect, who := "imposto único", what := "alíquota fixa por kwh de força", amt := "Cr$ 0,10 por kwh", quote := "0,10 (dez centavos) por kwh" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "III", some 2⟩, rules := [{ kind := .effect, who := "imposto único", what := "alíquota percentual sobre consumo a forfait", amt := "5%", quote := "5% (cinco por cento) sôbre" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p1", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p1", some 3⟩, rules := [{ kind := .effect, who := "indústria", what := "pagar impôsto reduzido conforme custo da energia", quote := "Se, no cômputo do custo" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p2", some 4⟩, rules := [{ kind := .duty, who := "União", what := "restituir valores recolhidos indevidamente no ano anterior", quote := "restituirá às emprêsas beneficiadas pelas disposições" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p3", some 5⟩, rules := [{ kind := .procedure, who := "fornecedoras de energia", what := "arrecadar e recolher imposto em guia própria", when := "até 20 dias do mês subsequente", quote := "será arrecadado na conta que as" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p4", some 6⟩, rules := [{ kind := .duty, who := "fornecedoras de energia", what := "escriturar dados do imposto em livros fiscais próprios", quote := "Nos livros fiscais próprios, serão escriturados" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p5", some 14⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p5", some 14⟩, rules := [{ kind := .exemption, who := "beneficiários listados", what := "isentar do pagamento do impôsto único", quote := "Estão isentos do pagamento do" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p5/i", some 15⟩, rules := [{ kind := .exemption, who := "consumidores industriais", what := "isenção do imposto único de energia", quote := "os consumidores industriais" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p6", some 16⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_2.cat, 317, "lei-2308-1954", some 3, "4", "p6/a", some 17⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa igual ao imposto devido não recolhido", amt := "no mínimo Cr$ 10.000,00", quote := "importância igual ao impôsto não recolhido" }] },
@@ -171,13 +171,13 @@ noncomputable def c_lei_2313_1954_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "contrato de depósito regular e voluntário", what := "extinguir-se no prazo legal de 25 anos", amt := "25 anos", quote := "extinguem-se no prazo de 25" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 0, "1", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 0, "1", "p1", some 0⟩, rules := [{ kind := .effect, who := "Tesouro Nacional", what := "recolhem-se bens ao Tesouro e incorporam-se ao patrimônio nacional", exc := ["reclamados pelos proprietários"], when := "5 anos do recolhimento", quote := "serão recolhidos ao Tesouro Nacional" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 0, "1", "p2", some 1⟩, rules := [{ kind := .duty, who := "depositários", what := "publicar recolhimento no Diário Oficial e imprensa local", amt := "pelo menos 3 vezes", quote := "depositários dêle darão conhecimento aos interessados" }] }] }
 
 noncomputable def c_lei_2313_1954_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 1, "2", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "Tesouro Nacional", what := "recolhem-se créditos e transferem-se ao patrimônio nacional", exc := ["reclamados pelos credores"], when := "não reclamados por 25 anos", refs := [⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 0, "1", "p2", some 1⟩], quote := "serão recolhidos, observado o dispôsto" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 1, "2", "p1", some 0⟩, rules := [{ kind := .exemption, who := "depósitos populares e prazos prescricionais menores", what := "excluir da transferência compulsória ao patrimônio nacional", amt := "25 anos", quote := "Excetuam-se do dispôsto nêste artigo" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 1, "2", "p2", some 1⟩, rules := [{ kind := .definition, who := "reclamação dos créditos e movimentação das contas", what := "apresentação de caderneta ou qualquer ato idôneo", quote := "Valerá como reclamação dos créditos e" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 322, "lei-2313-1954", some 1, "2", "p3", some 2⟩, rules := [{ kind := .effect, who := "prazos prescricionais legais", what := "suspender em tempo de guerra para militares", quote := "Suspendem-se os prazos acima estipulados" }] }] }

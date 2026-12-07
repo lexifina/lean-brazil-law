@@ -223,7 +223,7 @@ noncomputable def c_lei_13833_2019_6 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 833, "lei-13833-2019", some 6, "7", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 833, "lei-13833-2019", some 6, "7", "I", some 0⟩, rules := [{ kind := .revocation, who := "lei", what := "revoga parágrafo único do art. 6º", quote := "parágrafo único do art. 6º" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 833, "lei-13833-2019", some 6, "7", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 833, "lei-13833-2019", some 6, "7", "II", some 1⟩, rules := [{ kind := .revocation, who := "ato normativo", what := "revoga art. 62 da Lei nº 8.934/1994", quote := "art. 62." }] }] }
 
 noncomputable def c_lei_13833_2019_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 833, "lei-13833-2019", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -519,7 +519,7 @@ noncomputable def c_lei_13846_2019_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 0, "1", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 0, "1", "I", some 0⟩, rules := [{ kind := .establishment, who := "INSS", what := "institui o Programa Especial para Análise de Benefícios", quote := "o Programa Especial para Análise de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 0, "1", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 0, "1", "II/a", some 2⟩, rules := [{ kind := .establishment, who := "INSS", what := "inclui no Programa de Revisão benefícios sem perícia mantidos há mais de 6 meses", scope := "INSS", quote := "os benefícios por incapacidade mantidos sem perícia" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 0, "1", "II/b", some 3⟩, rules := [{ kind := .establishment, who := "INSS", what := "inclui no Programa de Revisão outros benefícios previdenciários assistenciais trabalhistas tributários", scope := "INSS", quote := "outros benefícios de natureza previdenciária, assistencial" }] },

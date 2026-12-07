@@ -6,6 +6,7 @@ import BrLaw.S.lei_11
 import BrLaw.S.lei_12
 import BrLaw.S.lei_13
 import BrLaw.S.lei_8
+import BrLaw.S.lei_9
 
 namespace BrLaw.N.lei_13.N43
 open BrLaw
@@ -708,17 +709,17 @@ noncomputable def c_lei_13681_2018_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p4", some 12⟩, rules := [{ kind := .effect, who := "servidores e militares optantes", what := "aplicar o parágrafo único do art. 10", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "I", some 0⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "II", some 1⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "III", some 2⟩, ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 86, "85", "", none⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 35, "31", "", none⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu", some 3⟩], quote := "Aplica-se aos servidores e aos militares" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p5", some 13⟩, rules := [{ kind := .commencement, who := "efeitos remuneratórios dos incisos I a V", what := "aplicar a partir da publicação do deferimento", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "I", some 0⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "II", some 1⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "III", some 2⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "IV", some 3⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "V", some 4⟩, ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 87, "86", "", none⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 35, "31", "", none⟩], quote := "será aplicado a partir da data de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6", some 14⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/I", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/II", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/III", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/IV", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/V", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/VI", some 20⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/VII", some 21⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/VIII", some 22⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/IX", some 23⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/X", some 24⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/XI", some 25⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/I", some 15⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar parcelas remuneratórias do PGPE aos servidores do inciso V", exc := ["parcelas remuneratórias estabelecidas na Constituição"], quote := "parcelas integrantes da estrutura remuneratória do Plano Geral" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/II", some 16⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar parcelas remuneratórias do PCC-Ext aos servidores do inciso V", exc := ["parcelas remuneratórias estabelecidas na Constituição"], quote := "parcelas integrantes da estrutura remuneratória do Plano de Classificação" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/III", some 17⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar vantagem pessoal transitória da Lei 9.527/1997", exc := ["parcelas remuneratórias estabelecidas na Constituição"], refs := [⟨BrLaw.S.lei_9.cat, 527, "lei-9527-1997", some 1, "2", "p1", some 0⟩], quote := "vantagem pessoal transitória prevista no § 1º" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/IV", some 18⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar vantagem pessoal do Parecer FC-3", exc := ["parcelas remuneratórias estabelecidas na Constituição"], quote := "vantagem pessoal decorrente da aplicação" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/V", some 19⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar vantagens pessoais e VPNIs de qualquer origem aos optantes", exc := ["parcelas constitucionais", "vantagem do art. 15, § 1º"], refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 17, "15", "p1", some 0⟩], quote := "vantagens pessoais e Vantagens Pessoais Nominalmente" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/VI", some 20⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar diferenças individuais e resíduos aos optantes do inciso V", exc := ["parcelas remuneratórias estabelecidas na Constituição"], quote := "diferenças individuais e resíduos de qualquer" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/VII", some 21⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar valores incorporados por exercício de função ou comissão", exc := ["parcelas remuneratórias estabelecidas na Constituição"], quote := "valores incorporados à remuneração decorrentes" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/VIII", some 22⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar valores incorporados referentes a quintos ou décimos", exc := ["parcelas remuneratórias estabelecidas na Constituição"], quote := "valores incorporados à remuneração referentes a quintos" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/IX", some 23⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar adicionais por tempo de serviço ou anuênios", exc := ["parcelas remuneratórias estabelecidas na Constituição"], quote := "valores incorporados à remuneração a título" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/X", some 24⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar abonos aos servidores e pensionistas referidos", exc := ["parcelas constitucionais", "abonos do art. 40, § 19, CF"], refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p19", some 39⟩], quote := "abonos, ressalvados aqueles previstos" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p6/XI", some 25⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar valores a título de representação aos servidores referidos", exc := ["parcelas remuneratórias estabelecidas na Constituição"], quote := "valores pagos como representação" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p7", some 26⟩, rules := [{ kind := .effect, who := "estrutura da Carreira de magistério", what := "passar a vigorar conforme os Anexos II-A e II-B", when := "a partir de 1º de janeiro de 2025", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "III", some 2⟩], quote := "passa a ser a constante do Anexo" }] }] }
 
 noncomputable def c_lei_13681_2018_3 : Coverage :=
@@ -777,36 +778,36 @@ noncomputable def c_lei_13681_2018_8 : Coverage :=
 noncomputable def c_lei_13681_2018_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "", none⟩, lo := 0, hi := 9,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "", none⟩, rules := [{ kind := .effect, who := "servidor do PCC-Ext", what := "desenvolvimento na carreira por meio de progressão e promoção", quote := "O desenvolvimento do servidor do PCC-Ext" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p1", some 0⟩, rules := [{ kind := .definition, who := "progressão e promoção", what := "passagem de padrão na mesma classe ou classe superior", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "", none⟩], quote := "Para fins do disposto no caput" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p2/II", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "servidor do PCC-Ext", what := "cumprir interstício mínimo de 12 meses em cada padrão", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p1/IV", some 9⟩], quote := "cumprimento de interstício mínimo de 12" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "servidor do PCC-Ext", what := "atingir 70% na avaliação para progressão e 80% para promoção", quote := "avaliação de desempenho com resultado igual" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p3", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p3/I", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p3/II", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p4", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p5", some 8⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p3/I", some 5⟩, rules := [{ kind := .procedure, who := "órgão competente", what := "contar interstício em dias descontando afastamentos remunerados não efetivos", quote := "os afastamentos remunerados que não forem" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p3/II", some 6⟩, rules := [{ kind := .procedure, who := "órgão competente", what := "contar interstício em dias descontando afastamentos sem remuneração", quote := "os afastamentos sem remuneração." }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p4", some 7⟩, rules := [{ kind := .power, who := "chefia imediata", what := "realizar avaliação de desempenho utilizável para gratificação", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p2/II", some 3⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "II", some 1⟩], quote := "A avaliação de desempenho de que" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 9, "9", "p5", some 8⟩, rules := [{ kind := .exemption, who := "servidores no último padrão da última classe", what := "não aplicação das regras de progressão e promoção", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 2, "3", "p1/IV", some 9⟩], quote := "O disposto neste artigo não se" }] }] }
 
 noncomputable def c_lei_13681_2018_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "", none⟩, lo := 0, hi := 15,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "I", some 0⟩, rules := [{ kind := .effect, who := "estrutura remuneratória do PCC-Ext", what := "é composta por Vencimento Básico", quote := "Vencimento Básico, conforme valores estabelecidos" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "II", some 1⟩, rules := [{ kind := .effect, who := "estrutura remuneratória do PCC-Ext", what := "é composta por GDExt", quote := "Gratificação de Desempenho do Plano de" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "III", some 2⟩, rules := [{ kind := .effect, who := "estrutura remuneratória do PCC-Ext", what := "é composta por GEAAPCC-Ext para nível auxiliar", quote := "Gratificação Específica de Atividades Auxiliares" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/II", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/III", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/IV", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/V", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/I", some 4⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de vantagens pessoais e VPNIs", exc := ["§ 1º do art. 15"], when := "a partir de 1º de janeiro de 2014", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 17, "15", "p1", some 0⟩], quote := "vantagens pessoais e Vantagens Pessoais" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/II", some 5⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de diferenças individuais e resíduos", when := "a partir de 1º de janeiro de 2014", quote := "diferenças individuais e resíduos, de qualquer" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/III", some 6⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de valores de comissão incorporados", when := "a partir de 1º de janeiro de 2014", quote := "valores incorporados à remuneração decorrentes" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/IV", some 7⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de quintos ou décimos incorporados", when := "a partir de 1º de janeiro de 2014", quote := "valores incorporados à remuneração referentes a quintos" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/V", some 8⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de adicional de tempo de serviço", when := "a partir de 1º de janeiro de 2014", quote := "valores incorporados à remuneração referentes a adicional" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/VI", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/VII", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/VIII", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/IX", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/X", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/XI", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/VII", some 10⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de valores de representação", when := "a partir de 1º de janeiro de 2014", quote := "valores pagos como representação" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/VIII", some 11⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de adicionais insalubres, perigosos ou penosos", when := "a partir de 1º de janeiro de 2014", quote := "adicional pelo exercício de atividades insalubres" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/IX", some 12⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de adicional noturno", when := "a partir de 1º de janeiro de 2014", quote := "adicional noturno" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/X", some 13⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de adicional de serviço extraordinário", when := "a partir de 1º de janeiro de 2014", quote := "adicional pela prestação de serviço extraordinário" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "pu/XI", some 14⟩, rules := [{ kind := .effect, who := "servidor ingressante no quadro em extinção", what := "sujeita-se à supressão de outras gratificações e adicionais", exc := ["incisos I, II e III do caput"], when := "a partir de 1º de janeiro de 2014", refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "I", some 0⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "II", some 1⟩, ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 10, "10", "III", some 2⟩], quote := "outras gratificações e adicionais, de qualquer" }] }] }
 
 noncomputable def c_lei_13681_2018_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 11, "11", "", none⟩, lo := 0, hi := 12,
@@ -1010,9 +1011,9 @@ noncomputable def c_lei_13681_2018_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "", none⟩, rules := [{ kind := .prohibition, who := "União", what := "pagar valores referentes a períodos anteriores à publicação", quote := "Vedado o pagamento, a qualquer título, de" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "I", some 0⟩, rules := [{ kind := .right, who := "aposentados, reformados, militares da reserva e pensionistas indicados", what := "alcançados pelas Emendas Constitucionais 60, 79 e 98", exc := ["pagamento referente a períodos anteriores"], refs := [⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 35, "31", "", none⟩, ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 93, "89", "", none⟩], quote := "aos aposentados, reformados, inclusive militares" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "II", some 1⟩, rules := [{ kind := .right, who := "pensionistas e aposentados do Grupo TAF admitidos", what := "alcançados pelas Emendas Constitucionais 60, 79 e 98", exc := ["pagamento referente a períodos anteriores"], quote := "aos pensionistas e aos servidores aposentados admitidos" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "III", some 2⟩, rules := [{ kind := .right, who := "pensionistas e aposentados de funções policiais admitidos", what := "alcançados pelas Emendas Constitucionais 60, 79 e 98", exc := ["pagamento referente a períodos anteriores"], quote := "aos pensionistas e aos aposentados admitidos regularmente" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 681, "lei-13681-2018", some 39, "35", "pu", some 3⟩, rules := [{ kind := .effect, who := "regimes próprios de previdência", what := "haverá compensação financeira na aposentação ou inclusão em quadro", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 224, "201", "p9", some 18⟩], quote := "Haverá compensação financeira entre os regimes" }] }] }
 
 noncomputable def c_lei_13681_2018_40 : Coverage :=

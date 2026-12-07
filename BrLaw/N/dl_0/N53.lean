@@ -269,8 +269,8 @@ noncomputable def c_dl_949_1969_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1879, "dl-949-1969", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "BNH", what := "aplicar recursos próprios e do FGTS", quote := "autorizado a aplicar, nas operações de" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1879, "dl-949-1969", some 0, "1", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1879, "dl-949-1969", some 0, "1", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1879, "dl-949-1969", some 0, "1", "pu/II", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1879, "dl-949-1969", some 0, "1", "pu/I", some 1⟩, rules := [{ kind := .definition, who := "operações de financiamento para saneamento", what := "concessão de empréstimos destinados a sistemas de abastecimento", quote := "Implantação ou melhoria de sistemas" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1879, "dl-949-1969", some 0, "1", "pu/II", some 2⟩, rules := [{ kind := .definition, who := "operações de financiamento para saneamento", what := "concessão de empréstimos destinados a sistemas de esgotos", quote := "Implantação ou melhoria de sistemas de esgotos" }] }] }
 
 noncomputable def c_dl_949_1969_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1879, "dl-949-1969", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -464,7 +464,7 @@ noncomputable def c_dl_960_1938_3 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 1900, "dl-960-1938", some 3, "4", "II", some 1⟩, rules := [{ kind := .effect, who := "sucessores, herdeiros ou legatários", what := "legitimidade passiva solidária até forças da herança", quote := "os sucessores, herdeiros ou legatários" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1900, "dl-960-1938", some 3, "4", "III", some 2⟩, rules := [{ kind := .effect, who := "massa falida", what := "legitimidade passiva na execução fiscal", quote := "a massa falida" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1900, "dl-960-1938", some 3, "4", "IV", some 3⟩, rules := [{ kind := .effect, who := "fiador", what := "legitimidade passiva na execução fiscal", quote := "o fiador" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1900, "dl-960-1938", some 3, "4", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1900, "dl-960-1938", some 3, "4", "V", some 4⟩, rules := [{ kind := .effect, who := "responsável", what := "legitimidade passiva por dívida da firma ou sociedade conforme a lei", quote := "o responsável, na forma da lei" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1900, "dl-960-1938", some 3, "4", "VI", some 5⟩, rules := [{ kind := .effect, who := "sucessor no negócio", what := "legitimidade passiva por dívida do antecessor", cond := ["obrigado à dívida do antecessor"], quote := "o sucessor no negócio, por dívida" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1900, "dl-960-1938", some 3, "4", "VII", some 6⟩, rules := [{ kind := .effect, who := "sócios do devedor", what := "legitimidade em arrematações e vendas da Fazenda", quote := "os sócios do devedor, nas" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1900, "dl-960-1938", some 3, "4", "VIII", some 7⟩, rules := [{ kind := .effect, who := "devedor do devedor", what := "legitimidade se confessar a dívida e assinar auto", cond := ["confessar a dívida e assinar auto"], quote := "o devedor do devedor, quando" }] },

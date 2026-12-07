@@ -595,11 +595,11 @@ noncomputable def c_lei_6437_1977_7 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "I", some 0⟩, rules := [{ kind := .definition, who := "circunstância agravante", what := "ser o infrator reincidente", quote := "ser o infrator reincidente;" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "II", some 1⟩, rules := [{ kind := .definition, who := "circunstância agravante", what := "cometer infração para obter vantagem pecuniária", quote := "ter o infrator cometido a infração" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "III", some 2⟩, rules := [{ kind := .definition, who := "circunstância agravante", what := "coagir outrem para execução material da infração", quote := "infrator coagir outrem para a execução" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "IV", some 3⟩, rules := [{ kind := .definition, who := "circunstância agravante", what := "ter a infração consequências calamitosas à saúde pública", quote := "ter a infração conseqüências calamitosas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "V", some 4⟩, rules := [{ kind := .definition, who := "circunstância agravante", what := "deixar de evitar ato lesivo tendo conhecimento dele", quote := "deixar de tomar as providências de" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "VI", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "VI", some 5⟩, rules := [{ kind := .definition, who := "circunstância agravante", what := "ter o infrator agido com dolo", quote := "ter o infrator agido com dolo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 7, "8", "pu", some 6⟩, rules := [{ kind := .effect, who := "infrator reincidente específico", what := "sujeitar-se à pena máxima e caracterização como infração gravíssima", quote := "A reincidência específica torna o infrator" }] }] }
 
 noncomputable def c_lei_6437_1977_8 : Coverage :=
@@ -697,7 +697,7 @@ noncomputable def c_lei_6437_1977_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 16, "17", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 16, "17", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 16, "17", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 16, "17", "I", some 0⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "notificar o infrator pessoalmente", quote := "pessoalmente" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 16, "17", "II", some 1⟩, rules := [{ kind := .procedure, who := "autoridade sanitária", what := "notificar infrator pelo correio ou via postal", quote := "pelo correio ou via postal" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 16, "17", "III", some 2⟩, rules := [{ kind := .procedure, who := "autoridade sanitária", what := "notificar infrator por edital se em lugar incerto", quote := "por edital, se estiver em lugar" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 437, "lei-6437-1977", some 16, "17", "p1", some 3⟩, rules := [{ kind := .duty, who := "autoridade que efetuou notificação", what := "mencionar expressamente recusa em exarar ciência", cond := ["infrator recusar-se a exarar ciência"], quote := "deverá essa circunstância ser mencionada expressamente" }] },

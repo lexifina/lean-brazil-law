@@ -104,15 +104,16 @@ noncomputable def c_lei_498_1948_53 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 53, "54", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 53, "54", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 53, "54", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 53, "54", "I/b", some 2⟩, rules := [{ kind := .effect, who := "solicitante de cópia de arquivo", what := "pagar um cruzeiro por grupo adicional de palavras", amt := "Cr$ 1,00", quote := "por grupo de 50 palavras ou fração, além" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 53, "54", "I/a", some 1⟩, rules := [{ kind := .effect, who := "solicitante", what := "pagar prêmio pelo primeiro grupo de palavras", amt := "Cr$ 2,00", quote := "dois cruzeiros" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 53, "54", "I/b", some 2⟩, rules := [{ kind := .effect, who := "solicitante de cópia de arquivo", what := "pagar um cruzeiro por grupo adicional de palavras", amt := "Cr$ 1,00", quote := "por grupo de 50 palavras ou fração, além" },
+        { kind := .effect, who := "solicitante", what := "pagar prêmio por grupo excedente de palavras", amt := "Cr$ 1,00", quote := "um cruzeiro" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 53, "54", "I/a", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 53, "54", "I/b", some 4⟩, rules := [], read := false }] }
 
 noncomputable def c_lei_498_1948_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 54, "55", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 54, "55", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 54, "55", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 54, "55", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 54, "55", "b", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 54, "55", "pu", some 2⟩, rules := [{ kind := .permission, who := "remetente", what := "utilizar multiplicidade de endereços e entrega postal ou expresso", scope := "regime interno", quote := "cartas telegráficas admitirão a multiplicidade" }] }] }
@@ -135,7 +136,7 @@ noncomputable def c_lei_498_1948_55 : Coverage :=
 noncomputable def c_lei_498_1948_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 56, "57", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 56, "57", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 56, "57", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 56, "57", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 56, "57", "b", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 56, "57", "pu", some 2⟩, rules := [{ kind := .effect, who := "agências de informações jornalísticas", what := "pagar sete centavos por palavra em rádio comunicação múltipla", amt := "Cr$ 0,07", quote := "pagarão sete centavos por palavra transmitida" }] }] }
@@ -154,7 +155,7 @@ noncomputable def c_lei_498_1948_58 : Coverage :=
 noncomputable def c_lei_498_1948_59 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 59, "60", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 59, "60", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 59, "60", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 59, "60", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 977, "lei-498-1948", some 59, "60", "b", some 1⟩, rules := [] }] }
 

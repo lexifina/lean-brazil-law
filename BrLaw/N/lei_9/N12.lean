@@ -1,4 +1,5 @@
 import BrLaw.Kernel.Norm
+import BrLaw.S.adct_1
 import BrLaw.S.cf_1
 import BrLaw.S.dl_2
 import BrLaw.S.lei_7
@@ -237,9 +238,9 @@ noncomputable def c_lei_9311_1996_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 11, "12", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 11, "12", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 11, "12", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 11, "12", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 11, "12", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 11, "12", "I", some 0⟩, rules := [{ kind := .procedure, who := "administração tributária", what := "reger determinação e exigência da CPMF pelas normas dos tributos federais", quote := "o processo administrativo de determinação" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 11, "12", "II", some 1⟩, rules := [{ kind := .procedure, who := "administração tributária", what := "reger consulta sobre legislação pelas normas dos tributos federais", quote := "o processo de consulta sobre a" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 11, "12", "III", some 2⟩, rules := [{ kind := .procedure, who := "administração tributária", what := "reger inscrição e cobrança da dívida pelas normas dos tributos federais", quote := "a inscrição do débito não pago" }] }] }
 
 noncomputable def c_lei_9311_1996_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 12, "13", "", none⟩, lo := 0, hi := 2,
@@ -262,10 +263,10 @@ noncomputable def c_lei_9311_1996_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "I", some 0⟩, rules := [{ kind := .duty, who := "responsável pela operação", what := "efetivar operações e contratos do ADCT por débito ou cheque cruzado", refs := [⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 89, "85", "II", some 4⟩, ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 89, "85", "III", some 7⟩], quote := "as operações e os contratos de" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "II", some 1⟩, rules := [{ kind := .duty, who := "responsável pela operação", what := "efetivar liquidação de operações de crédito por débito ou cheque cruzado", exc := ["p6"], quote := "a liquidação das operações de crédito" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "III", some 2⟩, rules := [{ kind := .duty, who := "responsável pela operação", what := "efetivar contribuições previdenciárias ou securitárias por débito ou cheque cruzado", quote := "as contribuições para planos de benefícios" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "IV", some 3⟩, rules := [{ kind := .duty, who := "responsável pela operação", what := "efetivar contraprestações de arrendamento mercantil por débito ou cheque cruzado", quote := "o valor das contraprestações, bem" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "p1", some 4⟩, rules := [{ kind := .duty, who := "pagadores de resgates créditos ou benefícios", what := "pagar exclusivamente mediante crédito em conta ou congênere", exc := ["p2"], refs := [⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "III", some 2⟩], quote := "deverão ser pagos exclusivamente aos beneficiários" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "p2", some 5⟩, rules := [{ kind := .exemption, who := "contas de poupança e depósitos judiciais", what := "afastar obrigatoriedade de pagamento exclusivo do § 1º", refs := [⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "p1", some 4⟩], quote := "não se aplica às contas de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 311, "lei-9311-1996", some 15, "16", "p3", some 6⟩, rules := [{ kind := .permission, who := "Ministro de Estado da Fazenda", what := "dispensar contribuição de pessoa física transitada em PJ", quote := "poderá ser dispensado da obrigatoriedade de" }] },
@@ -742,7 +743,7 @@ noncomputable def c_lei_9364_1996_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 364, "lei-9364-1996", some 0, "1", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 364, "lei-9364-1996", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 364, "lei-9364-1996", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 364, "lei-9364-1996", some 0, "1", "I", some 0⟩, rules := [{ kind := .appropriation, who := "União", what := "pagar com sub-rogação débitos da RFFSA junto ao INSS", amt := "até R$ 1.500.000.000,00", quote := "ao Instituto Nacional do Seguro Social" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 364, "lei-9364-1996", some 0, "1", "II", some 1⟩, rules := [{ kind := .power, who := "União", what := "pagar com sub-rogação débitos da RFFSA à REFER", amt := "até R$ 408.000.000,00", quote := "Fundação Rede Ferroviária de Seguridade Social" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 364, "lei-9364-1996", some 0, "1", "p1", some 3⟩, rules := [{ kind := .duty, who := "Secretaria Federal de Controle", what := "auditar débitos objeto de assunção pela União", quote := "serão objeto de auditoria por parte" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 364, "lei-9364-1996", some 0, "1", "p2", some 4⟩, rules := [{ kind := .effect, who := "débito junto à REFER", what := "atualização pelo IGP-DI mais juros de 6% ao ano", amt := "6% a.a.", refs := [⟨BrLaw.S.lei_9.cat, 364, "lei-9364-1996", some 0, "1", "II", some 1⟩], quote := "será atualizado, até a data do" }] }] }

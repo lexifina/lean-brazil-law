@@ -381,7 +381,7 @@ noncomputable def c_lei_5998_1973_3 : Coverage :=
 noncomputable def c_lei_5998_1973_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 1014, "lei-5998-1973", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 1014, "lei-5998-1973", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 1014, "lei-5998-1973", some 4, "5", "", none⟩, rules := [{ kind := .right, who := "funcionários", what := "receber diferença como vantagem pessoal nominalmente identificável", cond := ["retribuição total mensal decorrente for inferior"], quote := "será assegurada a diferença, como vantagem" }] }] }
 
 noncomputable def c_lei_5998_1973_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 1014, "lei-5998-1973", some 5, "6", "", none⟩, lo := 0, hi := 0,

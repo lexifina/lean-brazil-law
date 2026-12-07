@@ -206,7 +206,7 @@ noncomputable def c_lei_1408_1951_1 : Coverage :=
 noncomputable def c_lei_1408_1951_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 420, "lei-1408-1951", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_1.cat, 420, "lei-1408-1951", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 420, "lei-1408-1951", some 2, "3", "", none⟩, rules := [{ kind := .effect, who := "prazos judiciais", what := "prorrogar-se por um dia útil", cond := ["iniciarem ou vencerem aos sábados"], quote := "Os prazos judiciais que se iniciarem" }] }] }
 
 noncomputable def c_lei_1408_1951_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 420, "lei-1408-1951", some 3, "4", "", none⟩, lo := 0, hi := 0,

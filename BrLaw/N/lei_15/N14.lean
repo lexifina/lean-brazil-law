@@ -49,8 +49,8 @@ noncomputable def c_lei_15241_2025_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 241, "lei-15241-2025", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 241, "lei-15241-2025", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "União", what := "instituir o Dia Nacional do Acolhimento do Paciente Oncológico", when := "anualmente no dia 3 de março", quote := "É instituído o Dia Nacional do Acolhimento" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 241, "lei-15241-2025", some 0, "1", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 241, "lei-15241-2025", some 0, "1", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 241, "lei-15241-2025", some 0, "1", "p1", some 0⟩, rules := [{ kind := .duty, who := "poder público e sociedade", what := "realizar atividades voltadas para conscientização sobre o tema", when := "na semana que compreender a data", quote := "deverão ser realizadas atividades voltadas para" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 241, "lei-15241-2025", some 0, "1", "p2", some 1⟩, rules := [{ kind := .duty, who := "poder público", what := "definir identidade visual para propaganda oficial no Março Laranja", when := "no mês de sua comemoração", quote := "Será definida identidade visual para a" }] }] }
 
 noncomputable def c_lei_15241_2025_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 241, "lei-15241-2025", some 1, "2", "", none⟩, lo := 0, hi := 0,

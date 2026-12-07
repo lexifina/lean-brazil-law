@@ -83,7 +83,7 @@ noncomputable def c_dl_2066_1983_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 132, "dl-2066-1983", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 132, "dl-2066-1983", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 132, "dl-2066-1983", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_2.cat, 132, "dl-2066-1983", some 0, "1", "I", some 0⟩, rules := [{ kind := .definition, who := "créditos remitíveis", what := "créditos de ITR e acréscimos legais", refs := [⟨BrLaw.S.dl_1.cat, 289, "dl-1146-1970", some 4, "5", "", none⟩], quote := "ao Imposto sobre a Propriedade Territorial" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 132, "dl-2066-1983", some 0, "1", "p1", some 1⟩, rules := [{ kind := .other, who := "créditos tributários", what := "remissão restrita aos exercícios 1979 a 1983", quote := "abrange exclusivamente os créditos correspondentes aos" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 132, "dl-2066-1983", some 0, "1", "p2", some 2⟩, rules := [{ kind := .power, who := "Ministro Extraordinário para Assuntos Fundiários", what := "delegar competência para remissão ao Presidente do INCRA", quote := "poderá delegar, ao Presidente de Instituto" }] }] }
 

@@ -691,7 +691,7 @@ noncomputable def c_adct_1988_90 : Coverage :=
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 90, "86", "III", some 2⟩, rules := [{ kind := .other, who := "credor da Fazenda Pública", what := "estar pendente de pagamento na publicação da Emenda", quote := "estar, total ou parcialmente, pendentes de" }] },
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 90, "86", "p1", some 3⟩, rules := [{ kind := .procedure, who := "Fazenda Pública", what := "pagar na ordem cronológica precedendo débitos maiores", refs := [⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 90, "86", "", none⟩], quote := "pagos na ordem cronológica de apresentação" }] },
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 90, "86", "p2", some 4⟩, rules := [{ kind := .permission, who := "Fazenda Pública", what := "pagar débitos em duas parcelas anuais", cond := ["autorização em lei", "sem pagamento parcial"], refs := [⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 90, "86", "", none⟩, ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 82, "78", "", none⟩], quote := "poderão ser pagos em duas parcelas" }] },
-      { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 90, "86", "p3", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 90, "86", "p3", some 5⟩, rules := [{ kind := .effect, who := "débitos de natureza alimentícia previstos neste artigo", what := "têm precedência sobre os demais na ordem cronológica", quote := "terão precedência para pagamento sobre todos os" }] }] }
 
 noncomputable def c_adct_1988_91 : Coverage :=
   { at_ := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 91, "87", "", none⟩, lo := 0, hi := 3,
@@ -792,7 +792,7 @@ noncomputable def c_adct_1988_103 : Coverage :=
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 103, "97", "p9/V", some 26⟩, rules := [{ kind := .procedure, who := "entidade gestora", what := "realizar leilões conforme valor disponível", quote := "serão realizados tantas vezes quanto necessário" }] },
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 103, "97", "p9/VI", some 27⟩, rules := [{ kind := .permission, who := "credor de precatório", what := "competir por parcela do valor com deságio", quote := "a competição por parcela do valor" }] },
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 103, "97", "p9/VII", some 28⟩, rules := [{ kind := .procedure, who := "entidade gestora", what := "adotar critério de deságio nos leilões", quote := "ocorrerão na modalidade deságio, associado" }] },
-      { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 103, "97", "p9/VIII", some 29⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 103, "97", "p9/VIII", some 29⟩, rules := [{ kind := .procedure, who := "ente federativo devedor", what := "publicar mecanismo de formação de preço em edital", quote := "mecanismo de formação de preço constará nos" }] },
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 103, "97", "p9/IX", some 30⟩, rules := [{ kind := .power, who := "Tribunal expedidor", what := "homologar quitação parcial dos precatórios em leilão", quote := "a quitação parcial dos precatórios será" }] },
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 103, "97", "p10", some 31⟩, rules := [] },
       { loc := ⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 103, "97", "p10/I", some 32⟩, rules := [{ kind := .power, who := "Presidente do Tribunal de Justiça local", what := "sequestrar quantia das contas de devedor inadimplente", quote := "haverá o sequestro de quantia nas" }] },

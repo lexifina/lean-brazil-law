@@ -286,7 +286,7 @@ noncomputable def c_dl_8760_1946_29 : Coverage :=
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 29, "30", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 29, "30", "a", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 29, "30", "b", some 1⟩, rules := [{ kind := .effect, who := "oficial no quadro de acesso", what := "exclusão do quadro por transferência para reserva", exc := ["promovido"], quote := "transferência para a reserva" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 29, "30", "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 29, "30", "c", some 2⟩, rules := [{ kind := .effect, who := "oficial incluído no quadro de acesso", what := "é excluído por reforma", exc := ["seja promovido"], quote := "reforma;" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 29, "30", "d", some 3⟩, rules := [{ kind := .effect, who := "oficial no quadro de acesso", what := "exclusão do quadro por incapacidade física definitiva", exc := ["promovido"], quote := "incapacidade física definitiva" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 29, "30", "e", some 4⟩, rules := [{ kind := .effect, who := "oficial no quadro de acesso", what := "exclusão do quadro por incapacidade moral", exc := ["promovido"], quote := "incapacidade moral" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 29, "30", "f", some 5⟩, rules := [{ kind := .effect, who := "oficial no quadro de acesso", what := "exclusão do quadro por condenação criminal com trânsito", exc := ["promovido"], quote := "condenação em virtude de sentença passada" }] },
@@ -297,7 +297,7 @@ noncomputable def c_dl_8760_1946_30 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 30, "31", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 30, "31", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 30, "31", "1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 30, "31", "1", some 0⟩, rules := [{ kind := .prohibition, who := "oficial agregado por licença particular", what := "não concorrer à promoção", quote := "licença para tratar de interêsses particulares;" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 30, "31", "2", some 1⟩, rules := [{ kind := .prohibition, who := "oficial agregado ao quadro", what := "concorrer à promoção por serviço estranho ao Ministério", quote := "serviço extranho ao Ministério da Guerra" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 30, "31", "3", some 2⟩, rules := [{ kind := .prohibition, who := "oficial agregado ao quadro", what := "concorrer à promoção por cumprimento de sentença", quote := "cumprimento de sentença" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 751, "dl-8760-1946", some 30, "31", "4", some 3⟩, rules := [{ kind := .prohibition, who := "oficial agregado ao quadro", what := "concorrer à promoção por motivo de deserção", quote := "deserção" }] },

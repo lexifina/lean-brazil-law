@@ -138,7 +138,7 @@ noncomputable def c_lei_5408_1968_2 : Coverage :=
 noncomputable def c_lei_5408_1968_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 414, "lei-5408-1968", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 414, "lei-5408-1968", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 414, "lei-5408-1968", some 3, "4", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "vigor na data de publicação", quote := "entra em vigor na data da sua publicação" }] }] }
 
 noncomputable def c_lei_5408_1968_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 414, "lei-5408-1968", some 4, "5", "", none⟩, lo := 0, hi := 0,
@@ -351,7 +351,7 @@ noncomputable def c_lei_5414_1968_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_5.cat, 420, "lei-5414-1968", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 420, "lei-5414-1968", some 1, "2", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 420, "lei-5414-1968", some 1, "2", "I/1", some 1⟩, rules := [{ kind := .effect, who := "Quadro do Pessoal da Secretaria do Tribunal Federal de Recursos", what := "transformar cargos isolados em comissão e manter símbolos", when := "quando vagar", quote := "isolados em comissâo: 2 de Diretor" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 420, "lei-5414-1968", some 1, "2", "I/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 420, "lei-5414-1968", some 1, "2", "I/1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 420, "lei-5414-1968", some 1, "2", "I/2", some 3⟩, rules := [{ kind := .effect, who := "Quadro do Pessoal da Secretaria do Tribunal Federal de Recursos", what := "transformar cargos de carreira mantidos os símbolos", quote := "de carreira: 20 de Auxiliar" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 420, "lei-5414-1968", some 1, "2", "II", some 4⟩, rules := [{ kind := .effect, who := "Quadro do Pessoal da Secretaria do Tribunal Federal de Recursos", what := "transformar cargos de carreira com alteração de símbolos", quote := "com alteração de símbolos: A) quando" }] }] }
 
@@ -624,11 +624,11 @@ noncomputable def c_lei_5425_1968_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "", none⟩, rules := [{ kind := .duty, who := "despachantes aduaneiros", what := "promover processamento de desembaraço e despacho aduaneiro", refs := [⟨BrLaw.S.lei_4.cat, 71, "lei-4069-1962", some 38, "39", "", none⟩], quote := "será promovida, em todos os seus" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/c", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/d", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/e", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/f", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/b", some 2⟩, rules := [{ kind := .permission, who := "autarquias e entidades de direito público", what := "utilizar facultativamente serviços de despachantes aduaneiros", quote := "as autarquias e de mais entidades" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/c", some 3⟩, rules := [{ kind := .permission, who := "sociedades de economia mista", what := "utilizar facultativamente serviços de despachantes aduaneiros", quote := "as sociedades de economia mista" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/d", some 4⟩, rules := [{ kind := .permission, who := "instituições científicas, educacionais e de assistência", what := "utilizar facultativamente serviços de despachantes aduaneiros", quote := "as instituições científicas, educacionais" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/e", some 5⟩, rules := [{ kind := .permission, who := "missões diplomáticas e repartições consulares", what := "utilizar facultativamente serviços de despachantes aduaneiros", quote := "as missões diplomáticas e repartições consulares" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 2, "3", "pu/f", some 6⟩, rules := [{ kind := .permission, who := "representações de órgãos internacionais e regionais", what := "utilizar facultativamente serviços de despachantes aduaneiros", quote := "representações de órgãos internacionais e regionais" }] }] }
 
 noncomputable def c_lei_5425_1968_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 432, "lei-5425-1968", some 3, "4", "", none⟩, lo := 0, hi := 0,

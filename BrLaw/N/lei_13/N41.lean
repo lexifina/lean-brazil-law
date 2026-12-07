@@ -158,7 +158,7 @@ noncomputable def c_lei_13636_2018_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 636, "lei-13636-2018", some 3, "4", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 636, "lei-13636-2018", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 636, "lei-13636-2018", some 3, "4", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 636, "lei-13636-2018", some 3, "4", "I", some 0⟩, rules := [{ kind := .duty, who := "CMN, Codefat e conselhos deliberativos", what := "disciplinar condições de repasse de recursos e aquisição", quote := "de repasse de recursos e de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 636, "lei-13636-2018", some 3, "4", "II", some 1⟩, rules := [{ kind := .duty, who := "CMN, Codefat e conselhos deliberativos", what := "disciplinar anualmente condições de financiamento a tomadores", quote := "financiamento aos tomadores finais dos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 636, "lei-13636-2018", some 3, "4", "pu", some 2⟩, rules := [{ kind := .power, who := "Codefat", what := "estabelecer condições diferenciadas de depósitos especiais", refs := [⟨BrLaw.S.lei_13.cat, 636, "lei-13636-2018", some 1, "2", "I", some 0⟩, ⟨BrLaw.S.lei_8.cat, 19, "lei-8019-1990", some 9, "9", "", none⟩], quote := "Codefat poderá estabelecer condições diferenciadas" }] }] }
 
@@ -378,11 +378,11 @@ noncomputable def c_lei_13639_2018_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "II", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "III", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "IV", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "V", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "p1", some 5⟩, rules := [{ kind := .procedure, who := "profissionais aptos a votar", what := "eleger Diretoria Executiva por voto direto", quote := "Os membros da Diretoria Executiva serão" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "p2", some 6⟩, rules := [{ kind := .power, who := "Plenário deliberativo", what := "escolher novos diretores entre seus membros", cond := ["vacância de diretor administrativo financeiro normas"], refs := [⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "III", some 2⟩, ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "IV", some 3⟩, ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 5, "6", "V", some 4⟩], quote := "No caso de vacância dos cargos" }] }] }
 
@@ -424,11 +424,11 @@ noncomputable def c_lei_13639_2018_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "II", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "III", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "IV", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "V", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "p1", some 5⟩, rules := [{ kind := .procedure, who := "profissionais aptos a votar", what := "eleger Diretoria Executiva por voto direto", quote := "Os membros da Diretoria Executiva serão" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "p2", some 6⟩, rules := [{ kind := .power, who := "Plenário deliberativo", what := "escolher novos diretores em caso de vacância", cond := ["vacância de cargos especificados"], refs := [⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "III", some 2⟩, ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "IV", some 3⟩, ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 9, "10", "V", some 4⟩], quote := "No caso de vacância dos cargos" }] }] }
 
@@ -618,7 +618,7 @@ noncomputable def c_lei_13639_2018_33 : Coverage :=
 noncomputable def c_lei_13639_2018_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 34, "35", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 34, "35", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 34, "35", "", none⟩, rules := [{ kind := .duty, who := "Diretoria Executiva de cada conselho regional", what := "organizar eleição dos primeiros conselheiros regionais", quote := "eleição dos primeiros conselheiros regionais" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 34, "35", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Diretoria Executiva regional", what := "realizar a eleição de conselheiros regionais no prazo", when := "até 90 dias da posse", refs := [⟨BrLaw.S.lei_13.cat, 639, "lei-13639-2018", some 34, "35", "", none⟩], quote := "realizada no prazo de 90 (noventa)" }] }] }
 
 noncomputable def c_lei_13639_2018_35 : Coverage :=

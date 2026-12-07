@@ -126,7 +126,7 @@ noncomputable def c_lei_12385_2011_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 385, "lei-12385-2011", some 15, "16", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 385, "lei-12385-2011", some 15, "16", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 385, "lei-12385-2011", some 15, "16", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 385, "lei-12385-2011", some 15, "16", "I", some 0⟩, rules := [{ kind := .revocation, who := "União", what := "revogar inciso V do art. 5º da Lei 10260", quote := "o inciso V do art. 5º" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 385, "lei-12385-2011", some 15, "16", "II", some 1⟩, rules := [{ kind := .revocation, who := "Congresso Nacional", what := "revogar o § 5º do art. 1º da Lei nº 12.096/2009", quote := "o § 5º do art. 1º" }] }] }
 
 noncomputable def c_lei_12386_2011_0 : Coverage :=
@@ -341,7 +341,7 @@ noncomputable def c_lei_12395_2011_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 395, "lei-12395-2011", some 18, "19", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 395, "lei-12395-2011", some 18, "19", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 395, "lei-12395-2011", some 18, "19", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 395, "lei-12395-2011", some 18, "19", "I", some 0⟩, rules := [{ kind := .revocation, who := "União", what := "revogar dispositivos especificados da Lei 9615", quote := "o § 4º do art. 5º" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 395, "lei-12395-2011", some 18, "19", "II", some 1⟩, rules := [{ kind := .revocation, who := "Lei nº 6.354/1976", what := "revoga integralmente a Lei nº 6.354/1976", quote := "a Lei nº 6.354, de" }] }] }
 
 noncomputable def c_lei_12395_2011_19 : Coverage :=
@@ -645,7 +645,8 @@ noncomputable def c_lei_12404_2011_16 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 404, "lei-12404-2011", some 16, "17", "", none⟩, rules := [{ kind := .duty, who := "Empresa de Planejamento e Logística S.A.", what := "submeter-se à supervisão do Ministério e fiscalização CGU/TCU", quote := "sujeita-se à supervisão do Ministério" },
         { kind := .duty, who := "Empresa de Planejamento e Logística S.A.", what := "submeter-se à supervisão ministerial e controle externo", quote := "sujeita-se à supervisão do Ministério" },
         { kind := .effect, who := "EPL", what := "sujeitar-se à supervisão ministerial e fiscalização da CGU e TCU", quote := "sujeita-se à supervisão do Ministério dos Transportes" },
-        { kind := .effect, who := "EPL", what := "sujeitar-se à supervisão ministerial e fiscalização dos órgãos", quote := "EPL sujeita-se à supervisão do Ministério" }] }] }
+        { kind := .effect, who := "EPL", what := "sujeitar-se à supervisão ministerial e fiscalização dos órgãos", quote := "EPL sujeita-se à supervisão do Ministério" },
+        { kind := .effect, who := "EPL", what := "sujeitar-se a supervisão ministerial e fiscalização dos órgãos de controle", quote := "A EPL sujeita-se à supervisão do" }] }] }
 
 noncomputable def c_lei_12404_2011_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 404, "lei-12404-2011", some 17, "17", "", none⟩, lo := 0, hi := 0,

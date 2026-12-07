@@ -190,7 +190,7 @@ noncomputable def c_lei_264_1948_1 : Coverage :=
 noncomputable def c_lei_264_1948_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 513, "lei-264-1948", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 513, "lei-264-1948", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 513, "lei-264-1948", some 2, "3", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial ao Poder Judiciário", amt := "Cr$ 631.950,00", quote := "É o Poder Executivo autorizado a abrir" }] }] }
 
 noncomputable def c_lei_264_1948_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 513, "lei-264-1948", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -440,8 +440,8 @@ noncomputable def c_lei_284_1936_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 22, "23", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 22, "23", "", none⟩, rules := [{ kind := .revocation, who := "administração pública federal", what := "suprimir sistema de remuneração de ordenado e quotas", exc := ["ressalvado art. 4º das Disposições Transitórias"], refs := [⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 3, "4", "", none⟩], quote := "Fica supprimido o systema de remuneração" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 22, "23", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 22, "23", "b", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 22, "23", "a", some 0⟩, rules := [{ kind := .effect, who := "funcionários do Ministério da Fazenda", what := "manutenção do regime de quotas limitada aos valores auferidos em 1935-1936", scope := "Ministério da Fazenda", quote := "o regime de quotas não trará a nenhum" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 22, "23", "b", some 1⟩, rules := [{ kind := .duty, who := "Ministério da Fazenda", what := "publicar relação de cargos sob regime de quotas e médias remuneratórias", when := "em janeiro de 1937", scope := "Ministério da Fazenda", quote := "organizará e fará publicar no Diario Official" }] }] }
 
 noncomputable def c_lei_284_1936_23 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 23, "24", "", none⟩, lo := 0, hi := 0,
@@ -489,7 +489,7 @@ noncomputable def c_lei_284_1936_30 : Coverage :=
 noncomputable def c_lei_284_1936_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 31, "32", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 31, "32", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 31, "32", "", none⟩, rules := [{ kind := .power, who := "Governo Federal", what := "transferir ou remover funcionário entre localidades ou repartições de cada ministério", quote := "poderá transferir ou remover qualquer funccionario" }] }] }
 
 noncomputable def c_lei_284_1936_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 552, "lei-284-1936", some 32, "33", "", none⟩, lo := 0, hi := 4,

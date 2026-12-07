@@ -291,15 +291,15 @@ noncomputable def c_lei_5010_1966_15 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "", none⟩, rules := [{ kind := .duty, who := "Conselho da Justiça Federal", what := "regular distribuição e substituição dos Juízes", when := "anualmente no primeiro dia útil de dezembro", quote := "distribuição dos feitos entre os Juízes" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/IV", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/V", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/VI", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/VII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/VIII", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/IX", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/I", some 1⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de ações ordinárias em audiência pública", quote := "ações ordinárias" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/II", some 2⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de mandados de segurança em audiência pública", quote := "mandados de segurança" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/III", some 3⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de executivos fiscais em audiência pública", quote := "executivos fiscais" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/IV", some 4⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de ações executivas em audiência pública", quote := "ações executivas" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/V", some 5⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de ações diversas em audiência pública", quote := "ações diversas" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/VI", some 6⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de feitos não contenciosos em audiência pública", quote := "feitos não contenciosos" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/VII", some 7⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de ações criminais em audiência pública", quote := "ações criminais" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/VIII", some 8⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de habeas corpus em audiência pública", quote := "habeas corpus" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 15, "16", "pu/IX", some 9⟩, rules := [{ kind := .procedure, who := "Justiça Federal", what := "realizar distribuição de procedimentos criminais diversos em audiência pública", quote := "procedimentos criminais diversos" }] }] }
 
 noncomputable def c_lei_5010_1966_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 10, "lei-5010-1966", some 16, "17", "", none⟩, lo := 0, hi := 0,

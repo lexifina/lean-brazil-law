@@ -781,7 +781,7 @@ noncomputable def c_lei_10741_2003_87 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 741, "lei-10741-2003", some 87, "88", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 741, "lei-10741-2003", some 87, "88", "", none⟩, rules := [{ kind := .exemption, who := "parte", what := "isenção de adiantamento de custas emolumentos e outras despesas", scope := "nas ações de que trata este Capítulo", quote := "não haverá adiantamento de custas" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 741, "lei-10741-2003", some 87, "88", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 741, "lei-10741-2003", some 87, "88", "pu", some 0⟩, rules := [{ kind := .exemption, who := "Ministério Público", what := "não sujeitar-se à imposição de sucumbência", quote := "Não se imporá sucumbência ao Ministério" }] }] }
 
 noncomputable def c_lei_10741_2003_88 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 741, "lei-10741-2003", some 88, "89", "", none⟩, lo := 0, hi := 0,

@@ -197,7 +197,7 @@ noncomputable def c_lei_14002_2020_23 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 2, "lei-14002-2020", some 23, "24", "", none⟩, rules := [{ kind := .effect, who := "Instituto Brasileiro de Turismo (Embratur)", what := "extinção a partir da publicação do Estatuto da nova Embratur", quote := "Instituto Brasileiro de Turismo (Embratur)" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 2, "lei-14002-2020", some 23, "24", "p1", some 0⟩, rules := [{ kind := .effect, who := "Ministério do Turismo", what := "sucessão dos direitos, deveres e obrigações do Instituto Brasileiro de Turismo", quote := "Ministério do Turismo será o" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 2, "lei-14002-2020", some 23, "24", "p2", some 1⟩, rules := [{ kind := .effect, who := "cargos e funções de confiança", what := "remanejamento ao Ministério da Economia e exoneração de seus ocupantes", when := "na data da extinção", quote := "remanejados para o Ministério da" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 2, "lei-14002-2020", some 23, "24", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 2, "lei-14002-2020", some 23, "24", "p3", some 2⟩, rules := [{ kind := .effect, who := "Ministério do Turismo", what := "recebe controle e custódia de contratos ajustes e instrumentos", exc := ["transferidos à Embratur com anuência prévia"], quote := "serão transferidos ao Ministério do Turismo" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 2, "lei-14002-2020", some 23, "24", "p4", some 3⟩, rules := [{ kind := .effect, who := "patrimônio imobiliário e mobiliário", what := "incorporação ao patrimônio da União após extinção do Instituto", quote := "ficarão incorporados ao patrimônio da" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 2, "lei-14002-2020", some 23, "24", "p5", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 2, "lei-14002-2020", some 23, "24", "p5/I", some 5⟩, rules := [{ kind := .power, who := "Ministério do Turismo", what := "gerir bens transferidos da autarquia extinta", quote := "serão geridos pelo Ministério do" }] },
@@ -347,7 +347,7 @@ noncomputable def c_lei_14004_2020_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 4, "lei-14004-2020", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 4, "lei-14004-2020", some 1, "2", "", none⟩, rules := [{ kind := .amendment, who := "destinatário da norma", what := "altera a Lei 10304 de 2001", quote := "passa a vigorar com as seguintes" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 4, "lei-14004-2020", some 1, "2", "p5", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 4, "lei-14004-2020", some 1, "2", "p5", some 0⟩, rules := [{ kind := .exemption, who := "transferência das glebas", what := "não é impedida por falta de georreferenciamento", quote := "não constituirá impedimento para a transferência" }] }] }
 
 noncomputable def c_lei_14004_2020_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 4, "lei-14004-2020", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -717,7 +717,7 @@ noncomputable def c_lei_14017_2020_10 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 17, "lei-14017-2020", some 10, "11", "", none⟩, rules := [{ kind := .permission, who := "instituições financeiras federais", what := "disponibilizar linhas de crédito e condições especiais de renegociação", refs := [⟨BrLaw.S.lc_0.cat, 122, "lc-123-2006", some 2, "3", "", none⟩], quote := "instituições financeiras federais poderão disponibilizar às" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 17, "lei-14017-2020", some 10, "11", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 17, "lei-14017-2020", some 10, "11", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 17, "lei-14017-2020", some 10, "11", "II", some 1⟩, rules := [{ kind := .permission, who := "instituições financeiras federais", what := "disponibilizar condições especiais para renegociação de débitos", quote := "condições especiais para renegociação" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 17, "lei-14017-2020", some 10, "11", "p1", some 2⟩, rules := [{ kind := .procedure, who := "beneficiário de linha de crédito", what := "pagar débitos em até 36 meses reajustados pela Selic", when := "a partir de 1º de julho de 2022", quote := "deverão ser pagos no prazo de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 17, "lei-14017-2020", some 10, "11", "p2", some 3⟩, rules := [{ kind := .duty, who := "beneficiário", what := "manter níveis de emprego existentes na data do DL 6 de 2020", refs := [⟨BrLaw.S.lei_14.cat, 17, "lei-14017-2020", some 10, "11", "I", some 0⟩, ⟨BrLaw.S.lei_14.cat, 17, "lei-14017-2020", some 10, "11", "II", some 1⟩], quote := "É condição para o acesso às" }] }] }
 
@@ -824,7 +824,8 @@ noncomputable def c_lei_14019_2020_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "p1/II", some 2⟩, rules := [{ kind := .procedure, who := "entes federados", what := "considerar infração em ambiente fechado circunstância agravante", quote := "a ocorrência da infração em ambiente" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "p1/III", some 3⟩, rules := [{ kind := .procedure, who := "entes federados", what := "graduar penalidade observando capacidade econômica do infrator", quote := "a capacidade econômica do infrator" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "p2", some 4⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "regulamentar fiscalização e recolhimento de multa", refs := [⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "p1", some 0⟩, ⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "", none⟩, ⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "p1", some 0⟩], quote := "O disposto no § 1º deste" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "pu", some 9⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "informar valores recolhidos em portais de transparência", quote := "Os valores recolhidos deverão ser informados" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "pu", some 9⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "informar valores recolhidos em portais de transparência", quote := "Os valores recolhidos deverão ser informados" },
+        { kind := .amendment, who := "legislador", what := "acrescentar disposições sobre transparência e álcool em gel", quote := "Os valores recolhidos deverão ser" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 19, "lei-14019-2020", some 3, "3-B", "pu", some 10⟩, rules := [], read := false }] }
 
 noncomputable def c_lei_14019_2020_4 : Coverage :=

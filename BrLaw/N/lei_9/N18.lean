@@ -32,8 +32,8 @@ noncomputable def c_lei_9456_1997_51 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 51, "51", "", none⟩, rules := [{ kind := .procedure, who := "órgão competente", what := "apreciar pedido e conceder certificado de cultivar essencialmente derivada", refs := [⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 3, "4", "p1", some 0⟩], quote := "somente será apreciado e, se for" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 51, "51", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 51, "51", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 51, "51", "pu/II", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 51, "51", "pu/I", some 1⟩, rules := [{ kind := .power, who := "SNPC", what := "dispensar cumprimento do prazo mencionado no caput", cond := ["concedido Certificado de Proteção à cultivar inicial"], quote := "houver sido concedido Certificado de Proteção" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 51, "51", "pu/II", some 2⟩, rules := [{ kind := .power, who := "SNPC", what := "dispensar cumprimento do prazo mencionado no caput", cond := ["houver expressa autorização de seu obtentor"], quote := "houver expressa autorização de seu obtentor" }] }] }
 
 noncomputable def c_lei_9456_1997_52 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 456, "lei-9456-1997", some 52, "52", "", none⟩, lo := 0, hi := 0,

@@ -643,7 +643,7 @@ noncomputable def c_lei_9537_1997_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 537, "lei-9537-1997", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 537, "lei-9537-1997", some 3, "4", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 537, "lei-9537-1997", some 3, "4", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 537, "lei-9537-1997", some 3, "4", "I/a", some 1⟩, rules := [{ kind := .power, who := "autoridade marítima", what := "elaborar normas para habilitação e cadastro de aquaviários e amadores", quote := "habilitação e cadastro dos aquaviários" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 537, "lei-9537-1997", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .power, who := "autoridade marítima", what := "elaborar normas para tráfego e permanência", quote := "tráfego e permanência das embarcações" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 537, "lei-9537-1997", some 3, "4", "I/c", some 3⟩, rules := [{ kind := .power, who := "autoridade marítima", what := "elaborar normas para inspeções navais", quote := "realização de inspeções navais e vistorias" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 537, "lei-9537-1997", some 3, "4", "I/d", some 4⟩, rules := [{ kind := .power, who := "autoridade marítima", what := "elaborar normas para arqueação e classificação", quote := "arqueação, determinação da borda livre" }] },

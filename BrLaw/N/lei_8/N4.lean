@@ -90,7 +90,7 @@ noncomputable def c_lei_8069_1990_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 1, "2", "", none⟩, rules := [{ kind := .definition, who := "criança e adolescente", what := "pessoa até 12 incompletos e entre 12 e 18", quote := "Considera-se criança, para os efeitos" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 1, "2", "pu", some 0⟩, rules := [{ kind := .effect, who := "pessoas entre 18 e 21 anos", what := "aplicar excepcionalmente o Estatuto", cond := ["nos casos expressos em lei"], quote := "aplica-se excepcionalmente este Estatuto às" }] }] }
 
 noncomputable def c_lei_8069_1990_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 2, "3", "", none⟩, lo := 0, hi := 1,
@@ -481,7 +481,7 @@ noncomputable def c_lei_8069_1990_49 : Coverage :=
 noncomputable def c_lei_8069_1990_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 50, "44", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 50, "44", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 50, "44", "", none⟩, rules := [{ kind := .prohibition, who := "tutor ou curador", what := "adotar o pupilo ou o curatelado", exc := ["der conta de administração e saldar"], quote := "não pode o tutor ou o" }] }] }
 
 noncomputable def c_lei_8069_1990_51 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 51, "45", "", none⟩, lo := 0, hi := 2,

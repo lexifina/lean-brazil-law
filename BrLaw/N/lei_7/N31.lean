@@ -1,6 +1,7 @@
 import BrLaw.Kernel.Norm
 import BrLaw.S.lei_10
 import BrLaw.S.lei_7
+import BrLaw.S.lei_8
 
 namespace BrLaw.N.lei_7.N31
 open BrLaw
@@ -13,53 +14,53 @@ noncomputable def c_lei_7565_1986_175 : Coverage :=
 noncomputable def c_lei_7565_1986_177 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "I", some 0⟩, rules := [{ kind := .permission, who := "prejudicado", what := "requerer seqüestro de aeronave", cond := ["desapossamento da aeronave por meio ilegal"], quote := "em caso de desapossamento da aeronave" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "II", some 1⟩, rules := [{ kind := .permission, who := "prejudicado", what := "requerer seqüestro de aeronave", cond := ["dano à propriedade privada por pouso forçado"], exc := ["prestação de caução suficiente a cobrir prejuízo"], quote := "em caso de dano à propriedade privada" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 177, "154", "pu", some 2⟩, rules := [{ kind := .prohibition, who := "autoridade judicial", what := "admitir seqüestro da aeronave", cond := ["houver prestação de caução suficiente"], quote := "não será admitido o seqüestro se" }] }] }
 
 noncomputable def c_lei_7565_1986_178 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 178, "155", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 178, "155", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 178, "155", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 178, "155", "", none⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "averbar penhora ou apreensão no Registro Aeronáutico Brasileiro", cond := ["sobre aeronave ou motores recair penhora/apreensão"], quote := "deverá ser averbada no Registro Aeronáutico" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 178, "155", "p2", some 1⟩, rules := [{ kind := .procedure, who := "depositário ou responsável", what := "guardar ou depositar aeronave apreendida judicialmente", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 348, "312", "", none⟩, ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 351, "315", "", none⟩], quote := "far-se-á de conformidade com o disposto" }] }] }
 
 noncomputable def c_lei_7565_1986_179 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "", none⟩, rules := [{ kind := .definition, who := "tripulantes", what := "pessoas devidamente habilitadas que exercem função a bordo de aeronaves", quote := "São tripulantes as pessoas devidamente habilitadas" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "p1", some 0⟩, rules := [{ kind := .effect, who := "função remunerada a bordo", what := "é privativa de titulares de licenças específicas e brasileiros natos/naturalizados", cond := ["operadas por empresa brasileira em intercâmbio"], quote := "A função remunerada a bordo de aeronaves" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "p2", some 1⟩, rules := [{ kind := .permission, who := "tripulantes habilitados", what := "exercer função não remunerada independentemente de nacionalidade", quote := "A função não remunerada pode ser exercida" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 179, "156", "p3", some 2⟩, rules := [{ kind := .permission, who := "operador de serviço internacional", what := "empregar comissários estrangeiros", cond := ["número não exceder 1/3 dos comissários a bordo"], amt := "1/3 dos comissários", scope := "serviço aéreo internacional", quote := "No serviço aéreo internacional poderão ser empregados" }] }] }
 
 noncomputable def c_lei_7565_1986_180 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "pu", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "pu/II", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "", none⟩, rules := [{ kind := .power, who := "autoridade de aviação civil", what := "admitir tripulantes estrangeiros em serviços aéreos brasileiros", cond := ["houver reciprocidade ou acordo bilateral"], quote := "poderão ser admitidos tripulantes estrangeiros em" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "pu", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "pu/I", some 1⟩, rules := [{ kind := .exemption, who := "operadores brasileiros ou estrangeiros", what := "dispensa de acordo prévio ou reciprocidade para tripulação estrangeira", cond := ["emergência ou calamidade pública reconhecidas pela União"], quote := "situação de emergência ou estado de calamidade" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 180, "157", "pu/II", some 2⟩, rules := [{ kind := .exemption, who := "operadores brasileiros ou estrangeiros", what := "dispensa de acordo prévio ou reciprocidade para tripulação estrangeira", cond := ["emergência ambiental declarada"], refs := [⟨BrLaw.S.lei_8.cat, 745, "lei-8745-1993", some 1, "2", "IX", some 25⟩], quote := "existência de emergência ambiental declarada nos termos" }] }] }
 
 noncomputable def c_lei_7565_1986_181 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 181, "158", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 181, "158", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 181, "158", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 181, "158", "", none⟩, rules := [{ kind := .power, who := "autoridade aeronáutica", what := "admitir como tripulantes instrutores estrangeiros em caráter provisório", cond := ["faltarem tripulantes brasileiros"], quote := "poderão ser admitidos como tripulantes" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 181, "158", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "instrutores estrangeiros", what := "prazo de contrato exceder a 6 meses", amt := "6 meses", quote := "não poderá exceder de 6" }] }] }
 
 noncomputable def c_lei_7565_1986_182 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 182, "159", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 182, "159", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 182, "159", "", none⟩, rules := [{ kind := .duty, who := "operador de aeronave", what := "constituir tripulação com titulares de licença de voo e certificados", quote := "a tripulação constituir-se-á de titulares" }] }] }
 
 noncomputable def c_lei_7565_1986_183 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 183, "160", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 183, "160", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 183, "160", "", none⟩, rules := [{ kind := .power, who := "autoridade de aviação civil", what := "conceder licença de tripulantes e certificados pertinentes", quote := "serão concedidos pela autoridade de aviação" }] }] }
 
 noncomputable def c_lei_7565_1986_188 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 188, "162-A", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 188, "162-A", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 188, "162-A", "", none⟩, rules := [{ kind := .right, who := "titular de licença e certificado", what := "exercer prerrogativas decorrentes de licenças e certificados", cond := ["atendidos requisitos de regulamentação da autoridade"], quote := "poderão ser exercidas por seu titular" }] }] }
 
 noncomputable def c_lei_7565_1986_189 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 189, "163", "", none⟩, lo := 0, hi := 1,
@@ -639,9 +640,9 @@ noncomputable def c_lei_7565_1986_325 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 325, "289", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 325, "289", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 325, "289", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 325, "289", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 325, "289", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 325, "289", "II", some 1⟩, rules := [{ kind := .power, who := "autoridade aeronáutica", what := "suspender certificados, licenças ou autorizações", cond := ["infração a este Código ou legislação complementar"], quote := "suspensão de certificados, de licenças" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 325, "289", "III", some 2⟩, rules := [{ kind := .power, who := "autoridade aeronáutica", what := "cassar certificados, licenças ou autorizações", cond := ["infração a este Código ou legislação complementar"], quote := "cassação de certificados, de licenças" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 325, "289", "IV", some 3⟩, rules := [{ kind := .power, who := "autoridade aeronáutica", what := "deter, interditar ou apreender aeronave ou material transportado", cond := ["infração a este Código ou legislação complementar"], quote := "detenção, interdição ou apreensão de" }] }] }
 
 noncomputable def c_lei_7565_1986_326 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 326, "290", "", none⟩, lo := 0, hi := 0,
@@ -693,29 +694,29 @@ noncomputable def c_lei_7565_1986_334 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/c", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/d", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/e", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/f", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/g", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/a", some 2⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir normas sobre entrada e saída de aeronaves"], quote := "entrada e saída de aeronaves" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/b", some 3⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir normas de exploração ou navegação no Brasil"], quote := "sua exploração ou navegação durante a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/c", some 4⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir normas de entrada ou saída de passageiros"], quote := "entrada ou saída de passageiros" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/d", some 5⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir normas sobre tripulação ou carga"], quote := "tripulação ou carga" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/e", some 6⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir normas sobre despacho"], quote := "despacho" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/f", some 7⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir normas sobre imigração"], quote := "imigração" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/g", some 8⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir normas sobre alfândega"], quote := "alfândega" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/h", some 9⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "II/i", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "III", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "IV", some 12⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "III", some 11⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir tarifas, itinerários, condições da autorização ou regras de vôo"], quote := "às tarifas, itinerários, freqüências e" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 334, "298", "IV", some 12⟩, rules := [{ kind := .penalty, who := "empresa estrangeira de transporte aéreo", what := "sujeitar-se a multa ou suspensão ou cassação de autorização", cond := ["descumprir legislação interna em atos e operações"], quote := "à legislação interna, em seus atos" }] }] }
 
 noncomputable def c_lei_7565_1986_335 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "IX", some 8⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "I", some 0⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeitar-se a multa, suspensão ou cassação de certificado", cond := ["falta de idoneidade profissional para prerrogativas de certificado"], amt := "até 1.000 valores de referência", quote := "procedimento ou prática, no exercício das" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "II", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeitar-se a multa, suspensão ou cassação de certificado", cond := ["comprometer ordem, segurança pública ou violar normas de segurança"], amt := "até 1.000 valores de referência", quote := "execução de serviços aéreos de forma" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "V", some 4⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeitar-se a multa, suspensão ou cassação de certificado", cond := ["fornecer dados, informações ou estatísticas inexatas ou adulteradas"], amt := "até 1.000 valores de referência", quote := "fornecimento de dados, informações ou estatísticas" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "VI", some 5⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeitar-se a multa, suspensão ou cassação de certificado", cond := ["recusar exibição de livros, contabilidade ou estatísticas"], amt := "até 1.000 valores de referência", quote := "recusa de exibição de livros, documentos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "VII", some 6⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeitar-se a multa, suspensão ou cassação de certificado", cond := ["praticar reiteradamente infrações graves"], amt := "até 1.000 valores de referência", quote := "prática reiterada de infrações graves" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "VIII", some 7⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeitar-se a multa, suspensão ou cassação de certificado", cond := ["atrasar pagamento de tarifas aeroportuárias além do prazo"], amt := "até 1.000 valores de referência", quote := "atraso no pagamento de tarifas aeroportuárias" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 335, "299", "IX", some 8⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeitar-se a multa, suspensão ou cassação de certificado", cond := ["atrasar pagamento de preços específicos de áreas aeroportuárias"], amt := "até 1.000 valores de referência", quote := "atraso no pagamento de preços específicos" }] }] }
 
 noncomputable def c_lei_7565_1986_336 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 336, "300", "", none⟩, lo := 0, hi := 0,
@@ -732,112 +733,112 @@ noncomputable def c_lei_7565_1986_338 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/c", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/d", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/e", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/f", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/g", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/h", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/i", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/j", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/k", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/l", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/m", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/n", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/o", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/p", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/q", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/r", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/s", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/t", some 20⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/u", some 21⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/v", some 22⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/x", some 24⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/a", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por utilizar aeronave sem matrícula", quote := "utilizar ou empregar aeronave sem matrícula" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/b", some 2⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por marcas falsas ou desacordo no RAB", quote := "utilizar ou empregar aeronave com falsas" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/c", some 3⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por descumprir ou ter certificado vencido", quote := "utilizar ou empregar aeronave em desacordo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/d", some 4⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por aeronave sem documentos válidos", quote := "utilizar ou empregar aeronave sem os" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/e", some 5⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por falta de homologação exigida", quote := "sem a necessária homologação do órgão" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/f", some 6⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por atividade diversa da licenciada", quote := "diferente daquela para a qual se" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/g", some 7⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por inobservância do tráfego aéreo", quote := "inobservância das normas de tráfego aéreo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/h", some 8⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por introduzir aeronave sem autorização", quote := "introduzir aeronave no País, ou utilizá-la" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/i", some 9⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por manter aeronave estrangeira não autorizada", quote := "manter aeronave estrangeira em Território Nacional" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/j", some 10⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por alienar aeronave estrangeira transitória", exc := ["execução judicial ou medida cautelar"], quote := "alienar ou transferir, sem autorização, aeronave" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/k", some 11⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por transporte ilegal de carga perigosa", quote := "transportar, ciente do conteúdo real, carga" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/l", some 12⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por lançar objetos sem licença", exc := ["caso de alijamento"], quote := "lançar objetos ou substâncias sem licença" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/m", some 13⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por trasladar aeronave sem licença", quote := "trasladar aeronave sem licença" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/n", some 14⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por recuperar aeronave sem liberação", quote := "recuperar ou reconstruir aeronave acidentada, sem" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/o", some 15⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por excesso de peso ou passageiros", quote := "peso de decolagem ou número de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/p", some 16⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por aerofotogrametria sem autorização", quote := "levantamento aerofotogramétrico, sem autorização do" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/q", some 17⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por passageiro em lugar inadequado", quote := "transportar passageiro em lugar inadequado da" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/r", some 18⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por falta de equipamento sobrevivência", quote := "sem o equipamento de sobrevivência exigido" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/s", some 19⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por voar IFR em aeronave não homologada", quote := "realizar vôo por instrumentos com aeronave" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/t", some 20⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por voo IFR com tripulação inabilitada", quote := "tripulação inabilitada ou incompleta" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/u", some 21⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por voo solo sem habilitação", quote := "vôo solo para treinamento de navegação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/v", some 22⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por voo VFR sob mínimos meteorológicos", quote := "plano de vôo visual, quando as" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "I/x", some 24⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por radiofrequência causadora de interferência", quote := "operar radiofrequências não autorizadas, capazes de" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II", some 25⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/a", some 26⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/b", some 27⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/c", some 28⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/d", some 29⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/e", some 30⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/f", some 31⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/g", some 32⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/h", some 33⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/i", some 34⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/j", some 35⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/k", some 36⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/l", some 37⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/m", some 38⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/n", some 39⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/o", some 40⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/p", some 41⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/q", some 42⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/r", some 43⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/s", some 44⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/t", some 45⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/u", some 46⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/a", some 26⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por dados inexatos em fiscalização", quote := "preencher com dados inexatos documentos exigidos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/b", some 27⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por impedir ação de fiscal", quote := "impedir ou dificultar a ação dos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/c", some 28⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por pilotar sem documentos ou sobrevivência", quote := "sem portar os documentos de habilitação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/d", some 29⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por tripular com certificado vencido", quote := "certificado de habilitação técnica ou de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/e", some 30⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por tripulação irregular", quote := "participar da composição de tripulação em" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/f", some 31⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por tripulante estrangeiro irregular", quote := "utilizar aeronave com tripulante estrangeiro ou" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/g", some 32⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por desobedecer ou desinformar autoridade aeroportuária", quote := "desobedecer às determinações da autoridade do" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/h", some 33⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por infringir Condições de Transporte ou tarifas", quote := "infringir as Condições Gerais de Transporte" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/i", some 34⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por desobedecer normas de tráfego aéreo", quote := "desobedecer aos regulamentos e normas de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/j", some 35⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por inobservar regulamentação da profissão", quote := "regulamentação sobre o exercício da profissão" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/k", some 36⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por inobservar normas de socorro", quote := "inobservar as normas sobre assistência e" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/l", some 37⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por desobedecer normas sobre estrangeiro", quote := "normas que regulam a entrada, a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/m", some 38⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por infringir atos internacionais", quote := "regras, normas ou cláusulas de Convenções" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/n", some 39⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por violar disciplina de bordo", quote := "infringir as normas e regulamentos que" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/o", some 40⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por embarque ou despacho irregular", quote := "permitir, por ação ou omissão, o" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/p", some 41⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por exceder jornada ou voo", exc := ["casos previstos em lei"], quote := "exceder, fora dos casos previstos em" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/q", some 42⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por operar aeronave embriagado", quote := "operar a aeronave em estado de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/r", some 43⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por taxiar sem observar tráfego", quote := "taxiar aeronave para decolagem, ingressando" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/s", some 44⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por deixar motor ligado sem tripulante", quote := "retirar-se de aeronave com o motor" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/t", some 45⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não manter fraseologia padrão", quote := "deixando de manter fraseologia-padrão nas" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "II/u", some 46⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por instruir voo sem habilitação", quote := "ministrar instruções de vôo sem estar" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III", some 47⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/a", some 48⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/b", some 49⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/c", some 50⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/d", some 51⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/e", some 52⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/f", some 53⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/g", some 54⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/h", some 55⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/j", some 57⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/k", some 58⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/l", some 59⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/m", some 60⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/n", some 61⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/o", some 62⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/p", some 63⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/q", some 64⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/r", some 65⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/s", some 66⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/t", some 67⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/u", some 68⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/v", some 69⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/w", some 70⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/x", some 71⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/a", some 48⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por usar aeronave irregular no RAB", quote := "permitir a utilização de aeronave sem" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/b", some 49⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por compor tripulação inabilitada ou irregular", quote := "composição de tripulação por aeronauta sem" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/c", some 50⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por permitir pessoal não licenciado", quote := "permitir o exercício, em aeronave ou" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/d", some 51⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por acordos operacionais sem consentimento", when := "quando exigido", quote := "firmar acordo com outro explorador de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/e", some 52⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por desrespeitar normas de manutenção", quote := "não observar as normas e regulamentos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/f", some 53⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por serviço aéreo sem regulação", quote := "explorar qualquer serviço aéreo sem a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/g", some 54⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não comprovar seguros obrigatórios", when := "quando exigida pela autoridade competente", quote := "deixar de comprovar, quando exigida pela" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/h", some 55⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por embarcar mercadorias sem licença", quote := "aceitar, para embarque, mercadorias sem" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/j", some 57⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não publicar atos sociais", quote := "deixar de dar publicidade aos atos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/k", some 58⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não recolher encargos tarifários", quote := "deixar de recolher, na forma e" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/l", some 59⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por recusar exibição documental à fiscalização", quote := "recusar a exibição de livro, documento," }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/m", some 60⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por desrespeitar ato internacional", quote := "desrespeitar convenção ou ato internacional a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/n", some 61⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por descumprir horários aprovados", exc := ["justa causa"], quote := "não observar, sem justa causa, os" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/o", some 62⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por infringir normas da profissão", quote := "normas que disciplinam o exercício da" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/p", some 63⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por inadimplemento no contrato de transporte", quote := "deixar de transportar passageiro com bilhete" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/q", some 64⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por infringir tarifas aprovadas", quote := "infringir as tarifas aprovadas, prometer ou" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/r", some 65⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por simular compra internacional de passagem", quote := "simular como feita, total ou parcialmente," }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/s", some 66⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por publicidade enganosa sobre tarifa", quote := "promover qualquer forma de publicidade que" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/t", some 67⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por permuta de transporte indevida", exc := ["casos permitidos"], quote := "efetuar troca de transporte por serviços" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/u", some 68⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por violar normas de serviços aéreos", quote := "infringir as Condições Gerais de Transporte," }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/v", some 69⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por omissão de acidente ou incidente", quote := "deixar de informar à autoridade aeronáutica" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/w", some 70⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não apresentar demonstrativos financeiros", quote := "deixar de apresentar nos prazos previstos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "III/x", some 71⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não requerer inscrições no RAB", quote := "requerer dentro do prazo previsto a" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV", some 74⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/a", some 75⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/b", some 76⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/c", some 77⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/d", some 78⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/e", some 79⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/f", some 80⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/g", some 81⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/a", some 75⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por inobservar instruções da autoridade", quote := "inobservar instruções, normas ou requisitos estabelecidos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/b", some 76⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por inobservar certificados de homologação", quote := "inobservar termos e condições constantes dos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/c", some 77⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por modificar componente sem homologação", quote := "modificar aeronave ou componente, procedendo à" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/d", some 78⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por manutenção deficiente contra segurança", quote := "executar deficientemente serviço de manutenção ou" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/e", some 79⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por descumprir contratos ou prazos", quote := "cumprir os contratos de manutenção ou" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/f", some 80⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por manutenção desconforme ou sem liberação", quote := "serviços de manutenção ou de reparação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "IV/g", some 81⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não notificar falha à homologação", quote := "notificar ao órgão competente para homologação" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V", some 82⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/a", some 83⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/b", some 84⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/c", some 85⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/d", some 86⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/e", some 87⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/a", some 83⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por inobservar requisitos de homologação", quote := "inobservar prescrições e requisitos estabelecidos pela" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/b", some 84⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por inobservar certificados de homologação", quote := "termos e condições constantes dos respectivos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/c", some 85⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por alterar projeto sem homologação", quote := "alterar projeto de tipo aprovado, da" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/d", some 86⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não notificar falha ou acidente", quote := "notificar ao órgão competente para homologação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "V/e", some 87⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por descumprir medidas corretivas", quote := "adotar, após a notificação a que" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI", some 88⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/a", some 89⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/b", some 90⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/c", some 91⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/d", some 92⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/e", some 93⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/f", some 94⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/g", some 95⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/h", some 96⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/i", some 97⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/k", some 99⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/l", some 100⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/m", some 101⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/a", some 89⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por serviços em oficina não homologada", quote := "executar ou utilizar serviços técnicos de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/b", some 90⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por recuperar aeronave sem liberação", quote := "recuperação ou reconstrução em aeronave acidentada," }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/c", some 91⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por reparar componente sem autorização", quote := "executar serviços de manutenção ou de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/d", some 92⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por pilotar sem habilitação", quote := "sem dispor de habilitação para sua" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/e", some 93⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por prestar serviço aéreo sem regulação", quote := "executar qualquer serviço aéreo sem a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/f", some 94⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por pouso irregular ou campo não registrado", quote := "construir campo de pouso sem licença," }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/g", some 95⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por edificar em área com restrições", quote := "implantar ou explorar edificação ou qualquer" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/h", some 96⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por oferecer descontos e bonificações indevidos", quote := "prometer ou conceder, direta ou indiretamente," }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/i", some 97⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por publicidade aeronáutica enganosa", quote := "promover publicidade de serviço aéreo em" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/k", some 99⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por não registrar transferência no RAB", quote := "vender aeronave de sua propriedade, sem" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/l", some 100⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por curso de aviação sem autorização", quote := "manter em funcionamento escola ou curso" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 338, "302", "VI/m", some 101⟩, rules := [{ kind := .penalty, who := "infrator", what := "sujeita-se a multa por falta de recolhimento de tarifas", quote := "deixar o proprietário ou operador de" }] }] }
 
 noncomputable def c_lei_7565_1986_339 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "II", some 1⟩, rules := [{ kind := .power, who := "autoridades aeronáuticas, fazendárias ou da Polícia Federal", what := "deter aeronave que desrespeitar pouso obrigatório", quote := "desrespeitar a obrigatoriedade de pouso" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "III", some 2⟩, rules := [{ kind := .power, who := "autoridades aeronáuticas, fazendárias ou da Polícia Federal", what := "deter aeronave para exame de certificados e documentos", quote := "para exame dos certificados e outros" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "IV", some 3⟩, rules := [{ kind := .power, who := "autoridades aeronáuticas, fazendárias ou da Polícia Federal", what := "deter aeronave para verificação de carga ou equipamento", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 20, "21", "", none⟩], quote := "para verificação de sua carga no" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "V", some 4⟩, rules := [{ kind := .power, who := "autoridades aeronáuticas, fazendárias ou da Polícia Federal", what := "deter aeronave para averiguação de ilícito", quote := "para averiguação de ilícito" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "p1", some 5⟩, rules := [{ kind := .permission, who := "autoridade aeronáutica", what := "empregar meios necessários para compelir a aeronave a pousar", quote := "poderá empregar os meios que julgar" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "p2", some 6⟩, rules := [{ kind := .effect, who := "aeronave", what := "ser classificada como hostil e sujeita à medida de destruição", cond := ["esgotados meios coercitivos", "autorizada pelo Presidente ou delegado"], refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "", none⟩], quote := "será classificada como hostil, ficando sujeita" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "p3", some 7⟩, rules := [{ kind := .duty, who := "autoridade aeronáutica", what := "responder por seus atos", cond := ["agir com excesso de poder ou espírito emulatório"], quote := "responderá por seus atos quando agir" }] }] }
@@ -854,7 +855,7 @@ noncomputable def c_lei_7565_1986_341 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 341, "305", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 341, "305", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 341, "305", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 341, "305", "II", some 1⟩, rules := [{ kind := .power, who := "autoridade competente", what := "interditar aeronave durante investigação de acidente", quote := "durante a investigação de acidente em" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 341, "305", "p1", some 2⟩, rules := [{ kind := .duty, who := "autoridade que realizou interdição e responsável pela aeronave", what := "lavrar e assinar auto de interdição", quote := "será lavrado o respectivo auto, assinado" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 341, "305", "p2", some 3⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "entregar ao responsável pela aeronave cópia do auto", quote := "Será entregue ao responsável pela aeronave" }] }] }
 
@@ -899,10 +900,10 @@ noncomputable def c_lei_7565_1986_349 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "", none⟩, rules := [{ kind := .duty, who := "explorador ou proprietário", what := "responder pelas despesas de depósito ou guarda da aeronave", quote := "responde pelas despesas correspondentes" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1/III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1/IV", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "despesas de depósito ou guarda", what := "abranger depósitos decorrentes de apreensão", quote := "depósitos decorrentes de apreensão" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "despesas de depósito ou guarda", what := "abranger seqüestros e demais medidas processuais acautelatórias", quote := "seqüestros e demais medidas processuais" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1/III", some 3⟩, rules := [{ kind := .effect, who := "despesas de depósito ou guarda", what := "abranger arrecadação em falência", quote := "arrecadação em falência, qualquer que seja" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p1/IV", some 4⟩, rules := [{ kind := .effect, who := "despesas de depósito ou guarda", what := "abranger apreensão decorrente de processos administrativos ou judiciários", quote := "apreensão decorrente de processos administrativos" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p2", some 5⟩, rules := [{ kind := .right, who := "proprietário ou explorador", what := "reaver o pago com juros compensatórios e perdas e danos", cond := ["no caso do § 2º do artigo 303"], refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 339, "303", "p2", some 6⟩], quote := "terá direito à restituição do que" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 349, "313", "p3", some 6⟩, rules := [{ kind := .right, who := "prejudicado", what := "mover ação regressiva contra o Poder Público por abuso de poder", quote := "caberá ação regressiva contra o Poder" }] }] }
 

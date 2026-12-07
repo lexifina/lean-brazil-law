@@ -131,7 +131,7 @@ noncomputable def c_lei_11959_2009_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 959, "lei-11959-2009", some 8, "9", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 959, "lei-11959-2009", some 8, "9", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 959, "lei-11959-2009", some 8, "9", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 959, "lei-11959-2009", some 8, "9", "I", some 0⟩, rules := [{ kind := .permission, who := "embarcações brasileiras de pesca", what := "exercer atividade pesqueira sob jurisdição brasileira", scope := "áreas sob jurisdição brasileira", quote := "embarcações brasileiras de pesca" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 959, "lei-11959-2009", some 8, "9", "II", some 1⟩, rules := [{ kind := .permission, who := "embarcação estrangeira de pesca", what := "exercer atividade pesqueira quando coberta por tratado internacional", quote := "as embarcações estrangeiras de pesca cobertas" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 959, "lei-11959-2009", some 8, "9", "III", some 2⟩, rules := [{ kind := .permission, who := "embarcação estrangeira de pesca arrendada", what := "exercer atividade pesqueira se arrendada por empresa ou cooperativa brasileira", quote := "as embarcações estrangeiras de pesca arrendadas" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 959, "lei-11959-2009", some 8, "9", "p1", some 3⟩, rules := [{ kind := .effect, who := "embarcação estrangeira de pesca arrendada", what := "equipara-se à embarcação brasileira de pesca", cond := ["arrendada por pessoa física ou jurídica brasileira"], quote := "consideram-se equiparadas às embarcações brasileiras" }] },

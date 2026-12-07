@@ -336,7 +336,7 @@ noncomputable def c_mp_2199_14_2001_13 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 496, "mp-2199-14-2001", some 13, "14", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 496, "mp-2199-14-2001", some 13, "14", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 496, "mp-2199-14-2001", some 13, "14", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 496, "mp-2199-14-2001", some 13, "14", "I", some 0⟩, rules := [{ kind := .effect, who := "prazo do § 2º do art. 3º da Lei nº 10.177/2001", what := "prorrogação para 30 de setembro de 2001", refs := [⟨BrLaw.S.lei_10.cat, 177, "lei-10177-2001", some 6, "3", "p2", some 5⟩], quote := "30 de setembro de 2001" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 496, "mp-2199-14-2001", some 13, "14", "II", some 1⟩, rules := [{ kind := .effect, who := "procedimentos de negociação e prorrogação de dívidas", what := "ter prazo estendido até 28 de dezembro de 2001", when := "até 28 de dezembro de 2001", refs := [⟨BrLaw.S.lei_10.cat, 177, "lei-10177-2001", some 6, "3", "p3", some 6⟩], quote := "28 de dezembro de 2001" }] }] }
 
 noncomputable def c_mp_2199_14_2001_14 : Coverage :=
@@ -844,13 +844,13 @@ noncomputable def c_mp_2215_10_2001_0 : Coverage :=
       { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/c", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/d", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/e", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/b", some 3⟩, rules := [{ kind := .definition, who := "remuneração dos militares", what := "inclusão do adicional de habilitação", scope := "no País, em tempo de paz", quote := "de habilitação" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/c", some 4⟩, rules := [{ kind := .definition, who := "remuneração dos militares", what := "inclusão do adicional de tempo de serviço", scope := "no País, em tempo de paz", refs := [⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 29, "30", "", none⟩], quote := "de tempo de serviço" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/d", some 5⟩, rules := [{ kind := .definition, who := "remuneração dos militares", what := "inclusão do adicional de compensação orgânica", scope := "no País, em tempo de paz", quote := "de compensação orgânica" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "II/e", some 6⟩, rules := [{ kind := .definition, who := "remuneração dos militares", what := "inclusão do adicional de permanência", scope := "no País, em tempo de paz", quote := "de permanência" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "III", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "III/a", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "III/b", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "III/b", some 9⟩, rules := [{ kind := .definition, who := "remuneração dos militares", what := "inclusão da gratificação de representação", scope := "no País, em tempo de paz", quote := "de representação" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 520, "mp-2215-10-2001", some 0, "1", "pu", some 10⟩, rules := [{ kind := .effect, who := "militares das Forças Armadas", what := "fixar tabelas nos Anexos I, II e III desta MP", quote := "As tabelas de soldo, adicionais" }] }] }
 
 noncomputable def c_mp_2215_10_2001_1 : Coverage :=

@@ -19,7 +19,7 @@ noncomputable def c_lei_10406_2002_1720 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1720, "1674", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1720, "1674", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1720, "1674", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1720, "1674", "I", some 0⟩, rules := [{ kind := .effect, who := "aquestos", what := "excluem-se bens anteriores ao casamento e sub-rogados", quote := "os bens anteriores ao casamento e os" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1720, "1674", "II", some 1⟩, rules := [{ kind := .effect, who := "aqüestos", what := "excluir bens havidos por sucessão ou liberalidade", when := "na dissolução da sociedade conjugal", scope := "participação final nos aqüestos", quote := "sobrevieram a cada cônjuge por sucessão" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1720, "1674", "III", some 2⟩, rules := [{ kind := .effect, who := "aqüestos", what := "excluir dívidas relativas a esses bens", when := "na dissolução da sociedade conjugal", scope := "participação final nos aqüestos", quote := "dívidas relativas a esses bens" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1720, "1674", "pu", some 3⟩, rules := [{ kind := .effect, who := "bens móveis", what := "presumem-se adquiridos durante o casamento", exc := ["prova em contrário"], scope := "participação final nos aqüestos", quote := "presumem-se adquiridos durante o casamento" }] }] }

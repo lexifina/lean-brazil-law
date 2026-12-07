@@ -512,7 +512,7 @@ noncomputable def c_lei_8692_1993_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 692, "lei-8692-1993", some 27, "28", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 692, "lei-8692-1993", some 27, "28", "", none⟩, rules := [{ kind := .permission, who := "adquirentes e agentes", what := "contratar sob condições vigentes anteriores à lei", cond := ["empréstimo produção firmado até 24/04/1993"], quote := "poderão ser contratados com os adquirentes" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 692, "lei-8692-1993", some 27, "28", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 692, "lei-8692-1993", some 27, "28", "pu", some 0⟩, rules := [{ kind := .right, who := "promitentes compradores de unidades habitacionais", what := "optar pelas condições contratuais anteriores", cond := ["propostas formalizadas junto ao SFH até 24/04/1993"], refs := [⟨BrLaw.S.lei_8.cat, 692, "lei-8692-1993", some 27, "28", "", none⟩], quote := "assegurado aos promitentes compradores de unidades" }] }] }
 
 noncomputable def c_lei_8692_1993_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 692, "lei-8692-1993", some 28, "29", "", none⟩, lo := 0, hi := 0,

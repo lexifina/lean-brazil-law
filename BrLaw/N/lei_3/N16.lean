@@ -230,7 +230,7 @@ noncomputable def c_lei_3593_1959_2 : Coverage :=
 noncomputable def c_lei_3593_1959_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 607, "lei-3593-1959", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 607, "lei-3593-1959", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 607, "lei-3593-1959", some 3, "4", "", none⟩, rules := [{ kind := .effect, who := "aumento das taxas de previdência", what := "Fica elevado para 4% com recolhimento ao Tesouro Nacional", amt := "4%", refs := [⟨BrLaw.S.lei_2.cat, 257, "lei-2250-1954", some 2, "3", "", none⟩], quote := "fica elevado para 4%" }] }] }
 
 noncomputable def c_lei_3593_1959_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 607, "lei-3593-1959", some 4, "5", "", none⟩, lo := 0, hi := 0,
@@ -240,7 +240,7 @@ noncomputable def c_lei_3593_1959_4 : Coverage :=
 noncomputable def c_lei_3593_1959_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 607, "lei-3593-1959", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 607, "lei-3593-1959", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 607, "lei-3593-1959", some 6, "7", "", none⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "Aprovar tabela dos índices de reajustamento em 30 dias", quote := "aprovará, dentro de 30 (trinta) dias" }] }] }
 
 noncomputable def c_lei_3593_1959_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 607, "lei-3593-1959", some 7, "8", "", none⟩, lo := 0, hi := 0,

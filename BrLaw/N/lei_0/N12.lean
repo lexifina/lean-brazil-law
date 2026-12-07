@@ -371,7 +371,7 @@ noncomputable def c_lei_452_1937_16 : Coverage :=
 noncomputable def c_lei_452_1937_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 885, "lei-452-1937", some 17, "18", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 885, "lei-452-1937", some 17, "18", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 885, "lei-452-1937", some 17, "18", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "trocar bens mencionados no artigo anterior por bens de particulares", quote := "fica o Poder Executivo autorizado a trocar" }] }] }
 
 noncomputable def c_lei_452_1937_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 885, "lei-452-1937", some 18, "19", "", none⟩, lo := 0, hi := 3,
@@ -572,7 +572,8 @@ noncomputable def c_lei_457_1948_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "I", some 0⟩, rules := [{ kind := .amendment, who := "ordem jurídica", what := "alteração do art. 1º da Lei 209/1948", refs := [⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "pu", some 1⟩], quote := "parágrafo único do art. 1º é" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "pu", some 1⟩, rules := [{ kind := .other, who := "ordem jurídica", what := "citação de texto de lei alterada", quote := "Se o devedor especializar bens imóveis" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "pu", some 1⟩, rules := [{ kind := .other, who := "ordem jurídica", what := "citação de texto de lei alterada", quote := "Se o devedor especializar bens imóveis" },
+        { kind := .amendment, who := "devedor", what := "acrescenta alínea c ao art. 9º", quote := "Ao art. 9º acrescente-se a seguinte letra" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "pu/c", some 2⟩, rules := [{ kind := .amendment, who := "ordem jurídica", what := "inclusão de alínea no art. 9º", refs := [⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "pu", some 1⟩], quote := "os bens não especializados em garantia" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "pu/III", some 3⟩, rules := [{ kind := .amendment, who := "ordem jurídica", what := "inclusão de parágrafo no art. 18", quote := "Ao art. 18 acrescente-se o" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 896, "lei-457-1948", some 0, "1", "pu", some 4⟩, rules := [], read := false }] }

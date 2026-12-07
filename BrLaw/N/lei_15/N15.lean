@@ -98,7 +98,7 @@ noncomputable def c_lei_15265_2025_8 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "p1/VI", some 6⟩, rules := [{ kind := .other, who := "optante", what := "aplicação a veículos, aeronaves, embarcações e bens móveis", quote := "veículos, aeronaves, embarcações e demais" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "p2", some 7⟩, rules := [{ kind := .permission, who := "optante", what := "regularizar mesmo sem saldo ou título em 31/12/2024", refs := [⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "", none⟩], quote := "regularização é autorizada ainda que, em" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "p3", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "p3/I", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "p3/I", some 9⟩, rules := [{ kind := .definition, who := "bens ou direitos não declarados ou declarados com omissão ou incorreção em relação a dados essenciais", what := "valores bens capitais e direitos anteriores a 31/12/2024", quote := "bens ou direitos não declarados ou declarados" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "p3/II", some 10⟩, rules := [{ kind := .definition, who := "dados essenciais", what := "valores e denominação dos bens materiais ou imateriais", quote := "dados essenciais: os valores e a" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "p4", some 11⟩, rules := [{ kind := .effect, who := "titulares de direito ou de fato", what := "efeitos aplicáveis à declaração voluntária acompanhada de documentos", quote := "efeitos da regularização são aplicáveis aos" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 8, "9", "p5", some 12⟩, rules := [{ kind := .other, who := "não residentes no momento da publicação", what := "aplicação a quem residia no País em 31/12/2024", quote := "regularização aplica-se também aos não" }] },
@@ -214,9 +214,9 @@ noncomputable def c_lei_15265_2025_20 : Coverage :=
 noncomputable def c_lei_15265_2025_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "I", some 0⟩, rules := [{ kind := .exemption, who := "emprestador pessoa jurídica", what := "ter reembolso isento de IRPJ, CSLL, PIS/Pasep e Cofins", cond := ["reembolso relativo a proventos não tributáveis diretamente"], quote := "isento do IRPJ, da Contribuição" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "II", some 1⟩, rules := [{ kind := .effect, who := "valor do reembolso", what := "computar na base de cálculo de IRPJ, CSLL, PIS/Pasep e Cofins", cond := ["reembolso se referir a proventos do inciso I"], quote := "computado na base de cálculo do" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "pu", some 2⟩, rules := [{ kind := .right, who := "emprestador pessoa jurídica residente", what := "deduzir do IRPJ o IRRF hipotético sobre valor bruto dos proventos", refs := [⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 21, "22", "II", some 1⟩], quote := "poderá deduzir do IRPJ o" }] }] }
 
 noncomputable def c_lei_15265_2025_22 : Coverage :=
@@ -272,8 +272,8 @@ noncomputable def c_lei_15265_2025_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 27, "28", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 27, "28", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 27, "28", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 27, "28", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 27, "28", "I", some 0⟩, rules := [{ kind := .duty, who := "sujeito passivo", what := "recolher imposto sobre a renda em cota única", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 89, "70", "", none⟩], quote := "deverá ser recolhido em cota única" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 27, "28", "II", some 1⟩, rules := [{ kind := .effect, who := "imposto sobre a renda", what := "ser definitivo sem restituição ou compensação", quote := "será definitivo, sem direito a qualquer" }] }] }
 
 noncomputable def c_lei_15265_2025_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 265, "lei-15265-2025", some 28, "29", "", none⟩, lo := 0, hi := 14,

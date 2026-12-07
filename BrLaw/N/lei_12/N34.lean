@@ -739,7 +739,7 @@ noncomputable def c_lei_12715_2012_24 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "I", some 0⟩, rules := [{ kind := .effect, who := "IRPJ", what := "unificado no pagamento de 1% da receita", amt := "1%", quote := "Imposto de Renda das Pessoas Jurídicas" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "II", some 1⟩, rules := [{ kind := .effect, who := "Contribuição para PIS/Pasep", what := "unificada no pagamento de 1% da receita", amt := "1%", quote := "Contribuição para PIS/Pasep" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "III", some 2⟩, rules := [{ kind := .effect, who := "CSLL", what := "unificada no pagamento de 1% da receita", amt := "1%", quote := "Contribuição Social sobre o Lucro Líquido" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "IV", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "p1", some 4⟩, rules := [{ kind := .definition, who := "receita mensal", what := "totalidade das receitas auferidas pela construtora", refs := [⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "", none⟩], quote := "considera-se receita mensal a totalidade" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "p2", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 24, "25", "p2/I", some 6⟩, rules := [{ kind := .effect, who := "Cofins", what := "corresponder a 0,44% da receita", amt := "0,44%", quote := "0,44% (quarenta e quatro centésimos por cento) como Cofins" }] },
@@ -792,7 +792,8 @@ noncomputable def c_lei_12715_2012_29 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 29, "30", "", none⟩, rules := [{ kind := .effect, who := "vendedor", what := "suspender PIS/Pasep Cofins e IPI na venda", refs := [⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 28, "29", "", none⟩], quote := "ficam suspensos" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 29, "30", "I", some 0⟩, rules := [{ kind := .effect, who := "PIS/Pasep e Cofins", what := "ficarem com exigibilidade suspensa sobre a receita", quote := "a exigência da Contribuição para o PIS/Pasep" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 29, "30", "II", some 1⟩, rules := [{ kind := .effect, who := "IPI", what := "ficar com exigibilidade suspensa na saída", quote := "o Imposto sobre Produtos Industrializados - IPI" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 29, "30", "II", some 1⟩, rules := [{ kind := .effect, who := "IPI", what := "ficar com exigibilidade suspensa na saída", quote := "o Imposto sobre Produtos Industrializados - IPI" },
+        { kind := .effect, who := "IPI", what := "fica suspenso na saída do estabelecimento industrial", cond := ["aquisição por beneficiária do REPNBL-Redes"], quote := "o Imposto sobre Produtos Industrializados" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 29, "30", "I", some 2⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 29, "30", "II", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 29, "30", "p2", some 4⟩, rules := [{ kind := .effect, who := "contribuinte", what := "converter suspensões em alíquota zero após incorporação", amt := "0%", refs := [⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 29, "30", "", none⟩], quote := "convertem-se em alíquota 0 (zero)" }] },
@@ -895,7 +896,7 @@ noncomputable def c_lei_12715_2012_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 45, "42", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 45, "42", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 45, "42", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 45, "42", "I", some 0⟩, rules := [{ kind := .effect, who := "habilitação ao Inovar-Auto", what := "é cancelada por descumprimento de requisitos", exc := ["art. 40, § 4º, II", "art. 41-A"], quote := "descumprimento dos requisitos estabelecidos por" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 45, "42", "I/a", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 45, "42", "I/b", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 45, "42", "p1", some 4⟩, rules := [{ kind := .effect, who := "empresa habilitada ao Inovar-Auto", what := "exigência do imposto que deixou de ser pago", cond := ["cancelada a habilitação ao Inovar-Auto"], quote := "implicará a exigência do imposto que" }] },
@@ -911,7 +912,7 @@ noncomputable def c_lei_12715_2012_46 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 46, "43", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 46, "43", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 46, "43", "I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 46, "43", "I", some 1⟩, rules := [{ kind := .penalty, who := "empresa infratora", what := "multa por descumprimento de obrigação acessória do Inovar-Auto", amt := "10% do crédito presumido", quote := "10% (dez por cento) do valor" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 46, "43", "II", some 2⟩, rules := [{ kind := .penalty, who := "empresa habilitada ao Inovar-Auto", what := "multa de R$ 50,00 por veículo comercializado", cond := ["consumo até primeiro centésimo maior que meta"], amt := "R$ 50,00", quote := "R$ 50,00 (cinquenta reais) para até" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 46, "43", "III", some 3⟩, rules := [{ kind := .penalty, who := "empresa habilitada ao Inovar-Auto", what := "multa de R$ 90,00 por veículo comercializado", cond := ["consumo entre primeiro e segundo centésimo maior"], amt := "R$ 90,00", quote := "R$ 90,00 (noventa reais) a partir" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 46, "43", "IV", some 4⟩, rules := [{ kind := .penalty, who := "empresa habilitada ao Inovar-Auto", what := "multa de R$ 270,00 por veículo comercializado", cond := ["consumo entre segundo e terceiro centésimo maior"], amt := "R$ 270,00", quote := "R$ 270,00 (duzentos e setenta reais)" }] },

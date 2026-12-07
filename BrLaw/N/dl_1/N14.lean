@@ -160,7 +160,8 @@ noncomputable def c_dl_1149_1971_3 : Coverage :=
 noncomputable def c_dl_1149_1971_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 295, "dl-1149-1971", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 295, "dl-1149-1971", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 295, "dl-1149-1971", some 4, "5", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de sua publicação" },
+        { kind := .revocation, who := "todos", what := "revogam-se disposições em contrário", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_dl_1150_1971_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 0, "1", "", none⟩, lo := 0, hi := 6,
@@ -198,7 +199,7 @@ noncomputable def c_dl_1150_1971_4 : Coverage :=
 noncomputable def c_dl_1150_1971_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 5, "6", "", none⟩, rules := [{ kind := .effect, who := "militares", what := "reajustar soldos em 20%", amt := "20%", quote := "Ficam reajustados em 20%" }] }] }
 
 noncomputable def c_dl_1150_1971_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 6, "7", "", none⟩, lo := 0, hi := 3,
@@ -239,7 +240,7 @@ noncomputable def c_dl_1150_1971_11 : Coverage :=
 noncomputable def c_dl_1150_1971_12 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 12, "13", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 12, "13", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 12, "13", "", none⟩, rules := [{ kind := .effect, who := "Juízes Federais e Substitutos", what := "majorar gratificações em 20%", amt := "20%", quote := "Ficam majoradas em 20%" }] }] }
 
 noncomputable def c_dl_1150_1971_13 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 297, "dl-1150-1971", some 13, "14", "", none⟩, lo := 0, hi := 0,

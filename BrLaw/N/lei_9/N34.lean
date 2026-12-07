@@ -60,7 +60,7 @@ noncomputable def c_lei_9620_1998_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 0, "1", "I", some 0⟩, rules := [{ kind := .establishment, who := "Poder Executivo Federal", what := "criar carreira de Supervisor Médico-Pericial", amt := "500 cargos", quote := "Supervisor Médico-Pericial, composta de 500" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 0, "1", "II", some 1⟩, rules := [{ kind := .establishment, who := "Poder Executivo Federal", what := "cria carreira de Analista de Comércio Exterior", quote := "Analista de Comércio Exterior, composta de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 0, "1", "III", some 2⟩, rules := [{ kind := .establishment, who := "Poder Executivo Federal", what := "cria carreira de Fiscal de Defesa Agropecuária", quote := "Fiscal de Defesa Agropecuária, composta de" }] }] }
 
@@ -188,10 +188,10 @@ noncomputable def c_lei_9620_1998_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "I", some 0⟩, rules := [{ kind := .effect, who := "cargos efetivos de Farmacêutico", what := "serem transformados em Fiscal de Defesa Agropecuária", quote := "Farmacêutico, código NS-908" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "II", some 1⟩, rules := [{ kind := .effect, who := "cargos efetivos de Zootecnista", what := "serem transformados em Fiscal de Defesa Agropecuária", quote := "Zootecnista, código NS-911" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "III", some 2⟩, rules := [{ kind := .effect, who := "cargos efetivos de Químico", what := "serem transformados em Fiscal de Defesa Agropecuária", quote := "Químico, código NS-921" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "IV", some 3⟩, rules := [{ kind := .effect, who := "cargos de Engenheiro Agrônomo", what := "serem transformados em Fiscal de Defesa Agropecuária", quote := "Engenheiro Agrônomo, código NS-912" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "p1", some 4⟩, rules := [{ kind := .effect, who := "ocupantes dos cargos relacionados", what := "enquadramento na carreira de Fiscal", cond := ["em exercício de defesa agropecuária e recebam GDAF"], quote := "Serão enquadrados na carreira os atuais" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 20, "19-A", "p2", some 5⟩, rules := [{ kind := .effect, who := "servidores enquadrados", what := "enquadramento na mesma classe e padrão atuais", quote := "enquadrados em cargos de Fiscal de" }] }] }
 
@@ -203,7 +203,7 @@ noncomputable def c_lei_9620_1998_21 : Coverage :=
 noncomputable def c_lei_9620_1998_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 22, "21", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 22, "21", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 22, "21", "", none⟩, rules := [{ kind := .power, who := "Ministério da Economia", what := "editar normas complementares e procedimentos de promoção", quote := "Compete ao Ministério da Economia editar" }] }] }
 
 noncomputable def c_lei_9620_1998_23 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 23, "22", "", none⟩, lo := 0, hi := 0,
@@ -570,7 +570,7 @@ noncomputable def c_lei_9628_1998_10 : Coverage :=
 noncomputable def c_lei_9628_1998_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 628, "lei-9628-1998", some 11, "12", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 628, "lei-9628-1998", some 11, "12", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 628, "lei-9628-1998", some 11, "12", "", none⟩, rules := [{ kind := .establishment, who := "Escola Superior do MPU", what := "criados cargos em comissão e funções gratificadas", quote := "Ficam criados os cargos em comissão" }] }] }
 
 noncomputable def c_lei_9628_1998_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 628, "lei-9628-1998", some 12, "13", "", none⟩, lo := 0, hi := 0,

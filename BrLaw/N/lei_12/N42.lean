@@ -719,7 +719,7 @@ noncomputable def c_lei_12839_2013_6 : Coverage :=
 noncomputable def c_lei_12839_2013_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 7, "8", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 7, "8", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 7, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 7, "8", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 7, "8", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 7, "8", "pu", some 2⟩, rules := [{ kind := .effect, who := "créditos presumidos vinculados à exportação", what := "aplicação do caput observados os limites legais especificados", refs := [⟨BrLaw.S.lei_10.cat, 637, "lei-10637-2002", some 2, "3", "p8", some 31⟩, ⟨BrLaw.S.lei_10.cat, 637, "lei-10637-2002", some 2, "3", "p9", some 34⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 2, "3", "p8", some 32⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 2, "3", "p9", some 35⟩], quote := "O disposto neste artigo aplica-se aos créditos" }] }] }
@@ -742,7 +742,7 @@ noncomputable def c_lei_12839_2013_12 : Coverage :=
 noncomputable def c_lei_12839_2013_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 14, "15", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 14, "15", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 14, "15", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 14, "15", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 14, "15", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 839, "lei-12839-2013", some 14, "15", "III", some 2⟩, rules := [] },

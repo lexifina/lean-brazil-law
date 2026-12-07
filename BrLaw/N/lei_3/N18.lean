@@ -385,7 +385,7 @@ noncomputable def c_lei_3692_1959_26 : Coverage :=
 noncomputable def c_lei_3692_1959_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 709, "lei-3692-1959", some 27, "28", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 709, "lei-3692-1959", some 27, "28", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 709, "lei-3692-1959", some 27, "28", "", none⟩, rules := [{ kind := .duty, who := "Banco do Nordeste do Brasil S. A.", what := "Aplicar no mínimo 70% dos recursos em empréstimos especializados", amt := "70%", refs := [⟨BrLaw.S.lei_1.cat, 671, "lei-1649-1952", some 7, "8", "", none⟩], quote := "aplicará pelo menos 70% (setenta por" }] }] }
 
 noncomputable def c_lei_3692_1959_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 709, "lei-3692-1959", some 28, "29", "", none⟩, lo := 0, hi := 0,

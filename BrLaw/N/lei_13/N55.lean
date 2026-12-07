@@ -302,7 +302,7 @@ noncomputable def c_lei_13986_2020_60 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 60, "61", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 60, "61", "I", some 0⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar art 30 da Lei 4728 de 1965", quote := "art. 30 da Lei nº 4.728" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 60, "61", "II", some 1⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar Decreto-Lei 13 de 1966", quote := "Decreto-Lei nº 13, de 18" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 60, "61", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 60, "61", "III", some 2⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar o Decreto-Lei 14/1966", quote := "o Decreto-Lei nº 14, de 29" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 60, "61", "IV", some 3⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar alínea d do caput do art 20 do DL 73", quote := "alínea \"d\" do caput do" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 60, "61", "V", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 60, "61", "V/a", some 5⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar arts 30 a 40 do DL 167", refs := [⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 29, "30", "", none⟩, ⟨BrLaw.S.lei_13.cat, 986, "lei-13986-2020", some 39, "40", "", none⟩], quote := "arts. 30 a 40; e" }] },
@@ -391,7 +391,7 @@ noncomputable def c_lei_13988_2020_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 4, "5", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 4, "5", "I", some 0⟩, rules := [{ kind := .prohibition, who := "transigente", what := "reduzir multas de natureza penal", quote := "reduza multas de natureza penal" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 4, "5", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 4, "5", "II/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 4, "5", "II/a", some 2⟩, rules := [{ kind := .prohibition, who := "Fazenda Nacional", what := "conceder descontos a créditos do Simples Nacional", exc := ["editada lei complementar autorizativa"], quote := "Simples Nacional), enquanto não editada lei" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 4, "5", "II/b", some 3⟩, rules := [{ kind := .prohibition, who := "transigente", what := "conceder descontos a créditos do FGTS", exc := ["autorizado pelo Conselho Curador do FGTS"], quote := "Fundo de Garantia do Tempo de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 4, "5", "III", some 4⟩, rules := [{ kind := .prohibition, who := "transigente", what := "transacionar com devedor contumaz", quote := "envolva devedor contumaz, conforme definido" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 4, "5", "p1", some 5⟩, rules := [{ kind := .prohibition, who := "proponente de transação", what := "acumular reduções do edital com outras legais", quote := "É vedada a acumulação das reduções" }] },
@@ -514,7 +514,7 @@ noncomputable def c_lei_13988_2020_18 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p1/III", some 7⟩, rules := [{ kind := .permission, who := "edital", what := "estabelecer conformação a entendimento acerca de fatos geradores futuros", quote := "poderá estabelecer a necessidade de conformação" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p2", some 8⟩, rules := [{ kind := .effect, who := "crédito", what := "sofrer desconto de até 65% e quitação em até 120 meses", amt := "até 65%, até 120 meses", refs := [⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p1/I/a", some 2⟩], quote := "são limitadas ao desconto de 65%" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p3", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p3/I", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p3/I", some 10⟩, rules := [{ kind := .power, who := "Secretaria Especial da Receita Federal do Brasil", what := "celebrar transação no contencioso administrativo", quote := "à Secretaria Especial da Receita Federal" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p3/II", some 11⟩, rules := [{ kind := .power, who := "Procuradoria-Geral da Fazenda Nacional", what := "celebrar transação nas demais hipóteses legais", quote := "à Procuradoria-Geral da Fazenda Nacional, nas demais" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p4", some 12⟩, rules := [{ kind := .effect, who := "transação", what := "ter redução máxima até 70% e prazo até 145 meses", cond := ["envolver pessoa natural, microempresa ou EPP"], amt := "até 70%, até 145 meses", refs := [⟨BrLaw.S.lei_13.cat, 988, "lei-13988-2020", some 18, "17", "p2", some 8⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 218, "195", "p11", some 18⟩], quote := "a redução máxima de que trata o § 2º" }] }] }
 
@@ -721,7 +721,7 @@ noncomputable def c_lei_13993_2020_1 : Coverage :=
 noncomputable def c_lei_13994_2020_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 994, "lei-13994-2020", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 994, "lei-13994-2020", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 994, "lei-13994-2020", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "legislador", what := "possibilitar conciliação não presencial nos Juizados Especiais Cíveis", quote := "altera a Lei nº 9.099" }] }] }
 
 noncomputable def c_lei_13994_2020_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 994, "lei-13994-2020", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -892,7 +892,7 @@ noncomputable def c_lei_13999_2020_6 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p2", some 1⟩, rules := [{ kind := .permission, who := "Poder Executivo federal", what := "utilizar valor não utilizado ou recuperado em fundo de incentivo educacional", when := "a partir de 1º de janeiro de 2025", amt := "mínimo de 50% para Pronampe", refs := [⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 2, "3", "", none⟩], quote := "poderão ser utilizados no fundo destinado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p3", some 2⟩, rules := [{ kind := .effect, who := "FGO", what := "responder por obrigações com bens alocados para o Pronampe", exc := ["cotista responde pela integralização das cotas"], quote := "FGO responderá por suas obrigações com" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p4", some 3⟩, rules := [{ kind := .permission, who := "instituições financeiras participantes", what := "operar com recursos próprios e contar com garantia do FGO", amt := "até 100% da operação garantida", quote := "operarão com recursos próprios e poderão" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p4-A", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p4-A", some 4⟩, rules := [{ kind := .effect, who := "garantia do FGO", what := "ser limitada a percentual da carteira do agente financeiro", amt := "85% da carteira", refs := [⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p4", some 3⟩, ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 2, "3", "p3", some 10⟩], quote := "será limitada a 85% (oitenta e cinco" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p4-B", some 5⟩, rules := [{ kind := .permission, who := "agentes financeiros", what := "optar por limite individual de cobertura de carteira inferior", refs := [⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p4-A", some 4⟩], quote := "poderão optar por limite individual de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p5", some 6⟩, rules := [{ kind := .effect, who := "instituições financeiras", what := "ter limite global ressarcido restrito ao montante aportado pela União", refs := [⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p4", some 3⟩], quote := "limite global a ser ressarcido às" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 6, "6", "p6", some 7⟩, rules := [{ kind := .permission, who := "Sebrae", what := "utilizar Fampe como instrumento complementar ao FGO nas garantias", quote := "autorizada a utilização do Fundo de" }] },
@@ -917,7 +917,7 @@ noncomputable def c_lei_13999_2020_8 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 8, "6-B", "p4/III", some 6⟩, rules := [{ kind := .permission, who := "beneficiários do Pronampe", what := "utilizar recursos liberados para liquidação de operações vigentes do Pronampe", when := "contratadas até 31 de dezembro de 2024", quote := "possibilidade de utilização dos recursos liberados" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 8, "6-B", "p5", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 8, "6-B", "p5/I", some 8⟩, rules := [{ kind := .permission, who := "agentes financeiros", what := "prorrogar parcelas vincendas e vencidas até prazo total de 84 meses", quote := "prorrogação das parcelas vincendas e vencidas" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 8, "6-B", "p5/II", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 8, "6-B", "p5/II", some 9⟩, rules := [{ kind := .permission, who := "agente financeiro", what := "conceder carência adicional ou suspender pagamento de parcelas", amt := "até 12 meses", quote := "até 12 (doze) meses para" }] }] }
 
 noncomputable def c_lei_13999_2020_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 999, "lei-13999-2020", some 9, "6-C", "", none⟩, lo := 0, hi := 1,

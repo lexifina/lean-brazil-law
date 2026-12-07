@@ -396,21 +396,21 @@ noncomputable def c_lei_11685_2008_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 14, "15", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 14, "15", "", none⟩, rules := [{ kind := .duty, who := "cooperativas titulares de direitos minerários", what := "informar anualmente ao DNPM a relação dos garimpeiros cooperados", quote := "deverão informar ao DNPM, anualmente," }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 14, "15", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 14, "15", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 14, "15", "p1", some 0⟩, rules := [{ kind := .penalty, who := "cooperativas titulares de direitos minerários", what := "multa de R$ 2.000,00 aplicada pelo DNPM por intempestividade ou inveracidade", amt := "R$ 2.000,00", quote := "implicará multa de R$ 2.000,00 (dois" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 14, "15", "p2", some 1⟩, rules := [{ kind := .penalty, who := "cooperativas titulares de direitos minerários", what := "multa em dobro na reincidência, ensejando caducidade se não paga", quote := "a multa será aplicada em dobro" }] }] }
 
 noncomputable def c_lei_11685_2008_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 15, "16", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 15, "16", "", none⟩, rules := [{ kind := .duty, who := "garimpeiro em Contrato de Parceria", what := "comprovar regularidade mediante cópias autenticadas do contrato e título minerário", quote := "deverá comprovar a regularidade de sua" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 15, "16", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 15, "16", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "DNPM", what := "averbar contrato de parceria com garimpeiro", refs := [⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 15, "16", "", none⟩], quote := "não será objeto de averbação no" }] }] }
 
 noncomputable def c_lei_11685_2008_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 16, "17", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 16, "17", "", none⟩, rules := [{ kind := .duty, who := "titular de direito minerário", what := "enviar anualmente ao DNPM relação e cópias dos contratos", quote := "obrigado a enviar, anualmente, ao DNPM" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 16, "17", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 16, "17", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 16, "17", "p1", some 0⟩, rules := [{ kind := .penalty, who := "titular de direito minerário", what := "pagar multa de R$ 1.000,00", cond := ["apresentação for intempestiva ou contiver informações inverídicas"], amt := "R$ 1.000,00", quote := "implicará multa de R$ 1.000,00" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 16, "17", "p2", some 1⟩, rules := [{ kind := .penalty, who := "titular de direito minerário", what := "pagar multa dobrada e sofrer caducidade do título", cond := ["reincidente, falta de pagamento ou nova ocorrência"], quote := "a multa será aplicada em dobro" }] }] }
 
 noncomputable def c_lei_11685_2008_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 685, "lei-11685-2008", some 17, "18", "", none⟩, lo := 0, hi := 0,
@@ -436,7 +436,7 @@ noncomputable def c_lei_11686_2008_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 686, "lei-11686-2008", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 686, "lei-11686-2008", some 1, "2", "", none⟩, rules := [{ kind := .purpose, who := "Monumento Natural dos Pontões Capixabas", what := "preservar os pontões rochosos flora fauna e a paisagem tradicional", quote := "tem como objetivo básico preservar os" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 686, "lei-11686-2008", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 686, "lei-11686-2008", some 1, "2", "pu", some 0⟩, rules := [{ kind := .permission, who := "proprietários", what := "utilizar a terra e recursos naturais no local", exc := ["comprometerem preservação ou contrariarem Plano de Manejo"], quote := "é possível a utilização da terra" }] }] }
 
 noncomputable def c_lei_11686_2008_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 686, "lei-11686-2008", some 2, "3", "", none⟩, lo := 0, hi := 0,

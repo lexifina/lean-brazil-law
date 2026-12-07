@@ -60,7 +60,7 @@ noncomputable def c_lei_12672_2012_1 : Coverage :=
 noncomputable def c_lei_12673_2012_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 673, "lei-12673-2012", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 673, "lei-12673-2012", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 673, "lei-12673-2012", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Ministério Público Militar", what := "criados cargos efetivos constantes do Anexo I", quote := "Ficam criados no quadro do Ministério" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 673, "lei-12673-2012", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "cargos criados", what := "criação e provimento condicionados a autorização na LOA de 2012", when := "exercício de 2012", quote := "ficam condicionados à expressa autorização em" }] }] }
 
 noncomputable def c_lei_12673_2012_1 : Coverage :=
@@ -295,7 +295,7 @@ noncomputable def c_lei_12678_2012_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 678, "lei-12678-2012", some 10, "11", "", none⟩, lo := 0, hi := 18,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 678, "lei-12678-2012", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 678, "lei-12678-2012", some 10, "11", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 678, "lei-12678-2012", some 10, "11", "I", some 0⟩, rules := [{ kind := .definition, who := "polígono A-001", what := "memorial descritivo do polígono A-001", quote := "inicia-se no ponto TPJ325-1 localizado no" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 678, "lei-12678-2012", some 10, "11", "II", some 1⟩, rules := [{ kind := .effect, who := "Floresta Nacional de Itaituba II", what := "excluir a área do polígono A-002", scope := "Floresta Nacional de Itaituba II", quote := "daí, segue pela curva de nível" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 678, "lei-12678-2012", some 10, "11", "III", some 2⟩, rules := [{ kind := .effect, who := "Floresta Nacional de Itaituba II", what := "excluir a área do polígono A-003", scope := "Floresta Nacional de Itaituba II", quote := "fechando assim o perímetro acima descrito" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 678, "lei-12678-2012", some 10, "11", "IV", some 3⟩, rules := [{ kind := .effect, who := "Floresta Nacional de Itaituba II", what := "excluir a área do polígono A-004", scope := "Floresta Nacional de Itaituba II", quote := "daí, segue com o azimute" }] },
@@ -429,7 +429,7 @@ noncomputable def c_lei_12682_2012_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 682, "lei-12682-2012", some 2, "2-A", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 682, "lei-12682-2012", some 2, "2-A", "", none⟩, rules := [{ kind := .permission, who := "interessado", what := "armazenar em meio eletrônico documentos públicos ou privados", quote := "Fica autorizado o armazenamento, em meio" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 682, "lei-12682-2012", some 2, "2-A", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 682, "lei-12682-2012", some 2, "2-A", "p1", some 0⟩, rules := [{ kind := .permission, who := "custodiante do documento", what := "destruir o documento original", cond := ["constatada a integridade nos termos do regulamento"], exc := ["documentos de valor histórico"], when := "após a digitalização", quote := "o original poderá ser destruído" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 682, "lei-12682-2012", some 2, "2-A", "p2", some 1⟩, rules := [{ kind := .effect, who := "documento digital", what := "tem mesmo valor probatório do documento original", quote := "terão o mesmo valor probatório do documento" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 682, "lei-12682-2012", some 2, "2-A", "p3", some 2⟩, rules := [{ kind := .permission, who := "interessado", what := "eliminar documentos armazenados eletronicamente", when := "decorridos prazos de decadência ou prescrição", quote := "poderão ser eliminados" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 682, "lei-12682-2012", some 2, "2-A", "p4", some 3⟩, rules := [{ kind := .effect, who := "documento digitalizado", what := "tem mesmo efeito jurídico de documento microfilmado", quote := "terão o mesmo efeito jurídico conferido" }] },
@@ -523,8 +523,8 @@ noncomputable def c_lei_12688_2012_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 688, "lei-12688-2012", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 688, "lei-12688-2012", some 0, "1", "", none⟩, rules := [{ kind := .permission, who := "Eletrobras", what := "adquirir controle acionário da Celg D", quote := "autorizada a adquirir o controle acionário" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 688, "lei-12688-2012", some 0, "1", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 688, "lei-12688-2012", some 0, "1", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 688, "lei-12688-2012", some 0, "1", "p1", some 0⟩, rules := [{ kind := .duty, who := "Eletrobras", what := "adquirir no mínimo 51% das ações ordinárias votantes", amt := ">= 51%", quote := "adquirirá, no mínimo, 51%" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 688, "lei-12688-2012", some 0, "1", "p2", some 1⟩, rules := [{ kind := .duty, who := "Eletrobras", what := "publicar informações sobre a transação do controle da Celg D", exc := ["sigilo legal", "segredo industrial decorrente de exploração de atividade econômica"], quote := "deverá publicar, em seu sítio oficial" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 688, "lei-12688-2012", some 0, "1", "p3", some 2⟩, rules := [{ kind := .duty, who := "Celg D", what := "disponibilizar prestação de contas no sítio oficial", exc := ["hipóteses legais de sigilo e segredo"], quote := "deverá disponibilizar, em seu sítio oficial" }] }] }
 
 noncomputable def c_lei_12688_2012_1 : Coverage :=

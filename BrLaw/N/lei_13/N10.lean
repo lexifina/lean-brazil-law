@@ -72,7 +72,7 @@ noncomputable def c_lei_13105_2015_445 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 445, "446", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 445, "446", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 445, "446", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 445, "446", "I", some 0⟩, rules := [{ kind := .permission, who := "parte", what := "provar com testemunhas divergência entre vontades", cond := ["nos contratos simulados"], quote := "a divergência entre a vontade real" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 445, "446", "II", some 1⟩, rules := [{ kind := .permission, who := "parte", what := "provar com testemunhas vícios de consentimento", quote := "vícios de consentimento" }] }] }
 
 noncomputable def c_lei_13105_2015_446 : Coverage :=
@@ -431,7 +431,7 @@ noncomputable def c_lei_13105_2015_486 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 486, "487", "III", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 486, "487", "III/a", some 3⟩, rules := [{ kind := .effect, who := "juiz", what := "haver resolução de mérito ao homologar reconhecimento do pedido", quote := "reconhecimento da procedência do pedido" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 486, "487", "III/b", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 486, "487", "III/c", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 486, "487", "III/c", some 5⟩, rules := [{ kind := .effect, who := "resolução de mérito", what := "ocorrer quando homologada a renúncia à pretensão", quote := "renúncia à pretensão formulada na ação ou" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 486, "487", "pu", some 6⟩, rules := [{ kind := .prohibition, who := "juiz", what := "reconhecer prescrição ou decadência sem manifestação prévia das partes", exc := ["na hipótese do art. 332 § 1º"], refs := [⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 331, "332", "p1", some 4⟩], quote := "não serão reconhecidas sem que antes" }] }] }
 
 noncomputable def c_lei_13105_2015_487 : Coverage :=
@@ -447,7 +447,7 @@ noncomputable def c_lei_13105_2015_488 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 488, "489", "II", some 1⟩, rules := [{ kind := .definition, who := "sentença", what := "conter fundamentos com análise de questões de fato e direito", quote := "os fundamentos, em que o juiz" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 488, "489", "III", some 2⟩, rules := [{ kind := .definition, who := "sentença", what := "conter dispositivo com resolução das questões principais submetidas", quote := "o dispositivo, em que o juiz" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 488, "489", "p1", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 488, "489", "p1/I", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 488, "489", "p1/I", some 4⟩, rules := [{ kind := .effect, who := "decisão judicial", what := "não ser fundamentada", cond := ["limitar a reproduzir ato normativo sem explicação"], quote := "se limitar à indicação, à reprodução" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 488, "489", "p1/II", some 5⟩, rules := [{ kind := .effect, who := "decisão judicial", what := "não ser considerada fundamentada se empregar conceitos indeterminados sem motivo", quote := "empregar conceitos jurídicos indeterminados, sem" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 488, "489", "p1/III", some 6⟩, rules := [{ kind := .effect, who := "decisão judicial", what := "não ser considerada fundamentada se invocar motivos genéricos", quote := "invocar motivos que se prestariam a" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 488, "489", "p1/IV", some 7⟩, rules := [{ kind := .effect, who := "decisão judicial", what := "não ser considerada fundamentada se não enfrentar argumentos refutatórios", quote := "não enfrentar todos os argumentos deduzidos" }] },
@@ -570,7 +570,7 @@ noncomputable def c_lei_13105_2015_503 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 503, "504", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 503, "504", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 503, "504", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 503, "504", "I", some 0⟩, rules := [{ kind := .exemption, who := "motivos da sentença", what := "não fazer coisa julgada material", quote := "os motivos, ainda que importantes para" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 503, "504", "II", some 1⟩, rules := [{ kind := .effect, who := "verdade dos fatos", what := "não fazer coisa julgada", quote := "verdade dos fatos, estabelecida como fundamento" }] }] }
 
 noncomputable def c_lei_13105_2015_504 : Coverage :=

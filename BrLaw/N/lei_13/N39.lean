@@ -37,7 +37,7 @@ noncomputable def c_lei_13576_2017_7 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 576, "lei-13576-2017", some 7, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 576, "lei-13576-2017", some 7, "8", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 576, "lei-13576-2017", some 7, "8", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 576, "lei-13576-2017", some 7, "8", "I/a", some 1⟩, rules := [{ kind := .permission, who := "regulamento", what := "autorizar redução da meta individual do distribuidor", cond := ["contrato de fornecimento acima de 1 ano com produtor certificado"], quote := "contratos de fornecimento com prazo superior a" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 576, "lei-13576-2017", some 7, "8", "I/c", some 2⟩, rules := [{ kind := .power, who := "regulamento", what := "autorizar redução de meta por fornecimento de comercializadora", quote := "contratos de fornecimento com prazo superior" }] }] }
 
 noncomputable def c_lei_13576_2017_8 : Coverage :=
@@ -664,7 +664,7 @@ noncomputable def c_lei_13601_2018_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 601, "lei-13601-2018", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 601, "lei-13601-2018", some 2, "3", "I", some 0⟩, rules := [{ kind := .duty, who := "Técnico em Biblioteconomia", what := "possuir diploma de nível médio expedido no Brasil", quote := "possuir diploma de formação de nível médio" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 601, "lei-13601-2018", some 2, "3", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 601, "lei-13601-2018", some 2, "3", "II", some 1⟩, rules := [{ kind := .duty, who := "Técnico em Biblioteconomia", what := "possuir diploma estrangeiro revalidado no Brasil", quote := "possuir diploma de formação de nível" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 601, "lei-13601-2018", some 2, "3", "IV", some 3⟩, rules := [{ kind := .duty, who := "Técnico em Biblioteconomia", what := "exercer atividades sob supervisão de Bibliotecário registrado", quote := "exercer suas atividades sob a supervisão" }] }] }
 
 noncomputable def c_lei_13601_2018_3 : Coverage :=

@@ -113,7 +113,8 @@ noncomputable def c_dl_639_1938_0 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 1260, "dl-639-1938", some 0, "1", "k", some 10⟩, rules := [{ kind := .amendment, who := "Poder Executivo", what := "substituir art. 34 e parágrafo do Decreto-Lei 406/1938", quote := "substituindo-se o art. 34 e seu parágrafo" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1260, "dl-639-1938", some 0, "1", "l", some 11⟩, rules := [{ kind := .amendment, who := "Poder Executivo", what := "substituir art. 43 e parágrafos do Decreto-Lei 406/1938", quote := "substituindo-se o art. 43 e seus parágrafos" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1260, "dl-639-1938", some 0, "1", "m", some 12⟩, rules := [{ kind := .amendment, who := "Poder Executivo", what := "substituir art. 58 do Decreto-Lei 406/1938", quote := "substituindo-se o art. 58 pelo seguinte" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1260, "dl-639-1938", some 0, "1", "n", some 13⟩, rules := [{ kind := .amendment, who := "Poder Executivo", what := "substituir art. 59 e parágrafo do Decreto-Lei 406/1938", quote := "substituindo-se o art. 59 o seu parágrafo" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1260, "dl-639-1938", some 0, "1", "n", some 13⟩, rules := [{ kind := .amendment, who := "Poder Executivo", what := "substituir art. 59 e parágrafo do Decreto-Lei 406/1938", quote := "substituindo-se o art. 59 o seu parágrafo" },
+        { kind := .amendment, who := "Decreto-Lei nº 406/1938", what := "substitui o art. 59 e seu parágrafo", quote := "substituindo-se o art. 59 o" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1260, "dl-639-1938", some 0, "1", "o", some 14⟩, rules := [{ kind := .amendment, who := "Poder Executivo", what := "substituir art. 66 do Decreto-Lei 406/1938", quote := "substituindo-se o art. 66 pelo seguinte" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1260, "dl-639-1938", some 0, "1", "p", some 15⟩, rules := [{ kind := .amendment, who := "Poder Executivo", what := "substituir art. 67 do Decreto-Lei 406/1938", quote := "substituindo-se o art. 67 pelo seguinte" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1260, "dl-639-1938", some 0, "1", "q", some 16⟩, rules := [{ kind := .amendment, who := "Poder Executivo", what := "substituir art. 70 do Decreto-Lei 406/1938", quote := "substituindo-se o art. 70 pelo seguinte" }] },
@@ -350,15 +351,17 @@ noncomputable def c_dl_651_1938_3 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "4", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "a", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "b", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p1", some 6⟩, rules := [{ kind := .duty, who := "empresas refinadoras ou distribuidoras", what := "recolher produto da arrecadação ao Banco do Brasil", quote := "produto da arrecadação de que trata este artigo" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p2", some 7⟩, rules := [{ kind := .power, who := "Ministro-Chefe da Seplan e Ministro das Minas e Energia", what := "providenciar medidas necessárias ao cumprimento do artigo", quote := "providenciarão as medidas necessárias ao cumprimento" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p1", some 6⟩, rules := [{ kind := .duty, who := "empresas refinadoras ou distribuidoras", what := "recolher produto da arrecadação ao Banco do Brasil", quote := "produto da arrecadação de que trata este artigo" },
+        { kind := .duty, who := "empresas refinadoras e distribuidoras", what := "recolher arrecadação ao Banco do Brasil à conta do Tesouro Nacional", quote := "O produto da arrecadação de que trata" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p2", some 7⟩, rules := [{ kind := .power, who := "Ministro-Chefe da Seplan e Ministro das Minas e Energia", what := "providenciar medidas necessárias ao cumprimento do artigo", quote := "providenciarão as medidas necessárias ao cumprimento" },
+        { kind := .duty, who := "Ministro-Chefe da SEPLAN e Ministro de Minas e Energia", what := "providenciar medidas necessárias ao cumprimento do artigo", quote := "providenciarão as medidas necessárias ao cumprimento" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p2/5", some 8⟩, rules := [{ kind := .effect, who := "receita do Instituto", what := "renda da aplicação do patrimônio", quote := "renda resultante da aplicação do patrimônio" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p2/6", some 9⟩, rules := [{ kind := .effect, who := "receita do Instituto", what := "doações e legados", quote := "doações ou legados feitos ao Instituto;" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p2/7", some 10⟩, rules := [{ kind := .effect, who := "receita do Instituto", what := "reversão de quaisquer importâncias", quote := "reversão de quaisquer importâncias;" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p2/8", some 11⟩, rules := [{ kind := .effect, who := "receita do Instituto", what := "rendas eventuais", quote := "pelas rendas eventuais." }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p1", some 12⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p2", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p3", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 3, "4", "p3", some 14⟩, rules := [{ kind := .duty, who := "responsável pelo recolhimento", what := "depositar excesso apurado em conta do Ministério do Trabalho", when := "no encerramento de cada exercício", quote := "O excesso verificado, no encerramento de cada exercício" }] }] }
 
 noncomputable def c_dl_651_1938_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1284, "dl-651-1938", some 4, "5", "", none⟩, lo := 0, hi := 4,
@@ -512,7 +515,9 @@ noncomputable def c_dl_656_1969_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1294, "dl-656-1969", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1294, "dl-656-1969", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Universidade Federal do Piauí", what := "incorporar patrimônio da União, Estado do Piauí e particulares", quote := "poderá incorporar ao seu patrimônio bens" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1294, "dl-656-1969", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1294, "dl-656-1969", some 0, "1", "pu", some 0⟩, rules := [{ kind := .power, who := "Serviço do Patrimônio da União", what := "outorgar instrumentos de transferência de bens", quote := "autorizado a outorgar os instrumentos necessários" },
+        { kind := .commencement, who := "Decreto-lei nº 656/1969", what := "entra em vigor na data de publicação", quote := "entrará em vigor à data da" },
+        { kind := .revocation, who := "disposições em contrário", what := "revogadas expressamente", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_dl_657_1969_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1296, "dl-657-1969", some 0, "1", "", none⟩, lo := 0, hi := 0,

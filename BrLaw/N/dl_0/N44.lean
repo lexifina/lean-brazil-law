@@ -223,7 +223,7 @@ noncomputable def c_dl_764_1969_16 : Coverage :=
 noncomputable def c_dl_764_1969_17 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1510, "dl-764-1969", some 17, "18", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 1510, "dl-764-1969", some 17, "18", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1510, "dl-764-1969", some 17, "18", "", none⟩, rules := [{ kind := .permission, who := "Companhia de Pesquisa de Recursos Minerais", what := "contrair empréstimos para equipamentos, materiais e serviços", quote := "poderá contrair empréstimos para a aquisição" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1510, "dl-764-1969", some 17, "18", "pu", some 0⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "ser ouvido previamente e outorgar diretamente garantia do Tesouro Nacional", cond := ["empréstimo implicar garantia do Tesouro Nacional"], quote := "ouvido prèviamente o Ministro da Fazenda" }] }] }
 
 noncomputable def c_dl_764_1969_18 : Coverage :=
@@ -757,7 +757,7 @@ noncomputable def c_dl_777_1969_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1536, "dl-777-1969", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "Fundação Museu do Café", what := "fixar sede e foro em Campinas", quote := "sede e fôro na cidade de" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1536, "dl-777-1969", some 1, "2", "p1", some 0⟩, rules := [{ kind := .effect, who := "Fundação Museu do Café", what := "adquirir personalidade com registro de escritura e estatuto", quote := "adquirirá personalidade jurídica a partir da" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1536, "dl-777-1969", some 1, "2", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1536, "dl-777-1969", some 1, "2", "p2", some 1⟩, rules := [{ kind := .power, who := "Ministro da Indústria e do Comércio", what := "representar a União nos atos constitutivos", quote := "será representada, nos atos constitutivos da" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1536, "dl-777-1969", some 1, "2", "p3", some 2⟩, rules := [{ kind := .power, who := "Conselho Diretor", what := "administrar a Fundação Museu do Café", quote := "administrada por um Conselho Diretor, cuja" }] }] }
 
 noncomputable def c_dl_777_1969_2 : Coverage :=

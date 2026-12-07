@@ -494,7 +494,7 @@ noncomputable def c_lei_6684_1979_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 684, "lei-6684-1979", some 20, "21", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 684, "lei-6684-1979", some 20, "21", "", none⟩, rules := [{ kind := .duty, who := "profissional", what := "apresentar carteira emitida pelo Conselho para contratação laboral", refs := [⟨BrLaw.S.lei_6.cat, 684, "lei-6684-1979", some 1, "2", "", none⟩, ⟨BrLaw.S.lei_6.cat, 684, "lei-6684-1979", some 4, "5", "", none⟩], quote := "será exigida, como condição" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 684, "lei-6684-1979", some 20, "21", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 684, "lei-6684-1979", some 20, "21", "pu", some 0⟩, rules := [{ kind := .duty, who := "candidato", what := "apresentar carteira profissional ou certidão do Conselho", quote := "A inscrição em concurso público dependerá" }] }] }
 
 noncomputable def c_lei_6684_1979_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 684, "lei-6684-1979", some 21, "22", "", none⟩, lo := 0, hi := 0,

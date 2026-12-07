@@ -706,7 +706,7 @@ noncomputable def c_dl_26_1937_3 : Coverage :=
 noncomputable def c_dl_26_1937_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 49, "dl-26-1937", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 49, "dl-26-1937", some 4, "5", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 49, "dl-26-1937", some 4, "5", "", none⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa por infrações deste decreto-lei", amt := "1:000$ a 10:000$", quote := "ficam estabelecidas multa de 1:000$" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 49, "dl-26-1937", some 4, "5", "pu", some 0⟩, rules := [{ kind := .penalty, who := "infratores reincidentes", what := "sofrer penalidade máxima e cassação da licença de funcionamento", quote := "sujeitos à cassação das respectivas licenças" }] }] }
 
 noncomputable def c_dl_26_1937_5 : Coverage :=

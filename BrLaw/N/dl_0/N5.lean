@@ -224,7 +224,7 @@ noncomputable def c_dl_58_1937_17 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 113, "dl-58-1937", some 17, "18", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 113, "dl-58-1937", some 17, "18", "", none⟩, rules := [{ kind := .duty, who := "proprietários financiadores", what := "depositar memorial indicando condições do empréstimo", quote := "depositarão no cartório do Registo Imobiliário" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 113, "dl-58-1937", some 17, "18", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 113, "dl-58-1937", some 17, "18", "p1", some 0⟩, rules := [{ kind := .procedure, who := "partes do financiamento", what := "lavrar contrato e registar por averbação", refs := [⟨BrLaw.S.dl_0.cat, 113, "dl-58-1937", some 10, "11", "", none⟩, ⟨BrLaw.S.dl_0.cat, 113, "dl-58-1937", some 3, "4", "", none⟩], quote := "O contrato, denominado de financiamento" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 113, "dl-58-1937", some 17, "18", "p2", some 1⟩, rules := [{ kind := .duty, who := "proprietário financiador", what := "depositar contrato-tipo de financiamento com o memorial", quote := "depositará o contrato-tipo de financiamento, contendo" }] }] }
 
 noncomputable def c_dl_58_1937_18 : Coverage :=
@@ -335,7 +335,7 @@ noncomputable def c_dl_60_1966_5 : Coverage :=
 noncomputable def c_dl_60_1966_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 6, "7", "", none⟩, rules := [{ kind := .procedure, who := "Banco Nacional de Crédito Cooperativo", what := "destina importâncias à integralização de ações preferenciais", cond := ["integralizado total das ações ordinárias destinadas"], refs := [⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 5, "6", "", none⟩], quote := "Integralizado o total das ações ordinárias destinadas" }] }] }
 
 noncomputable def c_dl_60_1966_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -369,7 +369,7 @@ noncomputable def c_dl_60_1966_12 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 12, "13", "", none⟩, rules := [{ kind := .duty, who := "Sociedades cooperativas", what := "subscrever compulsoriamente ações preferenciais do capital do BNCC", exc := ["habitacionais", "escolares"], quote := "subscreverão, compulsoriamente, ações preferenciais" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 12, "13", "p1", some 0⟩, rules := [{ kind := .effect, who := "Banco Nacional de Crédito Cooperativo", what := "realizar ações com créditos em contas individuais das sociedades cooperativas", quote := "far-se-á com créditos que o Banco" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 12, "13", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 12, "13", "p2/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 12, "13", "p2/a", some 2⟩, rules := [{ kind := .duty, who := "sociedades cooperativas", what := "recolher ao Banco até o dia 20 montante equivalente", when := "até o dia 20 de cada mês", amt := "0,1% sobre valores entregues aos associados", quote := "0,1% (um décimo por cento) sôbre" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 12, "13", "p2/b", some 3⟩, rules := [{ kind := .duty, who := "sociedades cooperativas", what := "recolher ao Banco equivalente dos produtos recebidos", when := "até o dia 20 de cada mês", amt := "0,1%", quote := "0,1% (um décimo por cento)" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 12, "13", "p2/c", some 4⟩, rules := [{ kind := .duty, who := "sociedades cooperativas de crédito", what := "recolher ao Banco equivalente dos financiamentos feitos", when := "até o dia 20 de cada mês", amt := "0,2%", quote := "02% (dois décimos por cento)" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 118, "dl-60-1966", some 12, "13", "p2/d", some 5⟩, rules := [{ kind := .duty, who := "sociedades cooperativas", what := "recolher ao Banco equivalente de operações ou serviços residuais", when := "até o dia 20 de cada mês", amt := "0,2%", quote := "0,2% (dois décimos por cento)" }] },
@@ -703,7 +703,7 @@ noncomputable def c_dl_63_1966_1 : Coverage :=
 noncomputable def c_dl_63_1966_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 124, "dl-63-1966", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 124, "dl-63-1966", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 124, "dl-63-1966", some 2, "3", "", none⟩, rules := [{ kind := .permission, who := "emprêsas ou entidades econômicas interessadas", what := "manifestar-se junto ao Conselho de Política Aduaneira", refs := [⟨BrLaw.S.dl_0.cat, 124, "dl-63-1966", some 1, "2", "", none⟩], quote := "poderão manifestar-se junto ao Conselho" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 124, "dl-63-1966", some 2, "3", "pu", some 0⟩, rules := [{ kind := .duty, who := "Confederação Nacional", what := "fundamentar sugestão em estudo técnico-econômico e harmonia tarifária", quote := "sugestões encaminhadas ao Conselho de Política" }] }] }
 
 noncomputable def c_dl_63_1966_3 : Coverage :=

@@ -161,7 +161,7 @@ noncomputable def c_lei_4083_1962_25 : Coverage :=
 noncomputable def c_lei_4083_1962_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 85, "lei-4083-1962", some 26, "27", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 85, "lei-4083-1962", some 26, "27", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 85, "lei-4083-1962", some 26, "27", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial de Cr$ 16.000.000,00 ao STM", amt := "Cr$ 16.000.000,00", quote := "crédito especial de Cr$ 16.000.000,00" }] }] }
 
 noncomputable def c_lei_4083_1962_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 85, "lei-4083-1962", some 27, "28", "", none⟩, lo := 0, hi := 0,
@@ -442,7 +442,7 @@ noncomputable def c_lei_4085_1962_4 : Coverage :=
 noncomputable def c_lei_4085_1962_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 87, "lei-4085-1962", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 87, "lei-4085-1962", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 87, "lei-4085-1962", some 5, "6", "", none⟩, rules := [{ kind := .procedure, who := "Diretoria do Ensino Superior", what := "prover cargos de professor catedrático mediante concurso", when := "dentro de cinco anos do primeiro provimento", quote := "provimento efetivo dos cargos de professor" }] }] }
 
 noncomputable def c_lei_4085_1962_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 87, "lei-4085-1962", some 6, "7", "", none⟩, lo := 0, hi := 0,
@@ -658,10 +658,10 @@ noncomputable def c_lei_4089_1962_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "I", some 0⟩, rules := [{ kind := .establishment, who := "DNOS", what := "Conselho Deliberativo integra organização básica", quote := "Órgão Deliberativo; - Conselho Deliberativo:" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II", some 1⟩, rules := [{ kind := .establishment, who := "DNOS", what := "Diretoria Geral, Divisões, Procuradoria, Inspetorias e Distritos", quote := "Órgãos Executivos:" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/c", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/d", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/a", some 2⟩, rules := [{ kind := .establishment, who := "DNOS", what := "tem como órgão executivo a Diretoria Geral", quote := "Diretoria Geral" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/b", some 3⟩, rules := [{ kind := .establishment, who := "DNOS", what := "tem como órgãos executivos Divisões e Serviços", quote := "Divisões e Serviços" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/c", some 4⟩, rules := [{ kind := .establishment, who := "DNOS", what := "tem como órgão executivo a Procuradoria Geral", quote := "Procuradoria Geral" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/d", some 5⟩, rules := [{ kind := .establishment, who := "DNOS", what := "tem como órgãos executivos Inspetorias", quote := "Inspetorias" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 2, "3", "II/e", some 6⟩, rules := [] }] }
 
 noncomputable def c_lei_4089_1962_3 : Coverage :=
@@ -769,7 +769,7 @@ noncomputable def c_lei_4089_1962_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 12, "13", "i", some 8⟩, rules := [{ kind := .power, who := "Diretor-Geral", what := "prover cargos, admitir e dispensar pessoal", quote := "prover os cargos, admitir e dispensar" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 12, "13", "j", some 9⟩, rules := [{ kind := .power, who := "Diretor-Geral", what := "instaurar processo, aplicar penalidades e decretar prisão", quote := "instaurar processo administrativo, aplicar penalidades e" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 12, "13", "l", some 10⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 12, "13", "l/1", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 12, "13", "l/1", some 11⟩, rules := [{ kind := .duty, who := "Diretor-Geral", what := "submeter sistemas de classificação e quadro de pessoal", quote := "os sistemas de classificação e remuneração" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 12, "13", "l/2", some 12⟩, rules := [{ kind := .duty, who := "Diretor-Geral", what := "submeter ao Ministro planos e orçamentos com parecer", quote := "planos, orçamento e programas de trabalho" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 12, "13", "l/3", some 13⟩, rules := [{ kind := .duty, who := "Diretor-Geral", what := "submeter ao Ministro relatório anual com parecer", quote := "relatório anual das atividades os órgãos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 12, "13", "m", some 14⟩, rules := [] },

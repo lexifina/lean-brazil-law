@@ -16,7 +16,7 @@ noncomputable def c_lei_785_1949_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 1367, "lei-785-1949", some 2, "3", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 1367, "lei-785-1949", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1367, "lei-785-1949", some 2, "3", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1367, "lei-785-1949", some 2, "3", "I", some 0⟩, rules := [{ kind := .establishment, who := "Escola Superior de Guerra", what := "compor a Escola Superior de Guerra com Direção", quote := "Direção;" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1367, "lei-785-1949", some 2, "3", "II", some 1⟩, rules := [{ kind := .establishment, who := "Escola Superior de Guerra", what := "compõe-se pela Junta Consultiva", quote := "Junta Consultiva" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1367, "lei-785-1949", some 2, "3", "III", some 2⟩, rules := [{ kind := .establishment, who := "Escola Superior de Guerra", what := "compõe-se pelo Departamento de Estudos", quote := "Departamento de Estudos" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1367, "lei-785-1949", some 2, "3", "IV", some 3⟩, rules := [{ kind := .establishment, who := "Escola Superior de Guerra", what := "compõe-se pelo Departamento de Administração", quote := "Departamento de Administração" }] }] }

@@ -390,7 +390,8 @@ noncomputable def c_lei_7292_1984_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 292, "lei-7292-1984", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 292, "lei-7292-1984", some 1, "2", "I", some 0⟩, rules := [{ kind := .duty, who := "sócios", what := "constar nome, qualificação completa e assinatura de todos os sócios", cond := ["adotadas as cláusulas padronizadas"], quote := "o nome, a qualificação completa e" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 292, "lei-7292-1984", some 1, "2", "II", some 1⟩, rules := [{ kind := .duty, who := "sócios", what := "constar nome comercial da sociedade (razão ou denominação)", cond := ["adotadas as cláusulas padronizadas"], quote := "o nome comercial da sociedade (razão" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 292, "lei-7292-1984", some 1, "2", "II", some 1⟩, rules := [{ kind := .duty, who := "sócios", what := "constar nome comercial da sociedade (razão ou denominação)", cond := ["adotadas as cláusulas padronizadas"], quote := "o nome comercial da sociedade (razão" },
+        { kind := .duty, who := "sócios", what := "constar nome comercial da sociedade razão ou denominação", cond := ["adotadas cláusulas padronizadas"], quote := "o nome comercial da sociedade" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 292, "lei-7292-1984", some 1, "2", "II", some 2⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 292, "lei-7292-1984", some 1, "2", "IV", some 3⟩, rules := [{ kind := .duty, who := "sócios", what := "constar forma e prazo de integralização do capital e distribuição entre sócios", cond := ["adotadas as cláusulas padronizadas"], quote := "a forma e o prazo da" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 292, "lei-7292-1984", some 1, "2", "V", some 4⟩, rules := [{ kind := .duty, who := "sócios", what := "constar uso do nome comercial pelos sócios com poderes de gerência", cond := ["adotadas as cláusulas padronizadas"], quote := "o uso do nome comercial pelos" }] },
@@ -736,7 +737,7 @@ noncomputable def c_lei_7303_1985_3 : Coverage :=
 noncomputable def c_lei_7304_1985_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 304, "lei-7304-1985", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 304, "lei-7304-1985", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 304, "lei-7304-1985", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "criar o Colégio Agrícola de Garanhuns", scope := "Garanhuns, PE", quote := "criar o Colégio Agrícola de Garanhuns" }] }] }
 
 noncomputable def c_lei_7304_1985_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 304, "lei-7304-1985", some 1, "2", "", none⟩, lo := 0, hi := 0,

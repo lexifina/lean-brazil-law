@@ -226,11 +226,11 @@ noncomputable def c_lei_13901_2019_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "", none⟩, rules := [{ kind := .revocation, who := "destinatário da norma", what := "revoga dispositivos da Lei 13844 de 2019", quote := "Ficam revogados os seguintes dispositivos da" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "V", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "II", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "III", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "IV", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 11, "10", "V", some 4⟩, rules := [] }] }
 
 noncomputable def c_lei_13901_2019_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 901, "lei-13901-2019", some 12, "11", "", none⟩, lo := 0, hi := 0,
@@ -375,7 +375,7 @@ noncomputable def c_lei_13903_2019_12 : Coverage :=
 noncomputable def c_lei_13903_2019_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "", none⟩, rules := [{ kind := .permission, who := "NAV Brasil", what := "contratar pessoal por tempo determinado", when := "4 anos após constituição", quote := "poderá, pelo período de 4" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "p1", some 0⟩, rules := [{ kind := .effect, who := "contratação por tempo determinado", what := "considerar como de necessidade temporária de excepcional interesse público", refs := [⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "", none⟩], quote := "será considerada como necessidade temporária de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "p2", some 1⟩, rules := [{ kind := .procedure, who := "NAV Brasil", what := "observar procedimentos de contratação temporária previstos em lei", refs := [⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "", none⟩], quote := "A contratação a que se refere" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "p3", some 2⟩, rules := [{ kind := .power, who := "Ministro da Economia", what := "prorrogar prazo por 1 ano uma única vez", amt := "1 vez por 1 ano", refs := [⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "", none⟩], quote := "O prazo de que trata o" }] }] }
@@ -383,7 +383,7 @@ noncomputable def c_lei_13903_2019_13 : Coverage :=
 noncomputable def c_lei_13903_2019_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 14, "14", "", none⟩, lo := 0, hi := 10,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 14, "14", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 14, "14", "", none⟩, rules := [{ kind := .permission, who := "NAV Brasil", what := "efetuar contratação temporária por processo seletivo", amt := "até 2 anos", refs := [⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 13, "13", "", none⟩], quote := "poderá efetuar contratação de pessoal" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 14, "14", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 14, "14", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "hipótese de contratação temporária", what := "justificada pela natureza ou transitoriedade do serviço", quote := "serviço cuja natureza ou transitoriedade justifique" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 903, "lei-13903-2019", some 14, "14", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "hipótese de contratação temporária", what := "justificada por atividades empresariais de caráter transitório", quote := "atividades empresariais de caráter transitório." }] },

@@ -456,7 +456,7 @@ noncomputable def c_mp_2192_70_2001_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 3, "4", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 3, "4", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 3, "4", "I/a", some 1⟩, rules := [{ kind := .permission, who := "União ou Banco Central do Brasil", what := "financiar ajustes prévios para privatização", cond := ["houver autorização legislativa para privatização"], quote := "a privatização, dentro de prazo acordado" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .procedure, who := "Unidade da Federação", what := "autorizar uso do produto no pagamento do financiamento", refs := [⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 2, "3", "III", some 2⟩, ⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 2, "3", "IV", some 3⟩], quote := "utilização do produto da privatização no" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 3, "4", "I/c", some 3⟩, rules := [{ kind := .procedure, who := "Unidade da Federação", what := "autorizar oferecimento em garantia de ações", quote := "oferecimento em garantia das ações de" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 468, "mp-2192-70-2001", some 3, "4", "II", some 4⟩, rules := [{ kind := .procedure, who := "União", what := "desapropriar ações conforme Decreto-Lei 2.321/1987", quote := "desapropriação em favor da União das" }] },
@@ -685,12 +685,12 @@ noncomputable def c_mp_2196_3_2001_5 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "I/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "I/a", some 1⟩, rules := [{ kind := .permission, who := "União", what := "permutar títulos da dívida externa com BB", quote := "com o BB, os títulos" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "I/b", some 2⟩, rules := [{ kind := .permission, who := "União", what := "permutar créditos de refinanciamentos com BASA e CEF", quote := "com o BASA e com a CEF" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "I/c", some 3⟩, rules := [{ kind := .permission, who := "União", what := "permutar créditos decorrentes de obrigações novadas", refs := [⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 6, "7", "", none⟩], quote := "com a CEF e com a empresa" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "II", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "II/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "II/b", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "II/a", some 5⟩, rules := [{ kind := .permission, who := "União", what := "adquirir da CEF créditos decorrentes de operações do FGTS", quote := "da CEF, créditos decorrentes" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "II/b", some 6⟩, rules := [{ kind := .permission, who := "União", what := "adquirir do Banco Central créditos contra a CEF", quote := "do Banco Central do Brasil" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "p1", some 7⟩, rules := [{ kind := .power, who := "Ministro de Estado da Fazenda", what := "autorizar substituição de créditos adquiridos por novos créditos", refs := [⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "II/a", some 5⟩], quote := "poderão ser substituídos por novos créditos" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "p2", some 8⟩, rules := [{ kind := .effect, who := "créditos adquiridos da CEF", what := "correção pela Selic deduzidos recebimentos para fins de substituição", quote := "serão corrigidos pela taxa do Sistema" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 484, "mp-2196-3-2001", some 5, "6", "p3", some 9⟩, rules := [{ kind := .permission, who := "CEF", what := "readquirir da União créditos substituídos pelo valor de face", quote := "poderá readquirir da União, a exclusivo" }] }] }

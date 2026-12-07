@@ -671,7 +671,7 @@ noncomputable def c_dl_1381_1974_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 9, "10", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 9, "10", "", none⟩, rules := [{ kind := .effect, who := "pessoa física inativa por trinta e seis meses", what := "cessar a condição de empresa individual", when := "após 36 meses sem empreendimentos ou alienações", refs := [⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 8, "9", "p2/b", some 7⟩, ⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 8, "9", "p2/c", some 8⟩], quote := "deixará de ser considerada empresa individual a" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 9, "10", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 9, "10", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 9, "10", "p1/a", some 1⟩, rules := [{ kind := .effect, who := "ativo da empresa individual cessante", what := "manter unidades e lotes até alienação e quitação", quote := "as unidades imobiliárias e os lotes" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 9, "10", "p1/b", some 2⟩, rules := [{ kind := .effect, who := "ativo da empresa individual cessante", what := "manter saldo a receber de imóveis já alienados", quote := "o saldo a receber do preço de" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 758, "dl-1381-1974", some 9, "10", "p2", some 3⟩, rules := [{ kind := .permission, who := "pessoa física", what := "encerrar a empresa individual mediante recolhimento de imposto", quote := "a pessoa física poderá encerrar a empresa" }] },
@@ -705,12 +705,12 @@ noncomputable def c_dl_1383_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "Presidente da República", what := "alterar art. 4º da Lei 5655", quote := "passam a vigorar com a seguinte redação" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "b", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "b", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p3", some 1⟩, rules := [{ kind := .power, who := "ELETROBRÁS", what := "movimentar conta Reserva Global de Reversão", quote := "movimentará a conta Reserva Global de" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p4", some 2⟩, rules := [{ kind := .duty, who := "ELETROBRÁS", what := "movimentar Reserva Global de Garantia sob determinação", quote := "sendo movimentada pela ELETROBRÁS, sob" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p5", some 3⟩, rules := [{ kind := .permission, who := "ELETROBRÁS", what := "aplicar até 5% na desapropriação", amt := "até 5%", quote := "poderá aplicar até 5% (cinco" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p6", some 4⟩, rules := [{ kind := .duty, who := "ELETROBRÁS", what := "proceder anualmente à correção e creditar juros", amt := "3% ao ano", refs := [⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p5", some 3⟩], quote := "proceder anualmente à correção monetária" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p7", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p7", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p8", some 6⟩, rules := [{ kind := .permission, who := "concessionários de energia elétrica", what := "converter Reserva de amortização em reversão", when := "a 31 de dezembro de 1971", refs := [⟨BrLaw.S.dl_1.cat, 762, "dl-1383-1974", some 0, "1", "p7", some 5⟩], quote := "poderão promover a conversão da Reserva" }] }] }
 
 noncomputable def c_dl_1383_1974_1 : Coverage :=

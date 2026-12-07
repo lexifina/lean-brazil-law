@@ -449,7 +449,8 @@ noncomputable def c_lei_48_1935_110 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 110, "111", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 110, "111", "p1/a", some 1⟩, rules := [{ kind := .prohibition, who := "juiz eleitoral", what := "nomear cidadão não eleitor na zona", quote := "os cidadãos que não forem eleitores" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 110, "111", "p1/b", some 2⟩, rules := [{ kind := .prohibition, who := "juiz eleitoral", what := "nomear funcionário com estabilidade especial", refs := [⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 168, "169", "", none⟩], quote := "os funccionarios que não possam ser" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 110, "111", "p1/c", some 3⟩, rules := [{ kind := .prohibition, who := "juiz eleitoral", what := "nomear membros da magistratura eleitoral", quote := "os que pertençam á magistratura eleitoral" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 110, "111", "p1/c", some 3⟩, rules := [{ kind := .prohibition, who := "juiz eleitoral", what := "nomear membros da magistratura eleitoral", quote := "os que pertençam á magistratura eleitoral" },
+        { kind := .prohibition, who := "juiz eleitoral", what := "nomear membros da magistratura eleitoral", quote := "os que pertençam á magistratura" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 110, "111", "p1/d", some 4⟩, rules := [{ kind := .prohibition, who := "juiz eleitoral", what := "nomear candidato e parentes até 2º grau", quote := "os candidatos e seus parentes consanguineos" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 110, "111", "p1/c", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 110, "111", "p2", some 6⟩, rules := [{ kind := .duty, who := "juiz eleitoral", what := "nomear preferencialmente os cidadãos qualificados indicados", quote := "Serão, de preferencia, nomeados os magistrados" }] },
@@ -492,7 +493,8 @@ noncomputable def c_lei_48_1935_114 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 114, "115", "p3", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 114, "115", "p3/a", some 3⟩, rules := [{ kind := .duty, who := "secretarios", what := "dar aos eleitores senha de entrada", quote := "dar aos eleitores a senha de" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 114, "115", "p3/b", some 4⟩, rules := [{ kind := .duty, who := "secretarios", what := "tomar assignatura e impressões digitais sob protesto", quote := "tomar, no caso de protesto, quanto" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 114, "115", "p3/c", some 5⟩, rules := [{ kind := .duty, who := "secretarios", what := "lavrar actas de abertura e encerramento", quote := "lavrar as actas de abertura e" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 114, "115", "p3/c", some 5⟩, rules := [{ kind := .duty, who := "secretarios", what := "lavrar actas de abertura e encerramento", quote := "lavrar as actas de abertura e" },
+        { kind := .power, who := "secretarios", what := "lavrar as actas de abertura e encerramento", quote := "lavrar as actas de abertura e" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 114, "115", "p3/d", some 6⟩, rules := [{ kind := .duty, who := "secretarios", what := "authenticar sobrecartas officiaes juntamente com presidente", quote := "authenticar, juntamente com o presidente, as" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 114, "115", "p3/c", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 114, "115", "p4", some 8⟩, rules := [{ kind := .power, who := "presidente da mesa", what := "designar atribuições específicas a cada secretário", quote := "As attribuições das letras a e" }] },
@@ -867,10 +869,10 @@ noncomputable def c_lei_48_1935_159 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "5", some 4⟩, rules := [{ kind := .effect, who := "votação", what := "ser nula se recusada assistência e fiscalização partidária", quote := "quando se provar que foi recusada" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "6", some 5⟩, rules := [{ kind := .effect, who := "votação", what := "ser nula se violado sigilo absoluto do voto", refs := [⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 82, "83", "", none⟩], quote := "quando occorrer violação do sigillo absoluto" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "7", some 6⟩, rules := [{ kind := .effect, who := "votação", what := "ser nula se comprovada coação ou fraude", quote := "quando se provar coacção ou fraude" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "p1", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "p1", some 7⟩, rules := [{ kind := .duty, who := "Tribunal Regional", what := "marcar dia para nova eleicao", cond := ["metade dos votos anulados"], when := "dentro de quarenta dias", amt := "40 dias", quote := "marcará o Tribunal Regional dia para" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "p2", some 8⟩, rules := [{ kind := .procedure, who := "presidente do Tribunal Superior", what := "comunicar anulação ao Tribunal Regional para nova eleição", quote := "communicará, o julgado ao Tribunal Regional" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "p3", some 9⟩, rules := [{ kind := .procedure, who := "procurador regional", what := "comunicar omissão do Tribunal Regional ao Procurador Geral", cond := ["Tribunal Regional descumprir dever de marcar eleição"], quote := "levará, o facto ao conhecimento do" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "p4", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 159, "160", "p4", some 10⟩, rules := [{ kind := .duty, who := "procurador regional", what := "promover punicao dos culpados", when := "immediatamente", quote := "o procurador regional promoverá, immediatamente, a" }] }] }
 
 noncomputable def c_lei_48_1935_160 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 160, "161", "", none⟩, lo := 0, hi := 0,

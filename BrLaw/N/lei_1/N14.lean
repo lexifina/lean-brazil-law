@@ -67,7 +67,7 @@ noncomputable def c_lei_1649_1952_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 671, "lei-1649-1952", some 3, "4", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_1.cat, 671, "lei-1649-1952", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 671, "lei-1649-1952", some 3, "4", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_1.cat, 671, "lei-1649-1952", some 3, "4", "a", some 0⟩, rules := [{ kind := .definition, who := "recursos do Banco do Nordeste do Brasil", what := "capital social", quote := "capital social" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 671, "lei-1649-1952", some 3, "4", "b", some 1⟩, rules := [{ kind := .effect, who := "Banco do Nordeste do Brasil", what := "constituir recurso por parcela do fundo citado", refs := [⟨BrLaw.S.lei_1.cat, 4, "lei-1004-1949", some 0, "1", "", none⟩], quote := "parte do fundo a que se" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 671, "lei-1649-1952", some 3, "4", "c", some 2⟩, rules := [{ kind := .effect, who := "Banco do Nordeste do Brasil", what := "constituir recurso pelos depósitos fixados nos Estatutos", quote := "depósitos nas condições que forem fixadas" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 671, "lei-1649-1952", some 3, "4", "d", some 3⟩, rules := [{ kind := .effect, who := "Banco do Nordeste do Brasil", what := "constituir recurso pelos lucros auferidos nas operações", quote := "lucros verificados nas operações" }] },

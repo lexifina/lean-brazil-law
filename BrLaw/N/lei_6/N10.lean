@@ -197,7 +197,7 @@ noncomputable def c_lei_6122_1974_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 122, "lei-6122-1974", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "alemães e japoneses domiciliados no Brasil", what := "receber restituição em espécie de depósitos", quote := "serão restituídos em espécie" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 122, "lei-6122-1974", some 0, "1", "p1", some 0⟩, rules := [{ kind := .exemption, who := "sócios de sociedade liquidada para Fundo de Indenizações", what := "da liberação dos depósitos", quote := "Essa liberação não se estende" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 122, "lei-6122-1974", some 0, "1", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 122, "lei-6122-1974", some 0, "1", "p2/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 122, "lei-6122-1974", some 0, "1", "p2/a", some 2⟩, rules := [{ kind := .prohibition, who := "Banco do Brasil", what := "restituir bens a pessoas condenadas por crime de segurança", quote := "Tiverem sido condenadas por crime contra" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 122, "lei-6122-1974", some 0, "1", "p2/b", some 3⟩, rules := [{ kind := .prohibition, who := "repatriados após republicação do Decreto-lei 4.166/1942", what := "receber restituição dos bens em dinheiro", quote := "Se houverem repatriado depois de republicado" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 122, "lei-6122-1974", some 0, "1", "p2/c", some 4⟩, rules := [{ kind := .prohibition, who := "ausentes sem autorização legal de retorno", what := "receber restituição dos bens em dinheiro", quote := "Estiverem ausentes ou vierem a ausentar-se" }] }] }
 
@@ -479,7 +479,7 @@ noncomputable def c_lei_6130_1974_1 : Coverage :=
 noncomputable def c_lei_6133_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 133, "lei-6133-1974", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 133, "lei-6133-1974", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 133, "lei-6133-1974", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Serviço do Patrimônio da União", what := "doar à COBAL os imóveis especificados na Guanabara", quote := "Fica o Serviço do Patrimônio da União autorizado" }] }] }
 
 noncomputable def c_lei_6133_1974_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 133, "lei-6133-1974", some 1, "2", "", none⟩, lo := 0, hi := 0,

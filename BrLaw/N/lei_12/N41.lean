@@ -102,7 +102,7 @@ noncomputable def c_lei_12815_2013_5 : Coverage :=
 noncomputable def c_lei_12815_2013_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 6, "5-B", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 6, "5-B", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 6, "5-B", "", none⟩, rules := [{ kind := .procedure, who := "poder público", what := "arrendar bem público destinado à atividade portuária mediante contrato precedido de licitação", quote := "arrendamento de bem público destinado à atividade" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 6, "5-B", "pu", some 0⟩, rules := [{ kind := .permission, who := "poder concedente", what := "dispensar licitação de área havendo único interessado", cond := ["realização de chamamento público", "conformidade com plano de zoneamento"], quote := "Poderá ser dispensada a realização da" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 6, "5-B", "pu/I", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 6, "5-B", "pu/II", some 2⟩, rules := [] }] }
@@ -191,7 +191,7 @@ noncomputable def c_lei_12815_2013_15 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "", none⟩, rules := [{ kind := .duty, who := "poder concedente", what := "analisar viabilidade locacional e adequação às diretrizes", quote := "poder concedente deverá analisar a viabilidade" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "p1/II", some 2⟩, rules := [{ kind := .permission, who := "poder concedente", what := "expedir diretamente autorizações de instalação portuária", cond := ["não houver impedimento locacional à implantação concomitante de todas as propostas"], quote := "não haja impedimento locacional à implantação" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "p2", some 3⟩, rules := [{ kind := .duty, who := "Antaq", what := "promover processo seletivo público", cond := ["houver mais de uma proposta e impedimento"], quote := "Antaq deverá promover processo seletivo público" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "p3", some 4⟩, rules := [{ kind := .procedure, who := "Antaq", what := "considerar critérios de julgamento estabelecidos no regulamento e edital", quote := "considerará como critério de julgamento" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "p4", some 5⟩, rules := [{ kind := .prohibition, who := "poder concedente", what := "autorizar instalações portuárias incompatíveis com planejamento e políticas", refs := [⟨BrLaw.S.lei_12.cat, 815, "lei-12815-2013", some 15, "12", "", none⟩], quote := "somente poderão ser autorizadas as instalações" }] }] }

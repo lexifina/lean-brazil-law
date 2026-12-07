@@ -89,8 +89,8 @@ noncomputable def c_lei_4213_1963_36 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 215, "lei-4213-1963", some 36, "37", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 215, "lei-4213-1963", some 36, "37", "", none⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "baixar regulamentação e regimento do DNPVN", when := "dentro de 120 dias", quote := "Dentro de 120 (cento e" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 215, "lei-4213-1963", some 36, "37", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 215, "lei-4213-1963", some 36, "37", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 215, "lei-4213-1963", some 36, "37", "p1", some 0⟩, rules := [{ kind := .effect, who := "deliberações do CNPVN e atos ministeriais", what := "têm força de dispositivo regulamentar após publicação", exc := ["expedida a regulamentação desta lei"], quote := "terão fôrça de dispositivo regulamentar" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 215, "lei-4213-1963", some 36, "37", "p2", some 1⟩, rules := [{ kind := .effect, who := "regimento aprovado pelo Decreto 20501/1946", what := "vigora no que não colidir com esta lei", exc := ["expedido o Regimento do Departamento"], quote := "vigorará o Regimento aprovado pelo Decreto" }] }] }
 
 noncomputable def c_lei_4213_1963_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 215, "lei-4213-1963", some 37, "38", "", none⟩, lo := 0, hi := 0,
@@ -577,14 +577,14 @@ noncomputable def c_lei_4239_1963_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 26, "24", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 26, "24", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 26, "24", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 26, "24", "a", some 0⟩, rules := [{ kind := .purpose, who := "FEANE", what := "prestar assistência imediata a populações vítimas de calamidade pública", quote := "assistência imediata às populações vítimas de" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 26, "24", "b", some 1⟩, rules := [{ kind := .purpose, who := "FEANE", what := "manter estoques e realizar obras de prevenção contra calamidades", quote := "formação, manutenção, renovação e preservação de" }] }] }
 
 noncomputable def c_lei_4239_1963_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 27, "25", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 27, "25", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 27, "25", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 27, "25", "a", some 0⟩, rules := [{ kind := .definition, who := "recursos do FEANE", what := "reserva especial de emergência anualmente depositada em caixa especial", quote := "a reserva especial de emergência corresponde" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 27, "25", "b", some 1⟩, rules := [{ kind := .effect, who := "FEANE", what := "constituir receita de dotações orçamentárias e créditos atribuídos", quote := "dotações orçamentárias e outros créditos que" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 27, "25", "c", some 2⟩, rules := [{ kind := .effect, who := "FEANE", what := "constituir receita de doações nacionais e estrangeiras", quote := "doações de qualquer natureza que lhe forem" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 27, "25", "d", some 3⟩, rules := [{ kind := .effect, who := "FEANE", what := "constituir receita de juros, lucros e outras receitas", quote := "juros, lucros e quaisquer outras receitas" }] },
@@ -598,7 +598,7 @@ noncomputable def c_lei_4239_1963_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 28, "26", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 28, "26", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 28, "26", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 28, "26", "a", some 0⟩, rules := [{ kind := .procedure, who := "SUDENE", what := "abrir e manter frentes de trabalho para obras e serviços", quote := "abertura e manutenção de frentes" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 28, "26", "b", some 1⟩, rules := [{ kind := .duty, who := "SUDENE", what := "pagar semanalmente em dinheiro o salário mínimo aos trabalhadores", quote := "pagamento semanal, em dinheiro, ao pessoal" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 28, "26", "c", some 2⟩, rules := [{ kind := .duty, who := "Poder Público", what := "fornecer gratuitamente gêneros de necessidade e produtos de saúde", quote := "fornecimento gratuito de gêneros e objetos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 28, "26", "d", some 3⟩, rules := [{ kind := .duty, who := "Poder Público", what := "manter postos de venda a preço de custo nas frentes", quote := "manutenção obrigatória de postos de venda" }] },
@@ -620,7 +620,7 @@ noncomputable def c_lei_4239_1963_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 30, "28", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 30, "28", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 30, "28", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 30, "28", "a", some 0⟩, rules := [{ kind := .effect, who := "serviços da SUDENE", what := "ser atendidos por pessoal admitido sob formas desta lei", quote := "pessoal admitido sob qualquer das formas" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 30, "28", "b", some 1⟩, rules := [{ kind := .power, who := "SUDENE", what := "requisitar servidores públicos federais civis e militares", quote := "servidores públicos federais, civis e militares" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 30, "28", "c", some 2⟩, rules := [{ kind := .power, who := "SUDENE", what := "receber servidores cedidos por sociedades de economia mista federais", quote := "servidores cedidos pelas sociedades de economia" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 30, "28", "d", some 3⟩, rules := [{ kind := .power, who := "SUDENE", what := "receber servidores estaduais ou municipais postos à disposição", quote := "servidores públicos estaduais ou municipais postos" }] },
@@ -781,7 +781,7 @@ noncomputable def c_lei_4239_1963_55 : Coverage :=
 noncomputable def c_lei_4239_1963_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 56, "54", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 56, "54", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 56, "54", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "permitir arrendamento de barcos de empresas estrangeiras", when := "prazo máximo de dois anos", quote := "permitir o arrendamento pela SUDENE" }] }] }
 
 noncomputable def c_lei_4239_1963_57 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 242, "lei-4239-1963", some 57, "55", "", none⟩, lo := 0, hi := 1,

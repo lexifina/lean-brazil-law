@@ -357,7 +357,7 @@ noncomputable def c_lei_9973_2000_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 973, "lei-9973-2000", some 8, "9", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 973, "lei-9973-2000", some 8, "9", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 973, "lei-9973-2000", some 8, "9", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 973, "lei-9973-2000", some 8, "9", "I", some 0⟩, rules := [{ kind := .right, who := "depositário", what := "reter produtos depositados para garantir armazenagem e despesas tarifárias", quote := "armazenagem e demais despesas tarifárias" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 973, "lei-9973-2000", some 8, "9", "II", some 1⟩, rules := [{ kind := .right, who := "depositário", what := "reter produtos para garantir adiantamentos autorizados por escrito", quote := "adiantamentos feitos com fretes, seguros" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 973, "lei-9973-2000", some 8, "9", "III", some 2⟩, rules := [{ kind := .right, who := "depositário", what := "reter produtos para garantir comissões e outros encargos", quote := "comissões, custos de cobrança e outros" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 973, "lei-9973-2000", some 8, "9", "p1", some 3⟩, rules := [{ kind := .effect, who := "direito de retenção", what := "poderá ser oposto à massa falida do devedor", quote := "O direito de retenção poderá ser" }] },
@@ -693,14 +693,14 @@ noncomputable def c_lei_9984_2000_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 15, "9", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 15, "9", "", none⟩, rules := [{ kind := .establishment, who := "ANA", what := "ser dirigida por Diretoria Colegiada, Procuradoria, Ouvidoria e Auditoria", amt := "5 membros, 5 anos", quote := "A ANA será dirigida por Diretoria" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 15, "9", "p1", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 15, "9", "p1", some 0⟩, rules := [{ kind := .power, who := "Presidente da República", what := "nomear Diretor-Presidente da ANA por cinco anos sem recondução", quote := "Diretor-Presidente da ANA será nomeado" }] }] }
 
 noncomputable def c_lei_9984_2000_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 17, "11", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 17, "11", "", none⟩, rules := [{ kind := .prohibition, who := "dirigentes da ANA", what := "exercer qualquer outra atividade profissional, empresarial, sindical ou político-partidária", exc := ["p2"], quote := "vedado o exercício de qualquer outra" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 17, "11", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 17, "11", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 17, "11", "p1", some 0⟩, rules := [{ kind := .prohibition, who := "dirigentes da ANA", what := "ter interesse em empresa do Singreh ou de saneamento básico", quote := "ter interesse direto ou indireto em" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 17, "11", "p2", some 1⟩, rules := [{ kind := .exemption, who := "dirigentes da ANA", what := "exercer atividades profissionais com entidades de ensino e pesquisa", refs := [⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 17, "11", "", none⟩], quote := "vedação de que trata o caput" }] }] }
 
 noncomputable def c_lei_9984_2000_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 984, "lei-9984-2000", some 18, "12", "", none⟩, lo := 0, hi := 11,

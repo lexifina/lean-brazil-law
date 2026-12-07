@@ -229,7 +229,7 @@ noncomputable def c_lei_4886_1965_19 : Coverage :=
 noncomputable def c_lei_4886_1965_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 902, "lei-4886-1965", some 20, "21", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 902, "lei-4886-1965", some 20, "21", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 902, "lei-4886-1965", some 20, "21", "", none⟩, rules := [{ kind := .duty, who := "repartições públicas", what := "exigir prova de registro no Conselho Regional competente", when := "ao receberem tributos da atividade", quote := "exigirão prova de seu registro no Conselho" }] }] }
 
 noncomputable def c_lei_4886_1965_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 902, "lei-4886-1965", some 21, "22", "", none⟩, lo := 0, hi := 1,

@@ -144,7 +144,7 @@ noncomputable def c_dl_338_1938_2 : Coverage :=
 noncomputable def c_dl_338_1938_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 667, "dl-338-1938", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 667, "dl-338-1938", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 667, "dl-338-1938", some 3, "4", "", none⟩, rules := [{ kind := .duty, who := "Jockey Club Brasileiro", what := "depositar no Tesouro Nacional 50% dos prêmios a distribuir", amt := "50% dos prêmios a distribuir", quote := "Jockey Club Brasileiro deposite no" }] }] }
 
 noncomputable def c_dl_338_1938_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 667, "dl-338-1938", some 4, "5", "", none⟩, lo := 0, hi := 2,
@@ -372,7 +372,7 @@ noncomputable def c_dl_343_1967_2 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 677, "dl-343-1967", some 2, "3", "p1/I/a", some 2⟩, rules := [{ kind := .procedure, who := "Banco do Brasil S.A.", what := "creditar parcela do DNER", amt := "37,92/76,64%", quote := "Departamento Nacional de Estradas de Rodagem" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 677, "dl-343-1967", some 2, "3", "p1/I/b", some 3⟩, rules := [{ kind := .procedure, who := "Banco do Brasil S.A.", what := "creditar parcela de Estados e DF", amt := "30,72/76,64%", quote := "Estados e Distrito Federal - 30,72/76,64%" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 677, "dl-343-1967", some 2, "3", "p1/I/c", some 4⟩, rules := [{ kind := .procedure, who := "Banco do Brasil S.A.", what := "creditar parcela de Municípios e Aeronáutica", amt := "8,0/76,64%, 2,86/79,5%", quote := "Municípios - 8,0/76,64%. I.2 -" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 677, "dl-343-1967", some 2, "3", "p1/II", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 677, "dl-343-1967", some 2, "3", "p1/II", some 5⟩, rules := [{ kind := .duty, who := "Banco do Brasil S.A.", what := "creditar percentagem pertencente à RFFSA à sua conta", quote := "a percentagem pertencente à Rêde Ferroviária" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 677, "dl-343-1967", some 2, "3", "p1/III", some 6⟩, rules := [{ kind := .procedure, who := "Banco do Brasil S.A.", what := "creditar percentagem da Petrobrás", quote := "a percentagem pertencente a Petróleo Brasileiro" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 677, "dl-343-1967", some 2, "3", "p1/IV", some 7⟩, rules := [{ kind := .procedure, who := "Banco do Brasil S.A.", what := "creditar percentagem do MME", quote := "percentagem pertencente ao Ministério das Minas" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 677, "dl-343-1967", some 2, "3", "p1/V", some 8⟩, rules := [{ kind := .procedure, who := "Banco do Brasil S.A.", what := "creditar percentagem do DNPM", quote := "percentagem pertencente ao Departamento Nacional" }] },
@@ -634,7 +634,7 @@ noncomputable def c_dl_356_1968_2 : Coverage :=
 noncomputable def c_dl_356_1968_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 702, "dl-356-1968", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 702, "dl-356-1968", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 702, "dl-356-1968", some 3, "4", "", none⟩, rules := [{ kind := .duty, who := "Alfândega de Manaus e SUFRAMA", what := "manter estatística atualizada e fiscalizar conjuntamente com DRI", quote := "manterá estatística atualizada sobre as entradas" }] }] }
 
 noncomputable def c_dl_356_1968_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 702, "dl-356-1968", some 4, "5", "", none⟩, lo := 0, hi := 0,

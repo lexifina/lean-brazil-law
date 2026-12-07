@@ -500,7 +500,7 @@ noncomputable def c_lei_11907_2009_40 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 40, "38", "p2/I", some 2⟩, rules := [{ kind := .effect, who := "GDAPMP", what := "atribuição de até 80 pontos por avaliação institucional", amt := "até 80 pontos", quote := "até 80 (oitenta) pontos serão atribuídos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 40, "38", "p2/II", some 3⟩, rules := [{ kind := .effect, who := "GDAPMP", what := "atribuição de até 20 pontos por avaliação individual", amt := "até 20 pontos", quote := "até 20 (vinte) pontos serão atribuídos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 40, "38", "p3", some 4⟩, rules := [{ kind := .purpose, who := "avaliação de desempenho individual", what := "aferir desempenho e contribuição individual para objetivos organizacionais", quote := "A avaliação de desempenho individual visa a" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 40, "38", "p4", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 40, "38", "p4", some 5⟩, rules := [{ kind := .power, who := "dirigente máximo do órgão de lotação", what := "fixar parâmetros de alcance de metas organizacionais para pagamento", quote := "a serem definidos em ato do dirigente" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 40, "38", "p5", some 6⟩, rules := [{ kind := .permission, who := "administração pública", what := "variar critérios de avaliação individual segundo Gerência Executiva", quote := "Os critérios de avaliação de desempenho individual" }] }] }
 
 noncomputable def c_lei_11907_2009_41 : Coverage :=
@@ -518,7 +518,7 @@ noncomputable def c_lei_11907_2009_43 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 43, "41", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 43, "41", "I", some 0⟩, rules := [{ kind := .right, who := "servidor investido em DAS 1 a 3", what := "perceber GDAPMP calculada conforme disposto no art 39", refs := [⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 41, "39", "", none⟩], quote := "perceberão a GDAPMP calculada conforme disposto" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 43, "41", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 43, "41", "II", some 1⟩, rules := [{ kind := .right, who := "ocupantes das carreiras investidos em DAS 4 a 6", what := "perceber a GDAPMP pela pontuação individual máxima somada à média institucional", quote := "valor da GDAPMP será correspondente" }] }] }
 
 noncomputable def c_lei_11907_2009_44 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 907, "lei-11907-2009", some 44, "42", "", none⟩, lo := 0, hi := 6,

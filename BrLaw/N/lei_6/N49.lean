@@ -682,12 +682,12 @@ noncomputable def c_lei_6915_1981_20 : Coverage :=
 noncomputable def c_lei_6915_1981_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 915, "lei-6915-1981", some 21, "22", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 915, "lei-6915-1981", some 21, "22", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 915, "lei-6915-1981", some 21, "22", "", none⟩, rules := [{ kind := .power, who := "Tribunal Superior do Trabalho", what := "adotar medidas administrativas para instalação e funcionamento do TRT da 11ª Região", quote := "Compete ao Tribunal Superior do Trabalho" }] }] }
 
 noncomputable def c_lei_6915_1981_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 915, "lei-6915-1981", some 22, "23", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 915, "lei-6915-1981", some 22, "23", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 915, "lei-6915-1981", some 22, "23", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir créditos especiais para despesas iniciais de órgãos da 11ª Região", amt := "até Cr$ 50.000.000,00 e Cr$ 25.000.000,00", quote := "fica autorizado a abrir créditos especiais" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 915, "lei-6915-1981", some 22, "23", "p1", some 0⟩, rules := [{ kind := .effect, who := "créditos especiais deste artigo", what := "consignar em favor do TST e MPU", quote := "serão consignados, respectivamente, em favor" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 915, "lei-6915-1981", some 22, "23", "p2", some 1⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "cancelar ou utilizar dotações orçamentárias", quote := "poderá cancelar dotações consignadas no orçamento" }] }] }
 

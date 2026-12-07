@@ -244,7 +244,7 @@ noncomputable def c_lei_13465_2017_29 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 29, "28", "V", some 4⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "decidir formalmente dando publicidade", quote := "decisão da autoridade competente" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 29, "28", "VI", some 5⟩, rules := [{ kind := .procedure, who := "Município", what := "expedir a CRF", quote := "expedição da CRF pelo Município" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 29, "28", "VII", some 6⟩, rules := [{ kind := .procedure, who := "oficial de registro de imóveis", what := "registrar a CRF e o projeto de regularização aprovado", quote := "registro da CRF e do" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 29, "28", "pu", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 29, "28", "pu", some 7⟩, rules := [{ kind := .effect, who := "Reurb", what := "prosseguir independentemente de lei municipal específica sobre medidas urbanísticas locais", quote := "Não impedirá a Reurb, na forma" }] }] }
 
 noncomputable def c_lei_13465_2017_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 30, "29", "", none⟩, lo := 0, hi := 0,
@@ -283,7 +283,7 @@ noncomputable def c_lei_13465_2017_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 33, "32", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 33, "32", "", none⟩, rules := [{ kind := .procedure, who := "Município", what := "instaurar Reurb mediante decisão por requerimento escrito de legitimado", quote := "Reurb será instaurada por decisão" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 33, "32", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 33, "32", "pu", some 0⟩, rules := [{ kind := .duty, who := "Município", what := "indicar medidas para reformulação e reavaliação do requerimento", cond := ["indeferimento do requerimento de instauração"], quote := "deverá indicar as medidas a serem" }] }] }
 
 noncomputable def c_lei_13465_2017_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 34, "33", "", none⟩, lo := 0, hi := 13,
@@ -319,7 +319,7 @@ noncomputable def c_lei_13465_2017_36 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 36, "35", "VIII", some 7⟩, rules := [{ kind := .duty, who := "responsável pelo projeto", what := "incluir estudo técnico ambiental quando couber", quote := "estudo técnico ambiental, para os" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 36, "35", "IX", some 8⟩, rules := [{ kind := .duty, who := "responsável pelo projeto", what := "incluir cronograma físico de serviços e obras de infraestrutura essencial", quote := "cronograma físico de serviços e" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 36, "35", "X", some 9⟩, rules := [{ kind := .duty, who := "responsáveis pelas obras", what := "assinar termo de compromisso de cumprimento do cronograma físico", refs := [⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 36, "35", "IX", some 8⟩], quote := "termo de compromisso a ser" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 36, "35", "pu", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 36, "35", "pu", some 10⟩, rules := [{ kind := .duty, who := "responsável pelo projeto", what := "considerar características da ocupação definindo parâmetros específicos e áreas", quote := "projeto de regularização fundiária deverá considerar" }] }] }
 
 noncomputable def c_lei_13465_2017_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 37, "36", "", none⟩, lo := 0, hi := 21,
@@ -360,7 +360,7 @@ noncomputable def c_lei_13465_2017_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 39, "37-A", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 39, "37-A", "", none⟩, rules := [{ kind := .power, who := "beneficiários e titulares", what := "transferir direito de construir do Estatuto da Cidade para viabilizar Reurb-S", scope := "Reurb-S", refs := [⟨BrLaw.S.lei_10.cat, 257, "lei-10257-2001", some 35, "35", "", none⟩], quote := "Fica autorizada a transferência do" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 39, "37-A", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 39, "37-A", "pu", some 0⟩, rules := [{ kind := .permission, who := "prefeituras", what := "receber imóveis ofertando transferência de potencial construtivo como contrapartida", quote := "As prefeituras poderão receber imóveis para" }] }] }
 
 noncomputable def c_lei_13465_2017_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 40, "38", "", none⟩, lo := 0, hi := 5,
@@ -771,7 +771,7 @@ noncomputable def c_lei_13465_2017_104 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 104, "102", "", none⟩, rules := [{ kind := .permission, who := "União", what := "doar ao Estado de Rondônia glebas públicas arrecadadas", quote := "Fica a União autorizada a doar" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 104, "102", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 104, "102", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 104, "102", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "União", what := "excluir da doação áreas do art. 20, II a XI, da CF", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 19, "20", "II", some 1⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 19, "20", "XI", some 10⟩], quote := "áreas relacionadas nos incisos II a" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 104, "102", "p1/II", some 2⟩, rules := [{ kind := .exemption, who := "terras destinadas a assentamento", what := "excluídas da autorização de doação", quote := "terras destinadas ou em processo de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 104, "102", "p1/III", some 3⟩, rules := [{ kind := .exemption, who := "unidades de conservação", what := "excluídas da autorização de doação", quote := "áreas de unidades de conservação já" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 465, "lei-13465-2017", some 104, "102", "p1/IV", some 4⟩, rules := [{ kind := .exemption, who := "áreas afetadas a uso público", what := "excluídas da autorização de doação", quote := "áreas afetadas, de modo expresso ou" }] },

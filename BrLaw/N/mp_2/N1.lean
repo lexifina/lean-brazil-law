@@ -349,7 +349,7 @@ noncomputable def c_mp_2168_40_2001_3 : Coverage :=
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "III", some 2⟩, rules := [{ kind := .duty, who := "cooperativa", what := "prever garantia de acesso de técnicos governamentais", quote := "garantia de acesso de técnicos designados" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "IV", some 3⟩, rules := [{ kind := .duty, who := "cooperativa", what := "prever mandato do conselho de administração limitado", amt := "mandato até 4 anos; renovação 1/3", quote := "mandato do conselho de administração não superior" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "V", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "V/a", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "V/a", some 5⟩, rules := [{ kind := .duty, who := "cooperativa", what := "prever inelegibilidade dos impedidos listados aos conselhos", cond := ["interessada em financiamentos do RECOOP"], quote := "do associado que estabelecer relação empregatícia" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "V/b", some 6⟩, rules := [{ kind := .duty, who := "cooperativa", what := "prever inelegibilidade de parentes de integrantes estatutários", quote := "do cônjuge, ascendentes, descendentes ou colaterais" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "VI", some 7⟩, rules := [{ kind := .duty, who := "cooperativa", what := "prever inelegibilidade de membros do conselho fiscal", amt := "6 meses anteriores", quote := "inelegibilidade, para o conselho de administração," }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "VII", some 8⟩, rules := [] },
@@ -360,7 +360,7 @@ noncomputable def c_mp_2168_40_2001_3 : Coverage :=
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "VII/e", some 13⟩, rules := [{ kind := .duty, who := "cooperativa", what := "vedar operação no campo econômico da cooperativa", quote := "operar em qualquer um dos campos" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "VII/f", some 14⟩, rules := [{ kind := .duty, who := "cooperativa", what := "vedar fornecimento de bens ou serviços à sociedade", exc := ["atos cooperativos entre eles e a cooperativa"], quote := "fornecer, sob qualquer pretexto, ainda que" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "VIII", some 15⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "VIII/a", some 16⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "VIII/a", some 16⟩, rules := [{ kind := .duty, who := "cooperativa", what := "prever responsabilidade pessoal por violação de lei/estatuto", cond := ["interessada em financiamentos do RECOOP"], quote := "com violação da lei ou do" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "VIII/b", some 17⟩, rules := [{ kind := .duty, who := "cooperativa", what := "prever responsabilidade de administrador por culpa ou dolo", quote := "dentro de suas atribuições ou poderes" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "IX", some 18⟩, rules := [{ kind := .duty, who := "cooperativa", what := "prever responsabilidade de membros do conselho fiscal", quote := "responsabilidade dos membros do conselho fiscal" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 379, "mp-2168-40-2001", some 3, "4", "X", some 19⟩, rules := [{ kind := .duty, who := "cooperativa", what := "vedar participação conjunta de parentes nos órgãos", quote := "proibição de participação conjunta, nos órgãos" }] }] }
@@ -572,15 +572,15 @@ noncomputable def c_mp_2170_36_2001_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 2, "3", "", none⟩, rules := [{ kind := .power, who := "Tesouro Nacional", what := "antecipar recursos de quaisquer receitas para execução de despesas orçamentárias", quote := "autorizado a antecipar recursos provenientes de" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 2, "3", "p1", some 0⟩, rules := [{ kind := .effect, who := "entrega de receitas vinculadas", what := "não ser prejudicada pela antecipação de recursos", quote := "não prejudicará a entrega das receitas" }] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 2, "3", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 2, "3", "p2", some 1⟩, rules := [{ kind := .procedure, who := "Tesouro Nacional", what := "comprovar utilização de receitas vinculadas em relatório", quote := "será demonstrada mediante relatório anual" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 2, "3", "p3", some 2⟩, rules := [{ kind := .exemption, who := "transferências constitucionais do art. 159 da CF", what := "não se aplicar a faculdade de antecipação", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 171, "159", "", none⟩], quote := "não se aplica às transferências constitucionais" }] }] }
 
 noncomputable def c_mp_2170_36_2001_3 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 3, "4", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 3, "4", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 3, "4", "I", some 0⟩, rules := [{ kind := .exemption, who := "recursos do Banco Central do Brasil", what := "inaplicabilidade desta Medida Provisória", quote := "do Banco Central do Brasil" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 3, "4", "II", some 1⟩, rules := [{ kind := .exemption, who := "recursos do art. 192, § 2º", what := "inaplicabilidade desta Medida Provisória", quote := "de que trata o § 2º" }] }] }
 
 noncomputable def c_mp_2170_36_2001_4 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 387, "mp-2170-36-2001", some 4, "5", "", none⟩, lo := 0, hi := 1,
@@ -613,7 +613,7 @@ noncomputable def c_mp_2172_32_2001_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 0, "1", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "cláusula com lucros excessivos em vulnerabilidade", what := "nulidade de pleno direito com ajuste judicial", quote := "lucros ou vantagens patrimoniais excessivos," }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 0, "1", "pu", some 2⟩, rules := [{ kind := .definition, who := "configuração do lucro ou vantagem excessivos", what := "elementos constitutivos de avaliação pelo juiz", quote := "Para a configuração do lucro ou" }] }] }
 
 noncomputable def c_mp_2172_32_2001_1 : Coverage :=
@@ -630,9 +630,9 @@ noncomputable def c_mp_2172_32_2001_3 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "I", some 0⟩, rules := [{ kind := .exemption, who := "instituições autorizadas pelo Bacen", what := "inaplicabilidade desta Medida Provisória", quote := "às instituições financeiras e demais instituições" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "II", some 1⟩, rules := [{ kind := .exemption, who := "sociedades de crédito ao microempreendedor", what := "inaplicabilidade desta Medida Provisória", quote := "às sociedades de crédito que tenham" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "III", some 2⟩, rules := [{ kind := .exemption, who := "organizações da sociedade civil registradas", what := "inaplicabilidade desta Medida Provisória", quote := "às organizações da sociedade civil de" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 392, "mp-2172-32-2001", some 3, "4", "pu", some 3⟩, rules := [{ kind := .power, who := "Conselho Monetário Nacional", what := "excluir operações e negócios subsidiários das disposições desta Medida Provisória", quote := "Poderão também ser excluídas das disposições" }] }] }
 
 noncomputable def c_mp_2172_32_2001_4 : Coverage :=

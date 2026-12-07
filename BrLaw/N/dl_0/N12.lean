@@ -454,7 +454,8 @@ noncomputable def c_dl_144_1967_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Junta Comercial do Distrito Federal", what := "adotar a Tabela de Taxas e Emolumentos instituída", quote := "terá a Tabela de Taxas e" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 0, "1", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 0, "1", "pu/I", some 1⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "abranger a Taxa de Arquivamento na Tabela", quote := "a Taxa de Arquivamento" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 0, "1", "pu/I", some 1⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "abranger a Taxa de Arquivamento na Tabela", quote := "a Taxa de Arquivamento" },
+        { kind := .effect, who := "Junta Comercial do Distrito Federal", what := "abranger Taxa de Arquivamento", quote := "a Taxa de Arquivamento" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 0, "1", "pu/II", some 2⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "abranger a Taxa de Registro na Tabela", quote := "a Taxa de Registro" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 0, "1", "pu/III", some 3⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "abranger a Taxa de Matrícula ou Habilitação na Tabela", quote := "a Taxa de Matrícula ou" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 0, "1", "pu/IV", some 4⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "abranger a Taxa de Fiscalização na Tabela", quote := "a Taxa de Fiscalização" }] },
@@ -478,7 +479,7 @@ noncomputable def c_dl_144_1967_1 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 1, "2", "p1/VIII", some 8⟩, rules := [{ kind := .effect, who := "capital da emprêsa", what := "sofrer incidência de taxa na transferência de sede para DF", scope := "Distrito Federal", quote := "cobrada sôbre o capital da emprêsa" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 1, "2", "p2", some 9⟩, rules := [{ kind := .duty, who := "interessado", what := "pagar taxa por arquivamento de documentos traduzidos por intérpretes comerciais", exc := ["passaportes, certidões de nascimento ou casamento"], quote := "arquivamento de todos os documentos traduzidos" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 1, "2", "p3", some 10⟩, rules := [{ kind := .effect, who := "arquivamento de documentos sem alteração de capital", what := "sujeitar-se à taxa de 10 mil cruzeiros", amt := "Cr$ 10.000", quote := "cobrada a taxa de 10 mil" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 1, "2", "p3/II", some 11⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 1, "2", "p3/II", some 11⟩, rules := [] }] }
 
 noncomputable def c_dl_144_1967_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 2, "3", "", none⟩, lo := 0, hi := 5,
@@ -487,7 +488,8 @@ noncomputable def c_dl_144_1967_2 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 2, "3", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 2, "3", "pu/I", some 1⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "cobrar Taxa de Registro por ocasião da constituição", quote := "Da constituição" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 2, "3", "pu/II", some 2⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "cobrar Taxa de Registro por modificação de capital de firma individual", quote := "Do registro de anotações de firma" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 2, "3", "pu/III", some 3⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "cobrar Taxa de Registro sobre capital no cancelamento de firma", quote := "Do cancelamento de firma individual, sôbre" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 2, "3", "pu/III", some 3⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "cobrar Taxa de Registro sobre capital no cancelamento de firma", quote := "Do cancelamento de firma individual, sôbre" },
+        { kind := .effect, who := "Junta Comercial", what := "cobrar Taxa de Registro sobre capital no cancelamento", quote := "Do cancelamento de firma individual, sôbre" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 2, "3", "pu/III", some 4⟩, rules := [], read := false }] }
 
 noncomputable def c_dl_144_1967_3 : Coverage :=
@@ -506,13 +508,13 @@ noncomputable def c_dl_144_1967_4 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 4, "5", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 4, "5", "I", some 0⟩, rules := [{ kind := .duty, who := "armazéns gerais", what := "pagar Taxa de Fiscalização anualmente por empresa ou filial", quote := "Armazéns Gerais, anualmente: Por emprêsa" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 4, "5", "II", some 1⟩, rules := [{ kind := .duty, who := "leiloeiros", what := "pagar Taxa de Fiscalização por transporte de cada leilão efetuado", quote := "leiloeiros: Por transporte de cada leilão" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 4, "5", "V", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 4, "5", "V", some 2⟩, rules := [] }] }
 
 noncomputable def c_dl_144_1967_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 5, "6", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 5, "6", "", none⟩, rules := [{ kind := .duty, who := "sociedade comercial ou firma individual", what := "pagar Taxa de Cadastro de vinte mil cruzeiros uma só vez", amt := "Cr$ 20.000", quote := "Taxa de Cadastro, no valor de" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 5, "6", "VI", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 5, "6", "VI", some 0⟩, rules := [] }] }
 
 noncomputable def c_dl_144_1967_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 6, "7", "", none⟩, lo := 0, hi := 4,
@@ -521,7 +523,7 @@ noncomputable def c_dl_144_1967_6 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 6, "7", "a", some 0⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "cobrar Taxa de Autenticação por livros mercantis de até 1.000 folhas", quote := "Por livros mercantis de até 1.000" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 6, "7", "b", some 1⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "cobrar Taxa de Autenticação por livros mercantis de mais de 1.000 folhas", quote := "Por livros mercantis de mais de" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 6, "7", "c", some 2⟩, rules := [{ kind := .effect, who := "Junta Comercial do Distrito Federal", what := "cobrar Taxa de Autenticação por documento por via", quote := "Por documentos (por via)" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 6, "7", "VII", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 6, "7", "VII", some 3⟩, rules := [] }] }
 
 noncomputable def c_dl_144_1967_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 285, "dl-144-1967", some 7, "8", "", none⟩, lo := 0, hi := 6,
@@ -756,7 +758,7 @@ noncomputable def c_dl_147_1967_9 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 9, "10", "II", some 1⟩, rules := [{ kind := .power, who := "Procurador-Geral da Fazenda Nacional", what := "emitir parecer sobre questões jurídicas submetidas pelo Ministro", quote := "Emitir parecer sôbre questões jurídicas em" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 9, "10", "III", some 2⟩, rules := [{ kind := .duty, who := "Procurador-Geral da Fazenda Nacional", what := "prestar permanente assistência jurídica ao Ministro da Fazenda", quote := "Prestar permanente assistência jurídica ao Ministro da" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 9, "10", "IV", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 9, "10", "IV/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 9, "10", "IV/a", some 4⟩, rules := [{ kind := .power, who := "Procurador-Geral da Fazenda Nacional", what := "Examinar ordens e sentenças judiciais dependentes do Ministro", quote := "as ordens e sentenças judiciais cujo" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 9, "10", "IV/b", some 5⟩, rules := [{ kind := .power, who := "Procurador-Geral da Fazenda Nacional", what := "examinar anteprojetos de leis e projetos de regulamentos", quote := "os anteprojetos de leis e projetos de" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 9, "10", "IV/c", some 6⟩, rules := [{ kind := .power, who := "Procurador-Geral da Fazenda Nacional", what := "examinar legalidade de acordos de dívida externa", quote := "a legalidade dos acordos, ajustes ou" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 9, "10", "V", some 7⟩, rules := [] },

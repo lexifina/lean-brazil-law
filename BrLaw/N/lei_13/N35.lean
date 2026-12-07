@@ -707,7 +707,7 @@ noncomputable def c_lei_13475_2017_80 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 475, "lei-13475-2017", some 80, "81", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 475, "lei-13475-2017", some 80, "81", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 475, "lei-13475-2017", some 80, "81", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 475, "lei-13475-2017", some 80, "81", "I", some 0⟩, rules := [{ kind := .revocation, who := "Poder Executivo", what := "revogar Lei nº 7.183/1984, exceto dispositivos referidos no art. 80", when := "após 90 dias da publicação", quote := "decorridos 90 (noventa) dias da publicação" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 475, "lei-13475-2017", some 80, "81", "II", some 1⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar dispositivos da Lei 7183/1984 referidos no art. 80", when := "após 30 meses da publicação", quote := "após decorridos 30 (trinta) meses" }] }] }
 
 noncomputable def c_lei_13475_2017_81 : Coverage :=

@@ -425,7 +425,7 @@ noncomputable def c_lei_5027_1966_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 33, "34", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 33, "34", "", none⟩, rules := [{ kind := .duty, who := "morador", what := "manter habitação em perfeitas condições de higiene", quote := "morador é responsável, perante o" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 33, "34", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 33, "34", "pu", some 0⟩, rules := [{ kind := .duty, who := "proprietário da habitação", what := "responder pelas deficiências das condições de higiene", exc := ["responsabilidade do poder público ou do morador"], quote := "proprietário da habitação é o responsável pelas" }] }] }
 
 noncomputable def c_lei_5027_1966_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 34, "35", "", none⟩, lo := 0, hi := 0,
@@ -533,7 +533,7 @@ noncomputable def c_lei_5027_1966_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 54, "55", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 54, "55", "", none⟩, rules := [{ kind := .duty, who := "responsáveis por notificação", what := "notificar doenças previstas na legislação federal vigente", scope := "Distrito Federal", quote := "São objeto de notificação compulsória" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 54, "55", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 54, "55", "pu", some 0⟩, rules := [{ kind := .power, who := "órgão de saúde pública", what := "tornar obrigatória a notificação de outra doença", quote := "poderá tornar obrigatória a notificação de qualquer" }] }] }
 
 noncomputable def c_lei_5027_1966_55 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 27, "lei-5027-1966", some 55, "56", "", none⟩, lo := 0, hi := 0,

@@ -571,7 +571,7 @@ noncomputable def c_lei_14293_2022_8 : Coverage :=
 noncomputable def c_lei_14294_2022_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 294, "lei-14294-2022", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 294, "lei-14294-2022", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 294, "lei-14294-2022", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "Lei nº 14.294/2022", what := "alterar percentual de arrecadação destinado ao CBCP", quote := "Esta Lei altera a Lei nº" }] }] }
 
 noncomputable def c_lei_14294_2022_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 294, "lei-14294-2022", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -691,7 +691,7 @@ noncomputable def c_lei_14297_2022_10 : Coverage :=
 noncomputable def c_lei_14298_2022_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 298, "lei-14298-2022", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 298, "lei-14298-2022", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 298, "lei-14298-2022", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "Lei nº 14.298/2022", what := "alterar regras de outorga do transporte rodoviário interestadual e internacional", quote := "Esta Lei modifica a Lei nº" }] }] }
 
 noncomputable def c_lei_14298_2022_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 298, "lei-14298-2022", some 1, "2", "", none⟩, lo := 0, hi := 0,

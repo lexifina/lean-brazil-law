@@ -83,24 +83,24 @@ noncomputable def c_dl_1190_1939_8 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "", none⟩, rules := [{ kind := .effect, who := "curso de filosofia", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "1", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "2", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "3", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "2", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "3", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "4", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "1", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "2", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "3", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "4", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "1", some 4⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "2", some 5⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "3", some 6⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "2", some 7⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "3", some 8⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 8, "9", "4", some 9⟩, rules := [] }] }
 
 noncomputable def c_dl_1190_1939_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "", none⟩, rules := [{ kind := .effect, who := "curso de matemática", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de matemática", what := "integra a seriação de disciplinas", quote := "Análise matemática." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de matemática", what := "integra a seriação de disciplinas", quote := "Geometria analítica e projetiva." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de matemática", what := "integra a seriação de disciplinas", quote := "Física geral e experimental." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "2", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "3", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 9, "10", "4", some 5⟩, rules := [], read := false },
@@ -113,9 +113,9 @@ noncomputable def c_dl_1190_1939_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "", none⟩, rules := [{ kind := .effect, who := "curso de física", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de física", what := "integra a seriação de disciplinas", quote := "Análise matemática." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de física", what := "integra a seriação de disciplinas", quote := "Geometria analítica e projetiva." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de física", what := "integra a seriação de disciplinas", quote := "Física geral e experimental." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "2", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "3", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 10, "11", "4", some 5⟩, rules := [], read := false },
@@ -128,25 +128,25 @@ noncomputable def c_dl_1190_1939_11 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "", none⟩, rules := [{ kind := .effect, who := "curso de química", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de química", what := "integra a seriação de disciplinas", quote := "Complementos de matemática." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de química", what := "integra a seriação de disciplinas", quote := "Física geral a experimental." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de química", what := "integra a seriação de disciplinas", quote := "Química geral e inorgânica." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "4", some 3⟩, rules := [{ kind := .effect, who := "curso de química", what := "integra a seriação de disciplinas", quote := "Química analítica qualitativa." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "1", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "2", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "3", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "1", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "2", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "8", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 11, "12", "8", some 9⟩, rules := [{ kind := .effect, who := "curso de química", what := "integra a seriação de disciplinas", quote := "Mineralogia." }] }] }
 
 noncomputable def c_dl_1190_1939_12 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "", none⟩, rules := [{ kind := .effect, who := "curso de história natural", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de história natural", what := "integra a seriação de disciplinas", quote := "Biologia geral." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de história natural", what := "integra a seriação de disciplinas", quote := "Zoologia." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de história natural", what := "integra a seriação de disciplinas", quote := "Botânica." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "4", some 3⟩, rules := [{ kind := .effect, who := "curso de história natural", what := "integra a seriação de disciplinas", quote := "Mineralogia." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "4", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "1", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 12, "13", "2", some 6⟩, rules := [], read := false },
@@ -157,13 +157,13 @@ noncomputable def c_dl_1190_1939_13 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "", none⟩, rules := [{ kind := .effect, who := "curso de geografia e história", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de geografia e história", what := "integra a seriação de disciplinas", quote := "Geografia física." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de geografia e história", what := "integra a seriação de disciplinas", quote := "Geografia humana." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de geografia e história", what := "integra a seriação de disciplinas", quote := "Antropologia." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "4", some 3⟩, rules := [{ kind := .effect, who := "curso de geografia e história", what := "integra a seriação de disciplinas", quote := "História da antiguidade e da idade" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "3", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "4", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "5", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "5", some 6⟩, rules := [{ kind := .effect, who := "curso de geografia e história", what := "integra a seriação de disciplinas", quote := "Etnografia." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "1", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "2", some 8⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 13, "14", "3", some 9⟩, rules := [], read := false },
@@ -174,59 +174,59 @@ noncomputable def c_dl_1190_1939_14 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "", none⟩, rules := [{ kind := .effect, who := "curso de ciências sociais", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de ciências sociais", what := "integra a seriação de disciplinas", quote := "Complementos de matemática." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de ciências sociais", what := "integra a seriação de disciplinas", quote := "Sociologia." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de ciências sociais", what := "integra a seriação de disciplinas", quote := "Economia política." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "4", some 3⟩, rules := [{ kind := .effect, who := "curso de ciências sociais", what := "integra a seriação de disciplinas", quote := "História da filosofia." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "1", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "4", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "1", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "2", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "3", some 8⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "4", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "5", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 14, "15", "5", some 10⟩, rules := [{ kind := .effect, who := "curso de ciências sociais", what := "integra a seriação de disciplinas", quote := "Estatística aplicada." }] }] }
 
 noncomputable def c_dl_1190_1939_15 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "", none⟩, rules := [{ kind := .effect, who := "curso de letras clássicas", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "5", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de letras clássicas", what := "integra a seriação de disciplinas", quote := "Língua latina." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de letras clássicas", what := "integra a seriação de disciplinas", quote := "Língua grega." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de letras clássicas", what := "integra a seriação de disciplinas", quote := "Língua portuguesa." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "4", some 3⟩, rules := [{ kind := .effect, who := "curso de letras clássicas", what := "integra a seriação de disciplinas", quote := "Literatura portuguesa." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "5", some 4⟩, rules := [{ kind := .effect, who := "curso de letras clássicas", what := "integra a seriação de disciplinas", quote := "Literatura brasileira." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "4", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "5", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "6", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 15, "16", "6", some 7⟩, rules := [{ kind := .effect, who := "curso de letras clássicas", what := "integra a seriação de disciplinas", quote := "Filologia românica." }] }] }
 
 noncomputable def c_dl_1190_1939_16 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "", none⟩, rules := [{ kind := .effect, who := "curso de letras neolatinas", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de letras neolatinas", what := "integra a seriação de disciplinas", quote := "Língua latina." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de letras neolatinas", what := "integra a seriação de disciplinas", quote := "Língua e literatura francesa." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de letras neolatinas", what := "integra a seriação de disciplinas", quote := "Língua e literatura italiana." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "4", some 3⟩, rules := [{ kind := .effect, who := "curso de letras neolatinas", what := "integra a seriação de disciplinas", quote := "Língua espanhola e literatura espanhola" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "2", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "3", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "4", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "5", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "5", some 7⟩, rules := [{ kind := .effect, who := "curso de letras neolatinas", what := "integra a seriação de disciplinas", quote := "Língua espanhola e literatura espanhola a" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "1", some 8⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "3", some 9⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "4", some 10⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "5", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "6", some 12⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 16, "17", "6", some 12⟩, rules := [{ kind := .effect, who := "curso de letras neolatinas", what := "integra a seriação de disciplinas", quote := "Língua espanhola e literatura espanhola e" }] }] }
 
 noncomputable def c_dl_1190_1939_17 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "", none⟩, rules := [{ kind := .effect, who := "curso de letras anglo-germânicas", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de letras anglo-germânicas", what := "integra a seriação de disciplinas", quote := "Língua latina." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de letras anglo-germânicas", what := "integra a seriação de disciplinas", quote := "Língua inglesa e literatura inglesa e" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de letras anglo-germânicas", what := "integra a seriação de disciplinas", quote := "Língua e literatura alemã." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "2", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "3", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "4", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "4", some 5⟩, rules := [{ kind := .effect, who := "curso de letras anglo-germânicas", what := "integra a seriação de disciplinas", quote := "Língua e literatura alemã." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "1", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 17, "18", "2", some 7⟩, rules := [], read := false }] }
 
@@ -234,11 +234,11 @@ noncomputable def c_dl_1190_1939_18 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "", none⟩, lo := 0, hi := 15,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "", none⟩, rules := [{ kind := .effect, who := "curso de pedagogia", what := "durar três anos com seriação de disciplinas", quote := "será de três anos e terá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "5", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "1", some 0⟩, rules := [{ kind := .effect, who := "curso de pedagogia", what := "integra a seriação de disciplinas", quote := "Complementos de matemática." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "2", some 1⟩, rules := [{ kind := .effect, who := "curso de pedagogia", what := "integra a seriação de disciplinas", quote := "História da filosofia." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "3", some 2⟩, rules := [{ kind := .effect, who := "curso de pedagogia", what := "integra a seriação de disciplinas", quote := "Sociologia." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "4", some 3⟩, rules := [{ kind := .effect, who := "curso de pedagogia", what := "integra a seriação de disciplinas", quote := "Fundamentos biológicos da educação." }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "5", some 4⟩, rules := [{ kind := .effect, who := "curso de pedagogia", what := "integra a seriação de disciplinas", quote := "Psicologia educacional." }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "1", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "2", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 18, "19", "3", some 7⟩, rules := [], read := false },
@@ -254,12 +254,12 @@ noncomputable def c_dl_1190_1939_19 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "", none⟩, rules := [{ kind := .effect, who := "curso de didática", what := "durar um ano compreendendo as disciplinas especificadas", quote := "será de um ano e constituir-se-á" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "5", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "6", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "1", some 0⟩, rules := [{ kind := .definition, who := "curso de didática", what := "abranger a disciplina de Didática geral", quote := "Didática geral" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "2", some 1⟩, rules := [{ kind := .definition, who := "curso de didática", what := "abranger a disciplina de Didática especial", quote := "Didática especial" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "3", some 2⟩, rules := [{ kind := .definition, who := "curso de didática", what := "abranger a disciplina de Psicologia educacional", quote := "Psicologia educacional" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "4", some 3⟩, rules := [{ kind := .definition, who := "curso de didática", what := "abranger a disciplina de Administração escolar", quote := "Administração escolar" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "5", some 4⟩, rules := [{ kind := .definition, who := "curso de didática", what := "abranger fundamentos biológicos da educação", quote := "Fundamentos biológicos da educação" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 19, "20", "6", some 5⟩, rules := [{ kind := .definition, who := "curso de didática", what := "abranger fundamentos sociológicos da educação", quote := "Fundamentos sociológicos da educação" }] }] }
 
 noncomputable def c_dl_1190_1939_20 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 20, "21", "", none⟩, lo := 0, hi := 0,
@@ -365,13 +365,13 @@ noncomputable def c_dl_1190_1939_29 : Coverage :=
 noncomputable def c_dl_1190_1939_30 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "", none⟩, lo := 0, hi := 14,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "1", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "c", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "d", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "e", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "a", some 2⟩, rules := [{ kind := .duty, who := "candidato à matrícula", what := "apresentar prova de conclusão dos cursos indicados", quote := "prova de conclusão dos cursos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "b", some 3⟩, rules := [{ kind := .duty, who := "candidato à matrícula", what := "apresentar carteira de identidade e atestado de idoneidade", quote := "carteira de identidade e atestado" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "c", some 4⟩, rules := [{ kind := .duty, who := "candidato à matrícula", what := "apresentar certificado de sanidade física e mental", quote := "certificado de sanidade física" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "d", some 5⟩, rules := [{ kind := .duty, who := "candidato à matrícula", what := "apresentar certidão de nascimento do registro civil", quote := "certidão de nascimento, passada pelo" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "e", some 6⟩, rules := [{ kind := .duty, who := "candidato à matrícula", what := "apresentar quitação do serviço militar", cond := ["brasileiro em idade militar"], quote := "documento de quitação com o" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "e/2", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "p1", some 8⟩, rules := [{ kind := .permission, who := "candidato", what := "substituir prova do ensino médio por diploma superior reconhecido", quote := "poderá ser substituída, para inscrição no" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 376, "dl-1190-1939", some 30, "31", "p2", some 9⟩, rules := [] },
@@ -647,7 +647,7 @@ noncomputable def c_dl_1193_1971_4 : Coverage :=
 noncomputable def c_dl_1194_1971_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 385, "dl-1194-1971", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 385, "dl-1194-1971", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 385, "dl-1194-1971", some 0, "1", "", none⟩, rules := [{ kind := .appropriation, who := "Tesouro Nacional", what := "subscrever ações nominativas da USIMINAS", amt := "Cr$ 1.647.603,00", quote := "É o Tesouro Nacional autorizado a subscrever" }] }] }
 
 noncomputable def c_dl_1194_1971_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 385, "dl-1194-1971", some 1, "2", "", none⟩, lo := 0, hi := 0,

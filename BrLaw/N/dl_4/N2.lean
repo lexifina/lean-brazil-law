@@ -226,7 +226,7 @@ noncomputable def c_dl_4244_1942_14 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 242, "dl-4244-1942", some 14, "15", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_4.cat, 242, "dl-4244-1942", some 14, "15", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_4.cat, 242, "dl-4244-1942", some 14, "15", "2", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_4.cat, 242, "dl-4244-1942", some 14, "15", "2", some 0⟩, rules := [{ kind := .duty, who := "curso científico", what := "observar seriação curricular das 1ª, 2ª e 3ª séries", quote := "Francês. 3) Inglês. 4) Espanhol." }] }] }
 
 noncomputable def c_dl_4244_1942_15 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 242, "dl-4244-1942", some 15, "16", "", none⟩, lo := 0, hi := 0,

@@ -131,7 +131,7 @@ noncomputable def c_lei_6953_1981_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 953, "lei-6953-1981", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 953, "lei-6953-1981", some 0, "1", "", none⟩, rules := [{ kind := .permission, who := "DNOCS", what := "doar imóvel à prefeitura municipal de Pentecoste", amt := "13,5825 ha", scope := "Pentecoste/CE", quote := "Fica autorizado o Departamento Nacional de" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 953, "lei-6953-1981", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 953, "lei-6953-1981", some 0, "1", "pu", some 0⟩, rules := [{ kind := .definition, who := "terreno a doar", what := "delimitação segundo memorial descritivo especificado", amt := "13,5825 ha", refs := [⟨BrLaw.S.lei_6.cat, 953, "lei-6953-1981", some 0, "1", "", none⟩], quote := "O terreno de que trata" }] }] }
 
 noncomputable def c_lei_6953_1981_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 953, "lei-6953-1981", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -188,7 +188,7 @@ noncomputable def c_lei_6959_1981_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 959, "lei-6959-1981", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 959, "lei-6959-1981", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 959, "lei-6959-1981", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 959, "lei-6959-1981", some 0, "1", "I", some 0⟩, rules := [{ kind := .establishment, who := "STF", what := "cria cargos de Direção Superior em comissão", amt := "20 cargos", quote := "na Categoria Direção Superior" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 959, "lei-6959-1981", some 0, "1", "II", some 1⟩, rules := [{ kind := .establishment, who := "STF", what := "criar cargos em comissão STF-DAS-102", amt := "8 cargos", quote := "na Categoria Assessoramento Superior, STF-DAS-102" }] }] }
 
 noncomputable def c_lei_6959_1981_1 : Coverage :=

@@ -374,7 +374,7 @@ noncomputable def c_dl_925_1938_378 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 378, "379", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 378, "379", "", none⟩, rules := [{ kind := .effect, who := "indivíduo que praticar crime ou contravenção", what := "sujeitar-se ao foro militar especial", cond := ["praticar crime previsto em tempo de guerra"], quote := "fica sujeito ao foro militar especial" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 378, "379", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 378, "379", "pu", some 0⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "substituir edital por publicação em boletim em tempo de guerra", scope := "casos exigidos para tempo de paz", quote := "Não haverá edital nos casos em" }] }] }
 
 noncomputable def c_dl_925_1938_379 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 379, "380", "", none⟩, lo := 0, hi := 1,
@@ -451,7 +451,7 @@ noncomputable def c_dl_925_1938_392 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 392, "393", "", none⟩, rules := [{ kind := .effect, who := "trabalhos das Secretarias", what := "ser executados por funcionários do Quadro II e extranumerários", quote := "trabalhos das Secretarias do Supremo Tribunal" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 392, "393", "p1", some 0⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "prover cargos e admitir extranumerários conforme legislação", quote := "nomeação dos funcionários e a admissão" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 392, "393", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 392, "393", "p2", some 1⟩, rules := [{ kind := .power, who := "Procurador", what := "chefiar Secretaria mediante designação de funcionário com gratificação", amt := "3:600$ anuais", quote := "A Secretaria da Procuradoria Geral da" }] }] }
 
 noncomputable def c_dl_925_1938_393 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 393, "394", "", none⟩, lo := 0, hi := 0,

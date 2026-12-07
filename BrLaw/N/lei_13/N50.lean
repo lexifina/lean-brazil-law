@@ -60,7 +60,8 @@ noncomputable def c_lei_13846_2019_37 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 37, "38", "I/c", some 3⟩, rules := [{ kind := .revocation, who := "Congresso Nacional", what := "revogar o inciso III do art. 106 da Lei 8.213/1991", quote := "inciso III do caput do art." }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 37, "38", "II", some 4⟩, rules := [{ kind := .revocation, who := "Congresso Nacional", what := "revogar o § 2º do art. 6º da Lei 9.620/1998", quote := "o § 2º do art. 6º" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 37, "38", "III", some 5⟩, rules := [{ kind := .revocation, who := "Congresso Nacional", what := "revogar o art. 2º da Lei nº 10.876/2004", quote := "o art. 2º da Lei nº" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 37, "38", "IV", some 6⟩, rules := [{ kind := .revocation, who := "Congresso Nacional", what := "revogar a Lei nº 11.720/2008", quote := "a Lei nº 11.720, de" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 37, "38", "IV", some 6⟩, rules := [{ kind := .revocation, who := "Congresso Nacional", what := "revogar a Lei nº 11.720/2008", quote := "a Lei nº 11.720, de" },
+        { kind := .revocation, who := "ato normativo", what := "revoga a Lei nº 11.720, de 2008", quote := "a Lei nº 11.720, de 20" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 37, "38", "V", some 7⟩, rules := [{ kind := .revocation, who := "Congresso Nacional", what := "revogar o inciso IV do art. 7º da Lei 9.717/1998", quote := "o inciso IV do art. 7º" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 846, "lei-13846-2019", some 37, "38", "IV", some 8⟩, rules := [], read := false }] }
 
@@ -110,7 +111,7 @@ noncomputable def c_lei_13848_2019_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 848, "lei-13848-2019", some 2, "3", "p1", some 0⟩, rules := [{ kind := .duty, who := "agência reguladora e fundos vinculados", what := "corresponder a órgão setorial dos sistemas federais especificados", quote := "deverá corresponder a um órgão setorial" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 848, "lei-13848-2019", some 2, "3", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 848, "lei-13848-2019", some 2, "3", "p2/I", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 848, "lei-13848-2019", some 2, "3", "p2/I/a", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 848, "lei-13848-2019", some 2, "3", "p2/I/a", some 3⟩, rules := [{ kind := .power, who := "agência reguladora", what := "solicitar autorização para realização de concursos públicos", quote := "autorização para a realização de concursos públicos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 848, "lei-13848-2019", some 2, "3", "p2/I/b", some 4⟩, rules := [{ kind := .power, who := "agência reguladora", what := "solicitar provimento de cargos autorizados observada disponibilidade orçamentária", quote := "provimento dos cargos autorizados em lei" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 848, "lei-13848-2019", some 2, "3", "p2/I/c", some 5⟩, rules := [{ kind := .power, who := "agência reguladora", what := "solicitar alterações no quadro de pessoal e planos de carreira", quote := "alterações no respectivo quadro de pessoal" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 848, "lei-13848-2019", some 2, "3", "p2/II", some 6⟩, rules := [{ kind := .power, who := "agência reguladora", what := "conceder diárias passagens e autorizar afastamentos do País a servidores", quote := "conceder diárias e passagens em deslocamentos" }] },

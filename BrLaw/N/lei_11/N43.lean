@@ -126,7 +126,7 @@ noncomputable def c_lei_11890_2008_86 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 86, "76", "p1", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 86, "76", "p1/I", some 4⟩, rules := [{ kind := .procedure, who := "CVM", what := "cômputo do interstício em dias descontados afastamentos não efetivos", quote := "computado em dias, descontados os afastamentos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 86, "76", "p1/II", some 5⟩, rules := [{ kind := .effect, who := "CVM", what := "suspensão do interstício durante afastamento sem remuneração", quote := "suspenso nos casos em que o servidor" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 86, "76", "p2", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 86, "76", "p2", some 6⟩, rules := [{ kind := .procedure, who := "administração pública", what := "conceder progressões e promoções observando normas de 28/08/2008", exc := ["regulamentadas as progressões e promoções"], refs := [⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 85, "75", "", none⟩], quote := "observando-se as normas vigentes em 28" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 86, "76", "p3", some 7⟩, rules := [{ kind := .effect, who := "servidor da CVM", what := "aproveitamento do tempo computado até 28 de agosto de 2008", quote := "será aproveitado o tempo computado até" }] }] }
 
 noncomputable def c_lei_11890_2008_87 : Coverage :=
@@ -173,7 +173,7 @@ noncomputable def c_lei_11890_2008_92 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 92, "82", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 92, "82", "III", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 92, "82", "pu", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 92, "82", "pu/I", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 92, "82", "pu/I", some 4⟩, rules := [{ kind := .prohibition, who := "titulares do cargo do art. 81", what := "não perceber Retribuição Variável da CVM", quote := "Retribuição Variável da Comissão de Valores" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 92, "82", "pu/II", some 5⟩, rules := [{ kind := .prohibition, who := "titular do cargo do art. 81", what := "percepção da Gratificação de Atividade - GAE", quote := "Gratificação de Atividade - GAE, de que" }] }] }
 
 noncomputable def c_lei_11890_2008_93 : Coverage :=
@@ -216,7 +216,7 @@ noncomputable def c_lei_11890_2008_96 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 96, "86", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 96, "86", "p1", some 2⟩, rules := [{ kind := .effect, who := "titulares dos cargos do caput", what := "fixação dos padrões de vencimento básico conforme Anexo XV", refs := [⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 96, "86", "", none⟩], quote := "constantes do Anexo XV desta Lei" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 96, "86", "p2", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 96, "86", "p2/I", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 96, "86", "p2/I", some 4⟩, rules := [{ kind := .effect, who := "titulares dos cargos referidos", what := "não fazer jus à percepção da GDCVM", when := "a partir de 1º de julho de 2008", quote := "Gratificação de Desempenho de Atividade de Auditoria" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 96, "86", "p2/II", some 5⟩, rules := [{ kind := .effect, who := "titulares dos cargos do caput", what := "cessação da percepção da GDACVM", when := "a partir de 1º de julho de 2008", quote := "Gratificação de Desempenho de Atividade de Apoio" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 96, "86", "p2/III", some 6⟩, rules := [{ kind := .effect, who := "titulares dos cargos do caput", what := "cessação da percepção da VPI", when := "a partir de 1º de julho de 2008", quote := "Vantagem Pecuniária Individual - VPI, de que" }] }] }
 
@@ -697,8 +697,8 @@ noncomputable def c_lei_11890_2008_156 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 156, "136", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 156, "136", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 156, "136", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 156, "136", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 156, "136", "I", some 0⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 135", what := "não fazer jus à percepção da GCG", when := "a partir de 29 de agosto de 2008", quote := "Gratificação de Desempenho de Atividade do Ciclo" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 156, "136", "II", some 1⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 135", what := "não fazer jus à percepção da VPI", when := "a partir de 29 de agosto de 2008", quote := "Vantagem Pecuniária Individual - VPI, de que" }] }] }
 
 noncomputable def c_lei_11890_2008_157 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 157, "137", "", none⟩, lo := 0, hi := 0,
@@ -904,21 +904,21 @@ noncomputable def c_lei_11890_2008_181 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "", none⟩, lo := 0, hi := 15,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "", none⟩, rules := [{ kind := .prohibition, who := "servidor público ou pensionista", what := "cumular valores percebidos com valores decorrentes desta Lei", quote := "Não são cumulativos os valores" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p1", some 0⟩, rules := [{ kind := .duty, who := "administração pública", what := "deduzir valores percebidos de 1º de julho a 28 de agosto de 2008", refs := [⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "", none⟩], quote := "deverão ser deduzidos dos valores devidos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/III", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/IV", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/V", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/VI", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/I", some 2⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma do vencimento com vantagens permanentes acrescida de vantagens pessoais e VPNI", scope := "neste artigo", quote := "vantagens pessoais e Vantagens Pessoais Nominalmente" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/II", some 3⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de diferenças individuais e resíduos", scope := "neste artigo", quote := "diferenças individuais e resíduos, de qualquer origem" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/III", some 4⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de valores incorporados decorrentes de comissão ou chefia", scope := "neste artigo", quote := "decorrentes do exercício de função de direção" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/IV", some 5⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de valores referentes a quintos ou décimos", scope := "neste artigo", quote := "referentes a quintos ou décimos" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/V", some 6⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de adicional por tempo de serviço", scope := "neste artigo", quote := "a título de adicional por tempo de" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/VI", some 7⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de vantagens incorporadas por força das leis indicadas", scope := "neste artigo", quote := "vantagens incorporadas aos proventos ou pensões" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/VII", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/VIII", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/IX", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/X", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/XI", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/XII", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/XIII", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/VIII", some 9⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de valores pagos a título de representação", scope := "neste artigo", quote := "valores pagos a título de representação" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/IX", some 10⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de adicional por insalubridade, periculosidade ou penosidade", scope := "neste artigo", quote := "adicional pelo exercício de atividades insalubres" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/X", some 11⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de adicional noturno", scope := "neste artigo", quote := "adicional noturno" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/XI", some 12⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de adicional pela prestação de serviço extraordinário", scope := "neste artigo", quote := "adicional pela prestação de serviço extraordinário" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/XII", some 13⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de outras gratificações adicionais ou complementares", scope := "neste artigo", quote := "outras gratificações adicionais, ou parcelas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 181, "160", "p2/XIII", some 14⟩, rules := [{ kind := .definition, who := "vencimentos", what := "soma acrescida de parcelas decorrentes de decisão administrativa ou judicial", scope := "neste artigo", quote := "por decisão administrativa, judicial ou extensão" }] }] }
 
 noncomputable def c_lei_11890_2008_182 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 182, "161", "", none⟩, lo := 0, hi := 0,
@@ -940,7 +940,7 @@ noncomputable def c_lei_11890_2008_185 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 185, "164", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 185, "164", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 185, "164", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 185, "164", "I", some 0⟩, rules := [{ kind := .establishment, who := "Poder Executivo", what := "criar 200 cargos de Analista de Planejamento e Orçamento", amt := "200 cargos", quote := "200 (duzentos) cargos de Analista de Planejamento" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 185, "164", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 185, "164", "II/a", some 2⟩, rules := [{ kind := .establishment, who := "Defensoria Pública da União", what := "criar 7 cargos de Defensor Público Categoria Especial", amt := "7 cargos", quote := "7 (sete) cargos de Defensor Público" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 185, "164", "II/b", some 3⟩, rules := [{ kind := .establishment, who := "Defensoria Pública da União", what := "criar 20 cargos de Defensor Público Primeira Categoria", amt := "20 cargos", quote := "20 (vinte) cargos de Defensor Público" }] },

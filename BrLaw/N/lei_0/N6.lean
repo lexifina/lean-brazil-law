@@ -83,7 +83,8 @@ noncomputable def c_lei_175_1936_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 335, "lei-175-1936", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 335, "lei-175-1936", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 335, "lei-175-1936", some 0, "1", "I", some 0⟩, rules := [{ kind := .definition, who := "obras e serviços normais", what := "ações de execução normal e permanente no plano contra secas", quote := "Obras e serviços de execução normal" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 335, "lei-175-1936", some 0, "1", "I", some 0⟩, rules := [{ kind := .definition, who := "obras e serviços normais", what := "ações de execução normal e permanente no plano contra secas", quote := "Obras e serviços de execução normal" },
+        { kind := .definition, who := "plano sistemático de defesa contra secas", what := "compreende obras e serviços de execução normal e permanente", quote := "Obras e serviços de execução normal" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 335, "lei-175-1936", some 0, "1", "I", some 1⟩, rules := [], read := false }] }
 
 noncomputable def c_lei_175_1936_1 : Coverage :=

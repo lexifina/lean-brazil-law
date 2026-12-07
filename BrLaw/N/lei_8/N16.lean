@@ -162,7 +162,7 @@ noncomputable def c_lei_8212_1991_69 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 69, "62", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 69, "62", "", none⟩, rules := [{ kind := .effect, who := "contribuição em favor da FUNDACENTRO", what := "fixada em dois por cento da receita do art. 22 II", amt := "2%", refs := [⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 21, "22", "II", some 1⟩], quote := "A contribuição estabelecida na Lei nº" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 69, "62", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 69, "62", "pu", some 0⟩, rules := [{ kind := .permission, who := "FUNDACENTRO", what := "aplicar recursos no financiamento de pessoal e administração geral", quote := "poderão contribuir para o financiamento das" }] }] }
 
 noncomputable def c_lei_8212_1991_74 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 74, "67", "", none⟩, lo := 0, hi := 0,
@@ -233,7 +233,7 @@ noncomputable def c_lei_8212_1991_79 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 79, "71", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 79, "71", "", none⟩, rules := [{ kind := .duty, who := "INSS", what := "rever benefícios para avaliar persistência ou alteração de incapacidade", quote := "O Instituto Nacional do Seguro Social-INSS" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 79, "71", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 79, "71", "pu", some 0⟩, rules := [{ kind := .effect, who := "juiz", what := "cabe liminar para suspender a execução do julgado rescindendo ou revisando", cond := ["fraude comprovada", "erro material comprovado"], quote := "Será cabível a concessão de liminar" }] }] }
 
 noncomputable def c_lei_8212_1991_80 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 80, "72", "", none⟩, lo := 0, hi := 0,
@@ -757,7 +757,7 @@ noncomputable def c_lei_8213_1991_30 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 30, "29", "p3", some 4⟩, rules := [{ kind := .effect, who := "ganhos habituais do segurado empregado", what := "integram cálculo do salário-de-benefício exceto gratificação natalina", exc := ["décimo-terceiro salário"], quote := "Serão considerados para cálculo do salário-de-benefício" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 30, "29", "p4", some 5⟩, rules := [{ kind := .effect, who := "aumento salarial que exceder o limite legal", what := "não integra cálculo do salário-de-benefício", exc := ["decisão judicial, promoção normativa ou dissídio da categoria"], when := "nos 36 meses anteriores ao benefício", quote := "Não será considerado, para o cálculo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 30, "29", "p5", some 6⟩, rules := [{ kind := .effect, who := "período em benefício por incapacidade", what := "computa-se salário-de-benefício anterior reajustado respeitado o salário mínimo", quote := "sua duração será contada, considerando-se" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 30, "29", "p6", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 30, "29", "p6", some 7⟩, rules := [{ kind := .effect, who := "salário-de-benefício do segurado especial", what := "equivaler a um salário-mínimo", exc := ["inciso II do art. 39", "§§ 3º e 4º do art. 48"], quote := "O salário-de-benefício do segurado especial consiste" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 30, "29", "p7", some 10⟩, rules := [{ kind := .effect, who := "fator previdenciário", what := "cálculo considera idade, sobrevida e contribuição conforme Anexo", quote := "O fator previdenciário será calculado" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 30, "29", "p8", some 11⟩, rules := [{ kind := .effect, who := "expectativa de sobrevida", what := "extraída de tábua completa de mortalidade do IBGE", quote := "a expectativa de sobrevida do segurado" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 30, "29", "p9", some 12⟩, rules := [] },
@@ -932,7 +932,7 @@ noncomputable def c_lei_8213_1991_56 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 56, "47", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 56, "47", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 56, "47", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 56, "47", "I/a", some 1⟩, rules := [{ kind := .effect, who := "aposentado por invalidez", what := "cessar de imediato a aposentadoria por invalidez", cond := ["recuperação ocorrer dentro de 5 anos", "tiver direito a retornar à função"], quote := "de imediato, para o segurado empregado" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 56, "47", "I/b", some 2⟩, rules := [{ kind := .effect, who := "benefício", what := "cessar gradualmente após meses iguais aos anos", cond := ["recuperação ocorrer em até cinco anos"], quote := "após tantos meses quantos forem os" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 56, "47", "II", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 56, "47", "II/a", some 4⟩, rules := [{ kind := .right, who := "segurado recuperado", what := "manter aposentadoria integral durante 6 meses", quote := "no seu valor integral, durante 6" }] },
@@ -953,7 +953,7 @@ noncomputable def c_lei_8213_1991_58 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 58, "49", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 58, "49", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 58, "49", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 58, "49", "I/a", some 1⟩, rules := [{ kind := .effect, who := "segurado empregado", what := "pagar aposentadoria por idade a partir do desligamento do emprego", cond := ["requerida até o desligamento ou até 90 dias"], quote := "da data do desligamento do emprego, quando" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 58, "49", "I/b", some 2⟩, rules := [{ kind := .effect, who := "aposentadoria por idade de empregado", what := "dever-se a contar da data do requerimento", when := "sem desligamento ou após 90 dias", quote := "da data do requerimento, quando não" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 213, "lei-8213-1991", some 58, "49", "II", some 3⟩, rules := [{ kind := .effect, who := "aposentadoria por idade de demais segurados", what := "dever-se a partir da entrada do requerimento", quote := "para os demais segurados, da data" }] }] }
 

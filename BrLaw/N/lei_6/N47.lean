@@ -455,7 +455,7 @@ noncomputable def c_lei_6880_1980_68 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 68, "67", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 68, "67", "", none⟩, rules := [{ kind := .definition, who := "licença", what := "autorização para afastamento total temporário do serviço", quote := "Licença é a autorização para afastamento total" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 68, "67", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 68, "67", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 68, "67", "p1/b", some 2⟩, rules := [{ kind := .permission, who := "militar", what := "obter licença para tratar de interesse particular", quote := "para tratar de interesse particular" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 68, "67", "p1/c", some 3⟩, rules := [{ kind := .permission, who := "militar", what := "obter licença por saúde de pessoa familiar", quote := "para tratamento de saúde de pessoa da" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 68, "67", "p1/d", some 4⟩, rules := [{ kind := .permission, who := "militar", what := "obter licença para tratamento de saúde própria", quote := "para tratamento de saúde própria" }] },
@@ -540,7 +540,7 @@ noncomputable def c_lei_6880_1980_79 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 79, "77", "", none⟩, rules := [{ kind := .effect, who := "uso de uniformes", what := "regulado especificamente por cada Força Armada", quote := "uso dos uniformes com seus distintivos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 79, "77", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 79, "77", "p1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 79, "77", "p1/a", some 1⟩, rules := [{ kind := .prohibition, who := "militar", what := "usar uniformes em manifestação de caráter político-partidária", quote := "em manifestação de caráter político-partidária" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 79, "77", "p1/b", some 2⟩, rules := [{ kind := .prohibition, who := "militar", what := "usar uniformes em atividade não-militar no estrangeiro", exc := ["expressamente determinado ou autorizado"], quote := "atividade não-militar no estrangeiro, salvo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 79, "77", "p1/c", some 3⟩, rules := [{ kind := .prohibition, who := "militar inativo", what := "usar uniformes na inatividade", exc := ["solenidades autorizadas", "oficial Ministro de Estado"], quote := "inatividade, salvo para comparecer a solenidades" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 79, "77", "p3", some 4⟩, rules := [{ kind := .power, who := "Ministro da Força Singular", what := "proibir definitivamente militar inativo de usar uniformes", cond := ["conduta ofensiva à dignidade da classe"], quote := "definitivamente proibidos de usar uniformes por decisão" }] }] }
@@ -837,12 +837,12 @@ noncomputable def c_lei_6880_1980_109 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "I/d", some 4⟩, rules := [{ kind := .effect, who := "praças", what := "reforma por atingir 68 anos de idade na reserva", amt := "68 anos", quote := "praças, 68 (sessenta e oito) anos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "II", some 5⟩, rules := [{ kind := .effect, who := "militar de carreira", what := "reforma ao ser julgado incapaz definitivamente para o serviço", quote := "julgado incapaz, definitivamente, para o serviço ativo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "II-A", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "II-A/a", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "II-A/b", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "II-A/a", some 7⟩, rules := [{ kind := .effect, who := "militar temporário", what := "ser reformado", cond := ["julgado inválido"], quote := "for julgado inválido" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "II-A/b", some 8⟩, rules := [{ kind := .effect, who := "militar temporário", what := "ser reformado", cond := ["julgado incapaz definitivamente enquadrado em I ou II"], refs := [⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 111, "108", "I", some 0⟩, ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 111, "108", "II", some 1⟩], quote := "for julgado incapaz, definitivamente, para" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "III", some 9⟩, rules := [{ kind := .effect, who := "militar", what := "reforma se agregado por mais de 2 anos por incapacidade", exc := ["militar temporário"], amt := "2 anos", quote := "agregado por mais de 2 (dois) anos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "IV", some 10⟩, rules := [{ kind := .effect, who := "militar", what := "reforma ao ser condenado à pena de reforma", exc := ["militar temporário"], quote := "condenado à pena de reforma prevista no Código" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "V", some 11⟩, rules := [{ kind := .effect, who := "oficial", what := "reforma determinada em julgado do Superior Tribunal Militar", quote := "determinada em julgado do Superior Tribunal Militar" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "VI", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "VI", some 12⟩, rules := [{ kind := .effect, who := "Guarda-Marinha, Aspirante a Oficial ou praça estável", what := "ser reformado", cond := ["indicada ao Comandante por Conselho de Disciplina"], quote := "Guarda-Marinha, Aspirante a Oficial ou" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "p1", some 16⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "p1/I", some 19⟩, rules := [{ kind := .right, who := "militar reformado", what := "readquirir situação militar anterior por sentença do STM", refs := [⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "V", some 11⟩], quote := "por outra sentença do Superior Tribunal Militar" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "p1/II", some 20⟩, rules := [{ kind := .right, who := "militar reformado", what := "readquirir situação anterior por decisão do Comandante de Força", refs := [⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 109, "106", "VI", some 12⟩], quote := "por decisão do Comandante de Força Singular" }] },
@@ -934,8 +934,8 @@ noncomputable def c_lei_6880_1980_119 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 119, "115", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 119, "115", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 119, "115", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 119, "115", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 119, "115", "I", some 0⟩, rules := [{ kind := .procedure, who := "oficial", what := "efetuar demissão a pedido", scope := "oficiais", quote := "a pedido; e" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 119, "115", "II", some 1⟩, rules := [{ kind := .procedure, who := "oficial", what := "efetuar demissão ex officio", scope := "oficiais", quote := "ex officio" }] }] }
 
 noncomputable def c_lei_6880_1980_120 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 120, "116", "", none⟩, lo := 0, hi := 9,

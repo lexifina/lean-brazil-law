@@ -402,7 +402,7 @@ noncomputable def c_lei_4345_1964_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 352, "lei-4345-1964", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 352, "lei-4345-1964", some 4, "5", "", none⟩, rules := [{ kind := .right, who := "pessoal temporário e de obras", what := "ter reajustamento salarial de 110%", amt := "110%", refs := [⟨BrLaw.S.lei_4.cat, 246, "lei-4242-1963", some 8, "9", "pu", some 0⟩], quote := "É concedido ao pessoal temporário e" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 352, "lei-4345-1964", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 352, "lei-4345-1964", some 4, "5", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "administração centralizada e autarquias", what := "pagar novo salário superior ao vencimento da classe inicial equivalente", quote := "não poderão, em qualquer hipótese," }] }] }
 
 noncomputable def c_lei_4345_1964_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 352, "lei-4345-1964", some 5, "6", "", none⟩, lo := 0, hi := 8,

@@ -27,7 +27,7 @@ noncomputable def c_lc_238_2026_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 237, "lc-238-2026", some 9, "10", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 237, "lc-238-2026", some 9, "10", "", none⟩, rules := [{ kind := .commencement, who := "Lei Complementar nº 238/2026", what := "entrar em vigor na data de sua publicação", quote := "entra em vigor na data de sua" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 237, "lc-238-2026", some 9, "10", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 237, "lc-238-2026", some 9, "10", "I", some 0⟩, rules := [{ kind := .commencement, who := "alterações no art. 18-A, §§ 1º e 2º, da LC 123/2006", what := "produzir efeitos a partir de 1º de janeiro de 2028", when := "2028-01-01", refs := [⟨BrLaw.S.lc_0.cat, 122, "lc-123-2006", some 21, "18-A", "p1", some 0⟩, ⟨BrLaw.S.lc_0.cat, 122, "lc-123-2006", some 21, "18-A", "p2", some 4⟩], quote := "1º de janeiro de 2028" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 237, "lc-238-2026", some 9, "10", "II", some 1⟩, rules := [{ kind := .commencement, who := "demais dispositivos da LC 238/2026", what := "produzir efeitos a partir de 1º de janeiro de 2027", when := "1º de janeiro de 2027", quote := "quanto aos demais dispositivos" }] }] }
 
 noncomputable def c_lc_239_2026_0 : Coverage :=

@@ -142,7 +142,7 @@ noncomputable def c_lei_9610_1998_99 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 99, "98-B", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 99, "98-B", "I", some 0⟩, rules := [{ kind := .duty, who := "associações de gestão coletiva", what := "publicar sítios eletrônicos critérios de cobrança e distribuição", quote := "dar publicidade e transparência, por" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 99, "98-B", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 99, "98-B", "II", some 1⟩, rules := [{ kind := .duty, who := "associações de gestão coletiva", what := "dar publicidade a estatutos, regulamentos, atas, montantes e créditos", quote := "dar publicidade e transparência, por meio" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 99, "98-B", "III", some 2⟩, rules := [{ kind := .duty, who := "associações de gestão coletiva", what := "buscar eficiência operacional reduzindo custos e prazos", quote := "buscar eficiência operacional, dentre outros" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 99, "98-B", "IV", some 3⟩, rules := [{ kind := .duty, who := "associações de gestão coletiva", what := "oferecer meios técnicos para acesso a balanço de créditos", quote := "oferecer aos titulares de direitos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 99, "98-B", "V", some 4⟩, rules := [{ kind := .duty, who := "associações de gestão coletiva", what := "aperfeiçoar sistemas de apuração e publicar anualmente métodos", quote := "aperfeiçoar seus sistemas para apuração" }] },
@@ -604,7 +604,7 @@ noncomputable def c_lei_9612_1998_12 : Coverage :=
 noncomputable def c_lei_9612_1998_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 612, "lei-9612-1998", some 13, "11", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 612, "lei-9612-1998", some 13, "11", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 612, "lei-9612-1998", some 13, "11", "", none⟩, rules := [{ kind := .prohibition, who := "entidade detentora de autorização", what := "estabelecer ou manter vínculos de subordinação ou gerência externa", quote := "não poderá estabelecer ou manter vínculos" }] }] }
 
 noncomputable def c_lei_9612_1998_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 612, "lei-9612-1998", some 14, "12", "", none⟩, lo := 0, hi := 0,
@@ -865,7 +865,7 @@ noncomputable def c_lei_9613_1998_14 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 14, "12", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 14, "12", "I", some 0⟩, rules := [{ kind := .penalty, who := "autoridades competentes", what := "aplicar advertência por descumprimento de obrigações", quote := "advertência;" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 14, "12", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 14, "12", "II/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 14, "12", "II/a", some 2⟩, rules := [{ kind := .penalty, who := "autoridades competentes", what := "aplicar multa variável até o dobro do valor da operação", cond := ["descumpridas obrigações previstas nos arts. 10 e 11"], quote := "ao dobro do valor da operação;" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 14, "12", "II/b", some 3⟩, rules := [{ kind := .penalty, who := "autoridades competentes", what := "aplicar multa de até dobro do lucro obtido", quote := "ao dobro do lucro real obtido" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 14, "12", "II/c", some 4⟩, rules := [{ kind := .penalty, who := "autoridades competentes", what := "aplicar multa pecuniária de até R$ 20.000.000,00", amt := "R$ 20.000.000,00", quote := "ao valor de R$ 20.000.000,00 (vinte" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 14, "12", "III", some 5⟩, rules := [{ kind := .penalty, who := "autoridades competentes", what := "aplicar inabilitação temporária para cargo de administrador", when := "prazo de até dez anos", refs := [⟨BrLaw.S.lei_9.cat, 613, "lei-9613-1998", some 10, "9", "", none⟩], quote := "inabilitação temporária, pelo prazo de até" }] },

@@ -306,7 +306,8 @@ noncomputable def c_lei_6013_1973_12 : Coverage :=
 noncomputable def c_lei_6013_1973_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 13, "lei-6013-1973", some 13, "14", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 13, "lei-6013-1973", some 13, "14", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 13, "lei-6013-1973", some 13, "14", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data de sua publicação", quote := "entrará em vigor na data de sua" },
+        { kind := .revocation, who := "todos", what := "revogam-se as disposições em contrário", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_lei_6014_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 14, "lei-6014-1973", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -331,7 +332,7 @@ noncomputable def c_lei_6014_1973_4 : Coverage :=
 noncomputable def c_lei_6014_1973_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 14, "lei-6014-1973", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 14, "lei-6014-1973", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 14, "lei-6014-1973", some 5, "6", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "alterar redação do art. 4º, § 3º, da Lei 818/1949", quote := "O § 3º do artigo 4º" }] }] }
 
 noncomputable def c_lei_6014_1973_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 14, "lei-6014-1973", some 6, "7", "", none⟩, lo := 0, hi := 0,

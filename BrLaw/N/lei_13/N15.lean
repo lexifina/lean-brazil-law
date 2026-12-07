@@ -185,7 +185,7 @@ noncomputable def c_lei_13105_2015_1052 : Coverage :=
 noncomputable def c_lei_13105_2015_1053 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 1053, "1052", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 1053, "1052", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 1053, "1052", "", none⟩, rules := [{ kind := .effect, who := "execuções contra devedor insolvente", what := "reger-se pelo Livro II, Título IV da Lei 5.869/1973", when := "até edição de lei específica", quote := "Até a edição de lei específica, as execuções" }] }] }
 
 noncomputable def c_lei_13105_2015_1054 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 1054, "1053", "", none⟩, lo := 0, hi := 0,
@@ -356,7 +356,7 @@ noncomputable def c_lei_13109_2015_1 : Coverage :=
 noncomputable def c_lei_13109_2015_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 109, "lei-13109-2015", some 2, "3", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 109, "lei-13109-2015", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 109, "lei-13109-2015", some 2, "3", "", none⟩, rules := [{ kind := .right, who := "militar adotante", what := "obter 90 dias de licença remunerada", cond := ["adotar ou obtiver guarda de criança até 1 ano"], amt := "90 dias", quote := "serão concedidos 90 (noventa) dias" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 109, "lei-13109-2015", some 2, "3", "p1", some 0⟩, rules := [{ kind := .effect, who := "militar adotante", what := "licença reduzida para 30 dias", cond := ["adotar criança acima de 1 ano"], amt := "30 dias, 1 ano", refs := [⟨BrLaw.S.lei_13.cat, 109, "lei-13109-2015", some 2, "3", "", none⟩], quote := "prazo de que trata o caput" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 109, "lei-13109-2015", some 2, "3", "p2", some 1⟩, rules := [{ kind := .permission, who := "militar adotante", what := "prorrogação de licença de 45 ou 15 dias", amt := "45 dias, 15 dias", refs := [⟨BrLaw.S.lei_13.cat, 109, "lei-13109-2015", some 2, "3", "", none⟩, ⟨BrLaw.S.lei_13.cat, 109, "lei-13109-2015", some 2, "3", "p1", some 0⟩], quote := "Poderá ser concedida prorrogação de" }] }] }
 
@@ -577,7 +577,7 @@ noncomputable def c_lei_13116_2015_7 : Coverage :=
 noncomputable def c_lei_13116_2015_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 116, "lei-13116-2015", some 8, "9", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 116, "lei-13116-2015", some 8, "9", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 116, "lei-13116-2015", some 8, "9", "", none⟩, rules := [{ kind := .power, who := "Conselho Nacional do Meio Ambiente", what := "disciplinar procedimento de licenciamento ambiental", refs := [⟨BrLaw.S.lei_13.cat, 116, "lei-13116-2015", some 6, "7", "p10", some 9⟩], quote := "disciplinará o procedimento de licenciamento ambiental" }] }] }
 
 noncomputable def c_lei_13116_2015_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 116, "lei-13116-2015", some 9, "10", "", none⟩, lo := 0, hi := 0,
@@ -814,14 +814,14 @@ noncomputable def c_lei_13123_2015_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "III", some 2⟩, rules := [{ kind := .effect, who := "populações indígenas e tradicionais", what := "compõem a representação da sociedade civil paritariamente", quote := "populações indígenas, comunidades tradicionais" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/I", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/I/a", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/I/a", some 5⟩, rules := [{ kind := .power, who := "CGen", what := "estabelecer normas técnicas", quote := "normas técnicas;" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/I/b", some 6⟩, rules := [{ kind := .power, who := "CGen", what := "estabelecer diretrizes para acordo de repartição de benefícios", quote := "diretrizes e critérios para elaboração" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/I/c", some 7⟩, rules := [{ kind := .power, who := "CGen", what := "estabelecer critérios para criação de banco de dados", quote := "critérios para a criação de banco" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/II", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/II/a", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/II/a", some 9⟩, rules := [{ kind := .power, who := "CGen", what := "acompanhar atividades de acesso e remessa de amostra", quote := "acesso e remessa de amostra que" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/II/b", some 10⟩, rules := [{ kind := .power, who := "CGen", what := "acompanhar atividades de acesso a conhecimento tradicional associado", quote := "acesso a conhecimento tradicional associado;" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/III", some 11⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/III/a", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/III/a", some 12⟩, rules := [{ kind := .power, who := "CGen", what := "deliberar sobre autorizações referidas", quote := "as autorizações de que trata o" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/III/b", some 13⟩, rules := [{ kind := .power, who := "CGen", what := "deliberar sobre credenciamento de instituição com coleção ex situ", quote := "o credenciamento de instituição nacional" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/III/c", some 14⟩, rules := [{ kind := .power, who := "CGen", what := "deliberar sobre credenciamento de instituição para base de dados", quote := "o credenciamento de instituição nacional para" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/IV", some 15⟩, rules := [{ kind := .power, who := "CGen", what := "atestar a regularidade do acesso ao patrimônio genético", quote := "atestar a regularidade do acesso" }] },
@@ -830,7 +830,7 @@ noncomputable def c_lei_13123_2015_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/VII", some 18⟩, rules := [{ kind := .power, who := "CGen", what := "funcionar como instância superior de recurso administrativo", quote := "funcionar como instância superior de recurso" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/VIII", some 19⟩, rules := [{ kind := .power, who := "CGen", what := "estabelecer diretrizes para aplicação de recursos do FNRB", refs := [⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 29, "30", "", none⟩], quote := "estabelecer diretrizes para aplicação dos recursos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/IX", some 20⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/IX/a", some 21⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/IX/a", some 21⟩, rules := [{ kind := .power, who := "CGen", what := "criar e manter base de dados de cadastros de acesso e remessa", quote := "aos cadastros de acesso ao patrimônio" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/IX/b", some 22⟩, rules := [{ kind := .power, who := "CGen", what := "criar e manter base de dados de autorizações", quote := "às autorizações de acesso ao patrimônio" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/IX/c", some 23⟩, rules := [{ kind := .power, who := "CGen", what := "criar e manter base de instrumentos de transferência", quote := "aos instrumentos e termos de transferência" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 5, "6", "p1/IX/d", some 24⟩, rules := [{ kind := .power, who := "CGen", what := "criar e manter base sobre coleções ex situ credenciadas", quote := "às coleções ex situ das instituições" }] },
@@ -888,7 +888,7 @@ noncomputable def c_lei_13123_2015_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 10, "11", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 10, "11", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 10, "11", "I", some 0⟩, rules := [{ kind := .duty, who := "agente", what := "sujeitar-se às exigências desta Lei", quote := "acesso ao patrimônio genético" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 10, "11", "II", some 1⟩, rules := [{ kind := .duty, who := "agente", what := "sujeitar remessa ao exterior de amostras às exigências legais", quote := "remessa para o exterior de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 10, "11", "III", some 2⟩, rules := [{ kind := .duty, who := "agente", what := "sujeitar exploração econômica após vigência às exigências legais", quote := "exploração econômica de produto acabado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 123, "lei-13123-2015", some 10, "11", "p1", some 3⟩, rules := [{ kind := .prohibition, who := "pessoa natural estrangeira", what := "acessar patrimônio genético ou conhecimento tradicional associado", quote := "É vedado o acesso ao patrimônio" }] },

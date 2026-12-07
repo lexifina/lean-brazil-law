@@ -176,8 +176,8 @@ noncomputable def c_lei_12520_2011_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 520, "lei-12520-2011", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 520, "lei-12520-2011", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 520, "lei-12520-2011", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 520, "lei-12520-2011", some 0, "1", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 520, "lei-12520-2011", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "trecho urbano da BR-287", what := "denominar Rodovia Luiz Alves Rolim Sobrinho", scope := "Santa Maria, RS", quote := "Rodovia Luiz Alves Rolim Sobrinho o" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 520, "lei-12520-2011", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "trecho urbano da BR-287", what := "denominar Rodovia Senador Tarso Dutra", scope := "Santa Maria, RS", quote := "Rodovia Senador Tarso Dutra o" }] }] }
 
 noncomputable def c_lei_12520_2011_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 520, "lei-12520-2011", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -199,7 +199,7 @@ noncomputable def c_lei_12527_2011_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "União, Estados, DF e Municípios", what := "garantir acesso a informações previsto na CF", quote := "procedimentos a serem observados pela União" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 0, "1", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 0, "1", "pu/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 0, "1", "pu/I", some 1⟩, rules := [{ kind := .effect, who := "órgãos públicos da administração direta", what := "subordinar-se ao regime desta Lei", quote := "os órgãos públicos integrantes da administração" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 0, "1", "pu/II", some 2⟩, rules := [{ kind := .effect, who := "autarquias, fundações públicas, empresas públicas e sociedades de economia mista", what := "subordinam-se ao regime desta Lei", quote := "autarquias, as fundações públicas, as empresas" }] }] }
 
 noncomputable def c_lei_12527_2011_1 : Coverage :=
@@ -423,7 +423,7 @@ noncomputable def c_lei_12527_2011_25 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 25, "24", "p3", some 5⟩, rules := [{ kind := .permission, who := "autoridade classificadora", what := "fixar como termo final evento que ocorra antes do prazo máximo", quote := "poderá ser estabelecida como termo final" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 25, "24", "p4", some 6⟩, rules := [{ kind := .effect, who := "informação classificada", what := "tornar-se automaticamente de acesso público após transcurso do prazo ou evento", quote := "tornar-se-á, automaticamente, de acesso público" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 25, "24", "p5", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 25, "24", "p5/I", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 25, "24", "p5/I", some 8⟩, rules := [{ kind := .duty, who := "autoridade classificadora", what := "considerar gravidade do risco e utilizar critério menos restritivo", quote := "a gravidade do risco ou dano" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 527, "lei-12527-2011", some 25, "24", "p5/II", some 9⟩, rules := [{ kind := .duty, who := "autoridade classificadora", what := "classificar observando critério menos restritivo, prazo máximo ou evento final", quote := "o prazo máximo de restrição de" }] }] }
 
 noncomputable def c_lei_12527_2011_26 : Coverage :=

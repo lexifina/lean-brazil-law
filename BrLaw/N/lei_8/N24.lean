@@ -374,7 +374,7 @@ noncomputable def c_lei_8406_1992_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 406, "lei-8406-1992", some 0, "1", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 406, "lei-8406-1992", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 406, "lei-8406-1992", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 406, "lei-8406-1992", some 0, "1", "I", some 0⟩, rules := [{ kind := .duty, who := "Ministério do Trabalho e da Previdência Social", what := "discriminar no manual definição dos objetivos do fundo", quote := "definição dos objetivos do fundo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 406, "lei-8406-1992", some 0, "1", "II", some 1⟩, rules := [{ kind := .duty, who := "Ministério do Trabalho e da Previdência Social", what := "discriminar possibilidades de utilização dos recursos no manual do FGTS", quote := "possibilidades de utilização dos recursos depositados;" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 406, "lei-8406-1992", some 0, "1", "III", some 2⟩, rules := [{ kind := .duty, who := "Ministério do Trabalho e da Previdência Social", what := "discriminar administradores do fundo e responsáveis pelas informações no manual", quote := "responsáveis pela administração do fundo e" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 406, "lei-8406-1992", some 0, "1", "IV", some 3⟩, rules := [] },
@@ -427,10 +427,10 @@ noncomputable def c_lei_8410_1992_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "", none⟩, rules := [{ kind := .purpose, who := "Secretaria-Geral", what := "assistir direta e imediatamente ao Presidente da República", quote := "finalidade de assistir direta e imediatamente ao" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "pu", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "I", some 0⟩, rules := [{ kind := .establishment, who := "Presidência da República", what := "integrar Subsecretaria-Geral na estrutura básica da Secretaria-Geral", quote := "Subsecretaria-Geral" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "II", some 1⟩, rules := [{ kind := .establishment, who := "Presidência da República", what := "integrar Cerimonial na estrutura básica da Secretaria-Geral", quote := "Cerimonial" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "III", some 2⟩, rules := [{ kind := .establishment, who := "Presidência da República", what := "integrar Secretaria de Controle Interno na Secretaria-Geral", quote := "Secretaria de Controle Interno" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 1, "2", "pu", some 3⟩, rules := [{ kind := .effect, who := "Secretaria de Governo, Gabinete Militar e Gabinete Pessoal", what := "vincular-se administrativamente à Secretaria-Geral da Presidência", quote := "vinculam-se administrativamente à Secretaria-Geral" }] }] }
 
 noncomputable def c_lei_8410_1992_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 410, "lei-8410-1992", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -483,7 +483,7 @@ noncomputable def c_lei_8411_1992_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 411, "lei-8411-1992", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 411, "lei-8411-1992", some 4, "5", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir créditos especiais até o limite fixado", amt := "Cr$ 26.114.910,00", quote := "autorizado a abrir créditos especiais até" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 411, "lei-8411-1992", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 411, "lei-8411-1992", some 4, "5", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Poder Executivo", what := "consignar o crédito em favor do Ministério Público do Trabalho", quote := "será consignado em favor do" }] }] }
 
 noncomputable def c_lei_8411_1992_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 411, "lei-8411-1992", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -560,7 +560,7 @@ noncomputable def c_lei_8414_1992_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 414, "lei-8414-1992", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 414, "lei-8414-1992", some 4, "5", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir créditos especiais até o limite fixado", amt := "Cr$ 26.146.910,00", quote := "autorizado a abrir créditos especiais até" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 414, "lei-8414-1992", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 414, "lei-8414-1992", some 4, "5", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Poder Executivo", what := "consignar o crédito em favor do Ministério Público do Trabalho", quote := "será consignado em favor do" }] }] }
 
 noncomputable def c_lei_8414_1992_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 414, "lei-8414-1992", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -601,7 +601,7 @@ noncomputable def c_lei_8415_1992_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 415, "lei-8415-1992", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 415, "lei-8415-1992", some 4, "5", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir créditos especiais até o limite fixado", amt := "Cr$ 26.246.910,00", quote := "autorizado a abrir créditos especiais até" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 415, "lei-8415-1992", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 415, "lei-8415-1992", some 4, "5", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Poder Executivo", what := "consignar o crédito em favor do Ministério Público do Trabalho", quote := "será consignado em favor do" }] }] }
 
 noncomputable def c_lei_8415_1992_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 415, "lei-8415-1992", some 5, "6", "", none⟩, lo := 0, hi := 0,

@@ -460,7 +460,7 @@ noncomputable def c_lei_7284_1984_24 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 24, "25", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 24, "25", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 24, "25", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 24, "25", "I", some 0⟩, rules := [{ kind := .penalty, who := "cônjuge supérstite", what := "perder direito à Pensão", cond := ["destituído do pátrio poder"], quote := "cônjuge supérstite que tenha sido" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 24, "25", "III", some 1⟩, rules := [{ kind := .penalty, who := "beneficiário", what := "perder direito à pensão", cond := ["renunciar expressamente"], quote := "beneficiário que renuncie expressamente" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 24, "25", "IV", some 2⟩, rules := [{ kind := .penalty, who := "beneficiário", what := "perder direito à pensão", cond := ["condenado dolosamente pela morte do contribuinte"], quote := "condenado por crime de natureza dolosa" }] }] }
 
@@ -486,7 +486,7 @@ noncomputable def c_lei_7284_1984_28 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 28, "29", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 28, "29", "I", some 0⟩, rules := [{ kind := .permission, who := "beneficiário", what := "acumular duas pensões", quote := "de duas Pensões" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 28, "29", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 28, "29", "II", some 1⟩, rules := [{ kind := .permission, who := "beneficiário", what := "acumular uma Pensão com proventos de cargo civil", quote := "de uma Pensão com proventos" }] }] }
 
 noncomputable def c_lei_7284_1984_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 284, "lei-7284-1984", some 29, "30", "", none⟩, lo := 0, hi := 1,
@@ -656,10 +656,10 @@ noncomputable def c_lei_7287_1984_9 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "a", some 0⟩, rules := [{ kind := .effect, who := "Conselho Federal de Museologia", what := "receber 25% da renda bruta dos Regionais", exc := ["doações, legados ou subvenções"], amt := "25%", quote := "25% (vinte e cinco por" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "b", some 1⟩, rules := [{ kind := .effect, who := "Conselho Federal de Museologia", what := "ter receita de doações e legados", quote := "doações e legados" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "c", some 2⟩, rules := [{ kind := .effect, who := "Conselho Federal de Museologia", what := "auferir receita de subvenções públicas e privadas", quote := "subvenção dos Governos Federal, Estaduais" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "d", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "e", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "d", some 3⟩, rules := [{ kind := .effect, who := "Conselho Federal de Museologia", what := "ter receita de rendimentos patrimoniais", quote := "rendimentos patrimoniais" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 9, "10", "e", some 4⟩, rules := [{ kind := .effect, who := "Conselho Federal de Museologia", what := "ter receita de rendas eventuais", quote := "rendas eventuais" }] }] }
 
 noncomputable def c_lei_7287_1984_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 10, "11", "", none⟩, lo := 0, hi := 2,
@@ -673,11 +673,11 @@ noncomputable def c_lei_7287_1984_11 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "a", some 0⟩, rules := [{ kind := .effect, who := "Conselhos Regionais de Museologia", what := "auferirem 75% da anuidade fixada pelo Conselho Federal", amt := "75%", quote := "75% (setenta e cinco por" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "b", some 1⟩, rules := [{ kind := .effect, who := "Conselho Regional de Museologia", what := "ter receita de rendimentos patrimoniais", quote := "rendimentos patrimoniais" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "c", some 2⟩, rules := [{ kind := .effect, who := "Conselho Regional de Museologia", what := "ter receita de doações e legados", quote := "doações e legados" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "d", some 3⟩, rules := [{ kind := .effect, who := "Conselhos Regionais de Museologia", what := "auferirem subvenções e auxílios de entes públicos ou privados", quote := "subvenções e auxílios dos Governos" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "e", some 4⟩, rules := [{ kind := .effect, who := "Conselhos Regionais de Museologia", what := "auferirem provimento das multas aplicadas", quote := "provimento das multas aplicadas" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "f", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 11, "12", "f", some 5⟩, rules := [{ kind := .effect, who := "Conselho Regional de Museologia", what := "ter receita de rendas eventuais", quote := "rendas eventuais" }] }] }
 
 noncomputable def c_lei_7287_1984_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 287, "lei-7287-1984", some 12, "13", "", none⟩, lo := 0, hi := 2,

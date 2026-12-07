@@ -647,7 +647,7 @@ noncomputable def c_lei_15342_2026_1 : Coverage :=
 noncomputable def c_lei_15343_2026_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 343, "lei-15343-2026", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_15.cat, 343, "lei-15343-2026", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 343, "lei-15343-2026", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "Lei nº 15.343, de 2026", what := "ampliar hipóteses de destinação não onerosa de imóveis do FRGPS", quote := "Esta Lei altera a Lei nº 13.240" }] }] }
 
 noncomputable def c_lei_15343_2026_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 343, "lei-15343-2026", some 1, "2", "", none⟩, lo := 0, hi := 0,

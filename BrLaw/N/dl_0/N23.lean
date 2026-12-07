@@ -193,7 +193,7 @@ noncomputable def c_dl_243_1967_38 : Coverage :=
 noncomputable def c_dl_243_1967_39 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 481, "dl-243-1967", some 39, "40", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 481, "dl-243-1967", some 39, "40", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 481, "dl-243-1967", some 39, "40", "", none⟩, rules := [{ kind := .prohibition, who := "organizações estrangeiras", what := "executar atividade cartográfica sem autorização prévia", exc := ["tratados internacionais em vigor"], scope := "Território brasileiro", quote := "só poderá ser realizada mediante" }] }] }
 
 noncomputable def c_dl_243_1967_40 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 481, "dl-243-1967", some 40, "41", "", none⟩, lo := 0, hi := 0,

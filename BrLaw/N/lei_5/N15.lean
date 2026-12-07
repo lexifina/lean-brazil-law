@@ -98,7 +98,7 @@ noncomputable def c_lei_5344_1967_4 : Coverage :=
 noncomputable def c_lei_5344_1967_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 349, "lei-5344-1967", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 349, "lei-5344-1967", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 349, "lei-5344-1967", some 5, "6", "", none⟩, rules := [{ kind := .effect, who := "limite do art. 16 da Lei nº 5.189/1966", what := "elevação para 15%", amt := "15%", quote := "Fica elevado para 15% (quinze por cento)" }] }] }
 
 noncomputable def c_lei_5344_1967_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 349, "lei-5344-1967", some 6, "7", "", none⟩, lo := 0, hi := 0,

@@ -691,7 +691,7 @@ noncomputable def c_dl_9697_1946_8 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 697, "dl-9697-1946", some 8, "9", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 697, "dl-9697-1946", some 8, "9", "", none⟩, rules := [{ kind := .procedure, who := "Delegacia do Tesouro Brasileiro no Exterior", what := "escriturar saldos orçamentários em Restos Pagar", quote := "apurados no encerramento do exercício serão" }] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 697, "dl-9697-1946", some 8, "9", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_9.cat, 697, "dl-9697-1946", some 8, "9", "pu", some 0⟩, rules := [{ kind := .effect, who := "saldos remanescentes em Restos a Pagar", what := "converter-se em renda eventual da União", when := "decorridos cinco anos da inscrição", quote := "serão convertidos em renda eventual da" }] }] }
 
 noncomputable def c_dl_9697_1946_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 697, "dl-9697-1946", some 9, "10", "", none⟩, lo := 0, hi := 0,

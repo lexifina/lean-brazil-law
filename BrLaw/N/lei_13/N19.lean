@@ -419,12 +419,12 @@ noncomputable def c_lei_13166_2015_0 : Coverage :=
 noncomputable def c_lei_13166_2015_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 166, "lei-13166-2015", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 166, "lei-13166-2015", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 166, "lei-13166-2015", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "parcelas do auxílio financeiro", what := "distribuição proporcional aos coeficientes individuais discriminados no Anexo", quote := "serão proporcionais aos coeficientes individuais" }] }] }
 
 noncomputable def c_lei_13166_2015_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 166, "lei-13166-2015", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 166, "lei-13166-2015", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 166, "lei-13166-2015", some 2, "3", "", none⟩, rules := [{ kind := .effect, who := "União", what := "entrega de 75% ao Estado e 25% aos seus Municípios", amt := "75%, 25%", quote := "entregará diretamente ao próprio Estado" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 166, "lei-13166-2015", some 2, "3", "pu", some 0⟩, rules := [{ kind := .procedure, who := "União e Estados", what := "ratear recursos conforme coeficientes de ICMS de 2014", refs := [⟨BrLaw.S.lei_13.cat, 166, "lei-13166-2015", some 0, "1", "p1", some 0⟩], quote := "rateio entre os Municípios das parcelas" }] }] }
 
 noncomputable def c_lei_13166_2015_3 : Coverage :=

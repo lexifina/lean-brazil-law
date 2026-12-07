@@ -20,7 +20,7 @@ noncomputable def c_lei_12087_2009_6 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 87, "lei-12087-2009", some 6, "7", "", none⟩, rules := [{ kind := .permission, who := "União", what := "participar de fundos garantidores", amt := "até R$ 4.000.000.000,00", quote := "Fica a União autorizada a participar" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 87, "lei-12087-2009", some 6, "7", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 87, "lei-12087-2009", some 6, "7", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 87, "lei-12087-2009", some 6, "7", "I/a", some 1⟩, rules := [{ kind := .permission, who := "União", what := "participar de fundos garantidores para MEI, ME e EPP", amt := "até R$ 4.000.000.000,00", quote := "microempreendedores individuais, microempresas e empresas" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 87, "lei-12087-2009", some 6, "7", "I/b", some 2⟩, rules := [{ kind := .purpose, who := "fundos garantidores", what := "garantir diretamente risco em crédito a empresas de médio porte", quote := "empresas de médio porte, nos limites" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 87, "lei-12087-2009", some 6, "7", "I/c", some 3⟩, rules := [{ kind := .purpose, who := "fundos garantidores", what := "garantir diretamente risco para autônomos na aquisição de bens de capital", quote := "autônomos, na aquisição de bens" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 87, "lei-12087-2009", some 6, "7", "I/d", some 4⟩, rules := [{ kind := .purpose, who := "fundos garantidores", what := "garantir risco a empresas dos setores definidos pelo Poder Executivo", quote := "empresas de qualquer porte dos setores" }] },
@@ -339,7 +339,7 @@ noncomputable def c_lei_12094_2009_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 94, "lei-12094-2009", some 11, "5-G", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 94, "lei-12094-2009", some 11, "5-G", "", none⟩, rules := [{ kind := .effect, who := "servidores integrantes da carreira", what := "pagamento de parcela complementar provisória absorvível", cond := ["redução remuneratória pela aplicação desta Lei"], refs := [⟨BrLaw.S.lei_12.cat, 94, "lei-12094-2009", some 0, "1", "", none⟩], quote := "eventual diferença será paga a título" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 94, "lei-12094-2009", some 11, "5-G", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 94, "lei-12094-2009", some 11, "5-G", "pu", some 0⟩, rules := [{ kind := .effect, who := "parcela complementar de subsídio", what := "sujeitar-se exclusivamente a revisão geral anual", refs := [⟨BrLaw.S.lei_12.cat, 94, "lei-12094-2009", some 11, "5-G", "", none⟩], quote := "estará sujeita exclusivamente à atualização decorrente" }] }] }
 
 noncomputable def c_lei_12094_2009_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 94, "lei-12094-2009", some 12, "5-H", "", none⟩, lo := 0, hi := 0,

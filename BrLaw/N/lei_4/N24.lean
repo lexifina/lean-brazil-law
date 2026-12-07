@@ -516,15 +516,15 @@ noncomputable def c_lei_4504_1964_44 : Coverage :=
 noncomputable def c_lei_4504_1964_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "", none⟩, lo := 0, hi := 33,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "I/a", some 1⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar proprietário e sua família no cadastro de imóveis", quote := "do proprietário e de sua família" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "I/b", some 2⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar títulos de domínio, natureza da posse e administração", quote := "dos títulos de domínio, da natureza" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "I/c", some 3⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar localização geográfica do imóvel rural", quote := "da localização geográfica" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "I/d", some 4⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar área, divisas e confrontantes do imóvel", quote := "da área com descrição das linhas" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "I/e", some 5⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar dimensões das testadas para vias públicas", quote := "das dimensões das testadas para vias" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "I/f", some 6⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar valor das terras, benfeitorias, equipamentos e instalações discriminadamente", quote := "do valor das terras, das benfeitorias" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "II", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "II", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "II/a", some 8⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar vias e distâncias de centros até 5.000 habitantes", amt := "até 5.000 habitantes", quote := "até 5.000 habitantes" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "II/b", some 9⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar vias e distâncias de centros entre 5.001 e 10.000 habitantes", amt := "5.000 a 10.000 habitantes", quote := "de mais de 5.000 a" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 514, "lei-4504-1964", some 45, "46", "II/c", some 10⟩, rules := [{ kind := .duty, who := "Instituto Brasileiro de Reforma Agrária", what := "cadastrar vias e distâncias de centros entre 10.001 e 20.000 habitantes", amt := "10.000 a 20.000 habitantes", quote := "de mais de 10.000 a" }] },

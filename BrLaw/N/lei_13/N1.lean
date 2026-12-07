@@ -35,7 +35,7 @@ noncomputable def c_lei_13019_2014_24 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 24, "23", "pu/I", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 24, "23", "pu/II", some 2⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 24, "23", "pu/IV", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 24, "23", "pu/VI", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 24, "23", "pu/VI", some 6⟩, rules := [{ kind := .duty, who := "administração pública", what := "estabelecer critérios quanto a indicadores de avaliação de resultados", cond := ["possível"], quote := "indicadores, quantitativos ou qualitativos, de" }] }] }
 
 noncomputable def c_lei_13019_2014_25 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "", none⟩, lo := 0, hi := 17,
@@ -43,13 +43,13 @@ noncomputable def c_lei_13019_2014_25 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "", none⟩, rules := [{ kind := .duty, who := "administração pública", what := "preceder celebração de parceria por chamamento público", exc := ["hipóteses previstas nesta Lei"], quote := "celebração de termo de colaboração" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/IV", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/V", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/VI", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/VIII", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/IX", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/X", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/III", some 3⟩, rules := [{ kind := .duty, who := "administração pública", what := "especificar o objeto da parceria no edital", quote := "o objeto da parceria" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/IV", some 4⟩, rules := [{ kind := .duty, who := "administração pública", what := "especificar datas, prazos, condições, local e forma de propostas", quote := "as datas, os prazos, as condições" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/V", some 5⟩, rules := [{ kind := .duty, who := "administração pública", what := "especificar datas e critérios de seleção e julgamento de propostas", quote := "as datas e os critérios de" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/VI", some 6⟩, rules := [{ kind := .duty, who := "administração pública", what := "especificar valor previsto para realização do objeto no edital", quote := "o valor previsto para a realização" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/VIII", some 11⟩, rules := [{ kind := .duty, who := "administração pública", what := "especificar condições para interposição de recurso administrativo no edital", quote := "as condições para interposição de recurso" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/IX", some 12⟩, rules := [{ kind := .duty, who := "administração pública", what := "especificar minuta do instrumento de parceria no edital", quote := "a minuta do instrumento por meio" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p1/X", some 13⟩, rules := [{ kind := .duty, who := "administração pública", what := "especificar medidas de acessibilidade para pessoas com deficiência ou idosos", quote := "medidas de acessibilidade para pessoas com" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p2", some 14⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "incluir cláusulas que comprometam ou frustrem caráter competitivo", exc := ["p2/I", "p2/II"], quote := "É vedado admitir, prever, incluir" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p2/I", some 15⟩, rules := [{ kind := .permission, who := "administração pública", what := "selecionar propostas de concorrentes sediados ou representados na UF", quote := "a seleção de propostas apresentadas exclusivamente" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 25, "24", "p2/II", some 16⟩, rules := [{ kind := .permission, who := "administração pública", what := "delimitar território ou abrangência conforme políticas setoriais", quote := "o estabelecimento de cláusula que delimite" }] }] }
@@ -142,13 +142,13 @@ noncomputable def c_lei_13019_2014_36 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "III", some 2⟩, rules := [{ kind := .duty, who := "administração pública", what := "demonstrar avaliação e compatibilidade técnica e operacional", quote := "demonstração de que os objetivos e finalidades" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "IV", some 3⟩, rules := [{ kind := .duty, who := "administração pública", what := "aprovar o plano de trabalho apresentado pela organização", quote := "aprovação do plano de trabalho, a ser" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/c", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/d", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/e", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/g", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/h", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/a", some 5⟩, rules := [{ kind := .duty, who := "órgão técnico da administração pública", what := "pronunciar-se sobre mérito da proposta da parceria", quote := "do mérito da proposta" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/b", some 6⟩, rules := [{ kind := .duty, who := "órgão técnico da administração pública", what := "pronunciar-se sobre identidade e reciprocidade de interesse", quote := "da identidade e da reciprocidade" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/c", some 7⟩, rules := [{ kind := .duty, who := "órgão técnico da administração pública", what := "pronunciar-se sobre viabilidade de execução da parceria", quote := "da viabilidade de sua execução" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/d", some 8⟩, rules := [{ kind := .duty, who := "órgão técnico da administração pública", what := "pronunciar-se sobre verificação do cronograma de desembolso", quote := "da verificação do cronograma" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/e", some 9⟩, rules := [{ kind := .duty, who := "órgão técnico da administração pública", what := "pronunciar-se sobre meios de fiscalização e procedimentos", quote := "da descrição de quais serão" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/g", some 11⟩, rules := [{ kind := .duty, who := "órgão técnico da administração pública", what := "pronunciar-se sobre designação do gestor da parceria", quote := "da designação do gestor" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "V/h", some 12⟩, rules := [{ kind := .duty, who := "órgão técnico da administração pública", what := "pronunciar-se sobre designação da comissão de monitoramento", quote := "da designação da comissão" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "VI", some 15⟩, rules := [{ kind := .duty, who := "assessoria jurídica da administração", what := "emitir parecer jurídico sobre possibilidade de celebrar parceria", quote := "emissão de parecer jurídico do órgão" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "p1", some 16⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "exigir contrapartida financeira para celebração de parceria", quote := "Não será exigida contrapartida financeira como" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 19, "lei-13019-2014", some 36, "35", "p2", some 17⟩, rules := [{ kind := .duty, who := "administrador público", what := "sanar ressalvas dos pareceres ou justificar formally sua manutenção", quote := "deverá o administrador público sanar os" }] },
@@ -763,9 +763,9 @@ noncomputable def c_lei_13022_2014_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "I", some 0⟩, rules := [{ kind := .prohibition, who := "guarda municipal", what := "ter efetivo superior a 0,4% da população", cond := ["Municípios até 50.000 habitantes"], amt := "0,4% da população", scope := "Municípios até 50.000 habitantes", quote := "0,4% (quatro décimos por" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "II", some 1⟩, rules := [{ kind := .prohibition, who := "guarda municipal", what := "ter efetivo superior a 0,3% da população", cond := ["Municípios de 50.001 a 499.999 habitantes"], exc := ["efetivo inferior ao do inciso I"], amt := "0,3% da população", scope := "Municípios de 50.001 a 499.999 habitantes", quote := "0,3% (três décimos por" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "III", some 2⟩, rules := [{ kind := .prohibition, who := "guarda municipal", what := "ter efetivo superior a 0,2% da população", cond := ["Municípios com mais de 500.000 habitantes"], exc := ["efetivo inferior ao do inciso II"], amt := "0,2% da população", scope := "Municípios com mais de 500.000 habitantes", quote := "0,2% (dois décimos por" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 22, "lei-13022-2014", some 6, "7", "pu", some 3⟩, rules := [{ kind := .right, who := "guarda municipal", what := "preservar efetivo existente ajustando à variação populacional", cond := ["houver redução populacional em censo IBGE"], quote := "é garantida a preservação do efetivo" }] }] }
 
 noncomputable def c_lei_13022_2014_7 : Coverage :=

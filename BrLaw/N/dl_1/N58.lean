@@ -612,7 +612,7 @@ noncomputable def c_dl_1828_1939_14 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 14, "15", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 14, "15", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 14, "15", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 14, "15", "a", some 0⟩, rules := [{ kind := .effect, who := "oficial", what := "atingir primeira quarta parte ou primeira metade no respectivo quadro", exc := ["quadro constituído de menos de seis oficiais"], refs := [⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 8, "9", "p1", some 0⟩], quote := "haver o oficial atingido, no respectivo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 14, "15", "b", some 1⟩, rules := [{ kind := .duty, who := "oficial promovendo por merecimento", what := "ter boa conduta militar e civil", quote := "ter boa conduta, como militar e" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 14, "15", "c", some 2⟩, rules := [{ kind := .duty, who := "oficial promovendo por merecimento", what := "possuir cultura profissional comprovada por cursos", quote := "possuir a cultura profissional necessária, comprovada" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 14, "15", "d", some 3⟩, rules := [{ kind := .duty, who := "oficial promovendo por merecimento", what := "possuir capacidade de comando ao menos boa", quote := "ter capacidade de comando, julgada boa," }] },
@@ -744,7 +744,9 @@ noncomputable def c_dl_1828_1939_30 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 30, "31", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 30, "31", "", none⟩, rules := [{ kind := .duty, who := "C. P. E.", what := "organizar quadros de acesso por antiguidade ou merecimento", quote := "organizará os quadros de acesso, nos quais" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 30, "31", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 30, "31", "p1", some 0⟩, rules := [{ kind := .definition, who := "fé de ofício", what := "relato completo de toda a vida militar do oficial", quote := "deve constituir o relato completo de" },
+        { kind := .prohibition, who := "autoridade militar", what := "não registrar elogios sem fato motivador ou sobre passagem de comando", quote := "não se registram elogios sem designação" },
+        { kind := .duty, who := "autoridade militar", what := "fazer referência clara e precisa à transgressão cometida nas punições", quote := "deve haver referência clara e precisa" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 30, "31", "p2", some 1⟩, rules := [{ kind := .duty, who := "comandante de subunidade ou chefe equivalente", what := "manter registro confidencial de informações dos subordinados imediatos", quote := "terá a seu cargo o registro de informações" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 30, "31", "p2/a", some 2⟩, rules := [{ kind := .purpose, who := "ficha de informações", what := "exprimir juízo do chefe no escalão em que organizada", quote := "exprimir o juízo do chefe sobre" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1649, "dl-1828-1939", some 30, "31", "p2/b", some 3⟩, rules := [{ kind := .purpose, who := "ficha de informações", what := "servir de base aos juízos com apreciação concisa confidencial", quote := "servir de base aos juízos dos membros" }] },

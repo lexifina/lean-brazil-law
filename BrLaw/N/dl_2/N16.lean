@@ -476,7 +476,7 @@ noncomputable def c_dl_2341_1987_16 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 16, "17", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 16, "17", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 16, "17", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 16, "17", "I/a", some 1⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "identificar valor original e época de aquisição de bem baixado", scope := "baixa de bens", quote := "serão identificados o valor original" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 16, "17", "I/b", some 2⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "converter valor para OTN e registrar baixa", quote := "valor do bem será convertido para" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 16, "17", "I/c", some 3⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "efetuar baixa pelo valor multiplicado pela OTN", quote := "baixa na escrituração será feita pelo" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 16, "17", "I/d", some 4⟩, rules := [] },
@@ -491,7 +491,7 @@ noncomputable def c_dl_2341_1987_16 : Coverage :=
 noncomputable def c_dl_2341_1987_17 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 17, "18", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 17, "18", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 17, "18", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 17, "18", "I", some 0⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "calcular quota anual em OTN do encargo", quote := "quota anual em OTN será o" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 17, "18", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_2.cat, 682, "dl-2341-1987", some 17, "18", "II/a", some 2⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "converter quota em OTN por duodécimos mensais", quote := "pelo valor da OTN em cada" }] },

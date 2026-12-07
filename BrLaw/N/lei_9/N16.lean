@@ -15,9 +15,9 @@ noncomputable def c_lei_9432_1997_10 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "II", some 1⟩, rules := [{ kind := .exemption, who := "qualquer pessoa", what := "afretamento de embarcação estrangeira independe de autorização", exc := ["aplicáveis as disposições do Decreto-lei 666/1969"], scope := "longo curso ou interior de percurso internacional", quote := "estrangeira, quando não aplicáveis as disposições" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "III", some 2⟩, rules := [{ kind := .exemption, who := "qualquer pessoa", what := "afretamento a casco nu independe de autorização", amt := "dobro da tonelagem encomendada mais metade própria", scope := "cabotagem, percurso nacional e apoio marítimo", quote := "estrangeira a casco nu, com suspensão" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "IV", some 3⟩, rules := [{ kind := .exemption, who := "qualquer pessoa", what := "afretamento estrangeiro por viagem ou tempo independe autorização", cond := ["em substituição a embarcação em reparo"], amt := "até 100% da tonelagem de porte bruto", scope := "cabotagem", quote := "estrangeira por viagem ou tempo, para operar" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "p1", some 4⟩, rules := [{ kind := .permission, who := "interessado", what := "afretar 1 embarcação estrangeira a casco nu com suspensão", amt := "1 embarcação", refs := [⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "III", some 2⟩], quote := "fica autorizado o afretamento de 1" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "p2", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 10, "10", "p2/I", some 6⟩, rules := [{ kind := .effect, who := "limite de afretamento", what := "ampliado para 2 embarcações", when := "após 12 meses de vigência deste inciso", amt := "2 embarcações", quote := "após 12 (doze) meses de vigência" }] },
@@ -50,7 +50,7 @@ noncomputable def c_lei_9432_1997_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 12, "11", "p12", some 12⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "regulamentar o REB estabelecendo normas complementares", quote := "Caberá ao Poder Executivo regulamentar o" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 12, "11", "p13", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 12, "11", "p13/I", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 12, "11", "p13/II", some 15⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 12, "11", "p13/II", some 15⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 12, "11", "p14", some 16⟩, rules := [{ kind := .effect, who := "direitos de tonelagem", what := "transferidos para a empresa brasileira afretadora da embarcação", quote := "serão transferidos para a empresa brasileira" }] }] }
 
 noncomputable def c_lei_9432_1997_13 : Coverage :=
@@ -161,7 +161,7 @@ noncomputable def c_lei_9433_1997_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 4, "5", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 4, "5", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 4, "5", "I", some 0⟩, rules := [{ kind := .definition, who := "Planos de Recursos Hídricos", what := "instrumento da Política Nacional de Recursos Hídricos", quote := "os Planos de Recursos Hídricos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 4, "5", "II", some 1⟩, rules := [{ kind := .definition, who := "enquadramento dos corpos de água em classes", what := "instrumento da Política Nacional de Recursos Hídricos", quote := "enquadramento dos corpos de água em" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 4, "5", "III", some 2⟩, rules := [{ kind := .definition, who := "outorga dos direitos de uso de recursos hídricos", what := "instrumento da Política Nacional de Recursos Hídricos", quote := "outorga dos direitos de uso de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 4, "5", "IV", some 3⟩, rules := [{ kind := .definition, who := "cobrança pelo uso de recursos hídricos", what := "instrumento da Política Nacional de Recursos Hídricos", quote := "cobrança pelo uso de recursos hídricos" }] },
@@ -289,7 +289,7 @@ noncomputable def c_lei_9433_1997_24 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 24, "25", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 24, "25", "", none⟩, rules := [{ kind := .definition, who := "Sistema de Informações sobre Recursos Hídricos", what := "sistema de coleta tratamento armazenamento de informações", quote := "Sistema de Informações sobre Recursos Hídricos" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 24, "25", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 24, "25", "pu", some 0⟩, rules := [{ kind := .duty, who := "Sistema Nacional de Informações sobre Recursos Hídricos", what := "incorporar dados gerados por órgãos do SINGREH", quote := "Os dados gerados pelos órgãos integrantes" }] }] }
 
 noncomputable def c_lei_9433_1997_25 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 433, "lei-9433-1997", some 25, "26", "", none⟩, lo := 0, hi := 3,
@@ -622,7 +622,7 @@ noncomputable def c_lei_9434_1997_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 11, "11", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 11, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 11, "11", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 11, "11", "a", some 0⟩, rules := [{ kind := .prohibition, who := "qualquer pessoa", what := "veicular anúncio de publicidade de estabelecimentos autorizados a realizar transplantes", quote := "publicidade de estabelecimentos autorizados a" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 11, "11", "b", some 1⟩, rules := [{ kind := .prohibition, who := "qualquer pessoa", what := "veicular apelo público por doação para pessoa", exc := ["ressalvado o disposto no parágrafo único"], quote := "apelo público no sentido da doação" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 11, "11", "c", some 2⟩, rules := [{ kind := .prohibition, who := "qualquer pessoa", what := "veicular apelo público para arrecadar fundos", quote := "apelo público para a arrecadação de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 11, "11", "pu", some 3⟩, rules := [{ kind := .duty, who := "órgãos do SUS", what := "realizar campanhas de esclarecimento e estímulo", quote := "realizarão periodicamente, através dos meios adequados" }] }] }
@@ -647,15 +647,15 @@ noncomputable def c_lei_9434_1997_15 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "", none⟩, rules := [{ kind := .penalty, who := "infrator", what := "reclusão de dois a seis anos multa", amt := "100 a 360 dias-multa", quote := "Pena - reclusão, de dois a" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p1", some 0⟩, rules := [{ kind := .penalty, who := "infrator", what := "reclusão de três a oito anos multa", amt := "100 a 150 dias-multa", quote := "Pena - reclusão, de três a" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2/III", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2/IV", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2/I", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2/II", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2/III", some 4⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p2/IV", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/I", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/II", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/III", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/IV", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/I", some 7⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/II", some 8⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/III", some 9⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/IV", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p3/V", some 11⟩, rules := [{ kind := .penalty, who := "infrator", what := "reclusão de quatro a doze anos", cond := ["aborto"], amt := "150 a 300 dias-multa", quote := "Pena - reclusão, de quatro a" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 434, "lei-9434-1997", some 15, "14", "p4", some 12⟩, rules := [{ kind := .penalty, who := "infrator", what := "reclusão de oito a vinte anos", cond := ["resulta morte"], amt := "200 a 360 dias-multa", quote := "Pena - reclusão, de oito a" }] }] }
 
@@ -865,7 +865,7 @@ noncomputable def c_lei_9440_1997_17 : Coverage :=
 noncomputable def c_lei_9440_1997_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 440, "lei-9440-1997", some 18, "16", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 440, "lei-9440-1997", some 18, "16", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 440, "lei-9440-1997", some 18, "16", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 440, "lei-9440-1997", some 18, "16", "I", some 0⟩, rules := [{ kind := .effect, who := "tratamento fiscal", what := "condicionar à comprovação de regularidade tributária federal", quote := "fica condicionado à comprovação, pelo contribuinte," }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 440, "lei-9440-1997", some 18, "16", "II", some 1⟩, rules := [{ kind := .prohibition, who := "beneficiário", what := "usufruir cumulativamente benefícios fiscais com regimes especificados", quote := "não poderá ser usufruído cumulativamente com" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 440, "lei-9440-1997", some 18, "16", "pu", some 2⟩, rules := [{ kind := .effect, who := "regime do art. 56 da MP 2.158-35/2001", what := "não impedir nem prejudicar fruição destes benefícios", refs := [⟨BrLaw.S.mp_2.cat, 339, "mp-2158-35-2001", some 56, "56", "", none⟩, ⟨BrLaw.S.lei_9.cat, 440, "lei-9440-1997", some 12, "11-B", "", none⟩], quote := "não impede nem prejudica a fruição" }] }] }
@@ -889,8 +889,8 @@ noncomputable def c_lei_9441_1997_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 441, "lei-9441-1997", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 441, "lei-9441-1997", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 441, "lei-9441-1997", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 441, "lei-9441-1997", some 0, "1", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 441, "lei-9441-1997", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "crédito do INSS", what := "extinguir-se", cond := ["total inscrito em Dívida Ativa até 30/11/1996 for <= R$ 1.000,00"], when := "até 30 de novembro de 1996", amt := "R$ 1.000,00", quote := "total das inscrições em Dívida Ativa," }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 441, "lei-9441-1997", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "crédito do INSS", what := "extinguir-se", cond := ["valor por lançamento até 30/11/1996 não inscrito for <= R$ 500,00"], when := "até 30 de novembro de 1996", amt := "R$ 500,00", quote := "por lançamento feito até 30 de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 441, "lei-9441-1997", some 0, "1", "pu", some 2⟩, rules := [{ kind := .effect, who := "valores dos créditos extintos", what := "considerar montante atualizado em 1º de dezembro de 1996", quote := "referem-se ao montante dos créditos" }] }] }
 
 noncomputable def c_lei_9441_1997_1 : Coverage :=

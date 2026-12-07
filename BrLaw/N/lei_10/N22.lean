@@ -17,7 +17,7 @@ noncomputable def c_lei_10406_2002_1464 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1464, "1425", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1464, "1425", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1464, "1425", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1464, "1425", "I", some 0⟩, rules := [{ kind := .effect, who := "dívida garantida", what := "considera-se vencida se bem depreciar e devedor não reforçar", quote := "se, deteriorando-se, ou depreciando-se o" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1464, "1425", "II", some 1⟩, rules := [{ kind := .effect, who := "dívida com garantia real", what := "considerar-se vencida se devedor cair em insolvencia", cond := ["devedor cair em insolvência ou falir"], quote := "devedor cair em insolvência ou falir" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1464, "1425", "III", some 2⟩, rules := [{ kind := .effect, who := "dívida com garantia real", what := "considerar-se vencida se prestacoes nao forem pontualmente pagas", quote := "prestações não forem pontualmente pagas" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1464, "1425", "IV", some 3⟩, rules := [{ kind := .effect, who := "dívida com garantia real", what := "considerar-se vencida se perecer o bem e nao substituido", quote := "se perecer o bem dado em garantia" }] },
@@ -340,8 +340,8 @@ noncomputable def c_lei_10406_2002_1517 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1517, "1477", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1517, "1477", "", none⟩, rules := [{ kind := .prohibition, who := "credor da segunda hipoteca", what := "executar o imóvel antes de vencida a primeira", exc := ["insolvência do devedor"], quote := "não poderá executar o imóvel antes" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1517, "1477", "p1", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1517, "1477", "p2", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1517, "1477", "p1", some 1⟩, rules := [{ kind := .definition, who := "devedor", what := "não se considera insolvente por inadimplir hipotecas posteriores", quote := "Não se considera insolvente o devedor" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1517, "1477", "p2", some 2⟩, rules := [{ kind := .power, who := "credor hipotecário", what := "declarar vencidas demais obrigações garantidas pelo mesmo imóvel", cond := ["inadimplemento de obrigação garantida por hipoteca"], quote := "faculta ao credor declarar vencidas as" }] }] }
 
 noncomputable def c_lei_10406_2002_1518 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1518, "1478", "", none⟩, lo := 0, hi := 1,

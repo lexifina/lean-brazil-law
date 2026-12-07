@@ -713,7 +713,7 @@ noncomputable def c_dl_5452_1943_103 : Coverage :=
 noncomputable def c_dl_5452_1943_104 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 104, "66", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 104, "66", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 104, "66", "", none⟩, rules := [{ kind := .duty, who := "empregador", what := "conceder período mínimo de 11 horas consecutivas para descanso", amt := "11 horas", quote := "haverá um período mínimo de 11" }] }] }
 
 noncomputable def c_dl_5452_1943_105 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 105, "67", "", none⟩, lo := 0, hi := 1,
@@ -741,7 +741,7 @@ noncomputable def c_dl_5452_1943_109 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 109, "71", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 109, "71", "", none⟩, rules := [{ kind := .duty, who := "empregador", what := "conceder intervalo para repouso ou alimentação", cond := ["trabalho contínuo excede 6 horas"], amt := "mínimo 1h, máximo 2h", quote := "obrigatória a concessão de um intervalo" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 109, "71", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 109, "71", "p1", some 0⟩, rules := [{ kind := .duty, who := "empregador", what := "conceder intervalo de 15 minutos", cond := ["trabalho não exceder 6h e ultrapassar 4h"], amt := "15 minutos", quote := "será, entretanto, obrigatório um intervalo de" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 109, "71", "p2", some 1⟩, rules := [{ kind := .effect, who := "intervalos de descanso", what := "não serem computados na duração do trabalho", quote := "não serão computados na duração" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 109, "71", "p3", some 2⟩, rules := [{ kind := .power, who := "Ministro do Trabalho", what := "reduzir limite mínimo de uma hora", cond := ["refeitórios adequados e sem horas suplementares"], quote := "poderá ser reduzido por ato do" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 109, "71", "p4", some 3⟩, rules := [{ kind := .penalty, who := "empregador", what := "pagar período suprimido indenizatório com acréscimo", cond := ["supressão total ou parcial do intervalo"], amt := "50% sobre hora normal", quote := "implica o pagamento, de natureza indenizatória" }] },

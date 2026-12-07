@@ -220,7 +220,7 @@ noncomputable def c_lei_7853_1989_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 853, "lei-7853-1989", some 7, "8", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 853, "lei-7853-1989", some 7, "8", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 853, "lei-7853-1989", some 7, "8", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 853, "lei-7853-1989", some 7, "8", "I", some 0⟩, rules := [{ kind := .penalty, who := "qualquer pessoa", what := "reclusão de 2 a 5 anos e multa", amt := "reclusão de 2 a 5 anos", quote := "recusar, cobrar valores adicionais, suspender, procrastinar" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 853, "lei-7853-1989", some 7, "8", "II", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "reclusão de dois a cinco anos e multa", amt := "2 a 5 anos de reclusão", quote := "obstar inscrição em concurso público ou" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 853, "lei-7853-1989", some 7, "8", "III", some 2⟩, rules := [{ kind := .penalty, who := "infrator", what := "reclusão de dois a cinco anos e multa", amt := "2 a 5 anos de reclusão", quote := "negar ou obstar emprego, trabalho ou" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 853, "lei-7853-1989", some 7, "8", "IV", some 3⟩, rules := [{ kind := .penalty, who := "infrator", what := "reclusão de dois a cinco anos e multa", amt := "2 a 5 anos de reclusão", quote := "recusar, retardar ou dificultar internação ou" }] },
@@ -392,12 +392,12 @@ noncomputable def c_lei_7856_1989_6 : Coverage :=
 noncomputable def c_lei_7857_1989_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 857, "lei-7857-1989", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 857, "lei-7857-1989", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 857, "lei-7857-1989", some 0, "1", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir créditos suplementares ao Orçamento Fiscal da União", amt := "até NCz$ 416.878.771,00", quote := "É o Poder Executivo autorizado a abrir" }] }] }
 
 noncomputable def c_lei_7857_1989_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 857, "lei-7857-1989", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 857, "lei-7857-1989", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 857, "lei-7857-1989", some 1, "2", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir créditos especiais ao Orçamento Fiscal da União", amt := "até NCz$ 95.651.229,00", quote := "É o Poder Executivo autorizado a abrir" }] }] }
 
 noncomputable def c_lei_7857_1989_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 857, "lei-7857-1989", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -426,10 +426,10 @@ noncomputable def c_lei_7861_1989_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "", none⟩, rules := [{ kind := .right, who := "servidores do TCU", what := "receber Gratificação Extraordinária", cond := ["no efetivo exercício de seus cargos no Tribunal"], quote := "Somente se concederá a Gratificação Extraordinária" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu/b", some 2⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamentos em virtude de casamento", quote := "casamento;" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu/c", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu/d", some 4⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por licença para tratamento de saúde, gestante, paternidade ou acidente", quote := "licença para tratamento de saúde à" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu/e", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu/e", some 5⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamentos em virtude de licença especial", quote := "licença especial; e" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 861, "lei-7861-1989", some 1, "2", "pu/f", some 6⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por deslocamento em razão de serviço", quote := "deslocamento em razão de serviço." }] }] }
 
 noncomputable def c_lei_7861_1989_2 : Coverage :=

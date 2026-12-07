@@ -638,7 +638,8 @@ noncomputable def c_lei_7150_1983_7 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 150, "lei-7150-1983", some 7, "8", "III", some 2⟩, rules := [{ kind := .exemption, who := "limites de efetivos", what := "excluir militares da reserva remunerada designados para serviço ativo", quote := "militares da reserva remunerada designados para a serviço" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 150, "lei-7150-1983", some 7, "8", "IV", some 3⟩, rules := [{ kind := .exemption, who := "limites de efetivos", what := "excluir aspirantes-a-oficial de carreira", quote := "os aspirantes-a-oficial de carreira" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 150, "lei-7150-1983", some 7, "8", "V", some 4⟩, rules := [{ kind := .exemption, who := "limites de efetivos", what := "excluir alunos das escolas de formação de oficiais ou graduados", quote := "alunos das escolas de formação de oficiais ou de graduados" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 150, "lei-7150-1983", some 7, "8", "VII", some 6⟩, rules := [{ kind := .exemption, who := "limites de efetivos", what := "excluir militares agregados conforme arts. 81 e 82 da Lei 6880/1980", quote := "militares agregados de acordo com os arts. 81" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 150, "lei-7150-1983", some 7, "8", "VII", some 6⟩, rules := [{ kind := .exemption, who := "limites de efetivos", what := "excluir militares agregados conforme arts. 81 e 82 da Lei 6880/1980", quote := "militares agregados de acordo com os arts. 81" },
+        { kind := .exemption, who := "militares agregados", what := "não computar nos limites dos efetivos fixados", quote := "militares agregados de acordo com" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 150, "lei-7150-1983", some 7, "8", "VII", some 7⟩, rules := [], read := false }] }
 
 noncomputable def c_lei_7150_1983_8 : Coverage :=

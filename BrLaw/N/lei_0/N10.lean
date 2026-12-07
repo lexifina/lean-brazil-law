@@ -233,8 +233,8 @@ noncomputable def c_lei_378_1937_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 739, "lei-378-1937", some 1, "2", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 739, "lei-378-1937", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 739, "lei-378-1937", some 1, "2", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 739, "lei-378-1937", some 1, "2", "b", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 739, "lei-378-1937", some 1, "2", "a", some 0⟩, rules := [{ kind := .power, who := "Ministério da Educação e Saúde", what := "administrar na esfera federal as atividades relativas à educação escolar e extra-escolar", scope := "esfera federal", quote := "educação escolar e á educação extra-escolar" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 739, "lei-378-1937", some 1, "2", "b", some 1⟩, rules := [{ kind := .power, who := "Ministério da Educação e Saúde", what := "administrar na esfera federal a saúde pública e assistência médico-social", scope := "esfera federal", quote := "saude publica e á assistencia medico-social" }] }] }
 
 noncomputable def c_lei_378_1937_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 739, "lei-378-1937", some 2, "3", "", none⟩, lo := 0, hi := 2,

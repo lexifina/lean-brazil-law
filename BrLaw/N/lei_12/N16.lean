@@ -174,7 +174,7 @@ noncomputable def c_lei_12378_2010_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 378, "lei-12378-2010", some 12, "13", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 378, "lei-12378-2010", some 12, "13", "", none⟩, rules := [{ kind := .duty, who := "arquiteto e urbanista", what := "registrar projetos e trabalhos técnicos no CAU do ente atuante", quote := "deverá registrar seus projetos e demais" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 378, "lei-12378-2010", some 12, "13", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 378, "lei-12378-2010", some 12, "13", "pu", some 0⟩, rules := [{ kind := .effect, who := "qualificação técnica de sociedade", what := "ser demonstrada por acervos de arquitetos vinculados", quote := "será demonstrada por meio dos acervos" }] }] }
 
 noncomputable def c_lei_12378_2010_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 378, "lei-12378-2010", some 13, "14", "", none⟩, lo := 0, hi := 4,
@@ -733,7 +733,7 @@ noncomputable def c_lei_12379_2011_24 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 379, "lei-12379-2011", some 24, "23-A", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 379, "lei-12379-2011", some 24, "23-A", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 379, "lei-12379-2011", some 24, "23-A", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 379, "lei-12379-2011", some 24, "23-A", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 379, "lei-12379-2011", some 24, "23-A", "II", some 1⟩, rules := [{ kind := .effect, who := "ferrovias nacionais", what := "serem classificadas quanto a orientação geográfica", quote := "orientação geográfica;" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 379, "lei-12379-2011", some 24, "23-A", "III", some 2⟩, rules := [{ kind := .effect, who := "ferrovias nacionais", what := "serem classificadas quanto a designação e numeração", quote := "designação e numeração;" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 379, "lei-12379-2011", some 24, "23-A", "IV", some 3⟩, rules := [] },

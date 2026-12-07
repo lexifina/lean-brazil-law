@@ -343,7 +343,7 @@ noncomputable def c_lei_15141_2025_214 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 141, "lei-15141-2025", some 214, "215", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 141, "lei-15141-2025", some 214, "215", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 141, "lei-15141-2025", some 214, "215", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 141, "lei-15141-2025", some 214, "215", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 141, "lei-15141-2025", some 214, "215", "II", some 1⟩, rules := [{ kind := .effect, who := "indenização prevista na Lei nº 12.855/2013", what := "requisito de exercício em unidade posteriormente incluída em regulamento", quote := "o exercício funcional que originou o" }] }] }
 
 noncomputable def c_lei_15141_2025_215 : Coverage :=
@@ -618,14 +618,14 @@ noncomputable def c_lei_15142_2025_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 6, "7", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 6, "7", "", none⟩, rules := [{ kind := .right, who := "optantes pela reserva de vagas", what := "concorrer concomitantemente às vagas da ampla concorrência", quote := "concorrerão concomitantemente às vagas destinadas à" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 6, "7", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 6, "7", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 6, "7", "p1", some 0⟩, rules := [{ kind := .procedure, who := "banca examinadora", what := "classificar optantes na ampla concorrência e nas vagas reservadas", quote := "serão classificadas no resultado final do" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 6, "7", "p2", some 1⟩, rules := [{ kind := .effect, who := "optantes pela reserva de vagas aprovados na ampla concorrência", what := "não ser computados no preenchimento das vagas reservadas", quote := "não serão computadas para efeito de" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 6, "7", "p3", some 2⟩, rules := [{ kind := .effect, who := "vaga reservada não preenchida", what := "ocupada por próximo cotista aprovado segundo classificação", quote := "a vaga não preenchida será ocupada" }] }] }
 
 noncomputable def c_lei_15142_2025_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 7, "8", "", none⟩, rules := [{ kind := .procedure, who := "banca examinadora", what := "reverter vagas reservadas remanescentes para a ampla concorrência", cond := ["número insuficiente de cotistas"], quote := "vagas remanescentes serão revertidas no mesmo" }] }] }
 
 noncomputable def c_lei_15142_2025_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 142, "lei-15142-2025", some 8, "9", "", none⟩, lo := 0, hi := 2,

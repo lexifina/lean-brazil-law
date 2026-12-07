@@ -261,7 +261,7 @@ noncomputable def c_lei_6861_1980_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 861, "lei-6861-1980", some 11, "12", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 861, "lei-6861-1980", some 11, "12", "", none⟩, rules := [{ kind := .effect, who := "empregos do Grupo-Polícia Civil dos Territórios Federais", what := "transformar empregos com ocupantes em cargos", quote := "os correspondentes empregos, com os respectivos ocupantes," }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 861, "lei-6861-1980", some 11, "12", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 861, "lei-6861-1980", some 11, "12", "pu", some 0⟩, rules := [{ kind := .permission, who := "servidores não habilitados no processo seletivo", what := "concorrer à inclusão em categoria de outros grupos", quote := "poderão concorrer à inclusão em categoria" }] }] }
 
 noncomputable def c_lei_6861_1980_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 861, "lei-6861-1980", some 12, "13", "", none⟩, lo := 0, hi := 1,
@@ -620,9 +620,12 @@ noncomputable def c_lei_6880_1980_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "", none⟩, rules := [{ kind := .definition, who := "militares", what := "membros das Forças Armadas", quote := "Os membros das Forças Armadas, em" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/a", some 1⟩, rules := [{ kind := .definition, who := "militares na ativa", what := "militares da ativa divididos nas categorias especificadas", quote := "na ativa:" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/I", some 2⟩, rules := [{ kind := .definition, who := "militares de carreira", what := "militares na ativa componentes de carreira", quote := "os de carreira;" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/II", some 3⟩, rules := [{ kind := .definition, who := "militares temporários", what := "incorporados às Forças Armadas para prestação temporária", quote := "os temporários, incorporados às Forças Armadas" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/III", some 4⟩, rules := [{ kind := .definition, who := "componentes da reserva", what := "militares na ativa quando convocados ou mobilizados", quote := "os componentes da reserva das Forças" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/I", some 2⟩, rules := [{ kind := .definition, who := "militares de carreira", what := "militares na ativa componentes de carreira", quote := "os de carreira;" },
+        { kind := .definition, who := "militar na ativa", what := "militar de carreira", quote := "os de carreira" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/II", some 3⟩, rules := [{ kind := .definition, who := "militares temporários", what := "incorporados às Forças Armadas para prestação temporária", quote := "os temporários, incorporados às Forças Armadas" },
+        { kind := .definition, who := "militar na ativa", what := "militar temporário incorporado durante prazos previstos ou prorrogações", quote := "os temporários, incorporados às Forças" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/III", some 4⟩, rules := [{ kind := .definition, who := "componentes da reserva", what := "militares na ativa quando convocados ou mobilizados", quote := "os componentes da reserva das Forças" },
+        { kind := .definition, who := "militar na ativa", what := "componente da reserva quando convocado, reincluído, designado ou mobilizado", quote := "os componentes da reserva das Forças" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/IV", some 5⟩, rules := [{ kind := .definition, who := "alunos de formação militar", what := "alunos de formação da ativa e reserva", quote := "os alunos de órgão de formação" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/V", some 6⟩, rules := [{ kind := .definition, who := "cidadão mobilizado", what := "mobilizado para serviço ativo em guerra", quote := "em tempo de guerra, todo cidadão" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 880, "lei-6880-1980", some 2, "3", "p1/V/b", some 7⟩, rules := [{ kind := .definition, who := "militares na inatividade", what := "militares na inatividade divididos nas categorias especificadas", quote := "na inatividade:" }] },

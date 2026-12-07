@@ -158,7 +158,7 @@ noncomputable def c_lei_13105_2015_581 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 581, "582", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 581, "582", "", none⟩, rules := [{ kind := .duty, who := "perito", what := "efetuar demarcação e colocar marcos necessários", when := "transitada em julgado a sentença", quote := "perito efetuará a demarcação e" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 581, "582", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 581, "582", "pu", some 0⟩, rules := [{ kind := .procedure, who := "perito", what := "consignar operações em memorial descritivo e planta", quote := "Todas as operações serão consignadas em" }] }] }
 
 noncomputable def c_lei_13105_2015_582 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 582, "583", "", none⟩, lo := 0, hi := 7,
@@ -384,7 +384,7 @@ noncomputable def c_lei_13105_2015_613 : Coverage :=
 noncomputable def c_lei_13105_2015_614 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 614, "615", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 614, "615", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 614, "615", "", none⟩, rules := [{ kind := .duty, who := "administrador do espólio", what := "requerer inventário e partilha no prazo legal", refs := [⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 610, "611", "", none⟩], quote := "O requerimento de inventário e de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 614, "615", "pu", some 0⟩, rules := [{ kind := .duty, who := "requerente do inventário", what := "instruir requerimento com certidão de óbito", quote := "requerimento será instruído com a certidão" }] }] }
 
 noncomputable def c_lei_13105_2015_615 : Coverage :=
@@ -571,7 +571,7 @@ noncomputable def c_lei_13105_2015_637 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 637, "638", "", none⟩, rules := [{ kind := .procedure, who := "juízo", what := "ouvir partes em 5 dias e após Fazenda", when := "feito o cálculo do tributo", quote := "sobre ele serão ouvidas todas as partes" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 637, "638", "p1", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "ordenar remessa ao contabilista para correções", cond := ["acolher eventual impugnação"], quote := "ordenará nova remessa dos autos ao" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 637, "638", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 637, "638", "p2", some 1⟩, rules := [{ kind := .duty, who := "juiz", what := "julgar o cálculo do tributo", when := "cumprido o despacho", quote := "o juiz julgará o cálculo do" }] }] }
 
 noncomputable def c_lei_13105_2015_638 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 638, "639", "", none⟩, lo := 0, hi := 1,
@@ -713,7 +713,7 @@ noncomputable def c_lei_13105_2015_657 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 657, "658", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 657, "658", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 657, "658", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 657, "658", "I", some 0⟩, rules := [{ kind := .effect, who := "partilha julgada por sentença", what := "ser rescindível nas hipóteses legais cabíveis", refs := [⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 656, "657", "", none⟩], quote := "nos casos mencionados no art. 657" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 657, "658", "II", some 1⟩, rules := [{ kind := .effect, who := "partilha julgada por sentença", what := "ser rescindível se preteridas formalidades legais", quote := "se feita com preterição de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 105, "lei-13105-2015", some 657, "658", "III", some 2⟩, rules := [{ kind := .effect, who := "partilha julgada por sentença", what := "ser rescindível se preteriu ou incluiu indevidamente", quote := "se preteriu herdeiro ou incluiu" }] }] }
 

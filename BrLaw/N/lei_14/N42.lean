@@ -126,7 +126,7 @@ noncomputable def c_lei_14852_2024_14 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 852, "lei-14852-2024", some 14, "15", "p1", some 0⟩, rules := [{ kind := .duty, who := "desenvolvedores de jogos eletrônicos", what := "adotar medidas adequadas para mitigar riscos infantojuvenis", refs := [⟨BrLaw.S.lei_14.cat, 852, "lei-14852-2024", some 14, "15", "", none⟩], quote := "deverão ser adotadas medidas adequadas e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 852, "lei-14852-2024", some 14, "15", "p2", some 1⟩, rules := [{ kind := .duty, who := "desenvolvedores de jogos eletrônicos", what := "buscar criar canais de escuta com crianças e adolescentes", quote := "devem envidar esforços para criar canais" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 852, "lei-14852-2024", some 14, "15", "p3", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 852, "lei-14852-2024", some 14, "15", "p3/I", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 852, "lei-14852-2024", some 14, "15", "p3/I", some 3⟩, rules := [{ kind := .duty, who := "fornecedores de jogos eletrônicos", what := "garantir que serviços não fomentem negligência, discriminação, violência contra crianças", quote := "quaisquer formas de negligência, discriminação, exploração" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 852, "lei-14852-2024", some 14, "15", "p3/II", some 4⟩, rules := [{ kind := .duty, who := "fornecedores de jogos eletrônicos", what := "impedir discriminação e garantir acessibilidade e desenho universal", quote := "discriminação de crianças e adolescentes com" }] }] }
 
 noncomputable def c_lei_14852_2024_15 : Coverage :=
@@ -725,7 +725,7 @@ noncomputable def c_lei_14874_2024_17 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 17, "18", "p3/II", some 4⟩, rules := [{ kind := .prohibition, who := "pesquisador e patrocinador", what := "sugerir isenção de responsabilidade por eventuais danos", quote := "isenção do pesquisador, da instituição, do" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 17, "18", "p4", some 5⟩, rules := [{ kind := .duty, who := "pesquisador", what := "prestar informações completas ao participante sobre a pesquisa", quote := "deverá informar de forma completa ao" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 17, "18", "p5", some 6⟩, rules := [{ kind := .duty, who := "testemunha imparcial", what := "acompanhar leitura e assinar TCLE se participante iletrado", cond := ["participante não for capaz de ler"], quote := "testemunha imparcial estará presente durante todo" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 17, "18", "p6", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 17, "18", "p6", some 7⟩, rules := [{ kind := .procedure, who := "pesquisador", what := "seguir protocolo aprovado em emergência e coletar decisão na primeira oportunidade", quote := "inclusão de participante em pesquisa em" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 17, "18", "p7", some 8⟩, rules := [{ kind := .right, who := "participante da pesquisa", what := "retirar consentimento a qualquer tempo sem ônus", quote := "poderá retirar seu consentimento a qualquer" }] }] }
 
 noncomputable def c_lei_14874_2024_18 : Coverage :=
@@ -740,11 +740,11 @@ noncomputable def c_lei_14874_2024_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "", none⟩, rules := [{ kind := .prohibition, who := "pesquisador e patrocinador", what := "remunerar participante ou conceder vantagem por participação", quote := "vedada a remuneração do participante ou" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "ressarcimento de transporte ou alimentação", what := "não configuração de remuneração ou vantagem", quote := "ressarcimento de despesas com transporte ou" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p1/II", some 2⟩, rules := [{ kind := .exemption, who := "outros ressarcimentos necessários", what := "não configuração de remuneração ou vantagem", quote := "outros tipos de ressarcimento necessários, conforme" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p2", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p2/I", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p2/I", some 4⟩, rules := [{ kind := .duty, who := "participante voluntário saudável", what := "integrar cadastro nacional de voluntários para receber remuneração", cond := ["ensaios clínicos de fase I ou bioequivalência"], quote := "o participante integrar cadastro nacional de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p2/II", some 5⟩, rules := [{ kind := .prohibition, who := "voluntário saudável", what := "integrar simultaneamente mais de uma pesquisa remunerada", cond := ["receber remuneração por ensaio fase I"], quote := "participante não integrar, simultaneamente, mais de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 874, "lei-14874-2024", some 19, "20", "p2/III", some 6⟩, rules := [{ kind := .duty, who := "voluntário saudável", what := "aguardar 6 meses para novo ensaio clínico", cond := ["avaliação de dose máxima ou biodisponibilidade"], amt := "6 meses", quote := "observar o prazo mínimo de 6" }] }] }
 

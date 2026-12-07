@@ -496,7 +496,7 @@ noncomputable def c_lei_8906_1994_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 15, "12", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 15, "12", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 15, "12", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 15, "12", "I", some 0⟩, rules := [{ kind := .effect, who := "profissional", what := "licenciar-se da advocacia", cond := ["assim o requerer por motivo justificado"], quote := "assim o requerer, por motivo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 15, "12", "II", some 1⟩, rules := [{ kind := .effect, who := "OAB", what := "licenciar profissional", cond := ["exercer atividade incompatível temporariamente"], quote := "passar a exercer, em caráter temporário" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 15, "12", "III", some 2⟩, rules := [{ kind := .effect, who := "OAB", what := "licenciar profissional", cond := ["sofrer doença mental considerada curável"], quote := "sofrer doença mental considerada curável" }] }] }
 
@@ -532,7 +532,7 @@ noncomputable def c_lei_8906_1994_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 19, "16", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 19, "16", "", none⟩, rules := [{ kind := .prohibition, who := "registrador e sociedade", what := "admitir registro de sociedade não permitida", quote := "Não são admitidas a registro nem" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 19, "16", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 19, "16", "p1", some 0⟩, rules := [{ kind := .duty, who := "sociedade de advogados", what := "conter nome de advogado responsável na razão social", quote := "A razão social deve ter, obrigatoriamente" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 19, "16", "p2", some 1⟩, rules := [{ kind := .duty, who := "sociedade de advogados", what := "averbar impedimento ou incompatibilidade de advogado", refs := [⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 35, "27", "", none⟩, ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 36, "28", "", none⟩, ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 37, "29", "", none⟩, ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 38, "30", "", none⟩], quote := "deve ser averbado no registro da" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 19, "16", "p3", some 2⟩, rules := [{ kind := .prohibition, who := "cartórios e juntas comerciais", what := "registrar sociedade mercantil que inclua advocacia", quote := "É proibido o registro, nos cartórios" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 19, "16", "p4", some 3⟩, rules := [{ kind := .duty, who := "titular", what := "formar denominação com nome e Sociedade Individual", quote := "A denominação da sociedade unipessoal de" }] }] }
@@ -578,7 +578,7 @@ noncomputable def c_lei_8906_1994_25 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 25, "20", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 25, "20", "", none⟩, rules := [{ kind := .prohibition, who := "empregador", what := "exceder 8 horas diárias e 40 semanais", amt := "8 horas diárias, 40 horas semanais", quote := "não poderá exceder a duração diária" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 25, "20", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 25, "20", "p1", some 0⟩, rules := [{ kind := .definition, who := "período de trabalho", what := "tempo à disposição aguardando ou executando ordens", quote := "considera-se como período de trabalho" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 25, "20", "p2", some 1⟩, rules := [{ kind := .right, who := "advogado empregado", what := "receber adicional extraordinário de no mínimo 100%", amt := "100%", quote := "remuneradas por um adicional não inferior" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 25, "20", "p3", some 2⟩, rules := [{ kind := .right, who := "advogado empregado", what := "receber adicional noturno de 25%", when := "das 20 horas às 5 horas", amt := "25%", quote := "remuneradas como noturnas, acrescidas do" }] }] }
 
@@ -686,7 +686,7 @@ noncomputable def c_lei_8906_1994_37 : Coverage :=
 noncomputable def c_lei_8906_1994_38 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 38, "30", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 38, "30", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 38, "30", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 38, "30", "I", some 0⟩, rules := [{ kind := .definition, who := "pessoa impedida de advogar", what := "servidores contra a Fazenda que remunere", exc := ["docentes dos cursos jurídicos"], quote := "servidores da administração direta, indireta e" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 38, "30", "II", some 1⟩, rules := [{ kind := .definition, who := "pessoa impedida de advogar", what := "membros do Legislativo contra ou a favor", quote := "membros do Poder Legislativo, em seus" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 38, "30", "pu", some 2⟩, rules := [{ kind := .exemption, who := "docentes dos cursos jurídicos", what := "afastar impedimento de advogar", quote := "Não se incluem nas hipóteses do" }] }] }
@@ -728,7 +728,7 @@ noncomputable def c_lei_8906_1994_42 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 42, "34", "XII", some 11⟩, rules := [{ kind := .definition, who := "infração disciplinar", what := "recusar prestar assistência jurídica como defensor dativo", quote := "recusar-se a prestar, sem justo motivo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 42, "34", "XIII", some 12⟩, rules := [{ kind := .definition, who := "infração disciplinar", what := "publicar habitualmente na imprensa alegações forenses", quote := "fazer publicar na imprensa, desnecessária e" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 42, "34", "XIV", some 13⟩, rules := [{ kind := .definition, who := "infração disciplinar", what := "deturpar texto da lei doutrina ou prova", quote := "deturpar o teor de dispositivo de" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 42, "34", "XV", some 14⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 42, "34", "XV", some 14⟩, rules := [{ kind := .prohibition, who := "advogado", what := "imputar a terceiro fato criminoso sem autorização do constituinte", quote := "fazer, em nome do constituinte" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 42, "34", "XVI", some 15⟩, rules := [{ kind := .definition, who := "infração disciplinar", what := "descumprir determinação da OAB após notificado", quote := "deixar de cumprir, no prazo estabelecido" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 42, "34", "XVII", some 16⟩, rules := [{ kind := .definition, who := "infração disciplinar", what := "concorrer para realização de ato ilegal", quote := "prestar concurso a clientes ou a" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 42, "34", "XVIII", some 17⟩, rules := [{ kind := .definition, who := "infração disciplinar", what := "solicitar importância para aplicação ilícita ou desonesta", quote := "solicitar ou receber de constituinte qualquer" }] },
@@ -824,7 +824,7 @@ noncomputable def c_lei_8906_1994_51 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 51, "43", "", none⟩, rules := [{ kind := .effect, who := "pretensão punitiva disciplinar", what := "prescrever em cinco anos da constatação oficial", quote := "prescreve em cinco anos, contados da" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 51, "43", "p1", some 0⟩, rules := [{ kind := .effect, who := "processo disciplinar paralisado", what := "prescrever após três anos pendente de despacho", quote := "paralisado por mais de três anos" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 51, "43", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 51, "43", "p2/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 51, "43", "p2/I", some 2⟩, rules := [{ kind := .effect, who := "prescrição", what := "interromper-se por instauração de processo ou notificação válida", quote := "pela instauração de processo disciplinar" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 906, "lei-8906-1994", some 51, "43", "p2/II", some 3⟩, rules := [{ kind := .effect, who := "prescrição disciplinar", what := "interromper-se por decisão condenatória recorrível", quote := "decisão condenatória recorrível de qualquer órgão" }] }] }
 
 noncomputable def c_lei_8906_1994_52 : Coverage :=

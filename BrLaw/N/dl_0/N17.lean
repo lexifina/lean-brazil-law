@@ -32,7 +32,7 @@ noncomputable def c_dl_173_1967_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 342, "dl-173-1967", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 342, "dl-173-1967", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 342, "dl-173-1967", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 342, "dl-173-1967", some 0, "1", "I", some 0⟩, rules := [{ kind := .appropriation, who := "Instituto Nacional do Cinema", what := "custeado pelo saldo de crédito especial do Decreto-lei 43/1966", when := "no exercício financeiro de 1967", refs := [⟨BrLaw.S.dl_0.cat, 84, "dl-43-1966", some 38, "39", "", none⟩], quote := "do saldo do crédito especial aberto" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 342, "dl-173-1967", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "Instituto Nacional do Cinema", what := "ter manutenção à conta de verbas orçamentárias consignadas", when := "exercício financeiro de 1967", quote := "das verbas consignadas no Orçamento Geral" }] }] }
 
 noncomputable def c_dl_173_1967_1 : Coverage :=

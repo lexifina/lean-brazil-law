@@ -431,7 +431,7 @@ noncomputable def c_lei_4660_1965_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 673, "lei-4660-1965", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 673, "lei-4660-1965", some 0, "1", "", none⟩, rules := [{ kind := .exemption, who := "Comissão Nacional de Alimentação", what := "isenção de impostos, taxas e contribuições fiscais", quote := "São isentos dos impostos de importação" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 673, "lei-4660-1965", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 673, "lei-4660-1965", some 0, "1", "pu", some 0⟩, rules := [{ kind := .exemption, who := "importação dos bens referidos", what := "dispensar certificado de cobertura cambial e licença prévia", quote := "não fica sujeita a certificado" }] }] }
 
 noncomputable def c_lei_4660_1965_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 673, "lei-4660-1965", some 1, "2", "", none⟩, lo := 0, hi := 0,

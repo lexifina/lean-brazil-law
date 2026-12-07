@@ -654,8 +654,8 @@ noncomputable def c_lei_4151_1962_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 153, "lei-4151-1962", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 153, "lei-4151-1962", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 153, "lei-4151-1962", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 153, "lei-4151-1962", some 0, "1", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 153, "lei-4151-1962", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "cabo de aço", what := "item e limites quantitativos e de valor sujeitos à isenção", amt := "50589 kg, 74800 m, Cr$ 4.703.478,50, US$ 31.800,00", quote := "Cabo de aço com alma de" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 153, "lei-4151-1962", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "fiberglass", what := "item e limites quantitativos e de valor sujeitos à isenção", amt := "27410 kg, Cr$ 10.177.391,20, US$ 58.000,00", quote := "Fiberglass - com 27.410 Kg no" }] }] }
 
 noncomputable def c_lei_4151_1962_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 153, "lei-4151-1962", some 1, "2", "", none⟩, lo := 0, hi := 0,

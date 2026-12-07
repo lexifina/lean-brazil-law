@@ -136,9 +136,9 @@ noncomputable def c_lei_11598_2007_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 13, "10", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 13, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 13, "10", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 13, "10", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 13, "10", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 13, "10", "I", some 0⟩, rules := [{ kind := .duty, who := "órgãos executores do Registro Público e RCPJ", what := "realizar consultas automatizadas e gratuitas", quote := "ao Cadastro Nacional de Documentos Extraviados" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 13, "10", "II", some 1⟩, rules := [{ kind := .duty, who := "órgãos executores do Registro Público e RCPJ", what := "realizar consultas automatizadas e gratuitas", quote := "a sistema nacional de informações sobre" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 13, "10", "III", some 2⟩, rules := [{ kind := .duty, who := "órgãos executores do Registro Público e RCPJ", what := "realizar consultas automatizadas e gratuitas", quote := "a outros cadastros de órgãos públicos" }] }] }
 
 noncomputable def c_lei_11598_2007_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 598, "lei-11598-2007", some 14, "11", "", none⟩, lo := 0, hi := 8,

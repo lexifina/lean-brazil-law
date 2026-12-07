@@ -7,7 +7,7 @@ open BrLaw
 noncomputable def c_dl_3940_1941_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 2, "3", "", none⟩, rules := [{ kind := .prohibition, who := "autoridade administrativa", what := "dar andamento a documento sem indicação precisa deste decreto-lei", quote := "Nenhum documento (requerimento, consulta, etc,) referente" }] }] }
 
 noncomputable def c_dl_3940_1941_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -571,7 +571,7 @@ noncomputable def c_dl_3940_1941_85 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 85, "86", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 85, "86", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 85, "86", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 85, "86", "a", some 0⟩, rules := [{ kind := .effect, who := "tempo de serviço", what := "ser computado para todos os efeitos", cond := ["militar agregado julgado incapaz temporariamente por acidente ou moléstia"], quote := "quando for julgado incapaz, temporariamente" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 85, "86", "b", some 1⟩, rules := [{ kind := .effect, who := "militar agregado", what := "cômputo do tempo para todos os efeitos", cond := ["em reversão sem vaga do respectivo posto"], quote := "no caso de reversão ao serviço ativo" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 85, "86", "c", some 2⟩, rules := [{ kind := .effect, who := "militar agregado", what := "cômputo do tempo para todos os efeitos", cond := ["promovido indevidamente"], quote := "quando promovido indevidamente" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 940, "dl-3940-1941", some 85, "86", "d", some 3⟩, rules := [{ kind := .effect, who := "militar agregado", what := "cômputo do tempo para todos os efeitos", cond := ["absolvido de deserção ou justificado extravio"], quote := "quando considerado desertor ou extraviado" }] },

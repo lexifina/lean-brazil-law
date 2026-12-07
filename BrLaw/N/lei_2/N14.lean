@@ -106,7 +106,7 @@ noncomputable def c_lei_2583_1955_0 : Coverage :=
 noncomputable def c_lei_2583_1955_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 599, "lei-2583-1955", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 599, "lei-2583-1955", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 599, "lei-2583-1955", some 1, "2", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito necessário ao cumprimento do artigo anterior", quote := "autorizado a abrir, pelo Ministério competente" }] }] }
 
 noncomputable def c_lei_2583_1955_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 599, "lei-2583-1955", some 2, "3", "", none⟩, lo := 0, hi := 0,

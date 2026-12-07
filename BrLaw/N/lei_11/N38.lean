@@ -62,7 +62,7 @@ noncomputable def c_lei_11775_2008_29 : Coverage :=
 noncomputable def c_lei_11775_2008_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 30, "29", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 30, "29", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 30, "29", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 30, "29", "I", some 0⟩, rules := [{ kind := .effect, who := "saldo devedor vencido", what := "retirar encargos de inadimplemento e aplicar normalidade", quote := "o saldo devedor vencido será ajustado" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 30, "29", "II", some 1⟩, rules := [{ kind := .duty, who := "mutuário", what := "amortizar no mínimo 2% do saldo devedor vencido ajustado", amt := "no mínimo 2%", refs := [⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 30, "29", "I", some 0⟩], quote := "será exigida amortização mínima de 2%" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 30, "29", "III", some 2⟩, rules := [{ kind := .effect, who := "prazo adicional", what := "contar a partir da data da renegociação", cond := ["não haja prestações vincendas"], refs := [⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 30, "29", "II", some 1⟩], quote := "caso não haja prestações vincendas" }] },
@@ -71,7 +71,7 @@ noncomputable def c_lei_11775_2008_30 : Coverage :=
 noncomputable def c_lei_11775_2008_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 31, "30", "", none⟩, lo := 0, hi := 9,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 31, "30", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 31, "30", "", none⟩, rules := [{ kind := .permission, who := "instituição financeira", what := "renegociar operações de crédito rural de investimento", cond := ["comprovada incapacidade de pagamento do mutuário", "adimplentes em 30 de abril de 2008", "contratadas até 31 de dezembro de 2007", "não tratada em artigo específico"], quote := "Fica autorizada, nos casos de comprovada" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 31, "30", "I", some 0⟩, rules := [{ kind := .duty, who := "mutuário", what := "pagar no mínimo 40% da parcela de 2008", amt := "no mínimo 40%", quote := "será exigido o pagamento de, no mínimo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 31, "30", "II", some 1⟩, rules := [{ kind := .permission, who := "mutuário", what := "distribuir saldo devedor em até 3 prestações anuais", amt := "até mais 3 prestações anuais", quote := "poderá ser distribuído em até mais 3" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 31, "30", "p1", some 2⟩, rules := [] },
@@ -244,7 +244,7 @@ noncomputable def c_lei_11775_2008_50 : Coverage :=
 noncomputable def c_lei_11775_2008_51 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 51, "50", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 51, "50", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 51, "50", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "criar ação emergencial de apoio aos agricultores familiares", scope := "Ministério do Desenvolvimento Agrário", quote := "fica autorizado a criar, no âmbito" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 51, "50", "p1", some 0⟩, rules := [{ kind := .duty, who := "beneficiário", what := "utilizar benefício para liquidar financiamentos Pronaf", refs := [⟨BrLaw.S.lei_11.cat, 326, "lei-11326-2006", some 2, "3", "", none⟩], quote := "O benefício a ser concedido deverá" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 51, "50", "p2", some 1⟩, rules := [{ kind := .prohibition, who := "mutuário coberto por seguro", what := "receber benefícios da ação emergencial", cond := ["fator gerador previsto como causa de indenização"], quote := "não poderão receber os benefícios de que" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 51, "50", "p3", some 2⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "regulamentar critérios de enquadramento limites e condições", refs := [⟨BrLaw.S.lei_11.cat, 775, "lei-11775-2008", some 51, "50", "", none⟩], quote := "O Poder Executivo regulamentará, para cada" }] },
@@ -622,7 +622,7 @@ noncomputable def c_lei_11776_2008_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "", none⟩, rules := [{ kind := .prohibition, who := "administração", what := "reduzir remuneração, proventos e pensões na aplicação desta Lei", quote := "não poderá implicar redução de remuneração" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "p1/I", some 1⟩, rules := [{ kind := .duty, who := "administração", what := "pagar diferença a título de parcela complementar de subsídio", cond := ["houver redução de remuneração, provento ou pensão"], refs := [⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 1, "2", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 1, "2", "II", some 3⟩], quote := "a título de parcela complementar de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "p1/II", some 2⟩, rules := [{ kind := .duty, who := "administração", what := "pagar diferença a título de vantagem pessoal nominalmente identificada", cond := ["houver redução de remuneração, provento ou pensão"], refs := [⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 1, "2", "III", some 6⟩, ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 1, "2", "IV", some 7⟩], quote := "a título de vantagem pessoal nominalmente" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "p2", some 3⟩, rules := [{ kind := .effect, who := "parcela complementar de subsídio e VPNI", what := "sujeitar-se exclusivamente à atualização por revisão geral da remuneração", refs := [⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "p1/I", some 1⟩, ⟨BrLaw.S.lei_11.cat, 776, "lei-11776-2008", some 31, "31", "p1/II", some 2⟩], quote := "sujeitas exclusivamente à atualização decorrente de" }] }] }

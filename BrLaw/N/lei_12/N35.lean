@@ -63,7 +63,7 @@ noncomputable def c_lei_12715_2012_81 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "", none⟩, rules := [{ kind := .commencement, who := "Lei nº 12.715, de 17 de setembro de 2012", what := "entra em vigor na data de publicação", quote := "entra em vigor na data de sua publicação" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "I", some 0⟩, rules := [{ kind := .effect, who := "arts. 15 a 23", what := "Produzir efeitos da regulamentação até 31/12/2015", refs := [⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 14, "15", "", none⟩, ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 22, "23", "", none⟩], quote := "em relação aos arts. 15 a" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "II", some 1⟩, rules := [{ kind := .commencement, who := "arts. 40 a 44 e 62", what := "produzem efeitos a partir de sua regulamentação", refs := [⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 41, "40", "", none⟩, ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 47, "44", "", none⟩, ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 65, "62", "", none⟩], quote := "em relação aos arts. 40 a 44" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "p1", some 2⟩, rules := [{ kind := .commencement, who := "arts. 48 e 50", what := "entram em vigor em 1º de janeiro de 2013", when := "em 1º de janeiro de 2013", refs := [⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 51, "48", "", none⟩], quote := "entram em vigor em 1º de janeiro" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "p2", some 3⟩, rules := [] },
@@ -76,9 +76,9 @@ noncomputable def c_lei_12715_2012_82 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 82, "79", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 82, "79", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 82, "79", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 82, "79", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 82, "79", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 82, "79", "I", some 0⟩, rules := [{ kind := .revocation, who := "§ 4º do art. 22 da Lei nº 9.430/1996", what := "Ficar revogado a partir de 1º de janeiro de 2013", quote := "o § 4º do art. 22" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 82, "79", "II", some 1⟩, rules := [{ kind := .revocation, who := "incisos I a VI do § 21 do art. 8º da Lei nº 10.865/2004", what := "Ficar revogados no termo que ocorrer depois", refs := [⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "p2", some 3⟩], quote := "os incisos I a VI do" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 82, "79", "III", some 2⟩, rules := [{ kind := .revocation, who := "§§ 3º e 4º do art. 7º da Lei nº 12.546/2011", what := "Ficar revogados no termo que ocorrer depois", refs := [⟨BrLaw.S.lei_12.cat, 715, "lei-12715-2012", some 81, "78", "p2", some 3⟩], quote := "os §§ 3º e 4º" }] }] }
 
 noncomputable def c_lei_12716_2012_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 716, "lei-12716-2012", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -384,7 +384,7 @@ noncomputable def c_lei_12725_2012_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 5, "6", "VI", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 5, "6", "p1", some 6⟩, rules := [{ kind := .duty, who := "responsável pelo PMFA", what := "avaliar controle de perigo baseado em método científico", quote := "PMFA deve avaliar as formas" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 5, "6", "p2", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 5, "6", "p2/I", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 5, "6", "p2/I", some 8⟩, rules := [{ kind := .permission, who := "responsável pelo manejo", what := "abater animais", cond := ["comprovado manejo prévio sem resultados significativos", "atendido o inciso II"], quote := "após comprovação de que o uso" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 5, "6", "p2/II", some 9⟩, rules := [{ kind := .duty, who := "autoridade ambiental", what := "permitir abate após comprovação de inviabilidade de translocação", quote := "após comprovação de que o impacto" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 5, "6", "p3", some 10⟩, rules := [{ kind := .permission, who := "responsável pelo manejo", what := "encaminhar materiais zoológicos a instituições científicas ou descartar", quote := "poderão ser encaminhados para coleções" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 5, "6", "p4", some 11⟩, rules := [{ kind := .procedure, who := "responsável pelo manejo", what := "descartar material por enterro, aterro, incineração ou forma adequada", quote := "descarte de material zoológico deverá ser feito" }] },
@@ -394,7 +394,7 @@ noncomputable def c_lei_12725_2012_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 6, "7", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 6, "7", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 6, "7", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 6, "7", "I", some 0⟩, rules := [{ kind := .definition, who := "conduta infracional", what := "implantar ou operar atividade atrativa sem aprovação municipal e ambiental", scope := "na ASA", quote := "implantar ou operar atividade com potencial" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 6, "7", "II", some 1⟩, rules := [{ kind := .definition, who := "infração", what := "desenvolver atividade proibida com potencial atrativo na ASA", scope := "Área de Segurança Aeroportuária", quote := "estimular, desenvolver ou permitir que se" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 6, "7", "III", some 2⟩, rules := [{ kind := .definition, who := "infração", what := "desrespeitar prazo para cessação de atividade atrativa de fauna", quote := "desrespeitar prazo que haja sido estabelecido" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 725, "lei-12725-2012", some 6, "7", "IV", some 3⟩, rules := [{ kind := .definition, who := "infração", what := "deixar de adequar atividade atrativa aos parâmetros definidos", quote := "deixar de adequar atividade com potencial" }] },

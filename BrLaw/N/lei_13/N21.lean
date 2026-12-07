@@ -3,6 +3,7 @@ import BrLaw.S.adct_1
 import BrLaw.S.cf_1
 import BrLaw.S.dl_2
 import BrLaw.S.dl_3
+import BrLaw.S.dl_9
 import BrLaw.S.lei_11
 import BrLaw.S.lei_12
 import BrLaw.S.lei_13
@@ -320,7 +321,7 @@ noncomputable def c_lei_13240_2015_11 : Coverage :=
 noncomputable def c_lei_13240_2015_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 12, "11", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 12, "11", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 12, "11", "", none⟩, rules := [{ kind := .right, who := "adquirente", what := "receber desconto de 25% na aquisição à vista", cond := ["cumpridas as condições dos incisos I e II"], amt := "25%", refs := [⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 3, "4", "", none⟩], quote := "receberá desconto de 25%" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 12, "11", "I", some 0⟩, rules := [{ kind := .procedure, who := "adquirente", what := "manifestar interesse para a aquisição com desconto", when := "no prazo de 30 dias", refs := [⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 12, "11", "", none⟩, ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 8, "8", "", none⟩], quote := "tenha sido apresentada manifestação de interesse" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 12, "11", "II", some 1⟩, rules := [{ kind := .procedure, who := "adquirente", what := "efetuar o pagamento à vista do valor", when := "no prazo de 60 dias", quote := "tenha sido efetuado o pagamento à" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 12, "11", "pu", some 2⟩, rules := [{ kind := .prohibition, who := "União", what := "conceder desconto para alienações efetuadas parceladamente", quote := "não será concedido desconto" }] }] }
@@ -492,8 +493,8 @@ noncomputable def c_lei_13240_2015_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 34, "29", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 34, "29", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 34, "29", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 34, "29", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 34, "29", "I", some 0⟩, rules := [{ kind := .revocation, who := "ato normativo", what := "revoga dispositivos da Lei 9636 de 1998", quote := "o inciso III do caput do art. 24" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 240, "lei-13240-2015", some 34, "29", "II", some 1⟩, rules := [{ kind := .revocation, who := "ato normativo", what := "revoga alteração do art. 100 do Decreto-Lei 9760", refs := [⟨BrLaw.S.lei_13.cat, 139, "lei-13139-2015", some 0, "1", "", none⟩, ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 114, "100", "", none⟩], quote := "o art. 1º da Lei nº 13.139" }] }] }
 
 noncomputable def c_lei_13241_2015_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -504,11 +505,11 @@ noncomputable def c_lei_13241_2015_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "", none⟩, rules := [{ kind := .exemption, who := "produtos do art. 1º", what := "ficam excluídos do regime tributário do IPI", refs := [⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_7.cat, 798, "lei-7798-1989", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_7.cat, 798, "lei-7798-1989", some 3, "4", "", none⟩], quote := "ficam excluídos do regime tributário do" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu/III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu/IV", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu/II", some 2⟩, rules := [{ kind := .effect, who := "produtos do art. 1º", what := "sujeitam-se às regras do IPI sobre contribuintes e responsáveis", quote := "contribuintes e responsáveis" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu/III", some 3⟩, rules := [{ kind := .effect, who := "produtos do art. 1º", what := "sujeitam-se às regras da legislação do IPI sobre base de cálculo", quote := "base de cálculo" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 1, "2", "pu/IV", some 4⟩, rules := [{ kind := .effect, who := "produtos do art. 1º", what := "sujeitam-se às regras da legislação do IPI sobre cálculo do imposto", quote := "cálculo do imposto" }] }] }
 
 noncomputable def c_lei_13241_2015_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 241, "lei-13241-2015", some 2, "3", "", none⟩, lo := 0, hi := 3,

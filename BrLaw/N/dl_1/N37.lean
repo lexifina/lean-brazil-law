@@ -596,7 +596,7 @@ noncomputable def c_dl_1585_1977_1 : Coverage :=
 noncomputable def c_dl_1586_1977_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1168, "dl-1586-1977", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1168, "dl-1586-1977", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1168, "dl-1586-1977", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "permitir utilização de créditos de ICM", when := "a partir de 1978-01-01", amt := "até 100%", quote := "permitir a utilização de até 100%" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1168, "dl-1586-1977", some 0, "1", "p1", some 0⟩, rules := [{ kind := .effect, who := "créditos acumulados de ICM", what := "aplicação do caput aos créditos gerados em 1976 insuscetíveis de recuperação", quote := "aplica-se, também, aos créditos acumulados" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1168, "dl-1586-1977", some 0, "1", "p2", some 1⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "celebrar convênios ou protocolos com Secretários de Fazenda", refs := [⟨BrLaw.S.dl_1.cat, 1168, "dl-1586-1977", some 0, "1", "", none⟩], quote := "poderá o Ministro da Fazenda celebrar" }] }] }
 
@@ -628,15 +628,15 @@ noncomputable def c_dl_1587_1977_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 2, "3", "I", some 0⟩, rules := [{ kind := .duty, who := "pessoas jurídicas beneficiárias", what := "satisfazer registro especial na EMBRATUR e na RFB", quote := "registro especial na Empresa Brasileira de" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 2, "3", "III", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 2, "3", "III", some 1⟩, rules := [{ kind := .duty, who := "pessoas jurídicas do art. 2º", what := "cumprir obrigações acessórias específicas de livros", quote := "obrigações acessórias específicas, relativas a livros" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 2, "3", "pu", some 2⟩, rules := [{ kind := .power, who := "autoridades concedentes", what := "cancelar registro especial por inobservância das normas ou fraude", quote := "registro a que se refere o" }] }] }
 
 noncomputable def c_dl_1587_1977_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 3, "4", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 3, "4", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 3, "4", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 3, "4", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 3, "4", "", none⟩, rules := [{ kind := .right, who := "pessoa jurídica isenta de IRPJ", what := "obter crédito apurado sobre receita cambial", amt := "até 30%", refs := [⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 0, "1", "", none⟩], quote := "terá direito a um crédito" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 3, "4", "p1", some 0⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "permitir opção pelo crédito a pessoas jurídicas", amt := "Cr$ 4.800.000,00", refs := [⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 1, "2", "", none⟩], quote := "atribuir às pessoas jurídicas referidas no artigo" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 3, "4", "p2", some 1⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "alterar valor da receita bruta limite", refs := [⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 1, "2", "", none⟩], quote := "poderá ser alterado pelo Ministro da Fazenda" }] }] }
 
 noncomputable def c_dl_1587_1977_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1170, "dl-1587-1977", some 4, "5", "", none⟩, lo := 0, hi := 0,

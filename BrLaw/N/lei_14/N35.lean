@@ -557,8 +557,8 @@ noncomputable def c_lei_14735_2023_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 735, "lei-14735-2023", some 5, "6", "XXV", some 24⟩, rules := [{ kind := .power, who := "polícia civil", what := "planejar e avaliar ações integradas de persecução penal", quote := "participar do planejamento e da elaboração das políticas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 735, "lei-14735-2023", some 5, "6", "XXVI", some 25⟩, rules := [{ kind := .power, who := "polícia civil", what := "exercer outras funções relacionadas às finalidades institucionais", quote := "exercer outras funções relacionadas às suas finalidades" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 735, "lei-14735-2023", some 5, "6", "XXVII", some 26⟩, rules := [{ kind := .power, who := "polícia civil", what := "executar atos procedimentais com autonomia e tecnicidade", quote := "executar com autonomia, imparcialidade, técnica e" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 735, "lei-14735-2023", some 5, "6", "p1", some 27⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 735, "lei-14735-2023", some 5, "6", "p2", some 28⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 735, "lei-14735-2023", some 5, "6", "p1", some 27⟩, rules := [{ kind := .effect, who := "atribuições da polícia civil", what := "exercidas exclusivamente por policiais civis em atividade", quote := "exercidas exclusivamente por policiais civis em" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 735, "lei-14735-2023", some 5, "6", "p2", some 28⟩, rules := [{ kind := .permission, who := "polícia civil", what := "celebrar convênios ou acordos de cooperação paritários", quote := "É admitida a celebração de convênios" }] }] }
 
 noncomputable def c_lei_14735_2023_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 735, "lei-14735-2023", some 6, "7", "", none⟩, lo := 0, hi := 10,

@@ -488,7 +488,7 @@ noncomputable def c_dl_1002_1969_30 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 30, "30", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 30, "30", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 30, "30", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 30, "30", "a", some 0⟩, rules := [{ kind := .duty, who := "Ministério Público", what := "apresentar denúncia", cond := ["houver prova de fato que constitua crime"], quote := "prova de fato que, em tese" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 30, "30", "b", some 1⟩, rules := [{ kind := .duty, who := "Ministério Público", what := "apresentar denúncia havendo indícios de autoria", quote := "indícios de autoria" }] }] }
 
 noncomputable def c_dl_1002_1969_31 : Coverage :=
@@ -687,7 +687,7 @@ noncomputable def c_dl_1002_1969_59 : Coverage :=
 noncomputable def c_dl_1002_1969_60 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 60, "60", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 60, "60", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 60, "60", "", none⟩, rules := [{ kind := .permission, who := "ofendido, representante legal e sucessor", what := "habilitar-se como assistentes do Ministério Público", quote := "podem habilitar-se a intervir no processo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 60, "60", "pu", some 0⟩, rules := [{ kind := .definition, who := "representante legal e sucessor", what := "termos definidos e ordem de sucessão", scope := "art. 60", quote := "considera-se representante legal o ascendente" }] }] }
 
 noncomputable def c_dl_1002_1969_61 : Coverage :=

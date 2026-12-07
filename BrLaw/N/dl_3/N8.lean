@@ -277,7 +277,7 @@ noncomputable def c_dl_3689_1941_547 : Coverage :=
 noncomputable def c_dl_3689_1941_548 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 548, "517", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 548, "517", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 548, "517", "", none⟩, rules := [{ kind := .procedure, who := "juízo", what := "citar acusado recebida denúncia ou queixa", quote := "será o acusado citado, na forma" }] }] }
 
 noncomputable def c_dl_3689_1941_549 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 549, "518", "", none⟩, lo := 0, hi := 0,

@@ -44,8 +44,8 @@ noncomputable def c_lei_4153_1962_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 155, "lei-4153-1962", some 8, "9", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 155, "lei-4153-1962", some 8, "9", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 155, "lei-4153-1962", some 8, "9", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 155, "lei-4153-1962", some 8, "9", "b", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 155, "lei-4153-1962", some 8, "9", "a", some 0⟩, rules := [{ kind := .amendment, who := "Regulamento do Imposto de Consumo", what := "altera redação do inciso 2 da Alínea III da Tabela A", quote := "do inciso 2. Sabões e sabonetes" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 155, "lei-4153-1962", some 8, "9", "b", some 1⟩, rules := [{ kind := .amendment, who := "Regulamento do Imposto de Consumo", what := "retifica redação do inciso 3 da Alínea III da Tabela A", quote := "do inciso 3. ONDE SE LÊ" }] }] }
 
 noncomputable def c_lei_4153_1962_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 155, "lei-4153-1962", some 9, "10", "", none⟩, lo := 0, hi := 0,
@@ -285,7 +285,7 @@ noncomputable def c_lei_4154_1962_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 156, "lei-4154-1962", some 7, "8", "", none⟩, lo := 0, hi := 18,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 156, "lei-4154-1962", some 7, "8", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 156, "lei-4154-1962", some 7, "8", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 156, "lei-4154-1962", some 7, "8", "a", some 0⟩, rules := [{ kind := .effect, who := "deságio de títulos de crédito", what := "sujeita-se ao desconto do imposto na fonte", amt := "15%", quote := "o deságio em relação ao valor nominal" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 156, "lei-4154-1962", some 7, "8", "b", some 1⟩, rules := [{ kind := .effect, who := "fonte pagadora", what := "reter imposto na fonte à razão de 15%", amt := "15%", quote := "os dividendos de ações nominativas e quaisquer" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 156, "lei-4154-1962", some 7, "8", "c", some 2⟩, rules := [{ kind := .effect, who := "fonte pagadora", what := "reter imposto na fonte à razão de 15%", amt := "15%", quote := "os interêsses e quaisquer outros rendimentos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 156, "lei-4154-1962", some 7, "8", "d", some 3⟩, rules := [{ kind := .effect, who := "fonte pagadora", what := "reter imposto na fonte à razão de 15%", amt := "15%", quote := "os lucros e interêsses distribuídos" }] },

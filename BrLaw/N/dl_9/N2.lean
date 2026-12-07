@@ -222,19 +222,19 @@ noncomputable def c_dl_9258_1946_1 : Coverage :=
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 1, "2", "a", some 0⟩, rules := [{ kind := .prohibition, who := "que não saibam ler e escrever", what := "alistar-se eleitores", quote := "os que não saibam ler" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 1, "2", "b", some 1⟩, rules := [{ kind := .prohibition, who := "militares em serviço ativo", what := "alistar-se eleitores", exc := ["oficiais aspirantes a oficial alunos superiores"], quote := "militares, em serviço ativo, salvo os" }] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 1, "2", "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 1, "2", "c", some 2⟩, rules := [{ kind := .prohibition, who := "mendigo", what := "alistar-se como eleitor", quote := "os mendigos" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 1, "2", "d", some 3⟩, rules := [{ kind := .prohibition, who := "privados dos direitos políticos", what := "alistar-se eleitores", quote := "que estiverem, temporária ou definitivamente," }] }] }
 
 noncomputable def c_dl_9258_1946_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "a", some 0⟩, rules := [{ kind := .exemption, who := "inválido", what := "alistar-se como eleitor", quote := "os inválidos" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "b", some 1⟩, rules := [{ kind := .exemption, who := "maiores de 65 anos", what := "alistamento não obrigatório", quote := "os maiores de 65 anos;" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "c", some 2⟩, rules := [{ kind := .exemption, who := "brasileiros ausentes do país", what := "alistamento não obrigatório", quote := "brasileiros que estiverem ausentes do" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "d", some 3⟩, rules := [{ kind := .exemption, who := "oficiais das forças armadas da ativa", what := "alistamento não obrigatório", quote := "os oficiais e os aspirantes a" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "e", some 4⟩, rules := [{ kind := .exemption, who := "funcionários públicos em licença fora do domicílio", what := "alistamento não obrigatório", quote := "os funcionários públicos em gôzo de" }] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "f", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "f", some 5⟩, rules := [{ kind := .exemption, who := "magistrado", what := "alistar-se como eleitor", quote := "magistrados" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 2, "3", "g", some 6⟩, rules := [{ kind := .exemption, who := "mulheres sem profissão lucrativa", what := "alistamento não obrigatório", quote := "as mulheres que não exerçam profissão" }] }] }
 
 noncomputable def c_dl_9258_1946_3 : Coverage :=
@@ -329,10 +329,10 @@ noncomputable def c_dl_9258_1946_15 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "1", some 0⟩, rules := [{ kind := .effect, who := "eleitor", what := "ter inscrição cancelada por infração aos arts. 5º a 10", refs := [⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 4, "5", "", none⟩, ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 9, "10", "", none⟩], quote := "a infração dos arts. 5º a 10" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "2", some 1⟩, rules := [{ kind := .effect, who := "eleitor", what := "cancelamento por perda ou suspensão de direitos", quote := "a suspensão ou a perda dos" }] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "3", some 2⟩, rules := [{ kind := .effect, who := "eleitor", what := "ter inscrição cancelada por pluralidade de inscrição", quote := "pluralidade de inscrição" }] },
+      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "4", some 3⟩, rules := [{ kind := .effect, who := "eleitor", what := "ter inscrição cancelada por falecimento", quote := "o falecimento do eleitor" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 15, "16", "pu", some 4⟩, rules := [{ kind := .procedure, who := "delegado ou qualquer eleitor", what := "promover exclusão de ofício ou a requerimento", quote := "acarretará a exclusão do eleitor, que" }] }] }
 
 noncomputable def c_dl_9258_1946_16 : Coverage :=
@@ -399,7 +399,7 @@ noncomputable def c_dl_9258_1946_25 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 25, "26", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 25, "26", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 25, "26", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 25, "26", "a", some 0⟩, rules := [{ kind := .penalty, who := "partido político", what := "ter registro cancelado pelo Tribunal Superior", cond := ["provar recebimento estrangeiro de orientação ou auxílio"], quote := "quando se provar que recebe de procedência" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 258, "dl-9258-1946", some 25, "26", "b", some 1⟩, rules := [{ kind := .effect, who := "Tribunal Superior", what := "cancelar registro partidário por atos antidemocráticos", quote := "desenvolve atividade que colidam com os" }] }] }
 
 noncomputable def c_dl_9258_1946_26 : Coverage :=
@@ -742,7 +742,7 @@ noncomputable def c_dl_9295_1946_27 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 295, "dl-9295-1946", some 27, "28", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 295, "dl-9295-1946", some 27, "28", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 295, "dl-9295-1946", some 27, "28", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 295, "dl-9295-1946", some 27, "28", "a", some 0⟩, rules := [{ kind := .penalty, who := "profissional", what := "sofrer pena de multa por exercício ilegal da profissão", cond := ["desempenhar funções do art. 25, c, sem título"], refs := [⟨BrLaw.S.dl_9.cat, 295, "dl-9295-1946", some 24, "25", "c", some 2⟩], quote := "sem possuirem, devidamente legalizado, o título" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 295, "dl-9295-1946", some 27, "28", "b", some 1⟩, rules := [{ kind := .effect, who := "profissionais omissos na comunicação exigida", what := "considerar-se exercendo ilegalmente a profissão", refs := [⟨BrLaw.S.dl_9.cat, 295, "dl-9295-1946", some 14, "15", "", none⟩], quote := "profissionais que, embora legalmente habilitados, não" }] }] }
 
 noncomputable def c_dl_9295_1946_28 : Coverage :=

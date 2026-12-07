@@ -63,7 +63,7 @@ noncomputable def c_lei_7210_1984_132 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 132, "123", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 132, "123", "I", some 0⟩, rules := [{ kind := .right, who := "condenado em regime semiaberto", what := "obter saída temporária com comportamento adequado", quote := "comportamento adequado" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 132, "123", "II", some 1⟩, rules := [{ kind := .right, who := "condenado em regime semiaberto", what := "obter saída com cumprimento da pena", amt := "1/6 primário, 1/4 reincidente", quote := "cumprimento mínimo de 1/6" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 132, "123", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 132, "123", "III", some 2⟩, rules := [{ kind := .effect, who := "autorização de saída temporária", what := "ser compatível com os objetivos da pena", quote := "compatibilidade do benefício com os objetivos" }] }] }
 
 noncomputable def c_lei_7210_1984_134 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 134, "125", "", none⟩, lo := 0, hi := 1,
@@ -503,7 +503,7 @@ noncomputable def c_lei_7210_1984_200 : Coverage :=
 noncomputable def c_lei_7210_1984_201 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 201, "187", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 201, "187", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 201, "187", "", none⟩, rules := [{ kind := .power, who := "Juiz", what := "declarar extinta a punibilidade", when := "concedida a anistia", quote := "declarará extinta a punibilidade" }] }] }
 
 noncomputable def c_lei_7210_1984_202 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 210, "lei-7210-1984", some 202, "188", "", none⟩, lo := 0, hi := 0,

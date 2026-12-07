@@ -63,7 +63,7 @@ noncomputable def c_lei_15441_2026_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 441, "lei-15441-2026", some 1, "2", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 441, "lei-15441-2026", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 441, "lei-15441-2026", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 441, "lei-15441-2026", some 1, "2", "I", some 0⟩, rules := [{ kind := .definition, who := "tinta", what := "mistura típica de resinas, pigmentos, solventes e aditivos com finalidade protetiva", quote := "mistura típica de resinas, de pigmentos" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 441, "lei-15441-2026", some 1, "2", "II", some 1⟩, rules := [{ kind := .definition, who := "materiais similares de revestimento de superfícies", what := "produtos empregados para proteção, preparação ou acabamento de superfícies", quote := "materiais similares de revestimento de superfícies: produtos" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 441, "lei-15441-2026", some 1, "2", "III", some 2⟩, rules := [{ kind := .definition, who := "fabricante", what := "pessoa natural ou jurídica dedicada à fabricação desses produtos", quote := "fabricante: pessoa natural ou jurídica que se" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 441, "lei-15441-2026", some 1, "2", "IV", some 3⟩, rules := [{ kind := .definition, who := "importador", what := "pessoa que promove entrada de produtos no território aduaneiro", quote := "importador: pessoa natural ou jurídica que promove" }] }] }

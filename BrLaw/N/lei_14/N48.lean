@@ -150,7 +150,7 @@ noncomputable def c_lei_14965_2024_10 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 965, "lei-14965-2024", some 10, "11", "p2", some 3⟩, rules := [{ kind := .permission, who := "administração pública", what := "ministrar instrução e treinamento presencialmente ou a distância", quote := "poderão ser feitos por meio" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 965, "lei-14965-2024", some 10, "11", "p3", some 4⟩, rules := [{ kind := .duty, who := "administração pública", what := "basear treinamento em práticas da rotina vedado exercício de competência decisória", quote := "vedado o exercício de competências" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 965, "lei-14965-2024", some 10, "11", "p4", some 5⟩, rules := [{ kind := .effect, who := "candidato faltoso", what := "considerar reprovado e eliminado do concurso público", cond := ["não matricular no prazo", "não cumprir 85% da carga horária"], quote := "Será considerado reprovado e" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 965, "lei-14965-2024", some 10, "11", "p5", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 965, "lei-14965-2024", some 10, "11", "p5", some 6⟩, rules := [{ kind := .power, who := "administração pública", what := "definir duração do programa em regulamento ou edital proporcionalmente aos objetivos", refs := [⟨BrLaw.S.lei_14.cat, 965, "lei-14965-2024", some 10, "11", "p1", some 0⟩], quote := "duração do programa será definida em regulamento" }] }] }
 
 noncomputable def c_lei_14965_2024_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 965, "lei-14965-2024", some 11, "12", "", none⟩, lo := 0, hi := 0,
@@ -195,7 +195,7 @@ noncomputable def c_lei_14967_2024_2 : Coverage :=
 noncomputable def c_lei_14967_2024_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 3, "4", "", none⟩, rules := [{ kind := .power, who := "Polícia Federal", what := "autorizar previamente, controlar e fiscalizar serviços de segurança privada", refs := [⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 39, "40", "", none⟩], quote := "autorização prévia da Polícia Federal, à qual competem" }] }] }
 
 noncomputable def c_lei_14967_2024_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 4, "5", "", none⟩, lo := 0, hi := 20,
@@ -397,7 +397,7 @@ noncomputable def c_lei_14967_2024_25 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 25, "26", "", none⟩, rules := [{ kind := .definition, who := "profissionais de segurança privada", what := "profissionais descritos nos incisos I a VI", quote := "consideram-se profissionais de segurança privada" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 25, "26", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 25, "26", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 25, "26", "I/a", some 1⟩, rules := [{ kind := .definition, who := "gestor de segurança privada", what := "responsável pela análise de riscos e mitigação", quote := "análise de riscos e definição" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 25, "26", "I/b", some 2⟩, rules := [{ kind := .definition, who := "gestor de segurança privada", what := "responsável por elaboração de projetos de proteção", quote := "elaboração dos projetos para a implementação" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 25, "26", "I/c", some 3⟩, rules := [{ kind := .definition, who := "gestor de segurança privada", what := "responsável por auditorias de segurança em organizações", quote := "realização de auditorias de segurança em organizações" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 967, "lei-14967-2024", some 25, "26", "I/d", some 4⟩, rules := [{ kind := .definition, who := "gestor de segurança privada", what := "responsável por serviços do art. 5º, caput, XI", quote := "execução do serviço a que se refere" }] },

@@ -214,7 +214,7 @@ noncomputable def c_dl_3689_1941_37 : Coverage :=
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p8", some 16⟩, rules := [{ kind := .procedure, who := "juiz", what := "devolver autos ao MP para diligências", when := "recusada a homologação", quote := "devolverá os autos ao Ministério Público" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p9", some 17⟩, rules := [{ kind := .duty, who := "juízo", what := "intimar vítima da homologação e descumprimento", quote := "vítima será intimada da homologação" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p10", some 18⟩, rules := [{ kind := .duty, who := "Ministério Público", what := "comunicar descumprimento para rescisão e denúncia", cond := ["descumprida qualquer condição do acordo"], quote := "deverá comunicar ao juízo, para" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p11", some 19⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p11", some 19⟩, rules := [{ kind := .permission, who := "Ministério Público", what := "justificar não oferecimento de suspensão condicional", cond := ["investigado descumprir o acordo"], quote := "poderá ser utilizado pelo Ministério Público" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p12", some 20⟩, rules := [{ kind := .prohibition, who := "autoridade administrativa ou judicial", what := "fazer constar acordo de certidão penal", exc := ["para comprovar benefício quinquenal anterior"], refs := [⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p2/III", some 9⟩], quote := "não constarão de certidão de" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p13", some 21⟩, rules := [{ kind := .power, who := "juízo competente", what := "decretar a extinção de punibilidade", cond := ["cumprido integralmente o acordo"], quote := "decretará a extinção de punibilidade" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 37, "28-A", "p14", some 22⟩, rules := [{ kind := .right, who := "investigado", what := "requerer remessa dos autos a órgão superior", cond := ["recusada a proposta de acordo"], refs := [⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 36, "28", "", none⟩], quote := "requerer a remessa dos autos" }] }] }
@@ -607,10 +607,10 @@ noncomputable def c_dl_3689_1941_105 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "V", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "II", some 1⟩, rules := [{ kind := .permission, who := "parte", what := "opor exceção de incompetência de juízo", quote := "incompetência de juízo" }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "III", some 2⟩, rules := [{ kind := .permission, who := "parte", what := "opor exceção de litispendência", quote := "litispendência" }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "IV", some 3⟩, rules := [{ kind := .permission, who := "parte", what := "opor exceção de ilegitimidade de parte", quote := "ilegitimidade de parte" }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 105, "95", "V", some 4⟩, rules := [{ kind := .permission, who := "parte", what := "opor exceção de coisa julgada", quote := "coisa julgada" }] }] }
 
 noncomputable def c_dl_3689_1941_106 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 106, "96", "", none⟩, lo := 0, hi := 0,

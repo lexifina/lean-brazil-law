@@ -286,7 +286,7 @@ noncomputable def c_dl_274_1967_16 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 16, "17", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 16, "17", "", none⟩, rules := [{ kind := .effect, who := "atividades do Conjunto Administrativo do DF", what := "exercidas por funcionários e celetistas", quote := "atividades do Conjunto Administrativo do Distrito" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 16, "17", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 16, "17", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Administração do DF", what := "admitir pessoal celetista com observância da legislação", scope := "Distrito Federal", quote := "O pessoal regido pela Consolidação das" }] }] }
 
 noncomputable def c_dl_274_1967_17 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 17, "18", "", none⟩, lo := 0, hi := 0,
@@ -307,7 +307,7 @@ noncomputable def c_dl_274_1967_20 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 20, "21", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 20, "21", "", none⟩, rules := [{ kind := .effect, who := "Quadro Permanente", what := "constituído de cargos de provimento efetivo essenciais", quote := "O Quadro Permanente será constituído, na" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 20, "21", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 20, "21", "pu", some 0⟩, rules := [{ kind := .definition, who := "Quadro Permanente", what := "integra cargos em comissão e funções gratificadas", scope := "Distrito Federal", quote := "Integrarão, ainda, o Quadro Permanente os" }] }] }
 
 noncomputable def c_dl_274_1967_21 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 21, "22", "", none⟩, lo := 0, hi := 0,
@@ -328,7 +328,7 @@ noncomputable def c_dl_274_1967_24 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 24, "25", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 24, "25", "", none⟩, rules := [{ kind := .definition, who := "lotação", what := "número de cargos por Secretaria ou equivalente", quote := "Entende-se por lotação o número de" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 24, "25", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 24, "25", "pu", some 0⟩, rules := [{ kind := .power, who := "Prefeito e Dirigentes", what := "aprovar lotação numérica e nominal", scope := "Distrito Federal", quote := "A lotação numérica dos órgãos a que" }] }] }
 
 noncomputable def c_dl_274_1967_25 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 25, "26", "", none⟩, lo := 0, hi := 0,
@@ -363,13 +363,13 @@ noncomputable def c_dl_274_1967_30 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 30, "31", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 30, "31", "", none⟩, rules := [{ kind := .definition, who := "acesso", what := "passagem à classe afim singular ou inicial", quote := "Acesso é a passagem do funcionário" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 30, "31", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 30, "31", "pu", some 0⟩, rules := [{ kind := .effect, who := "pessoal do Quadro Provisório", what := "estende o acesso conforme linhas da legislação federal", scope := "Distrito Federal", quote := "O disposto neste artigo se aplica" }] }] }
 
 noncomputable def c_dl_274_1967_31 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 31, "32", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 31, "32", "", none⟩, rules := [{ kind := .procedure, who := "autoridade nomeante", what := "prover acesso reservando metade das vagas", amt := "50% das vagas", quote := "mediante reserva da metade das vagas" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 31, "32", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 31, "32", "pu", some 0⟩, rules := [{ kind := .effect, who := "vagas do Quadro Provisório", what := "suprimir automaticamente metade das vagas", scope := "Distrito Federal", quote := "a metade das vagas será automàticamente" }] }] }
 
 noncomputable def c_dl_274_1967_32 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 32, "33", "", none⟩, lo := 0, hi := 3,
@@ -388,7 +388,7 @@ noncomputable def c_dl_274_1967_34 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 34, "35", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 34, "35", "", none⟩, rules := [{ kind := .power, who := "Prefeito do Distrito Federal", what := "prover livremente cargos de direção", quote := "cargos de direção superior e direção intermediária" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 34, "35", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 34, "35", "pu", some 0⟩, rules := [{ kind := .power, who := "Prefeito", what := "prover cargos em comissão de outra natureza", scope := "Distrito Federal", quote := "Os cargos em comissão de outra natureza" }] }] }
 
 noncomputable def c_dl_274_1967_35 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 35, "36", "", none⟩, lo := 0, hi := 0,
@@ -406,13 +406,13 @@ noncomputable def c_dl_274_1967_37 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 37, "38", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 37, "38", "", none⟩, rules := [{ kind := .exemption, who := "funcionário", what := "dispensado de posse em promoção, acesso, reclassificação", quote := "Independerá de posse o provimento de" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 37, "38", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 37, "38", "pu", some 0⟩, rules := [{ kind := .exemption, who := "aproveitamento de pessoal", what := "dispensar posse no Quadro Permanente", quote := "Independerá igualmente de posse o aproveitamento" }] }] }
 
 noncomputable def c_dl_274_1967_38 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 38, "39", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 38, "39", "", none⟩, rules := [{ kind := .procedure, who := "aprovado para Professor", what := "contratado celetista como estagiário antes de nomeado", when := "após vigência do Decreto-lei", quote := "serão inicialmente contratados como estagiários, sujeitos" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 38, "39", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 38, "39", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "contratar número superior de estagiários ao de vagas existentes", quote := "não poderá ser superior ao número de vagas" }] }] }
 
 noncomputable def c_dl_274_1967_39 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 39, "40", "", none⟩, lo := 0, hi := 0,
@@ -433,8 +433,8 @@ noncomputable def c_dl_274_1967_42 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 42, "43", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 42, "43", "", none⟩, rules := [{ kind := .procedure, who := "autoridade nomeante", what := "nomear candidato habilitado segundo classificação e necessidade", quote := "candidato habilitado em concurso será nomeado" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 42, "43", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 42, "43", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 42, "43", "p1", some 0⟩, rules := [{ kind := .duty, who := "funcionário nomeado", what := "submeter-se a curso especial de treinamento matriculado de ofício", quote := "será submetido a um curso especial" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 42, "43", "p2", some 1⟩, rules := [{ kind := .power, who := "administração pública", what := "matricular reprovado em segundo curso ou não confirmar reprovado definitivo", quote := "poderá ser matriculado num segundo curso" }] }] }
 
 noncomputable def c_dl_274_1967_43 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 43, "44", "", none⟩, lo := 0, hi := 0,
@@ -450,8 +450,8 @@ noncomputable def c_dl_274_1967_45 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 45, "46", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 45, "46", "", none⟩, rules := [{ kind := .permission, who := "servidor nomeado ou designado", what := "optar por gratificação de vinte por cento", amt := "20%", quote := "poderá optar por uma gratificação de" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 45, "46", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 45, "46", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 45, "46", "p1", some 0⟩, rules := [{ kind := .right, who := "funcionário titular efetivo", what := "perceber gratificação cumulativamente com vencimento do cargo efetivo", quote := "será percebido cumulativamente com o vencimento" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 45, "46", "p2", some 1⟩, rules := [{ kind := .permission, who := "servidor público requisitado", what := "aplicar opção de gratificação caso assista direito de opção remuneratória", quote := "é aplicável ao servidor público requisitado" }] }] }
 
 noncomputable def c_dl_274_1967_46 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 46, "47", "", none⟩, lo := 0, hi := 0,
@@ -472,9 +472,9 @@ noncomputable def c_dl_274_1967_49 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 49, "50", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 49, "50", "", none⟩, rules := [{ kind := .effect, who := "cargos e funções da Secretaria do TCDF", what := "integram Quadros Permanente e Provisório da Secretaria", quote := "cargos e funções da Secretaria do Tribunal" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 49, "50", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 49, "50", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 49, "50", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 49, "50", "p1", some 0⟩, rules := [{ kind := .definition, who := "Quadro Permanente", what := "cargos efetivos do Anexo IV e funções gratificadas criadas", quote := "Quadro Permanente será constituído de cargos" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 49, "50", "p2", some 1⟩, rules := [{ kind := .definition, who := "Quadro Provisório", what := "cargos efetivos da Lei 3.948/1961 e funções de extranumerários-mensalistas", quote := "Quadro Provisório será constituído, na forma" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 49, "50", "p3", some 2⟩, rules := [{ kind := .effect, who := "cargos e funções", what := "manter cargos em comissão e funções até reestruturação conjunta", quote := "Ficam mantidos os cargos de provimento" }] }] }
 
 noncomputable def c_dl_274_1967_50 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 542, "dl-274-1967", some 50, "51", "", none⟩, lo := 0, hi := 0,

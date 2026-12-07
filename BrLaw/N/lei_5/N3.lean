@@ -547,7 +547,7 @@ noncomputable def c_lei_5059_1966_3 : Coverage :=
 noncomputable def c_lei_5060_1966_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 60, "lei-5060-1966", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 60, "lei-5060-1966", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 60, "lei-5060-1966", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "Faculdade de Filosofia e Letras de Juiz de Fora", what := "fica incorporada à Universidade Federal de Juiz de Fora", quote := "fica incorporada à Universidade Federal de Juiz" }] }] }
 
 noncomputable def c_lei_5060_1966_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 60, "lei-5060-1966", some 1, "2", "", none⟩, lo := 0, hi := 0,

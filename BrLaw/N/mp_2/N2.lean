@@ -161,7 +161,7 @@ noncomputable def c_mp_2180_35_2001_8 : Coverage :=
 noncomputable def c_mp_2180_35_2001_9 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 423, "mp-2180-35-2001", some 9, "10", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.mp_2.cat, 423, "mp-2180-35-2001", some 9, "10", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.mp_2.cat, 423, "mp-2180-35-2001", some 9, "10", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "alterar art. 741 da Lei 5869/1973", quote := "O art. 741 da Lei nº" }] }] }
 
 noncomputable def c_mp_2180_35_2001_10 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 423, "mp-2180-35-2001", some 10, "11", "", none⟩, lo := 0, hi := 1,
@@ -256,7 +256,7 @@ noncomputable def c_mp_2181_45_2001_2 : Coverage :=
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 2, "3", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 2, "3", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 2, "3", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 2, "3", "II/b", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 2, "3", "II/b", some 3⟩, rules := [{ kind := .effect, who := "pagamentos do BNDES pela recompra em espécie", what := "destinar-se integralmente à amortização da dívida mobiliária", refs := [⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 0, "1", "p3", some 11⟩], quote := "à operação de recompra prevista no §" }] }] }
 
 noncomputable def c_mp_2181_45_2001_3 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -298,12 +298,12 @@ noncomputable def c_mp_2181_45_2001_8 : Coverage :=
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "I/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "I/b", some 2⟩, rules := [{ kind := .permission, who := "União", what := "adquirir créditos mediante recursos por uso bem público", amt := "até R$ 19.000.000.000,00", refs := [⟨BrLaw.S.lei_9.cat, 648, "lei-9648-1998", some 6, "7", "", none⟩], quote := "recursos arrecadados a título de pagamento" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "I/c", some 3⟩, rules := [{ kind := .permission, who := "União", what := "adquirir créditos mediante títulos da dívida mobiliária federal", amt := "até R$ 19.000.000.000,00", quote := "títulos da Dívida Pública Mobiliária Federal" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "II", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "II/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "II/b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "II/c", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "II/b", some 6⟩, rules := [{ kind := .permission, who := "União", what := "receber créditos contra Itaipu em dação de capital social", amt := "até R$ 19.000.000.000,00", quote := "da participação no capital social da ELETROBRÁS" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "II/c", some 7⟩, rules := [{ kind := .permission, who := "União", what := "receber créditos contra Itaipu em dação de outras obrigações", amt := "até R$ 19.000.000.000,00", quote := "de outras obrigações da ELETROBRÁS e" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "p1", some 8⟩, rules := [{ kind := .effect, who := "operações deste artigo", what := "realizar-se pelo valor presente dos créditos e obrigações", quote := "far-se-ão pelo valor presente dos" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "p2", some 9⟩, rules := [{ kind := .permission, who := "União", what := "transferir ao BNDES créditos adquiridos nos termos do caput", refs := [⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 8, "9", "", none⟩], quote := "poderão ser transferidos ao BNDES, mediante" }] }] }
 
@@ -344,8 +344,8 @@ noncomputable def c_mp_2181_45_2001_14 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 14, "15", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 14, "15", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 14, "15", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 14, "15", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 14, "15", "I", some 0⟩, rules := [{ kind := .permission, who := "União", what := "pagar créditos da CDRJ com LFT pelo valor de face", amt := "até R$ 162.000.000,00", quote := "pelo valor de face, até o" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 14, "15", "II", some 1⟩, rules := [{ kind := .permission, who := "União", what := "pagar créditos da CDRJ com LFT pela equivalência econômica", amt := "até R$ 80.000.000,00", quote := "pela equivalência econômica, até o limite" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 14, "15", "pu", some 2⟩, rules := [{ kind := .power, who := "Ministro de Estado da Fazenda", what := "definir características das LFT e condições da operação", quote := "serão definidas em ato do Ministro" }] }] }
 
 noncomputable def c_mp_2181_45_2001_16 : Coverage :=
@@ -398,8 +398,8 @@ noncomputable def c_mp_2181_45_2001_24 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "I", some 0⟩, rules := [{ kind := .permission, who := "União", what := "securitizar saldo devedor de financiamento BNH e DNOS com CEF", when := "posição de 30 de outubro de 1998", amt := "até R$ 396.000.000,00", quote := "o saldo devedor dos contratos de" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "II", some 1⟩, rules := [{ kind := .permission, who := "União", what := "securitizar valor ressarcido a menos à CEF sobre bônus", when := "posição de 30 de novembro de 1998", amt := "até R$ 72.200.000,00", quote := "o valor ressarcido, a menos, pela" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "p1", some 2⟩, rules := [{ kind := .duty, who := "Ministério da Fazenda", what := "aferir exatidão dos valores das obrigações mediante Secretaria de Controle", quote := "aferirá a exatidão dos valores relativos" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "p2", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 24, "25", "p2/I", some 4⟩, rules := [{ kind := .duty, who := "União", what := "pactuar securitização de diferença aferida em favor da CEF", quote := "se em favor da CEF, será" }] },
@@ -446,7 +446,7 @@ noncomputable def c_mp_2181_45_2001_31 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 31, "32", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 31, "32", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 31, "32", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 31, "32", "I", some 0⟩, rules := [{ kind := .permission, who := "União", what := "reembolsar Eletrobrás pelo custo excedente de Angra I", when := "posição em 30 de novembro de 1999", amt := "até R$ 8.861.000.000,00", quote := "ao custo excedente de geração de" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 31, "32", "II", some 1⟩, rules := [{ kind := .permission, who := "União", what := "reembolsar Eletrobrás pelos investimentos complementares em Angra I", amt := "até R$ 8.861.000.000,00", quote := "aos investimentos complementares efetuados na Usina" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 31, "32", "III", some 2⟩, rules := [{ kind := .permission, who := "União", what := "reembolsar Eletrobrás pelos gastos na construção de Angra II e III", amt := "até R$ 8.861.000.000,00", quote := "aos gastos efetuados, com recursos próprios" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 31, "32", "IV", some 3⟩, rules := [{ kind := .permission, who := "União", what := "reembolsar Eletrobrás pelo excedente de custo de construção de Angra II", amt := "até R$ 8.861.000.000,00", quote := "ao excedente de custo de construção" }] }] }
@@ -562,9 +562,9 @@ noncomputable def c_mp_2181_45_2001_50 : Coverage :=
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "instituição credora do FCVS", what := "ter optado pela novação da dívida do FCVS", when := "até 31 de dezembro de 2001", quote := "tenha a instituição credora do FCVS, até" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "contratos", what := "terem sido gerados pela própria financiadora ou incorporados", quote := "os contratos tenham sido gerados pela própria" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/III", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/III/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/III/b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/III/c", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/III/a", some 5⟩, rules := [{ kind := .effect, who := "saldos devedores", what := "apurar pela taxa contratual", when := "até 31 de dezembro de 1996", quote := "da data de assinatura do instrumento de" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/III/b", some 6⟩, rules := [{ kind := .effect, who := "saldos devedores", what := "apurar pelas taxas do art. 1º, § 2º", when := "de 01/01/1997 até 28/02/2002", refs := [⟨BrLaw.S.lei_10.cat, 150, "lei-10150-2000", some 0, "1", "p2", some 4⟩], quote := "de 1º de janeiro de 1997 até" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p2/III/c", some 7⟩, rules := [{ kind := .effect, who := "saldos residuais", what := "descontar à taxa de doze por cento ao ano", cond := ["prazo não tenha chegado ao termo"], quote := "os saldos residuais cujo prazo para quitação" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p3", some 8⟩, rules := [{ kind := .procedure, who := "instituição credora do FCVS", what := "compensar previamente débitos do FCVS e pagar Seguro Habitacional", quote := "não elide a prévia compensação de" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p4", some 9⟩, rules := [{ kind := .right, who := "instituição credora do FCVS", what := "incluir saldos de contratos novados a partir de 27/08/2001", quote := "fica assegurada a inclusão, na base" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 50, "51", "p5", some 10⟩, rules := [{ kind := .procedure, who := "FCVS", what := "efetivar pagamento a partir de novações firmadas após 28/02/2002", when := "após 28 de fevereiro de 2002", quote := "A efetivação do pagamento previsto neste artigo" }] },
@@ -588,8 +588,8 @@ noncomputable def c_mp_2181_45_2001_52 : Coverage :=
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 52, "53", "p4/II", some 5⟩, rules := [{ kind := .procedure, who := "CEF", what := "exigir forma de pagamento mensal", quote := "forma de pagamento: mensal" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 52, "53", "p4/III", some 6⟩, rules := [{ kind := .effect, who := "parcelamento", what := "atualização financeira pela taxa SELIC", quote := "atualização financeira: com base na Taxa" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 52, "53", "p4/IV", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 52, "53", "p4/IV/a", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 52, "53", "p4/IV/b", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 52, "53", "p4/IV/a", some 8⟩, rules := [{ kind := .duty, who := "instituições financeiras estaduais, municipais ou distritais", what := "vincular caução de cotas do art. 159 da Constituição", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 171, "159", "", none⟩], quote := "mediante caução de parcelas das cotas" }] },
+      { loc := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 52, "53", "p4/IV/b", some 9⟩, rules := [{ kind := .duty, who := "demais instituições financeiras do SFH", what := "vincular fiança bancária de banco de primeira linha", quote := "fiança bancária, concedida por banco" }] }] }
 
 noncomputable def c_mp_2181_45_2001_53 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 427, "mp-2181-45-2001", some 53, "54", "", none⟩, lo := 0, hi := 0,

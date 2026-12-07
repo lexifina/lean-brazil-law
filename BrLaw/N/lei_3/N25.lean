@@ -115,9 +115,11 @@ noncomputable def c_lei_3857_1960_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 874, "lei-3857-1960", some 56, "57", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 874, "lei-3857-1960", some 56, "57", "", none⟩, rules := [{ kind := .penalty, who := "empregador", what := "pagar multa por oposição à fiscalização", amt := "Cr$ 10.000,00", quote := "passível de multa de Cr$" },
-        { kind := .penalty, who := "empregador", what := "pagar multa por oposição à fiscalização", amt := "Cr$ 10.000,00", quote := "constitui infração grave, passível de multa" }] },
+        { kind := .penalty, who := "empregador", what := "pagar multa por oposição à fiscalização", amt := "Cr$ 10.000,00", quote := "constitui infração grave, passível de multa" },
+        { kind := .penalty, who := "empregador", what := "pagar multa por oposição à fiscalização", amt := "Cr$ 10.000,00", quote := "passível de multa de Cr$ 10.000,00" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 874, "lei-3857-1960", some 56, "57", "pu", some 0⟩, rules := [{ kind := .penalty, who := "autoridade competente", what := "interditar estabelecimento ou suspender atividade", cond := ["habitual infração dos preceitos"], quote := "determinada a interdição do estabelecimento" },
-        { kind := .penalty, who := "autoridade competente", what := "agravar penalidade com interdição ou suspensão", cond := ["habitual infração dos preceitos"], quote := "No caso de habitual infração dos" }] }] }
+        { kind := .penalty, who := "autoridade competente", what := "agravar penalidade com interdição ou suspensão", cond := ["habitual infração dos preceitos"], quote := "No caso de habitual infração dos" },
+        { kind := .penalty, who := "autoridade competente", what := "agravar penalidade, interditar estabelecimento ou suspender atividade por infração habitual", quote := "No caso de habitual infração dos" }] }] }
 
 noncomputable def c_lei_3857_1960_57 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 874, "lei-3857-1960", some 57, "57", "", none⟩, lo := 0, hi := 1,

@@ -101,7 +101,7 @@ noncomputable def c_lei_11344_2006_41 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "p1/I", some 3⟩, rules := [{ kind := .effect, who := "DENASUS", what := "até 20 pontos atribuídos por avaliação de desempenho individual", amt := "até 20 pontos", quote := "até 20 (vinte) pontos percentuais" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "p1/II", some 4⟩, rules := [{ kind := .effect, who := "DENASUS", what := "até 80 pontos atribuídos por resultado institucional do DENASUS", amt := "até 80 pontos", quote := "até 80 (oitenta) pontos percentuais" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "p2", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "p2", some 5⟩, rules := [{ kind := .effect, who := "GDASUS", what := "calcular multiplicando pontos somados pelo valor unitário", quote := "calculado multiplicando-se o somatório dos pontos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "p3", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "p3/I", some 7⟩, rules := [{ kind := .effect, who := "DENASUS", what := "retribuição financeira corresponderá ao percentual do inciso II do caput", cond := ["avaliações abaixo do percentual mínimo"], refs := [⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "II", some 1⟩], quote := "avaliações abaixo do percentual mínimo estabelecido" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 41, "32", "p3/II", some 8⟩, rules := [{ kind := .effect, who := "DENASUS", what := "pagamento integral da parcela institucional", cond := ["avaliações iguais ou superiores ao máximo definido"], quote := "resultarão no pagamento integral da parcela" }] },
@@ -743,7 +743,7 @@ noncomputable def c_lei_11350_2006_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 19, "9-H", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 19, "9-H", "", none⟩, rules := [{ kind := .duty, who := "ente federativo", what := "fornecer ou custear locomoção necessária ao exercício das atividades", quote := "Compete ao ente federativo ao qual" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 19, "9-H", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 19, "9-H", "pu", some 0⟩, rules := [{ kind := .permission, who := "ente federativo", what := "conceder indenização de transporte por locomoção própria", cond := ["agente fizer a opção", "serviços atestados pela chefia imediata"], refs := [⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 19, "9-H", "", none⟩], quote := "poder-se-á conceder indenização de transporte" }] }] }
 
 noncomputable def c_lei_11350_2006_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 20, "10", "", none⟩, lo := 0, hi := 5,
@@ -759,7 +759,7 @@ noncomputable def c_lei_11350_2006_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 21, "11", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 21, "11", "", none⟩, rules := [{ kind := .establishment, who := "Quadro Suplementar de Combate às Endemias", what := "quadro suplementar no pessoal da FUNASA para combate a endemias", quote := "Fica criado, no Quadro de Pessoal" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 21, "11", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 21, "11", "pu", some 0⟩, rules := [{ kind := .effect, who := "Quadro Suplementar de Combate às Endemias", what := "aplicar Lei 9.962/2000 e quarenta horas semanais", refs := [⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 21, "11", "", none⟩], quote := "aplica-se, no que couber, além do" }] }] }
 
 noncomputable def c_lei_11350_2006_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 350, "lei-11350-2006", some 22, "12", "", none⟩, lo := 0, hi := 2,
@@ -852,7 +852,7 @@ noncomputable def c_lei_11352_2006_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 352, "lei-11352-2006", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 352, "lei-11352-2006", some 4, "5", "", none⟩, rules := [{ kind := .procedure, who := "novas UNED e novos campi", what := "implantar e prover cargos gradativamente conforme instalações e recursos", quote := "ocorrerá gradativamente, dependendo da existência" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 352, "lei-11352-2006", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 352, "lei-11352-2006", some 4, "5", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Ministério da Educação", what := "prover cargos e funções após portaria de autorização", quote := "providos somente após a expedição" }] }] }
 
 noncomputable def c_lei_11352_2006_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 352, "lei-11352-2006", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -905,7 +905,7 @@ noncomputable def c_lei_11354_2006_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 4, "5", "", none⟩, rules := [{ kind := .power, who := "Ministros da Defesa e do Planejamento", what := "autorizar antecipação de pagamento a portadores de doença grave e idosos", quote := "poderão autorizar a antecipação do" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 4, "5", "pu", some 0⟩, rules := [{ kind := .effect, who := "beneficiário", what := "ter preferência doentes graves sobre idosos e idosos mais velhos", quote := "preferem aos idosos, sendo que, dentre" }] }] }
 
 noncomputable def c_lei_11354_2006_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -916,7 +916,7 @@ noncomputable def c_lei_11354_2006_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 6, "7", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 6, "7", "", none⟩, rules := [{ kind := .permission, who := "beneficiário dos valores", what := "ceder os direitos decorrentes desta Lei", exc := ["existência de interesses de civilmente incapazes"], quote := "poderá ceder os direitos dela decorrentes" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 6, "7", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 6, "7", "pu", some 0⟩, rules := [{ kind := .power, who := "autoridade competente", what := "autorizar desconto em folha das parcelas cedidas", cond := ["cessão a instituição do SFN"], quote := "poderá ser autorizado o desconto na" }] }] }
 
 noncomputable def c_lei_11354_2006_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 354, "lei-11354-2006", some 7, "8", "", none⟩, lo := 0, hi := 2,

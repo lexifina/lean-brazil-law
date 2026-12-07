@@ -299,7 +299,7 @@ noncomputable def c_lei_13445_2017_112 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 445, "lei-13445-2017", some 112, "113", "", none⟩, rules := [{ kind := .effect, who := "taxas e emolumentos consulares", what := "vigorar conforme tabela anexa à Lei", quote := "As taxas e emolumentos consulares são" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 445, "lei-13445-2017", some 112, "113", "p1", some 0⟩, rules := [{ kind := .power, who := "administração pública federal", what := "ajustar taxas e emolumentos consulares por reciprocidade nacional", quote := "poderão ser ajustados pelo órgão competente" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 445, "lei-13445-2017", some 112, "113", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 445, "lei-13445-2017", some 112, "113", "p2/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 445, "lei-13445-2017", some 112, "113", "p2/I", some 2⟩, rules := [{ kind := .exemption, who := "requerente de visto", what := "isenção de emolumentos para vistos diplomáticos, oficiais", quote := "vistos diplomáticos, oficiais e de cortesia" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 445, "lei-13445-2017", some 112, "113", "p2/II", some 3⟩, rules := [{ kind := .exemption, who := "portador de passaporte diplomático", what := "isentar-se de emolumentos consulares mediante reciprocidade diplomática oficial", quote := "mediante reciprocidade de tratamento a titulares" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 445, "lei-13445-2017", some 112, "113", "p3", some 4⟩, rules := [{ kind := .exemption, who := "indivíduo hipossuficiente", what := "isentar-se de taxas e emolumentos consulares migratórios", quote := "Não serão cobrados taxas e emolumentos" }] }] }
 
@@ -420,7 +420,7 @@ noncomputable def c_lei_13448_2017_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 5, "6", "", none⟩, rules := [{ kind := .effect, who := "prorrogação antecipada", what := "ocorre por inclusão de investimentos não previstos", refs := [⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 2, "3", "", none⟩], quote := "ocorrerá por meio da inclusão de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 5, "6", "p1", some 0⟩, rules := [{ kind := .effect, who := "prorrogação antecipada", what := "ocorre apenas se vigência entre 50% e 90%", amt := "50% a 90%", quote := "ocorrerá apenas no contrato de parceria" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 5, "6", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 5, "6", "p2/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 5, "6", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "contratado da concessão rodoviária", what := "executar no mínimo 80% das obras obrigatórias exigíveis", amt := "no mínimo 80%", scope := "concessão rodoviária", quote := "quanto à concessão rodoviária, a execução" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 5, "6", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "contratado da concessão ferroviária", what := "prestar serviço adequado conforme metas de produção e segurança", amt := "5 anos, 3 anos, 4 anos", quote := "prestação de serviço adequado, entendendo-se como" }] }] }
 
 noncomputable def c_lei_13448_2017_6 : Coverage :=
@@ -476,7 +476,7 @@ noncomputable def c_lei_13448_2017_13 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 13, "14", "", none⟩, rules := [{ kind := .effect, who := "relicitação", what := "ocorre por acordo entre partes conforme ato do Executivo", refs := [⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 12, "13", "", none⟩], quote := "ocorrerá por meio de acordo entre" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 13, "14", "p1", some 0⟩, rules := [{ kind := .power, who := "órgão ou entidade competente", what := "avaliar necessidade, pertinência e razoabilidade de instaurar relicitação", quote := "Caberá ao órgão ou à entidade" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 13, "14", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 13, "14", "p2/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 13, "14", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "contratado", what := "apresentar justificativas e elementos técnicos demonstrando conveniência", quote := "das justificativas e dos elementos técnicos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 13, "14", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "contratado", what := "apresentar renúncia ao prazo de correção de falhas", refs := [⟨BrLaw.S.lei_8.cat, 987, "lei-8987-1995", some 42, "38", "p3", some 9⟩], quote := "renúncia ao prazo para corrigir eventuais" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 13, "14", "p2/III", some 4⟩, rules := [{ kind := .duty, who := "contratado", what := "apresentar declaração de adesão irrevogável e irretratável à relicitação", quote := "declaração formal quanto à intenção de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 13, "14", "p2/IV", some 5⟩, rules := [{ kind := .duty, who := "contratado", what := "apresentar renúncia expressa a participar do certame relicitado", refs := [⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 15, "16", "", none⟩], quote := "renúncia expressa quanto à participação no" }] },
@@ -608,7 +608,7 @@ noncomputable def c_lei_13448_2017_30 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "p1", some 0⟩, rules := [{ kind := .permission, who := "partes contratantes", what := "aditar contratos para inclusão de cláusula arbitral", refs := [⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "", none⟩], quote := "poderão ser aditados a fim de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "p2", some 1⟩, rules := [{ kind := .duty, who := "parceiro privado", what := "antecipar custas e despesas do procedimento arbitral", quote := "serão antecipadas pelo parceiro privado e" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "p3", some 2⟩, rules := [{ kind := .procedure, who := "procedimento arbitral", what := "realizar arbitragem no Brasil e em língua portuguesa", quote := "será realizada no Brasil e em" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "p4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "p4", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "p4/I", some 4⟩, rules := [{ kind := .definition, who := "controvérsia sobre direitos patrimoniais disponíveis", what := "recomposição do equilíbrio econômico-financeiro dos contratos", quote := "as questões relacionadas à recomposição do" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "p4/II", some 5⟩, rules := [{ kind := .definition, who := "controvérsia sobre direitos patrimoniais disponíveis", what := "cálculo de indenizações por extinção ou transferência de concessão", quote := "o cálculo de indenizações decorrentes de" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 448, "lei-13448-2017", some 30, "31", "p4/III", some 6⟩, rules := [{ kind := .definition, who := "controvérsia sobre direitos patrimoniais disponíveis", what := "inadimplemento de obrigações contratuais por qualquer parte", quote := "o inadimplemento de obrigações contratuais por" }] },
@@ -781,7 +781,7 @@ noncomputable def c_lei_13452_2017_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 452, "lei-13452-2017", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 452, "lei-13452-2017", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "Lei nº 13.452/2017", what := "dispor sobre unidades de conservação discriminadas nos §§ 1º e 2º", refs := [⟨BrLaw.S.lei_13.cat, 452, "lei-13452-2017", some 0, "1", "p1", some 0⟩], quote := "Esta Lei dispõe sobre as unidades" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 452, "lei-13452-2017", some 0, "1", "p1", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 452, "lei-13452-2017", some 0, "1", "p1", some 0⟩, rules := [{ kind := .amendment, who := "Parque Nacional do Jamanxim", what := "ter limites alterados nos Municípios de Itaituba e Trairão", scope := "Municípios de Itaituba e Trairão", quote := "Ficam alterados os limites do Parque" }] }] }
 
 noncomputable def c_lei_13452_2017_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 452, "lei-13452-2017", some 1, "2", "", none⟩, lo := 0, hi := 4,

@@ -370,7 +370,7 @@ noncomputable def c_lei_14128_2021_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 128, "lei-14128-2021", some 1, "2", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 128, "lei-14128-2021", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 128, "lei-14128-2021", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 128, "lei-14128-2021", some 1, "2", "I", some 0⟩, rules := [{ kind := .right, who := "profissional de saúde", what := "receber compensação financeira por incapacidade permanente decorrente de Covid-19", refs := [⟨BrLaw.S.lei_14.cat, 128, "lei-14128-2021", some 0, "1", "pu/I", some 1⟩], quote := "ao profissional ou trabalhador de saúde" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 128, "lei-14128-2021", some 1, "2", "II", some 1⟩, rules := [{ kind := .right, who := "agente comunitário ou de combate a endemias", what := "receber compensação financeira por incapacidade permanente por Covid-19", quote := "agente comunitário de saúde e de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 128, "lei-14128-2021", some 1, "2", "III", some 2⟩, rules := [{ kind := .right, who := "cônjuge, dependentes ou herdeiros", what := "receber compensação financeira pelo óbito por Covid-19", quote := "ao cônjuge ou companheiro, aos dependentes" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 128, "lei-14128-2021", some 1, "2", "p1", some 3⟩, rules := [{ kind := .effect, who := "Covid-19", what := "presumir-se como causa de incapacidade ou óbito", cond := ["mantido nexo temporal"], quote := "Presume-se a Covid-19 como causa" }] },
@@ -583,7 +583,7 @@ noncomputable def c_lei_14129_2021_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 129, "lei-14129-2021", some 19, "20", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 129, "lei-14129-2021", some 19, "20", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 129, "lei-14129-2021", some 19, "20", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 129, "lei-14129-2021", some 19, "20", "I", some 0⟩, rules := [{ kind := .duty, who := "ente federativo", what := "conter ferramenta de solicitação e acompanhamento nas plataformas", quote := "ferramenta digital de solicitação de atendimento" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 129, "lei-14129-2021", some 19, "20", "II", some 1⟩, rules := [{ kind := .duty, who := "Plataformas de Governo Digital", what := "conter painel de monitoramento do desempenho", quote := "painel de monitoramento do desempenho dos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 129, "lei-14129-2021", some 19, "20", "p1", some 2⟩, rules := [{ kind := .duty, who := "Plataformas de Governo Digital", what := "ser acessadas por canal digital único oficial", quote := "As Plataformas de Governo Digital deverão" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 129, "lei-14129-2021", some 19, "20", "p2", some 3⟩, rules := [{ kind := .duty, who := "Plataformas de Governo Digital", what := "observar padrões de interoperabilidade e integração dados", refs := [⟨BrLaw.S.lei_14.cat, 129, "lei-14129-2021", some 19, "20", "", none⟩], quote := "As funcionalidades de que trata o" }] }] }

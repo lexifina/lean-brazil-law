@@ -10,9 +10,9 @@ noncomputable def c_lei_593_1948_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 6, "7", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 6, "7", "", none⟩, rules := [{ kind := .right, who := "segurados", what := "aposentadoria por invalidez com 70% de salário", amt := "70%", quote := "assegurada aposentadoria por invalidez, com" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 6, "7", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 6, "7", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 6, "7", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 6, "7", "p1", some 0⟩, rules := [{ kind := .effect, who := "benefício de aposentadoria por invalidez", what := "ter período de carência de doze meses", quote := "O período de carência, para concessão" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 6, "7", "p2", some 1⟩, rules := [{ kind := .duty, who := "empregador e Caixa de Aposentadoria", what := "ser aproveitado em função compatível e pagar eventual diferença", cond := ["invalidez não for definitiva ou recuperar capacidade"], quote := "deverão ser aproveitados em função compatível" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 6, "7", "p3", some 2⟩, rules := [{ kind := .effect, who := "diferença de vencimentos", what := "computar aumentos atribuídos ao cargo em que se aposentara", quote := "aumentos de vencimentos que tiverem sido" }] }] }
 
 noncomputable def c_lei_593_1948_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 7, "8", "", none⟩, lo := 0, hi := 3,
@@ -26,7 +26,7 @@ noncomputable def c_lei_593_1948_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 8, "9", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 8, "9", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 8, "9", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 8, "9", "a", some 0⟩, rules := [{ kind := .effect, who := "Caixas de Aposentadoria e Pensões", what := "receita inclui contribuição mensal de 6% a 9% dos salários", amt := "6% a 9%", quote := "contribuição mensal de 6% (seis por" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 8, "9", "b", some 1⟩, rules := [{ kind := .duty, who := "empresa", what := "contribuição mensal não inferior à dos empregados", quote := "contribuição mensal da emprêsa, não" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 8, "9", "c", some 2⟩, rules := [{ kind := .duty, who := "público", what := "contribuição de 4% a 10% sobre tarifas e contas", amt := "4% a 10%", quote := "contribuição do público, de 4%" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1159, "lei-593-1948", some 8, "9", "d", some 3⟩, rules := [{ kind := .effect, who := "Caixas de Aposentadoria e Pensões", what := "integração das receitas do art. 8º do Decreto 20.465/1931", quote := "demais receitas a que se referem" }] },
@@ -202,7 +202,9 @@ noncomputable def c_lei_605_1949_7 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 7, "8", "", none⟩, rules := [{ kind := .prohibition, who := "empregador", what := "trabalho em dias feriados civis e religiosos", exc := ["serviço imposto por exigências técnicas das empresas"], refs := [⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 5, "6", "", none⟩, ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 6, "7", "", none⟩], quote := "é vedado o trabalho em dias feriados" },
         { kind := .prohibition, who := "empregador", what := "exigir trabalho em feriados", exc := ["imposto por exigências técnicas"], refs := [⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 5, "6", "", none⟩, ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 6, "7", "", none⟩], quote := "é vedado o trabalho em dias" },
-        { kind := .prohibition, who := "empregador", what := "exigir trabalho em dias feriados civis e religiosos", exc := ["execução for imposta por exigências técnicas"], refs := [⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 5, "6", "", none⟩, ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 6, "7", "", none⟩], quote := "é vedado o trabalho em dias feriados" }] }] }
+        { kind := .prohibition, who := "empregador", what := "exigir trabalho em dias feriados civis e religiosos", exc := ["execução for imposta por exigências técnicas"], refs := [⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 5, "6", "", none⟩, ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 6, "7", "", none⟩], quote := "é vedado o trabalho em dias feriados" },
+        { kind := .prohibition, who := "empregador", what := "exigir trabalho em dias feriados civis e religiosos", exc := ["execução imposta por exigências técnicas das empresas"], refs := [⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 5, "6", "", none⟩, ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 6, "7", "", none⟩], quote := "é vedado o trabalho em dias feriados" },
+        { kind := .right, who := "empregado", what := "receber remuneração respectiva nos feriados civis e religiosos", refs := [⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 5, "6", "", none⟩, ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 6, "7", "", none⟩], quote := "garantida, entretanto, aos empregados a remuneração" }] }] }
 
 noncomputable def c_lei_605_1949_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 8, "8", "", none⟩, lo := 0, hi := 0,
@@ -214,7 +216,8 @@ noncomputable def c_lei_605_1949_9 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 9, "9", "", none⟩, rules := [{ kind := .effect, who := "remuneração em feriados", what := "paga em dobro por serviço exigido tecnicamente", exc := ["empregador determinar outro dia de folga"], quote := "a remuneração será paga em dobro" },
         { kind := .duty, who := "empregador", what := "pagar remuneração em dobro nos feriados", exc := ["determinar outro dia de folga"], quote := "a remuneração será paga em dobro" },
-        { kind := .duty, who := "empregador", what := "pagar remuneração em dobro nos feriados trabalhados", exc := ["determinar outro dia de folga"], quote := "a remuneração será paga em dobro" }] }] }
+        { kind := .duty, who := "empregador", what := "pagar remuneração em dobro nos feriados trabalhados", exc := ["determinar outro dia de folga"], quote := "a remuneração será paga em dobro" },
+        { kind := .right, who := "empregado", what := "receber remuneração em dobro nos feriados civis e religiosos", cond := ["trabalho não suspenso por exigências técnicas"], exc := ["empregador determinar outro dia de folga"], quote := "a remuneração será paga em dobro" }] }] }
 
 noncomputable def c_lei_605_1949_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 10, "9", "", none⟩, lo := 0, hi := 0,
@@ -226,10 +229,12 @@ noncomputable def c_lei_605_1949_11 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 11, "10", "", none⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "considerar exigências econômicas e peculiaridades locais na verificação", quote := "Na verificação das exigências técnicas a que" },
         { kind := .procedure, who := "aplicador da lei", what := "considerar exigências econômicas e peculiaridades locais", quote := "ter-se-ão em vista as de ordem" },
-        { kind := .procedure, who := "autoridade competente", what := "ter em vista exigências econômicas e peculiaridades locais", quote := "Na verificação das exigências técnicas" }] },
+        { kind := .procedure, who := "autoridade competente", what := "ter em vista exigências econômicas e peculiaridades locais", quote := "Na verificação das exigências técnicas" },
+        { kind := .procedure, who := "aplicador", what := "considerar exigências econômicas e peculiaridades locais na verificação técnica", quote := "Na verificação das exigências técnicas" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 11, "10", "pu", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "regulamentar e definir exigências técnicas e empresas sujeitas", quote := "O Poder Executivo, em decreto especial ou" },
         { kind := .power, who := "Poder Executivo", what := "definir exigências e especificar empresas sujeitas", quote := "definirá as mesmas exigências e especificará" },
-        { kind := .power, who := "Poder Executivo", what := "definir exigências técnicas e especificar empresas sujeitas", quote := "O Poder Executivo, em decreto especial" }] }] }
+        { kind := .power, who := "Poder Executivo", what := "definir exigências técnicas e especificar empresas sujeitas", quote := "O Poder Executivo, em decreto especial" },
+        { kind := .power, who := "Poder Executivo", what := "definir exigências técnicas e especificar empresas sujeitas em decreto", quote := "O Poder Executivo, em decreto especial" }] }] }
 
 noncomputable def c_lei_605_1949_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 1171, "lei-605-1949", some 12, "10", "", none⟩, lo := 0, hi := 1,
@@ -406,7 +411,7 @@ noncomputable def c_lei_641_1949_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 1213, "lei-641-1949", some 3, "4", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_0.cat, 1213, "lei-641-1949", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1213, "lei-641-1949", some 3, "4", "1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1213, "lei-641-1949", some 3, "4", "1", some 0⟩, rules := [{ kind := .prohibition, who := "agente de importação ou representante", what := "cobrar percentagem superior a 3% sôbre o custo total C.I.F.", amt := "3%", quote := "3% (três por cento) para os agentes" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1213, "lei-641-1949", some 3, "4", "4", some 3⟩, rules := [{ kind := .prohibition, who := "firma revendedora", what := "cobrar percentagem superior a dez por cento", amt := "10%", quote := "10% (dez por cento) para as firmas" }] }] }
 
 noncomputable def c_lei_641_1949_4 : Coverage :=
@@ -700,25 +705,41 @@ noncomputable def c_lei_771_1949_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "b", some 1⟩, rules := [{ kind := .definition, who := "objeto do contrato", what := "abranger construção do trecho Blumenau-Itajaí", quote := "construção do trecho Blumenau-ltajaí" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "c", some 2⟩, rules := [{ kind := .definition, who := "objeto do contrato", what := "abranger construção do trecho Barra do Trombudo", quote := "construção do trecho Barra do Trombudo" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "d", some 3⟩, rules := [{ kind := .definition, who := "objeto do contrato", what := "abranger construção de ramal para a cidade de Brusque", quote := "construção de um ramal para a" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu", some 4⟩, rules := [{ kind := .duty, who := "arrendatário", what := "propor e executar obras para aparelhamento da Estrada", quote := "O arrendatário proporá e executará" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/a", some 5⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "retificar trecho da linha tronco Blumenau a Subida", quote := "retificação do trecbo da linha tronco" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/b", some 6⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "colocar no verdadeiro traçado trecho Subida e Riachuelo", quote := "colocação, no verdadeiro traçado, de" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/c", some 7⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "construir oficinas inclusive com aquisição de terreno", quote := "construção das oficinas, inclusive aquisição" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/d", some 8⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "reformar lastramento existente com pedra britada", quote := "reforma do lastramento existente, com" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/e", some 9⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "eletrificar trechos Blumenau a Barra do Trombudo e Itajaí", quote := "eletrificação dos trechos Blumenau a" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/f", some 10⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "construir casas, restaurantes, ambulatórios e dormitórios", quote := "construção de casas, restaurantes e ambulatórios" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/g", some 11⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "adquirir material rodante, de tração e máquinas", quote := "aquisição de material rodante e de" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/h", some 12⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "reforçar pontes", quote := "refôrço de pontes" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/i", some 13⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "cadastrar linhas", quote := "cadastro das linhas" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/j", some 14⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "instalar abrigos de carros, armazéns e escritórios centrais", quote := "instalações necessárias para abrigos de" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu", some 4⟩, rules := [{ kind := .duty, who := "arrendatário", what := "propor e executar obras para aparelhamento da Estrada", quote := "O arrendatário proporá e executará" },
+        { kind := .effect, who := "prolongamentos e ramais", what := "incorporam-se à Estrada e ao arrendamento", when := "concluídos", quote := "Concluídos os prolongamentos e ramais" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/a", some 5⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "retificar trecho da linha tronco Blumenau a Subida", quote := "retificação do trecbo da linha tronco" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar retificação do trecho indicado", quote := "retificação do trecbo da linha tronco" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/b", some 6⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "colocar no verdadeiro traçado trecho Subida e Riachuelo", quote := "colocação, no verdadeiro traçado, de" },
+        { kind := .duty, who := "arrendatário", what := "colocar no verdadeiro traçado pequenas seções indicadas", quote := "colocação, no verdadeiro traçado, de pequenas" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/c", some 7⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "construir oficinas inclusive com aquisição de terreno", quote := "construção das oficinas, inclusive aquisição" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar construção das oficinas", quote := "construção das oficinas, inclusive aquisição" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/d", some 8⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "reformar lastramento existente com pedra britada", quote := "reforma do lastramento existente, com" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar reforma do lastramento existente", quote := "reforma do lastramento existente, com pedra" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/e", some 9⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "eletrificar trechos Blumenau a Barra do Trombudo e Itajaí", quote := "eletrificação dos trechos Blumenau a" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar eletrificação dos trechos indicados", quote := "eletrificação dos trechos Blumenau a Barra" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/f", some 10⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "construir casas, restaurantes, ambulatórios e dormitórios", quote := "construção de casas, restaurantes e ambulatórios" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar construções destinadas aos operários", quote := "construção de casas, restaurantes e ambulatórios" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/g", some 11⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "adquirir material rodante, de tração e máquinas", quote := "aquisição de material rodante e de" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar aquisição de material e máquinas", quote := "aquisição de material rodante e de" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/h", some 12⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "reforçar pontes", quote := "refôrço de pontes" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar refôrço de pontes", quote := "refôrço de pontes" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/i", some 13⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "cadastrar linhas", quote := "cadastro das linhas" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar cadastro das linhas", quote := "cadastro das linhas" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/j", some 14⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "instalar abrigos de carros, armazéns e escritórios centrais", quote := "instalações necessárias para abrigos de" },
+        { kind := .duty, who := "arrendatário", what := "propor e executar instalações para abrigos e escritórios", quote := "instalações necessárias para abrigos de carros" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/l", some 15⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "substituir trilhos de 19 kg por 32 ou 37 kg", quote := "trilhos novos de 32 kg." }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu/m", some 16⟩, rules := [{ kind := .purpose, who := "arrendatário", what := "manter horto florestal para abastecer a Estrada", quote := "um horto florestal, para abastecimento" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "pu", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p1", some 18⟩, rules := [{ kind := .effect, who := "despesas autorizadas pela União", what := "serem levadas à conta de capital do arrendatário", quote := "Serão também levados à conta de" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p2", some 19⟩, rules := [{ kind := .duty, who := "União", what := "indenizar arrendatário de capital reconhecido em dois exercícios", amt := "Cr$ 6.000.000,00", quote := "A indenização ao Arrendatário das" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p3", some 20⟩, rules := [{ kind := .duty, who := "União", what := "incluir prestações indenizatórias nas leis orçamentárias seguintes", quote := "As prestações a que se refere" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4", some 21⟩, rules := [{ kind := .effect, who := "importâncias despendidas pela União", what := "serem lançadas à conta de Capital da União", quote := "Quando o financiamento das obras de" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p5", some 22⟩, rules := [{ kind := .establishment, who := "Fundo de Melhoramentos e de Renovação Patrimonial", what := "constituir fundos com taxas ordinárias sobre tarifas", quote := "O Fundo de Melhoramentos e o" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p1", some 18⟩, rules := [{ kind := .effect, who := "despesas autorizadas pela União", what := "serem levadas à conta de capital do arrendatário", quote := "Serão também levados à conta de" },
+        { kind := .effect, who := "despesas com novos bens", what := "levam-se à conta de capital do arrendatário", cond := ["autorizadas pela União"], quote := "Serão também levados à conta" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p2", some 19⟩, rules := [{ kind := .duty, who := "União", what := "indenizar arrendatário de capital reconhecido em dois exercícios", amt := "Cr$ 6.000.000,00", quote := "A indenização ao Arrendatário das" },
+        { kind := .duty, who := "União", what := "indenizar parcelas de capital em tomada de contas", cond := ["atingir Cr$ 6.000.000,00"], amt := "Cr$ 6.000.000,00", quote := "A indenização ao Arrendatário das parcelas" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p3", some 20⟩, rules := [{ kind := .duty, who := "União", what := "incluir prestações indenizatórias nas leis orçamentárias seguintes", quote := "As prestações a que se refere" },
+        { kind := .duty, who := "União", what := "incluir prestações indenizatórias nas leis orçamentárias seguintes", quote := "As prestações a que se refere" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4", some 21⟩, rules := [{ kind := .effect, who := "importâncias despendidas pela União", what := "serem lançadas à conta de Capital da União", quote := "Quando o financiamento das obras de" },
+        { kind := .effect, who := "importâncias despendidas pelo Governo Federal", what := "lançam-se à conta de Capital da União", quote := "Quando o financiamento das obras de construção" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p5", some 22⟩, rules := [{ kind := .establishment, who := "Fundo de Melhoramentos e de Renovação Patrimonial", what := "constituir fundos com taxas ordinárias sobre tarifas", quote := "O Fundo de Melhoramentos e o" },
+        { kind := .establishment, who := "Fundo de Melhoramentos e de Renovação", what := "constituídos por taxas ordinárias sôbre tarifas", quote := "O Fundo de Melhoramentos e o" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p1", some 23⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p2", some 24⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p3", some 25⟩, rules := [], read := false },
@@ -727,10 +748,12 @@ noncomputable def c_lei_771_1949_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p3", some 28⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4", some 29⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p5", some 30⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p6", some 31⟩, rules := [{ kind := .duty, who := "parte contratante", what := "responder pelo prejuízo tarifário unilateral verificado em contas", quote := "Se uma das partes contratantes se" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p6", some 31⟩, rules := [{ kind := .duty, who := "parte contratante", what := "responder pelo prejuízo tarifário unilateral verificado em contas", quote := "Se uma das partes contratantes se" },
+        { kind := .effect, who := "contratante recalcitrante em alteração tarifária", what := "responde pelo prejuízo da renda apurado", quote := "Se uma das partes contratantes se" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p6/a", some 32⟩, rules := [{ kind := .effect, who := "prejuízo tarifário", what := "ser a diferença entre renda percebida e tarifa rejeitada", quote := "no caso de recusa do aumento" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p6/b", some 33⟩, rules := [{ kind := .effect, who := "prejuízo tarifário", what := "ser a diferença entre renda percebida e tarifa anterior", quote := "no caso de redução, o prejuízo" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p7", some 34⟩, rules := [{ kind := .effect, who := "prejuízo apurado", what := "ser deduzido da renda líquida da parte responsável", quote := "Em ambos os casos, o prejuízo" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p7", some 34⟩, rules := [{ kind := .effect, who := "prejuízo apurado", what := "ser deduzido da renda líquida da parte responsável", quote := "Em ambos os casos, o prejuízo" },
+        { kind := .effect, who := "montante do prejuízo tarifário apurado", what := "deduz-se da renda líquida da parte responsável", quote := "Em ambos os casos, o prejuízo" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p7/a", some 35⟩, rules := [{ kind := .duty, who := "arrendatário", what := "transportar gratuitamente pessoal administrativo ou fiscal e materiais", quote := "o pessoal administrativo ou fiscal da" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p7/b", some 36⟩, rules := [{ kind := .duty, who := "arrendatário", what := "transportar gratuitamente colonos imigrantes, bagagens e ferramentas", quote := "mediante requisição das autoridades competentes," }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p7/c", some 37⟩, rules := [{ kind := .duty, who := "arrendatário", what := "transportar gratuitamente sementes, adubos, mudas e animais reprodutores", quote := "mediante requisição das autoridades competentes, sementes," }] },
@@ -759,10 +782,10 @@ noncomputable def c_lei_771_1949_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p2", some 60⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p3", some 61⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4", some 62⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4/a", some 63⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4/b", some 64⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4/c", some 65⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4/d", some 66⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4/a", some 63⟩, rules := [{ kind := .effect, who := "avaliação de serviços e obras", what := "realiza-se por tabela de preços unitários vigentes", quote := "por uma tabela de preços unitários" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4/b", some 64⟩, rules := [{ kind := .effect, who := "avaliação de serviços e obras", what := "realiza-se por preços previamente ajustados e aprovados", quote := "por preços unitários prèviamente ajustados" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4/c", some 65⟩, rules := [{ kind := .effect, who := "avaliação de serviços e obras", what := "realiza-se por preço global conforme orçamento aprovado", quote := "por preço global obra, de acôrdo" }] },
+      { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p4/d", some 66⟩, rules := [{ kind := .effect, who := "avaliação de serviços e obras", what := "realiza-se por apropriação das despesas efetivas", quote := "por apropriações das despesas efetivamente" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p1", some 67⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p2", some 68⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_0.cat, 1353, "lei-771-1949", some 1, "2", "p3", some 69⟩, rules := [], read := false },

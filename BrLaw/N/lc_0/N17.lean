@@ -194,7 +194,7 @@ noncomputable def c_lc_141_2012_21 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 21, "22", "", none⟩, rules := [{ kind := .prohibition, who := "qualquer autoridade", what := "exigir restrição à entrega regular e automática desses recursos", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 221, "198", "p3/II", some 11⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 183, "167", "X", some 9⟩, ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 25, "25", "", none⟩], quote := "É vedada a exigência de restrição" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 21, "22", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 21, "22", "pu/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 21, "22", "pu/I", some 1⟩, rules := [{ kind := .power, who := "União e Estados", what := "condicionar entrega dos recursos a Fundo e Conselho de Saúde", quote := "à instituição e ao funcionamento" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 21, "22", "pu/II", some 2⟩, rules := [{ kind := .power, who := "União e Estados", what := "condicionar entrega de recursos à elaboração do Plano de Saúde", quote := "à elaboração do Plano de Saúde" }] }] }
 
 noncomputable def c_lc_141_2012_22 : Coverage :=
@@ -213,7 +213,7 @@ noncomputable def c_lc_141_2012_23 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 23, "24", "p2", some 3⟩, rules := [{ kind := .duty, who := "entes da Federação", what := "aplicar disponibilidade em saúde até término do exercício seguinte", when := "até término do exercício seguinte", quote := "deverá ser efetivamente aplicada em ações" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 23, "24", "p3", some 4⟩, rules := [{ kind := .effect, who := "apuração dos percentuais mínimos", what := "considerar amortização e encargos de operações de crédito desde 2000", scope := "Estados, Distrito Federal e Municípios", quote := "serão consideradas para fins de apuração" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 23, "24", "p4", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 23, "24", "p4/I", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 23, "24", "p4/I", some 6⟩, rules := [{ kind := .exemption, who := "despesas com operações de crédito", what := "não se consideram para fins de apuração", scope := "União, Estados, DF e Municípios", refs := [⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 5, "6", "", none⟩, ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 6, "7", "", none⟩], quote := "na União, nos Estados, no Distrito" }] }] }
 
 noncomputable def c_lc_141_2012_24 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 140, "lc-141-2012", some 24, "25", "", none⟩, lo := 0, hi := 1,

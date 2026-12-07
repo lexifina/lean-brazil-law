@@ -96,7 +96,8 @@ noncomputable def c_dl_5452_1943_833 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 833, "639", "", none⟩, rules := [{ kind := .effect, who := "depósito recursal", what := "converter-se em pagamento se não provido recurso", quote := "Não sendo provido o recurso, o" },
         { kind := .effect, who := "depósito recursal", what := "converter-se em pagamento se não provido o recurso", exc := ["provido o recurso"], quote := "o depósito se converterá em pagamento" },
-        { kind := .effect, who := "depósito recursal", what := "converter-se em pagamento caso recurso não seja provido", cond := ["não sendo provido o recurso"], quote := "o depósito se converterá em pagamento" }] }] }
+        { kind := .effect, who := "depósito recursal", what := "converter-se em pagamento caso recurso não seja provido", cond := ["não sendo provido o recurso"], quote := "o depósito se converterá em pagamento" },
+        { kind := .effect, who := "depósito", what := "converter-se em pagamento", cond := ["recurso não for provido"], quote := "o depósito se converterá em pagamento" }] }] }
 
 noncomputable def c_dl_5452_1943_834 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 834, "639", "", none⟩, lo := 0, hi := 0,
@@ -108,7 +109,8 @@ noncomputable def c_dl_5452_1943_835 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 835, "640", "", none⟩, rules := [{ kind := .permission, who := "Delegacias Regionais do Trabalho", what := "promover cobrança amigável antes da cobrança executiva", quote := "É facultado às Delegacias Regionais do" },
         { kind := .permission, who := "Delegacias Regionais do Trabalho", what := "promover cobrança amigável de multas antes da execução", quote := "facultado às Delegacias Regionais do Trabalho" },
-        { kind := .permission, who := "Delegacia Regional do Trabalho", what := "promover cobrança amigável de multas antes da execução", quote := "É facultado às Delegacias Regionais do" }] }] }
+        { kind := .permission, who := "Delegacia Regional do Trabalho", what := "promover cobrança amigável de multas antes da execução", quote := "É facultado às Delegacias Regionais do" },
+        { kind := .permission, who := "Delegacias Regionais do Trabalho", what := "promover cobrança amigável de multas", when := "antes de cobrança executiva", quote := "É facultado às Delegacias Regionais do" }] }] }
 
 noncomputable def c_dl_5452_1943_836 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 836, "640", "", none⟩, lo := 0, hi := 0,
@@ -719,10 +721,12 @@ noncomputable def c_dl_5452_1943_927 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 927, "726", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 927, "726", "a", some 0⟩, rules := [{ kind := .penalty, who := "representante dos empregadores", what := "pagar multa pecuniária e sofrer suspensão eleitoral sindical", cond := ["recusar função de vogal sem escusa válida"], amt := "Cr$ 100,00 a Cr$ 1.000,00; 2 a 5 anos", quote := "sendo representante de empregadores, multa de" },
         { kind := .penalty, who := "representante de empregadores", what := "pagar multa e sofrer suspensão do direito de representação", cond := ["recusar função de vogal sem justificativa"], amt := "Cr$ 100,00 a Cr$ 1.000,00", quote := "multa de Cr$ 100,00 (cem" },
-        { kind := .penalty, who := "representante de empregadores", what := "pagar multa e sofrer suspensão do direito de representação", amt := "Cr$ 100,00 a Cr$ 1.000,00", quote := "multa de Cr$ 100,00 (cem" }] },
+        { kind := .penalty, who := "representante de empregadores", what := "pagar multa e sofrer suspensão do direito de representação", amt := "Cr$ 100,00 a Cr$ 1.000,00", quote := "multa de Cr$ 100,00 (cem" },
+        { kind := .penalty, who := "representante de empregadores", what := "pagar multa e ter direito de representação suspenso", cond := ["recusar função de vogal sem motivo justificado"], amt := "Cr$ 100,00 a Cr$ 1.000,00; 2 a 5 anos", quote := "multa de Cr$ 100,00 (cem" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 927, "726", "b", some 1⟩, rules := [{ kind := .penalty, who := "representante dos empregados", what := "pagar multa pecuniária e sofrer suspensão do direito de representação", cond := ["recusar função de vogal sem motivo plausível"], amt := "Cr$ 100,00; 2 a 5 anos", quote := "sendo representante de empregados, multa de" },
         { kind := .penalty, who := "representante de empregados", what := "pagar multa e sofrer suspensão do direito de representação", cond := ["recusar função de vogal sem justificativa"], amt := "Cr$ 100,00", quote := "multa de Cr$ 100,00 (cem cruzeiros) e suspensão" },
-        { kind := .penalty, who := "representante de empregados", what := "pagar multa e sofrer suspensão do direito de representação", amt := "Cr$ 100,00", quote := "multa de Cr$ 100,00 (cem cruzeiros)" }] }] }
+        { kind := .penalty, who := "representante de empregados", what := "pagar multa e sofrer suspensão do direito de representação", amt := "Cr$ 100,00", quote := "multa de Cr$ 100,00 (cem cruzeiros)" },
+        { kind := .penalty, who := "representante de empregados", what := "pagar multa e ter direito de representação suspenso", cond := ["recusar função de vogal sem motivo justificado"], amt := "Cr$ 100,00; 2 a 5 anos", quote := "multa de Cr$ 100,00 (cem cruzeiros)" }] }] }
 
 noncomputable def c_dl_5452_1943_928 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 928, "726", "", none⟩, lo := 0, hi := 2,
@@ -736,10 +740,12 @@ noncomputable def c_dl_5452_1943_929 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 929, "727", "", none⟩, rules := [{ kind := .penalty, who := "vogal faltoso", what := "perder o cargo e sofrer penas do artigo anterior", cond := ["faltar a 3 reuniões consecutivas sem motivo"], quote := "perderão o cargo, além de incorrerem" },
         { kind := .penalty, who := "vogais de JCJ ou TRT", what := "perder o cargo e incorrer em multas por faltas consecutivas", cond := ["faltarem a 3 reuniões consecutivas injustificadamente"], quote := "perderão o cargo, além de incorrerem" },
-        { kind := .penalty, who := "vogal faltoso sem motivo justificado", what := "perder cargo e incorrer nas penas do art. 726", quote := "perderão o cargo, além de incorrerem" }] },
+        { kind := .penalty, who := "vogal faltoso sem motivo justificado", what := "perder cargo e incorrer nas penas do art. 726", quote := "perderão o cargo, além de incorrerem" },
+        { kind := .penalty, who := "vogais de JCJ ou TRT", what := "perder o cargo e sofrer penas do art. 726", cond := ["faltarem a 3 reuniões consecutivas injustificadamente"], quote := "perderão o cargo, além de incorrerem" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 929, "727", "pu", some 0⟩, rules := [{ kind := .penalty, who := "presidente faltoso", what := "perder o cargo e vencimentos dos dias faltados", cond := ["faltar a audiências ou sessões consecutivas"], quote := "perda do cargo, além da perda" },
         { kind := .penalty, who := "presidente de órgão", what := "perder o cargo e vencimentos por faltas consecutivas injustificadas", cond := ["faltar a sessões consecutivas sem justificativa"], quote := "pena de perda do cargo, além" },
-        { kind := .penalty, who := "presidente faltoso", what := "perder cargo e vencimentos dos dias de falta", quote := "incorrerá ele na pena de perda" }] }] }
+        { kind := .penalty, who := "presidente faltoso", what := "perder cargo e vencimentos dos dias de falta", quote := "incorrerá ele na pena de perda" },
+        { kind := .penalty, who := "presidente", what := "perder cargo e vencimentos dos dias faltados", cond := ["faltar consecutivamente sem motivo justificado"], quote := "incorrerá ele na pena de perda" }] }] }
 
 noncomputable def c_dl_5452_1943_930 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 930, "727", "", none⟩, lo := 0, hi := 1,
@@ -783,7 +789,7 @@ noncomputable def c_dl_5452_1943_937 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 937, "734", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 937, "734", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 937, "734", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 937, "734", "a", some 0⟩, rules := [{ kind := .power, who := "Ministro do Trabalho", what := "rever ex officio ou a requerimento decisões previdenciárias", cond := ["empate, violação de direito ou modificação de jurisprudência"], when := "prazo de 30 dias", quote := "as decisões da Câmara da Previdência" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 937, "734", "b", some 1⟩, rules := [{ kind := .power, who := "Ministro do Trabalho, Indústria e Comércio", what := "rever decisões do presidente do Tribunal Nacional", when := "dentro do prazo de 30 dias", quote := "as decisões do presidente do Tribunal" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 937, "734", "pu", some 2⟩, rules := [{ kind := .power, who := "Ministro do Trabalho, Indústria e Comércio", what := "avocar assuntos administrativos das instituições previdenciárias", cond := ["houver interesse público"], quote := "poderá avocar ao seu conhecimento os" }] }] }
 

@@ -322,7 +322,7 @@ noncomputable def c_lei_6404_1976_23 : Coverage :=
 noncomputable def c_lei_6404_1976_24 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 24, "23", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 24, "23", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 24, "23", "", none⟩, rules := [{ kind := .permission, who := "companhia", what := "emitir certificado de ação", cond := ["cumpridas formalidades de funcionamento legal"], quote := "emissão de certificado de ação somente" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 24, "23", "p1", some 0⟩, rules := [{ kind := .penalty, who := "infrator", what := "arcar com responsabilidade por emissão irregular e nulidade do certificado", cond := ["violado o caput"], quote := "importa nulidade do certificado e responsabilidade" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 24, "23", "p2", some 1⟩, rules := [{ kind := .prohibition, who := "companhia", what := "emitir certificados de entradas não em dinheiro antes de integralizados créditos", quote := "certificados das ações, cujas entradas não" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 24, "23", "p3", some 2⟩, rules := [{ kind := .permission, who := "companhia", what := "cobrar o custo de substituição de certificados pedida pelo acionista", quote := "companhia poderá cobrar o custo da" }] }] }
@@ -494,7 +494,7 @@ noncomputable def c_lei_6404_1976_45 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 45, "44", "p1", some 0⟩, rules := [{ kind := .definition, who := "resgate", what := "pagamento das ações para retirá-las definitivamente de circulação", quote := "O resgate consiste no pagamento do valor" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 45, "44", "p2", some 1⟩, rules := [{ kind := .definition, who := "amortização", what := "distribuição aos acionistas sem redução do capital social", quote := "A amortização consiste na distribuição aos acionistas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 45, "44", "p3", some 2⟩, rules := [{ kind := .effect, who := "amortização", what := "poder ser integral ou parcial e abranger classes especificadas", quote := "A amortização pode ser integral ou parcial" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 45, "44", "p4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 45, "44", "p4", some 3⟩, rules := [{ kind := .procedure, who := "companhia e instituição financeira", what := "realizar resgate ou amortização parcial de classe mediante sorteio", refs := [⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 42, "41", "", none⟩], quote := "serão feitos mediante sorteio" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 45, "44", "p5", some 4⟩, rules := [{ kind := .permission, who := "companhia", what := "substituir ações integralmente amortizadas por ações de fruição", quote := "ações integralmente amortizadas poderão ser substituídas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 45, "44", "p6", some 5⟩, rules := [{ kind := .duty, who := "companhia", what := "obter aprovação de metade das ações da classe atingida", exc := ["disposição em contrário do estatuto social"], quote := "resgate de ações de uma ou mais" }] }] }
 
@@ -538,13 +538,13 @@ noncomputable def c_lei_6404_1976_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "I", some 0⟩, rules := [{ kind := .duty, who := "companhia", what := "conter no certificado a denominação \"parte beneficiária\"", quote := "denominação \"parte beneficiária\"" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "II", some 1⟩, rules := [{ kind := .duty, who := "companhia", what := "incluir denominação da companhia, sede e duração no certificado", quote := "denominação da companhia, sua sede e prazo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "III", some 2⟩, rules := [{ kind := .duty, who := "companhia", what := "incluir capital social, data do ato e número de ações", quote := "valor do capital social, a data do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "IV", some 3⟩, rules := [{ kind := .duty, who := "companhia", what := "incluir número de partes criadas e número de ordem", quote := "número de partes beneficiárias criadas pela companhia" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "V", some 4⟩, rules := [{ kind := .duty, who := "companhia", what := "incluir direitos atribuídos, duração e condições de resgate", quote := "direitos que lhes serão atribuídos pelo estatuto" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "VI", some 5⟩, rules := [{ kind := .duty, who := "companhia", what := "incluir datas de constituição, arquivamento e publicação constitutivos", quote := "data da constituição da companhia e do" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "VII", some 6⟩, rules := [{ kind := .duty, who := "companhia", what := "conter no certificado o nome do beneficiário", quote := "o nome do beneficiário" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 50, "49", "VIII", some 7⟩, rules := [{ kind := .duty, who := "companhia", what := "incluir data de emissão e assinaturas de dois diretores", quote := "data da emissão do certificado e as" }] }] }
 
 noncomputable def c_lei_6404_1976_51 : Coverage :=
@@ -679,10 +679,10 @@ noncomputable def c_lei_6404_1976_65 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "IV", some 3⟩, rules := [{ kind := .duty, who := "companhia", what := "inserir data e ofício do registro de imóveis da inscrição", quote := "data e ofício do registro de imóveis" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "V", some 4⟩, rules := [{ kind := .duty, who := "companhia", what := "inserir denominação Debênture e indicação de sua respectiva espécie", quote := "denominação \"Debênture\" e a indicação da" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "VI", some 5⟩, rules := [{ kind := .duty, who := "companhia", what := "inserir designação da emissão e da série na debênture", quote := "designação da emissão e da série" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "VII", some 6⟩, rules := [{ kind := .duty, who := "companhia emissora", what := "conter número de ordem", quote := "o número de ordem" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "VIII", some 7⟩, rules := [{ kind := .duty, who := "companhia", what := "inserir valor nominal, remuneração, encargos e condições de exigibilidade", quote := "valor nominal e a cláusula de correção" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "IX", some 8⟩, rules := [{ kind := .duty, who := "companhia", what := "inserir condições de conversibilidade em ações, se cabível", quote := "condições de conversibilidade em ações, se for" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "X", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "X", some 9⟩, rules := [{ kind := .duty, who := "companhia emissora", what := "conter nome do debenturista", quote := "o nome do debenturista" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "XI", some 10⟩, rules := [{ kind := .duty, who := "companhia", what := "inserir nome do agente fiduciário dos debenturistas", quote := "nome do agente fiduciário dos debenturistas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "XII", some 11⟩, rules := [{ kind := .duty, who := "companhia", what := "inserir data de emissão e assinaturas de dois diretores", quote := "data da emissão do certificado e a" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 65, "64", "XIII", some 12⟩, rules := [{ kind := .duty, who := "agente fiduciário", what := "efetuar autenticação do certificado quando cabível", quote := "autenticação do agente fiduciário, se for" }] }] }
@@ -702,10 +702,10 @@ noncomputable def c_lei_6404_1976_67 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p2", some 1⟩, rules := [{ kind := .power, who := "Comissão de Valores Mobiliários", what := "exigir instituição financeira como agente fiduciário em emissões de debêntures negociadas", quote := "poderá estabelecer que nas emissões" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/a", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/b", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/c", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/d", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/e", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/b", some 4⟩, rules := [{ kind := .prohibition, who := "instituição financeira coligada ou sociedade controlada", what := "ser agente fiduciário de debêntures", quote := "instituição financeira coligada à companhia emissora" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/c", some 5⟩, rules := [{ kind := .prohibition, who := "credor da emissora ou sociedade controlada por este", what := "ser agente fiduciário de debêntures", quote := "credor, por qualquer título, da sociedade" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/d", some 6⟩, rules := [{ kind := .prohibition, who := "instituição financeira com administradores interessados na emissora", what := "ser agente fiduciário de debêntures", quote := "instituição financeira cujos administradores tenham" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p3/e", some 7⟩, rules := [{ kind := .prohibition, who := "pessoa em situação de conflito de interesses", what := "ser agente fiduciário de debêntures", quote := "pessoa que, de qualquer outro modo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 67, "66", "p4", some 8⟩, rules := [{ kind := .duty, who := "agente fiduciário", what := "comunicar impedimento superveniente aos debenturistas e pedir substituição", quote := "deverá comunicar imediatamente o fato" }] }] }
 
 noncomputable def c_lei_6404_1976_68 : Coverage :=
@@ -752,7 +752,7 @@ noncomputable def c_lei_6404_1976_72 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 72, "71", "", none⟩, rules := [{ kind := .permission, who := "titulares de debêntures da mesma emissão ou série", what := "reunir-se em assembleia para deliberar sobre matéria de interesse comum", quote := "podem, a qualquer tempo, reunir-se" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 72, "71", "p1", some 0⟩, rules := [{ kind := .power, who := "agente fiduciário, emissora, debenturistas ou CVM", what := "convocar assembleia de debenturistas", cond := ["debenturistas representem dez por cento no mínimo"], amt := "no mínimo 10% dos títulos", quote := "pode ser convocada pelo agente fiduciário" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 72, "71", "p2", some 1⟩, rules := [{ kind := .effect, who := "assembleia de debenturistas", what := "reger-se subsidiariamente pelas normas sobre assembleia-geral de acionistas", quote := "Aplica-se à assembléia de debenturistas" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 72, "71", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 72, "71", "p3", some 2⟩, rules := [{ kind := .procedure, who := "assembléia de debenturistas", what := "instalar-se com metade dos títulos em primeira convocação ou qualquer número", quote := "A assembléia se instalará, em primeira convocação" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 72, "71", "p4", some 3⟩, rules := [{ kind := .duty, who := "agente fiduciário", what := "comparecer à assembleia e prestar informações solicitadas", quote := "deverá comparecer à assembléia e prestar" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 72, "71", "p5", some 4⟩, rules := [{ kind := .duty, who := "escritura de emissão", what := "estabelecer maioria para modificar condições não inferior a metade das debêntures", amt := "não inferior à metade", quote := "estabelecerá a maioria necessária, que não" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 72, "71", "p6", some 5⟩, rules := [{ kind := .effect, who := "debênture", what := "conferir um voto nas deliberações da assembleia", quote := "a cada debênture caberá um" }] },
@@ -873,7 +873,7 @@ noncomputable def c_lei_6404_1976_85 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 85, "84", "VIII", some 7⟩, rules := [{ kind := .duty, who := "prospecto", what := "mencionar datas de início e término da subscrição e instituições autorizadas a receber", quote := "as datas de início e término" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 85, "84", "IX", some 8⟩, rules := [{ kind := .duty, who := "prospecto", what := "mencionar solução prevista para excesso de subscrição", quote := "a solução prevista para o caso" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 85, "84", "X", some 9⟩, rules := [{ kind := .duty, who := "prospecto", what := "mencionar prazo para realização de assembleia de constituição ou de avaliação de bens", quote := "o prazo dentro do qual deverá" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 85, "84", "XI", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 85, "84", "XI", some 10⟩, rules := [{ kind := .duty, who := "prospecto", what := "qualificar fundadores e indicar número e espécie de ações subscritas", quote := "nome, nacionalidade, estado civil, profissão" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 85, "84", "XII", some 11⟩, rules := [{ kind := .duty, who := "prospecto", what := "indicar instituição financeira intermediária e depósito de originais para exame", quote := "a instituição financeira intermediária do lançamento" }] }] }
 
 noncomputable def c_lei_6404_1976_86 : Coverage :=

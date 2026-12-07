@@ -174,7 +174,7 @@ noncomputable def c_lei_221_1894_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 12, "13", "p14", some 15⟩, rules := [{ kind := .right, who := "Fazenda Nacional", what := "haver em regresso do funcionário custas pagas", quote := "Fazenda Nacional terá direito regressivo contra" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 12, "13", "p15", some 16⟩, rules := [{ kind := .prohibition, who := "juízo", what := "aplicar alçada nas causas da lei e constitucionais", quote := "não haverá alçada" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 12, "13", "p16", some 17⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 12, "13", "p16/a", some 18⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 12, "13", "p16/a", some 18⟩, rules := [{ kind := .exemption, who := "habeas corpus", what := "não alteração do direito vigente", quote := "ao habeas-corpus" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 12, "13", "p16/b", some 19⟩, rules := [{ kind := .effect, who := "lei", what := "preservar direito vigente nas ações possessórias", quote := "ás acções possessorias" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 12, "13", "p16/c", some 20⟩, rules := [{ kind := .effect, who := "lei", what := "preservar direito vigente nas causas fiscais", quote := "ás causas fiscaes" }] }] }
 
@@ -315,7 +315,11 @@ noncomputable def c_lei_221_1894_28 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 28, "29", "a", some 0⟩, rules := [{ kind := .power, who := "procurador da República", what := "promover processos executivos de cobrança da dívida ativa", quote := "os processos executivos para cobrança" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 28, "29", "b", some 1⟩, rules := [{ kind := .power, who := "procurador da República", what := "promover processos de desapropriação", quote := "os de desapropriação por necessidade" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 28, "29", "c", some 2⟩, rules := [{ kind := .power, who := "procurador da República", what := "promover incorporação de bens nos próprios nacionais", quote := "os de incorporação de bens" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 28, "29", "d", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 28, "29", "d", some 3⟩, rules := [{ kind := .duty, who := "procurador da República", what := "promover arrematação de objetos depositados não levantados em cinco anos", exc := ["partes interessadas se oponham"], when := "não levantados dentro de cinco anos", scope := "perante o juizo seccional", quote := "os de arrematação dos objectos depositados" },
+        { kind := .duty, who := "procurador da República", what := "requerer providências assecuratórias dos direitos da União e jurisdição", scope := "perante o juizo seccional", quote := "Requerer as providencias legaes assecuratorias dos" },
+        { kind := .duty, who := "procurador da República", what := "oficiar nas habilitações e justificações processadas perante o juízo", when := "depois de produzida prova testemunhal", scope := "perante o juizo seccional", quote := "Officiar nas habilitações e justificações que" },
+        { kind := .duty, who := "procurador da República", what := "interpor recursos legais das decisões e sentenças proferidas", scope := "perante o juizo seccional", quote := "Interpor os recursos legaes das decisões" },
+        { kind := .duty, who := "procurador da República", what := "promover execução das sentenças favoráveis aos interesses da União", scope := "perante o juizo seccional", quote := "Promover a execução das sentenças em" }] }] }
 
 noncomputable def c_lei_221_1894_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 29, "30", "", none⟩, lo := 0, hi := 0,
@@ -375,7 +379,7 @@ noncomputable def c_lei_221_1894_37 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 37, "38", "d", some 3⟩, rules := [{ kind := .power, who := "procurador geral da República", what := "consultar secretarias sobre companhias estrangeiras na República", quote := "autorisação ás companhias extrangeiras para funccionarem" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 37, "38", "e", some 4⟩, rules := [{ kind := .power, who := "procurador geral da República", what := "consultar secretarias sobre privilégios, patentes e contratos", quote := "concessão e caducidade de privilegios, patentes" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 37, "38", "f", some 5⟩, rules := [{ kind := .power, who := "procurador geral da República", what := "consultar secretarias sobre alienação ou locação de bens", quote := "alienação, aforamento, locação ou arrendamento" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 37, "38", "g", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 37, "38", "g", some 6⟩, rules := [{ kind := .power, who := "procurador geral da Republica", what := "consultar sobre previdência e aposentadoria funcional", refs := [⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 19, "20", "", none⟩], quote := "aposentadorias, reformas, jubilações, pensões" }] }] }
 
 noncomputable def c_lei_221_1894_38 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 38, "39", "", none⟩, lo := 0, hi := 0,
@@ -612,22 +616,22 @@ noncomputable def c_lei_221_1894_68 : Coverage :=
 noncomputable def c_lei_221_1894_69 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 69, "70", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 69, "70", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 69, "70", "", none⟩, rules := [{ kind := .procedure, who := "tribunal", what := "mandar escrever agravo ou conhecer da matéria", quote := "mandará escrever o aggravo ou tomará" }] }] }
 
 noncomputable def c_lei_221_1894_70 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 70, "71", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 70, "71", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 70, "71", "", none⟩, rules := [{ kind := .prohibition, who := "tribunal", what := "aceitar petições de agravo sem nome inteiro", quote := "As petições ou minutas de aggravo" }] }] }
 
 noncomputable def c_lei_221_1894_71 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 71, "72", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 71, "72", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 71, "72", "", none⟩, rules := [{ kind := .duty, who := "juiz a quo", what := "inadmitir agravos ilegais e aplicar sanções", cond := ["interpostos de sentenças não especificadas"], amt := "multa de 20$ a 50$000", quote := "declarará por seu despacho que os" }] }] }
 
 noncomputable def c_lei_221_1894_72 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 72, "73", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 72, "73", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 72, "73", "", none⟩, rules := [{ kind := .effect, who := "medidas preventivas e de segurança", what := "permanecer vigentes quando agravo subir nos autos", exc := ["juízo seguro com penhora, depósito, caução"], quote := "não ficam prejudicadas as medidas preventivas" }] }] }
 
 noncomputable def c_lei_221_1894_73 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 73, "74", "", none⟩, lo := 0, hi := 8,
@@ -653,17 +657,17 @@ noncomputable def c_lei_221_1894_74 : Coverage :=
 noncomputable def c_lei_221_1894_75 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 75, "76", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 75, "76", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 75, "76", "", none⟩, rules := [{ kind := .penalty, who := "funcionário judicial", what := "pagar custas de atos processuais anulados", cond := ["houver dado causa à nulidade"], quote := "Deve ser condemnado nas custas dos" }] }] }
 
 noncomputable def c_lei_221_1894_76 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 76, "77", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 76, "77", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 76, "77", "", none⟩, rules := [{ kind := .duty, who := "parte condenada em custas", what := "pagar custas no prazo de cinco dias", when := "5 dias da intimação", quote := "deve pagal-as a seu proprio requerimento" }] }] }
 
 noncomputable def c_lei_221_1894_77 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 77, "78", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 77, "78", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 77, "78", "", none⟩, rules := [{ kind := .power, who := "juízes e oficiais judiciários", what := "cumprir ordens e sentenças do STF", refs := [⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 16, "17", "", none⟩], quote := "não prohibe dos officiaes judiciarios locaes" }] }] }
 
 noncomputable def c_lei_221_1894_78 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 426, "lei-221-1894", some 78, "79", "", none⟩, lo := 0, hi := 0,

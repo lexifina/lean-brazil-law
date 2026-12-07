@@ -927,7 +927,7 @@ noncomputable def c_lei_14600_2023_8 : Coverage :=
 noncomputable def c_lei_14600_2023_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 600, "lei-14600-2023", some 9, "10", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 600, "lei-14600-2023", some 9, "10", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 600, "lei-14600-2023", some 9, "10", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 600, "lei-14600-2023", some 9, "10", "I", some 0⟩, rules := [{ kind := .power, who := "Conselho de Desenvolvimento Econômico Social Sustentável", what := "assessorar o Presidente na formulação de políticas de desenvolvimento sustentável", quote := "assessorar o Presidente da República na" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 600, "lei-14600-2023", some 9, "10", "II", some 1⟩, rules := [{ kind := .power, who := "Conselho de Desenvolvimento Econômico Social Sustentável", what := "produzir indicações normativas e propostas para o desenvolvimento econômico social sustentável", quote := "produzir indicações normativas, propostas políticas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 600, "lei-14600-2023", some 9, "10", "III", some 2⟩, rules := [{ kind := .power, who := "Conselho de Desenvolvimento Econômico Social Sustentável", what := "apreciar propostas de políticas públicas e reformas estruturais submetidas pelo Presidente", quote := "apreciar propostas de políticas públicas e" }] },

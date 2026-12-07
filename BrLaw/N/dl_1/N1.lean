@@ -12,12 +12,12 @@ noncomputable def c_dl_1001_1969_130 : Coverage :=
 noncomputable def c_dl_1001_1969_131 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 131, "131", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 131, "131", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 131, "131", "", none⟩, rules := [{ kind := .effect, who := "insubmisso", what := "prescrição começa ao atingir trinta anos", when := "do dia em que atingir 30 anos", quote := "A prescrição começa a correr, no" }] }] }
 
 noncomputable def c_dl_1001_1969_132 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 132, "132", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 132, "132", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 132, "132", "", none⟩, rules := [{ kind := .effect, who := "desertor", what := "prescrição só extingue punibilidade na idade fixada", when := "aos 45 anos, ou 60 se oficial", quote := "esta só extingue a punibilidade quando" }] }] }
 
 noncomputable def c_dl_1001_1969_133 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 133, "133", "", none⟩, lo := 0, hi := 0,
@@ -33,8 +33,8 @@ noncomputable def c_dl_1001_1969_134 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p1/b", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p1/c", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p2", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p2/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p2/b", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p2/a", some 5⟩, rules := [{ kind := .prohibition, who := "juiz", what := "conceder reabilitação a reconhecidos perigosos", exc := ["prova cabal em contrário"], quote := "em favor dos que foram reconhecidos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p2/b", some 6⟩, rules := [{ kind := .prohibition, who := "juiz", what := "conceder reabilitação nos crimes sexuais especificados", refs := [⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 98, "98", "VII", some 6⟩], quote := "em relação aos atingidos pelas penas" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p3", some 7⟩, rules := [{ kind := .duty, who := "condenado", what := "aguardar dois anos para renovar pedido", cond := ["negada a reabilitação"], amt := "2 anos", quote := "não pode ser novamente requerida senão" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p4", some 8⟩, rules := [{ kind := .effect, who := "prazos para requerer reabilitação", what := "contar-se em dobro para habitual", amt := "em dobro", quote := "serão contados em dôbro no caso" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 134, "134", "p5", some 9⟩, rules := [{ kind := .power, who := "juiz", what := "revogar reabilitação em caso de condenação", quote := "A reabilitação será revogada de ofício" }] }] }
@@ -93,9 +93,9 @@ noncomputable def c_dl_1001_1969_143 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "", none⟩, rules := [{ kind := .penalty, who := "pessoa", what := "reclusão de quatro a doze anos", cond := ["colher dado sigiloso para espionagem"], amt := "4 a 12 anos", quote := "Pena - reclusão, de quatro a" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "p1/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "p1/III", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "p1/I", some 1⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão, de dez a vinte anos", amt := "10 a 20 anos", quote := "se o fato compromete a preparação" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "p1/II", some 2⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão, de dez a vinte anos", amt := "10 a 20 anos", quote := "se o agente, em detrimento da" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "p1/III", some 3⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão, de dez a vinte anos", amt := "10 a 20 anos", quote := "se o agente se utiliza, ou" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 143, "143", "p2", some 4⟩, rules := [{ kind := .penalty, who := "pessoa", what := "detenção de seis meses a dois", cond := ["concorrer culposamente para crime do caput"], amt := "6 meses a 2 anos", quote := "detenção, de seis meses a dois" },
         { kind := .penalty, who := "pessoa", what := "detenção de até quatro anos", cond := ["concorrer culposamente para crime do §1º,I"], amt := "até 4 anos", quote := "até quatro anos, no caso do" }] }] }
 
@@ -336,8 +336,8 @@ noncomputable def c_dl_1001_1969_183 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 183, "183", "", none⟩, rules := [{ kind := .penalty, who := "convocado", what := "impedimento de três meses a um ano", quote := "impedimento, de três meses a um ano" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 183, "183", "p1", some 0⟩, rules := [{ kind := .penalty, who := "dispensado temporariamente", what := "impedimento de três meses a um ano", quote := "Na mesma pena incorre quem, dispensado" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 183, "183", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 183, "183", "p2/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 183, "183", "p2/b", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 183, "183", "p2/a", some 2⟩, rules := [{ kind := .effect, who := "pena", what := "diminuir de um terço por escusável ignorância", quote := "pela ignorância ou a errada compreensão" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 183, "183", "p2/b", some 3⟩, rules := [{ kind := .effect, who := "pena", what := "diminuir de um terço por apresentação voluntária", when := "dentro de um ano do termo", quote := "pela apresentação voluntária dentro do prazo" }] }] }
 
 noncomputable def c_dl_1001_1969_184 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 184, "184", "", none⟩, lo := 0, hi := 0,
@@ -365,10 +365,10 @@ noncomputable def c_dl_1001_1969_188 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "I", some 0⟩, rules := [{ kind := .penalty, who := "militar", what := "incorrer na mesma pena de deserção", cond := ["não se apresenta no lugar designado"], when := "dentro de oito dias", quote := "não se apresenta no lugar" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "II", some 1⟩, rules := [{ kind := .penalty, who := "militar", what := "incorrer na mesma pena de deserção", cond := ["deixa de se apresentar a autoridade"], when := "dentro do prazo de oito dias", quote := "deixa de se apresentar a autoridade" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "III", some 2⟩, rules := [{ kind := .penalty, who := "militar", what := "incorrer na mesma pena de deserção", cond := ["tendo cumprido pena deixa de apresentar-se"], when := "dentro do prazo de oito dias", quote := "tendo cumprido a pena, deixa" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 188, "188", "IV", some 3⟩, rules := [{ kind := .penalty, who := "militar", what := "incorrer na mesma pena de deserção", cond := ["consegue exclusão criando ou simulando incapacidade"], quote := "consegue exclusão do serviço ativo" }] }] }
 
 noncomputable def c_dl_1001_1969_189 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 189, "189", "", none⟩, lo := 0, hi := 2,
@@ -471,7 +471,7 @@ noncomputable def c_dl_1001_1969_205 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 205, "205", "", none⟩, rules := [{ kind := .penalty, who := "pessoa", what := "reclusão, de seis a vinte anos", cond := ["matar alguém"], amt := "6 a 20 anos", quote := "Pena - reclusão, de seis a" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 205, "205", "p1", some 0⟩, rules := [{ kind := .power, who := "juiz", what := "reduzir pena de um sexto a terço", cond := ["sob violenta emoção ou relevante valor"], amt := "1/6 a 1/3", quote := "o juiz pode reduzir a pena," }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 205, "205", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 205, "205", "p2/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 205, "205", "p2/I", some 2⟩, rules := [{ kind := .penalty, who := "condenado por homicídio", what := "reclusão de doze a trinta anos", cond := ["cometido por motivo fútil"], amt := "12 a 30 anos", quote := "por motivo fútil" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 205, "205", "p2/II", some 3⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão, de doze a trinta anos", cond := ["homicídio mediante paga ou motivo torpe"], amt := "12 a 30 anos", quote := "mediante paga ou promessa de recompensa," }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 205, "205", "p2/III", some 4⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão, de doze a trinta anos", cond := ["homicídio com meio insidioso ou cruel"], amt := "12 a 30 anos", quote := "com emprêgo de veneno, asfixia," }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 205, "205", "p2/IV", some 5⟩, rules := [{ kind := .penalty, who := "agente", what := "reclusão, de doze a trinta anos", cond := ["homicídio à traição ou emboscada"], amt := "12 a 30 anos", quote := "à traição, de emboscada, com" }] },
@@ -483,7 +483,7 @@ noncomputable def c_dl_1001_1969_206 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 206, "206", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 206, "206", "", none⟩, rules := [{ kind := .penalty, who := "agente", what := "detenção, de um a quatro anos", cond := ["homicídio é culposo"], amt := "1 a 4 anos", quote := "Pena - detenção, de um a" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 206, "206", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 206, "206", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 206, "206", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "agente", what := "aumento da pena de um terço", cond := ["resulta de inobservância de regra técnica"], amt := "1/3", quote := "da inobservância de regra técnica de" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 206, "206", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "agente", what := "aumento da pena de um terço", cond := ["omite socorro ou foge de flagrante"], amt := "1/3", quote := "deixa de prestar imediato socorro à" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 206, "206", "p2", some 3⟩, rules := [{ kind := .effect, who := "agente", what := "aumento de pena de um sexto até metade", cond := ["resulta morte plural ou lesões cumuladas"], amt := "1/6 a 1/2", quote := "a pena é aumentada de um" }] },
@@ -786,7 +786,7 @@ noncomputable def c_dl_1001_1969_242 : Coverage :=
 noncomputable def c_dl_1001_1969_243 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 243, "243", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 243, "243", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 243, "243", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 243, "243", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 243, "243", "b", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 243, "243", "p1", some 2⟩, rules := [{ kind := .effect, who := "extorsão", what := "aplica-se o disposto no § 2º", refs := [⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 242, "242", "p2", some 1⟩], quote := "Aplica-se à extorsão o disposto" }] },

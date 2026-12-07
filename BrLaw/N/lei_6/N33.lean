@@ -293,31 +293,31 @@ noncomputable def c_lei_6615_1978_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "", none⟩, lo := 0, hi := 25,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "I", some 0⟩, rules := [{ kind := .definition, who := "profissão de Radialista", what := "compreende atividades de administração", quote := "Administração;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "II", some 1⟩, rules := [{ kind := .definition, who := "profissão de Radialista", what := "compreende atividades de produção", quote := "Produção;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "III", some 2⟩, rules := [{ kind := .definition, who := "profissão de Radialista", what := "compreende atividades técnicas", quote := "Técnica." }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p1", some 3⟩, rules := [{ kind := .definition, who := "atividades de administração", what := "compreendem somente as especializadas peculiares às empresas de radiodifusão", quote := "As atividades de administração compreendem" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/c", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/d", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/e", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/a", some 5⟩, rules := [{ kind := .definition, who := "atividades de produção", what := "compreendem o setor de autoria", quote := "autoria;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/b", some 6⟩, rules := [{ kind := .definition, who := "atividades de produção", what := "compreendem o setor de direção", quote := "direção;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/c", some 7⟩, rules := [{ kind := .definition, who := "atividades de produção", what := "compreendem o setor de produção", quote := "produção;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/d", some 8⟩, rules := [{ kind := .definition, who := "atividades de produção", what := "compreendem o setor de interpretação", quote := "interpretação;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/e", some 9⟩, rules := [{ kind := .definition, who := "atividades de produção", what := "compreendem o setor de dublagem", quote := "dublagem;" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/f", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/g", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/h", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/g", some 11⟩, rules := [{ kind := .definition, who := "atividades de produção", what := "compreendem o setor de caracterização", quote := "caracterização;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p2/h", some 12⟩, rules := [{ kind := .definition, who := "atividades de produção", what := "compreendem o setor de cenografia", quote := "cenografia." }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3", some 13⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/a", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/b", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/c", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/d", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/e", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/f", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/g", some 20⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/h", some 21⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/a", some 14⟩, rules := [{ kind := .definition, who := "atividades técnicas", what := "compreendem o setor de direção", quote := "direção;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/b", some 15⟩, rules := [{ kind := .definition, who := "atividades técnicas", what := "compreendem o setor de tratamento e registros sonoros", quote := "tratamento e registros sonoros;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/c", some 16⟩, rules := [{ kind := .definition, who := "atividades técnicas", what := "compreendem o setor de tratamento e registros visuais", quote := "tratamento e registros visuais;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/d", some 17⟩, rules := [{ kind := .definition, who := "atividades técnicas", what := "compreendem o setor de montagem e arquivamento", quote := "montagem e arquivamento;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/e", some 18⟩, rules := [{ kind := .definition, who := "atividades técnicas", what := "compreendem o setor de transmissão de sons e imagens", quote := "transmissão de sons e imagens;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/f", some 19⟩, rules := [{ kind := .definition, who := "atividades técnicas", what := "compreendem o setor de revelação e copiagem de filmes", quote := "revelação e copiagem de filmes;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/g", some 20⟩, rules := [{ kind := .definition, who := "atividades técnicas", what := "compreendem o setor de artes plásticas e animação", quote := "artes plásticas e animação de desenhos" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p3/h", some 21⟩, rules := [{ kind := .definition, who := "atividades técnicas", what := "compreendem o setor de manutenção técnica", quote := "manutenção técnica." }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p4", some 22⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p4/I", some 23⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p4/II", some 24⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 3, "4", "p4/II", some 24⟩, rules := [{ kind := .duty, who := "poder regulamentar", what := "considerar exclusivamente funções técnicas ou especializadas na descrição de funções", quote := "exclusivamente as funções técnicas ou especializadas" }] }] }
 
 noncomputable def c_lei_6615_1978_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 4, "5", "", none⟩, lo := 0, hi := 0,
@@ -329,10 +329,12 @@ noncomputable def c_lei_6615_1978_5 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 5, "6", "", none⟩, rules := [{ kind := .duty, who := "Radialista", what := "obter prévio registro na Delegacia Regional do Trabalho do Ministério do Trabalho", quote := "O exercício da profissão de Radialista" },
         { kind := .duty, who := "radialista", what := "registrar-se previamente na Delegacia Regional do Trabalho", quote := "requer prévio registro na Delegacia Regional" },
-        { kind := .duty, who := "radialista", what := "obter registro prévio na Delegacia Regional do Trabalho", quote := "requer prévio registro na Delegacia Regional" }] },
+        { kind := .duty, who := "radialista", what := "obter registro prévio na Delegacia Regional do Trabalho", quote := "requer prévio registro na Delegacia Regional" },
+        { kind := .duty, who := "radialista", what := "obter prévio registro na Delegacia Regional do Trabalho", scope := "território nacional", quote := "requer prévio registro na Delegacia Regional" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 5, "6", "pu", some 0⟩, rules := [{ kind := .permission, who := "Radialista", what := "encaminhar pedido de registro através de sindicato representativo ou federação", quote := "O pedido de registro, de que" },
         { kind := .permission, who := "radialista", what := "encaminhar pedido de registro por sindicato ou federação", quote := "poderá ser encaminhado através do sindicato" },
-        { kind := .permission, who := "radialista", what := "encaminhar pedido de registro por sindicato ou federação", quote := "poderá ser encaminhado através do sindicato" }] }] }
+        { kind := .permission, who := "radialista", what := "encaminhar pedido de registro por sindicato ou federação", quote := "poderá ser encaminhado através do sindicato" },
+        { kind := .permission, who := "requerente de registro", what := "encaminhar pedido mediante sindicato profissional ou federação respectiva", quote := "poderá ser encaminhado através do sindicato" }] }] }
 
 noncomputable def c_lei_6615_1978_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 6, "6", "", none⟩, lo := 0, hi := 1,
@@ -346,13 +348,16 @@ noncomputable def c_lei_6615_1978_7 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 7, "7", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 7, "7", "I", some 0⟩, rules := [{ kind := .duty, who := "Radialista", what := "apresentar diploma de curso superior reconhecido quando existente para a função", quote := "diploma de curso superior, quando existente" },
         { kind := .procedure, who := "candidato a registro de radialista", what := "apresentar diploma de curso superior da área se existente", quote := "diploma de curso superior, quando existente" },
-        { kind := .duty, who := "radialista", what := "apresentar diploma de curso superior fornecido por escola reconhecida", cond := ["existente para as funções"], quote := "diploma de curso superior, quando existente" }] },
+        { kind := .duty, who := "radialista", what := "apresentar diploma de curso superior fornecido por escola reconhecida", cond := ["existente para as funções"], quote := "diploma de curso superior, quando existente" },
+        { kind := .duty, who := "requerente", what := "apresentar diploma de curso superior de escola reconhecida", cond := ["existente para as funções de Radialista"], quote := "diploma de curso superior, quando existente" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 7, "7", "II", some 1⟩, rules := [{ kind := .duty, who := "Radialista", what := "apresentar diploma ou certificado de habilitação profissional de 2º Grau", quote := "diploma ou certificado correspondente às habilitações" },
         { kind := .procedure, who := "candidato a registro de radialista", what := "apresentar diploma ou certificado técnico correspondente se existente", quote := "diploma ou certificado correspondente às habilitações" },
-        { kind := .duty, who := "radialista", what := "apresentar diploma ou certificado de 2º Grau reconhecido", cond := ["existente para as funções"], quote := "diploma ou certificado correspondente às habilitações" }] },
+        { kind := .duty, who := "radialista", what := "apresentar diploma ou certificado de 2º Grau reconhecido", cond := ["existente para as funções"], quote := "diploma ou certificado correspondente às habilitações" },
+        { kind := .duty, who := "requerente", what := "apresentar diploma ou certificado de habilitação de 2º Grau", cond := ["existente para as funções de Radialista"], quote := "diploma ou certificado correspondente às habilitações" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 7, "7", "III", some 2⟩, rules := [{ kind := .duty, who := "Radialista", what := "apresentar atestado de capacitação profissional conforme dispuser regulamento", quote := "atestado de capacitação profissional conforme" },
         { kind := .procedure, who := "candidato a registro de radialista", what := "apresentar atestado de capacitação profissional nos termos regulamentares", quote := "atestado de capacitação profissional conforme dispuser" },
-        { kind := .duty, who := "radialista", what := "apresentar atestado de capacitação profissional conforme regulamentação", quote := "atestado de capacitação profissional conforme dispuser" }] }] }
+        { kind := .duty, who := "radialista", what := "apresentar atestado de capacitação profissional conforme regulamentação", quote := "atestado de capacitação profissional conforme dispuser" },
+        { kind := .duty, who := "requerente", what := "apresentar atestado de capacitação profissional conforme regulamentação", quote := "atestado de capacitação profissional conforme dispuser" }] }] }
 
 noncomputable def c_lei_6615_1978_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 8, "7", "", none⟩, lo := 0, hi := 3,
@@ -392,45 +397,59 @@ noncomputable def c_lei_6615_1978_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "", none⟩, rules := [{ kind := .duty, who := "empregador", what := "registrar contrato por tempo determinado no Ministério do Trabalho", when := "até a véspera da sua vigência", quote := "deverá ser registrado no Ministério do" },
-        { kind := .duty, who := "empregador", what := "registrar contrato por tempo determinado no Ministério do Trabalho", when := "até a véspera da sua vigência", quote := "deverá ser registrado no Ministério do" }] },
+        { kind := .duty, who := "empregador", what := "registrar contrato por tempo determinado no Ministério do Trabalho", when := "até a véspera da sua vigência", quote := "deverá ser registrado no Ministério do" },
+        { kind := .procedure, who := "empregador", what := "registrar contrato de trabalho por tempo determinado no Ministério do Trabalho", cond := ["por tempo determinado"], when := "até a véspera de sua vigência", quote := "deverá ser registrado no Ministério do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "I", some 0⟩, rules := [{ kind := .duty, who := "partes contratantes", what := "conter qualificação completa das partes contratantes", quote := "a qualificação completa das partes contrates" },
-        { kind := .duty, who := "partes", what := "qualificar completamente as partes contratantes no contrato", quote := "a qualificação completa das partes contrates" }] },
+        { kind := .duty, who := "partes", what := "qualificar completamente as partes contratantes no contrato", quote := "a qualificação completa das partes contrates" },
+        { kind := .duty, who := "partes", what := "fazer constar do contrato qualificação completa das partes contratantes", cond := ["por tempo determinado"], quote := "a qualificação completa das partes" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "II", some 1⟩, rules := [{ kind := .duty, who := "partes", what := "constar prazo de vigência no contrato de trabalho por tempo determinado", when := "até a véspera de sua vigência", quote := "prazo de vigência;" },
         { kind := .duty, who := "partes contratantes", what := "conter prazo de vigência no contrato", quote := "prazo de vigência" },
-        { kind := .duty, who := "partes", what := "constar prazo de vigência no contrato", quote := "prazo de vigência" }] },
+        { kind := .duty, who := "partes", what := "constar prazo de vigência no contrato", quote := "prazo de vigência" },
+        { kind := .duty, who := "partes", what := "fazer constar do contrato prazo de vigência", cond := ["por tempo determinado"], quote := "prazo de vigência" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "III", some 2⟩, rules := [{ kind := .duty, who := "partes", what := "constar natureza do serviço no contrato de trabalho por tempo determinado", when := "até a véspera de sua vigência", quote := "a natureza do serviço;" },
         { kind := .duty, who := "partes contratantes", what := "conter a natureza do serviço", quote := "a natureza do serviço" },
-        { kind := .duty, who := "partes", what := "constar a natureza do serviço no contrato", quote := "a natureza do serviço" }] },
+        { kind := .duty, who := "partes", what := "constar a natureza do serviço no contrato", quote := "a natureza do serviço" },
+        { kind := .duty, who := "partes", what := "fazer constar do contrato a natureza do serviço", cond := ["por tempo determinado"], quote := "a natureza do serviço" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "IV", some 3⟩, rules := [{ kind := .duty, who := "partes", what := "constar local de prestação do serviço no contrato por tempo determinado", when := "até a véspera de sua vigência", quote := "o local em que será prestado" },
         { kind := .duty, who := "partes contratantes", what := "conter o local de prestação do serviço", quote := "o local em que será prestado" },
-        { kind := .duty, who := "partes", what := "constar o local de prestação do serviço", quote := "o local em que será prestado" }] },
+        { kind := .duty, who := "partes", what := "constar o local de prestação do serviço", quote := "o local em que será prestado" },
+        { kind := .duty, who := "partes", what := "fazer constar do contrato local de prestação do serviço", cond := ["por tempo determinado"], quote := "o local em que será prestado" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "V", some 4⟩, rules := [{ kind := .duty, who := "partes", what := "constar cláusula de exclusividade e transferibilidade no contrato determinado", when := "até a véspera de sua vigência", quote := "cláusula reIativa a exclusividade e" },
         { kind := .duty, who := "partes contratantes", what := "conter cláusula relativa a exclusividade e transferibilidade", quote := "cláusula reIativa a exclusividade e" },
-        { kind := .duty, who := "partes", what := "constar cláusula relativa a exclusividade e transferibilidade", quote := "cláusula reIativa a exclusividade e transferibiIidade" }] },
+        { kind := .duty, who := "partes", what := "constar cláusula relativa a exclusividade e transferibilidade", quote := "cláusula reIativa a exclusividade e transferibiIidade" },
+        { kind := .duty, who := "partes", what := "fazer constar cláusula relativa a exclusividade e transferibilidade", cond := ["por tempo determinado"], quote := "cláusula reIativa a exclusividade e" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "VI", some 5⟩, rules := [{ kind := .duty, who := "partes", what := "constar jornada, horários e intervalos no contrato por tempo determinado", when := "até a véspera de sua vigência", quote := "a jornada de trabalho, com especificação" },
         { kind := .duty, who := "partes contratantes", what := "conter jornada de trabalho com horários e repouso", quote := "a jornada de trabalho, com especificação" },
-        { kind := .duty, who := "partes", what := "constar jornada com especificação de horário e repouso", quote := "a jornada de trabalho, com especificação" }] },
+        { kind := .duty, who := "partes", what := "constar jornada com especificação de horário e repouso", quote := "a jornada de trabalho, com especificação" },
+        { kind := .duty, who := "partes", what := "fazer constar jornada com especificação de horário e intervalo", cond := ["por tempo determinado"], quote := "a jornada de trabalho, com especificação" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "VII", some 6⟩, rules := [{ kind := .duty, who := "partes", what := "constar remuneração e forma de pagamento no contrato por tempo determinado", when := "até a véspera de sua vigência", quote := "a remuneração e sua forma de" },
         { kind := .duty, who := "partes contratantes", what := "conter a remuneração e forma de pagamento", quote := "a remuneração e sua forma de" },
-        { kind := .duty, who := "partes", what := "constar remuneração e sua forma de pagamento", quote := "a remuneração e sua forma de" }] },
+        { kind := .duty, who := "partes", what := "constar remuneração e sua forma de pagamento", quote := "a remuneração e sua forma de" },
+        { kind := .duty, who := "partes", what := "fazer constar remuneração e sua forma de pagamento", cond := ["por tempo determinado"], quote := "a remuneração e sua forma de" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "VIII", some 7⟩, rules := [{ kind := .duty, who := "partes", what := "constar especificação de transporte e hospedagem fora do local contratado", when := "até a véspera de sua vigência", quote := "especificação quanto à categoria de transporte" },
         { kind := .duty, who := "partes contratantes", what := "especificar transporte e hospedagem fora do local de contratação", quote := "especificação quanto à categoria de transporte" },
-        { kind := .duty, who := "partes", what := "constar especificação de transporte e hospedagem fora do local", quote := "especificação quanto à categoria de transporte" }] },
+        { kind := .duty, who := "partes", what := "constar especificação de transporte e hospedagem fora do local", quote := "especificação quanto à categoria de transporte" },
+        { kind := .duty, who := "partes", what := "especificar categoria de transporte e hospedagem fora da contratação", cond := ["por tempo determinado"], quote := "especificação quanto à categoria de transporte" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "IX", some 8⟩, rules := [{ kind := .duty, who := "partes", what := "constar dia de folga semanal no contrato por tempo determinado", when := "até a véspera de sua vigência", quote := "dia de folga semanal;" },
         { kind := .duty, who := "partes contratantes", what := "conter especificação do dia de folga semanal", quote := "dia de folga semanal" },
-        { kind := .duty, who := "partes", what := "constar dia de folga semanal no contrato", quote := "dia de folga semanal" }] },
+        { kind := .duty, who := "partes", what := "constar dia de folga semanal no contrato", quote := "dia de folga semanal" },
+        { kind := .duty, who := "partes", what := "fazer constar dia de folga semanal", cond := ["por tempo determinado"], quote := "dia de folga semanal" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "X", some 9⟩, rules := [{ kind := .duty, who := "partes", what := "constar número da CTPS no contrato por tempo determinado", when := "até a véspera de sua vigência", quote := "número da Carteira de Trabalho e" },
         { kind := .duty, who := "partes contratantes", what := "conter número da CTPS", quote := "número da Carteira de Trabalho e" },
-        { kind := .duty, who := "partes", what := "constar número da Carteira de Trabalho e Previdência", quote := "número da Carteira de Trabalho e" }] },
+        { kind := .duty, who := "partes", what := "constar número da Carteira de Trabalho e Previdência", quote := "número da Carteira de Trabalho e" },
+        { kind := .duty, who := "partes", what := "fazer constar número da Carteira de Trabalho e Previdência Social", cond := ["por tempo determinado"], quote := "número da Carteira de Trabalho e" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "p1", some 10⟩, rules := [{ kind := .procedure, who := "contrato de trabalho por tempo determinado", what := "ser visado por sindicato ou federação para registro no Ministério do Trabalho", quote := "será visado pelo sindicato representativo" },
         { kind := .duty, who := "sindicato representativo ou federação", what := "visar contrato de trabalho por prazo determinado", quote := "será visado pelo sindicato representativo" },
-        { kind := .duty, who := "partes", what := "obter visto de sindicato ou federação no contrato", quote := "será visado pelo sindicato representativo da" }] },
+        { kind := .duty, who := "partes", what := "obter visto de sindicato ou federação no contrato", quote := "será visado pelo sindicato representativo da" },
+        { kind := .procedure, who := "partes", what := "submeter contrato a visto de sindicato ou federação profissional", quote := "será visado pelo sindicato representativo da" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "p2", some 11⟩, rules := [{ kind := .duty, who := "entidade sindical", what := "visar ou não o contrato no prazo máximo de 2 dias úteis", quote := "A entidade sindical deverá visar ou" },
         { kind := .duty, who := "entidade sindical", what := "visar ou não o contrato de trabalho", when := "em até 2 dias úteis", quote := "deverá visar ou não o contrato" },
-        { kind := .duty, who := "entidade sindical", what := "visar ou não o contrato", when := "até 2 dias úteis", quote := "deverá visar ou não o contrato" }] },
+        { kind := .duty, who := "entidade sindical", what := "visar ou não o contrato", when := "até 2 dias úteis", quote := "deverá visar ou não o contrato" },
+        { kind := .duty, who := "entidade sindical", what := "visar ou não contrato de trabalho no prazo fixado", when := "prazo máximo de 2 dias úteis", quote := "deverá visar ou não o contrato" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 12, "8", "p3", some 12⟩, rules := [{ kind := .right, who := "interessado", what := "interpor recurso ao Ministério do Trabalho contra negativa de visto sindical", quote := "caberá recurso para o Ministério do" },
         { kind := .right, who := "interessado", what := "interpor recurso ao Ministério do Trabalho contra visto negado", quote := "caberá recurso para o Ministério do" },
-        { kind := .right, who := "interessado", what := "interpor recurso para o Ministério do Trabalho contra negativa", quote := "caberá recurso para o Ministério do" }] }] }
+        { kind := .right, who := "interessado", what := "interpor recurso para o Ministério do Trabalho contra negativa", quote := "caberá recurso para o Ministério do" },
+        { kind := .right, who := "interessado", what := "interpor recurso para Ministério do Trabalho contra negativa de visto", quote := "caberá recurso para o Ministério do" }] }] }
 
 noncomputable def c_lei_6615_1978_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 13, "8", "", none⟩, lo := 0, hi := 13,
@@ -461,7 +480,8 @@ noncomputable def c_lei_6615_1978_15 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 15, "10", "", none⟩, rules := [{ kind := .duty, who := "contratante", what := "recolher 10% do valor do ajuste à CEF a título sindical", cond := ["contratação de estrangeiro domiciliado no exterior"], amt := "10%", quote := "exigir-se-á prévio recolhimento de importância" },
         { kind := .duty, who := "contratante", what := "recolher dez por cento do ajuste à CEF", when := "prévio à contratação", amt := "10%", quote := "exigir-se-á prévio recolhimento de importância" },
-        { kind := .duty, who := "contratante", what := "recolher 10% do ajuste à CEF como contribuição sindical", amt := "10%", quote := "exigir-se-á prévio recolhimento de importância equivalente" }] }] }
+        { kind := .duty, who := "contratante", what := "recolher 10% do ajuste à CEF como contribuição sindical", amt := "10%", quote := "exigir-se-á prévio recolhimento de importância equivalente" },
+        { kind := .duty, who := "contratante", what := "recolher prévia contribuição sindical à Caixa Econômica Federal", cond := ["contratação de estrangeiro domiciliado no exterior"], amt := "10% do valor total do ajuste", quote := "exigir-se-á prévio recolhimento de importância equivalente" }] }] }
 
 noncomputable def c_lei_6615_1978_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 16, "10", "", none⟩, lo := 0, hi := 0,
@@ -538,7 +558,8 @@ noncomputable def c_lei_6615_1978_27 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 27, "21", "", none⟩, rules := [{ kind := .permission, who := "empregador", what := "organizar jornada em turnos com autorização prévia do Ministério do Trabalho", cond := ["serviços prestados em condições insalubres ou perigosas"], quote := "poderá ser organizada em turnos, respeitada" },
         { kind := .permission, who := "empregador", what := "organizar jornada em turnos", cond := ["trabalho insalubre ou perigoso", "autorização prévia do Ministério do Trabalho"], quote := "poderá ser organizada em turnos" },
-        { kind := .permission, who := "empregador", what := "organizar jornada em turnos sob insalubridade ou periculosidade", cond := ["previamente autorizado pelo Ministério do Trabalho"], quote := "poderá ser organizada em turnos, respeitada" }] }] }
+        { kind := .permission, who := "empregador", what := "organizar jornada em turnos sob insalubridade ou periculosidade", cond := ["previamente autorizado pelo Ministério do Trabalho"], quote := "poderá ser organizada em turnos, respeitada" },
+        { kind := .permission, who := "empregador", what := "organizar jornada de trabalho em turnos", cond := ["serviços insalubres ou perigosos", "autorizado pelo Ministério do Trabalho"], quote := "poderá ser organizada em turnos" }] }] }
 
 noncomputable def c_lei_6615_1978_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 28, "21", "", none⟩, lo := 0, hi := 0,
@@ -587,7 +608,8 @@ noncomputable def c_lei_6615_1978_36 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 36, "29", "", none⟩, rules := [{ kind := .right, who := "radialista com exercício comprovado", what := "obter registro profissional", quote := "É assegurado o registro, a que" },
         { kind := .right, who := "radialista", what := "obter registro profissional", cond := ["tiver exercido a profissão comprovadamente"], when := "até publicação desta Lei", quote := "É assegurado o registro, a que" },
-        { kind := .right, who := "radialista", what := "obter registro se exerceu comprovadamente a profissão", when := "até publicação desta Lei", quote := "É assegurado o registro, a que" }] }] }
+        { kind := .right, who := "radialista", what := "obter registro se exerceu comprovadamente a profissão", when := "até publicação desta Lei", quote := "É assegurado o registro, a que" },
+        { kind := .right, who := "radialista", what := "obter registro profissional", cond := ["ter exercido comprovadamente a profissão até a publicação"], quote := "É assegurado o registro, a que" }] }] }
 
 noncomputable def c_lei_6615_1978_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 37, "29", "", none⟩, lo := 0, hi := 0,
@@ -604,7 +626,8 @@ noncomputable def c_lei_6615_1978_39 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 39, "31", "", none⟩, rules := [{ kind := .exemption, who := "órgãos da Administração Pública", what := "cumprir normas sobre funções e contratos específicos", quote := "São inaplicáveis a órgãos da Administração" },
         { kind := .exemption, who := "órgãos da Administração Pública direta ou indireta", what := "não sujeição ao visto sindical e recolhimento prévio", quote := "São inaplicáveis a órgãos da Administração" },
-        { kind := .exemption, who := "órgãos da Administração Pública", what := "dispensar visto sindical e recolhimento prévio para estrangeiro", quote := "São inaplicáveis a órgãos da Administração" }] }] }
+        { kind := .exemption, who := "órgãos da Administração Pública", what := "dispensar visto sindical e recolhimento prévio para estrangeiro", quote := "São inaplicáveis a órgãos da Administração" },
+        { kind := .exemption, who := "órgãos da Administração Pública", what := "afastar incidência de visto sindical e recolhimento de contribuição", quote := "São inaplicáveis a órgãos da Administração" }] }] }
 
 noncomputable def c_lei_6615_1978_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 615, "lei-6615-1978", some 40, "31", "", none⟩, lo := 0, hi := 0,

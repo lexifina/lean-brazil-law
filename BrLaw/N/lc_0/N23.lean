@@ -213,7 +213,7 @@ noncomputable def c_lc_214_2025_60 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 60, "60", "", none⟩, rules := [{ kind := .duty, who := "sujeito passivo de IBS e CBS", what := "emitir documento fiscal eletrônico nas operações", quote := "deverá emitir documento fiscal eletrônico" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 60, "60", "p1", some 0⟩, rules := [{ kind := .effect, who := "declarações do sujeito passivo", what := "constituir confissão de dívida do imposto", quote := "constituem confissão do valor devido de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 60, "60", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 60, "60", "p2/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 60, "60", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "sujeito passivo do IBS e da CBS", what := "emitir documento fiscal eletrônico", scope := "operações imunes, isentas, alíquota zero ou suspensão", quote := "a operações imunes, isentas ou contempladas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 60, "60", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "sujeito passivo", what := "emitir documento fiscal em transferências entre estabelecimentos", quote := "à transferência de bens entre estabelecimentos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 60, "60", "p2/III", some 4⟩, rules := [{ kind := .duty, who := "sujeito passivo", what := "emitir documento fiscal em outras hipóteses regulamentares", quote := "a outras hipóteses previstas no regulamento" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 60, "60", "p3", some 5⟩, rules := [{ kind := .duty, who := "CGIBS e administrações tributárias", what := "observar forma conteúdo e prazos de ato conjunto", quote := "observarão a forma, o conteúdo e" }] },
@@ -267,7 +267,7 @@ noncomputable def c_lc_214_2025_64 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 64, "64", "p4", some 8⟩, rules := [{ kind := .effect, who := "bens imateriais ou serviços em valor aduaneiro", what := "sujeitam-se à incidência de bens materiais", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 69, "69", "", none⟩], quote := "sujeitam-se à incidência do IBS" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 64, "64", "p5", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 64, "64", "p5/I", some 10⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 64, "64", "p5/I/a", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 64, "64", "p5/I/a", some 11⟩, rules := [{ kind := .effect, who := "fato gerador do IBS e CBS", what := "ocorre no momento definido conforme o art. 10", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 10, "10", "", none⟩], quote := "no momento definido conforme o disposto" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 64, "64", "p5/II", some 13⟩, rules := [{ kind := .effect, who := "base de cálculo do IBS e CBS", what := "valor da operação nos termos do art. 12", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 12, "12", "", none⟩], quote := "a base de cálculo é o" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 64, "64", "p5/III", some 14⟩, rules := [{ kind := .effect, who := "alíquotas do IBS e da CBS", what := "mesmas incidentes no fornecimento no País", quote := "são as mesmas incidentes no fornecimento" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 64, "64", "p5/IV", some 15⟩, rules := [] },
@@ -409,7 +409,7 @@ noncomputable def c_lc_214_2025_77 : Coverage :=
 noncomputable def c_lc_214_2025_78 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 78, "78", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 78, "78", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 78, "78", "", none⟩, rules := [{ kind := .permission, who := "contribuintes do art. 72 e adquirentes do art. 95", what := "apropriar e utilizar créditos de IBS e CBS pagos na importação", cond := ["sujeitos ao regime regular"], refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 72, "72", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 96, "95", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 47, "47", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 56, "56", "", none⟩], quote := "poderão apropriar e utilizar créditos correspondentes" }] }] }
 
 noncomputable def c_lc_214_2025_79 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 79, "79", "", none⟩, lo := 0, hi := 0,
@@ -473,7 +473,7 @@ noncomputable def c_lc_214_2025_83 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "", none⟩, rules := [{ kind := .permission, who := "Fisco", what := "suspender pagamento de IBS e CBS para empresa comercial exportadora habilitada", quote := "Poderá ser suspenso o pagamento do" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "I", some 0⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "ser certificada no Programa OEA", quote := "seja certificada no Programa OEA" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "II/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "II/a", some 2⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "possuir patrimônio líquido mínimo de R$ 1.000.000,00", amt := "R$ 1.000.000,00", quote := "R$ 1.000.000,00 (um milhão de reais)" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "II/b", some 3⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "possuir patrimônio líquido não inferior ao total de tributos suspensos", quote := "uma vez o valor total dos tributos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "III", some 4⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "fazer opção pelo DTE", quote := "faça a opção pelo DTE, na forma" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "IV", some 5⟩, rules := [{ kind := .duty, who := "empresa comercial exportadora", what := "manter e apresentar escrituração contábil em meio digital", quote := "mantenha escrituração contábil e a apresente" }] },
@@ -490,7 +490,7 @@ noncomputable def c_lc_214_2025_83 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p6", some 16⟩, rules := [{ kind := .effect, who := "IBS e CBS devidos pela comercial exportadora", what := "considerar devidos no momento da ocorrência do fato gerador", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p5", some 11⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 10, "10", "", none⟩], quote := "consideram-se devidos o IBS e a" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p7", some 17⟩, rules := [{ kind := .effect, who := "empresa comercial exportadora", what := "sujeitar pagamentos espontâneos a multa e juros de mora", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p5", some 11⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 29, "29", "p2", some 1⟩], quote := "ficarão sujeitos à incidência de multa" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p8", some 18⟩, rules := [{ kind := .procedure, who := "Comitê Gestor do IBS e RFB", what := "atualizar valor do patrimônio líquido mínimo pelo IPCA", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "II", some 1⟩], quote := "será atualizado pelo Índice Nacional de Preços" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p9", some 19⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p9", some 19⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p9/I", some 20⟩, rules := [{ kind := .power, who := "regulamento", what := "estabelecer requisitos específicos para habilitação de comercial exportadora", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p1", some 7⟩], quote := "os requisitos específicos para o procedimento de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p9/II", some 21⟩, rules := [{ kind := .power, who := "regulamento", what := "estabelecer periodicidade para apresentação da escrituração contábil", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "IV", some 5⟩], quote := "a periodicidade para apresentação da escrituração" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p9/III", some 22⟩, rules := [{ kind := .power, who := "regulamento", what := "estabelecer hipóteses de remessa para outros locais mantendo fim de exportação", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p3", some 9⟩], quote := "hipóteses em que os bens possam ser" }] },
@@ -501,7 +501,7 @@ noncomputable def c_lc_214_2025_83 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p11/II", some 27⟩, rules := [{ kind := .duty, who := "contribuinte do regime regular", what := "cumprir requisitos de patrimônio, DTE, contabilidade e regularidade fiscal", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "II", some 1⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "V", some 6⟩], quote := "cumpra o disposto nos incisos II a" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p12", some 28⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p12/I", some 29⟩, rules := [{ kind := .duty, who := "adquirente de agropecuário in natura", what := "pagar tributos suspensos com juros e multa se não industrializar em 180 dias", quote := "o produto agropecuário in natura adquirido com" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p12/II", some 30⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p12/II", some 30⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p12/II/a", some 31⟩, rules := [{ kind := .duty, who := "adquirente de agropecuário in natura", what := "pagar tributos suspensos com acréscimos se não exportar produto resultante em 180 dias", quote := "não seja exportado para o exterior; ou" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p12/II/b", some 32⟩, rules := [{ kind := .duty, who := "adquirente de agropecuário in natura", what := "pagar tributos suspensos com acréscimos se não comercializar produto no mercado interno tributado", quote := "não seja comercializado no mercado doméstico, com" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 83, "82", "p13", some 33⟩, rules := [] },
@@ -899,8 +899,8 @@ noncomputable def c_lc_214_2025_127 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "I", some 0⟩, rules := [{ kind := .definition, who := "devolução geral a pessoas físicas do IBS ou da CBS", what := "valor apurado pela aplicação dos percentuais estabelecidos", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 121, "118", "", none⟩], quote := "devolução geral a pessoas físicas" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "II", some 1⟩, rules := [{ kind := .definition, who := "devolução específica a pessoas físicas do IBS ou da CBS", what := "diferença entre percentuais fixados pelos entes e devolução geral", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 121, "118", "", none⟩, ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "I", some 0⟩], quote := "devolução específica a pessoas físicas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "pu", some 2⟩, rules := [{ kind := .procedure, who := "órgãos competentes", what := "considerar devolução geral no cálculo das alíquotas de referência", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 127, "124", "I", some 0⟩], quote := "deverá ser considerada para fins de cálculo" }] }] }
 
 noncomputable def c_lc_214_2025_128 : Coverage :=
@@ -1031,7 +1031,7 @@ noncomputable def c_lc_214_2025_140 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 140, "137", "", none⟩, rules := [{ kind := .effect, who := "alíquotas do IBS e da CBS", what := "reduzidas em 60% sobre produtos agropecuários in natura", amt := "60%", quote := "Ficam reduzidas em 60% (sessenta por" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 140, "137", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 140, "137", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 140, "137", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "produto submetido a secagem, limpeza, debulha ou descaroçamento", what := "não perde a condição de produto in natura", quote := "a secagem, limpeza, debulha" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 140, "137", "p1/II", some 2⟩, rules := [{ kind := .definition, who := "produto in natura", what := "produto resfriado ou acondicionado para transporte, armazenamento ou venda", quote := "a congelamento, resfriamento ou simples acondicionamento" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 140, "137", "p2", some 3⟩, rules := [{ kind := .power, who := "regulamento", what := "dispor sobre produtos in natura acondicionados em embalagem de preservação", quote := "O regulamento disporá sobre os produtos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 140, "137", "p3", some 4⟩, rules := [{ kind := .definition, who := "fornecimento de produto florestal", what := "inclui serviços ambientais de conservação ou recuperação da vegetação nativa", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 140, "137", "", none⟩], quote := "considera-se fornecimento de produto florestal inclusive" }] }] }
@@ -1167,14 +1167,14 @@ noncomputable def c_lc_214_2025_150 : Coverage :=
 noncomputable def c_lc_214_2025_151 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 151, "148", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 151, "148", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 151, "148", "", none⟩, rules := [{ kind := .effect, who := "alíquotas do IBS e da CBS", what := "reduzir a zero no fornecimento dos produtos hortícolas, frutas e ovos", quote := "Ficam reduzidas a zero as alíquotas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 151, "148", "pu", some 0⟩, rules := [{ kind := .permission, who := "produtos hortícolas, frutas e ovos", what := "apresentar-se inteiros, cortados, ralados, descascados, lavados, frescos, resfriados ou congelados", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 151, "148", "", none⟩], quote := "podem apresentar-se inteiros, cortados em" }] }] }
 
 noncomputable def c_lc_214_2025_152 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 152, "149", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 152, "149", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 152, "149", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 152, "149", "I", some 0⟩, rules := [{ kind := .effect, who := "alíquotas do IBS e da CBS", what := "reduzir a zero na venda a motoristas profissionais taxistas", quote := "motoristas profissionais que exerçam" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 152, "149", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 152, "149", "II/a", some 2⟩, rules := [{ kind := .effect, who := "alíquotas do IBS e da CBS", what := "reduzidas a zero na venda a pessoas com deficiência física, visual/auditiva", amt := "0%", quote := "deficiência física, visual ou auditiva" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 152, "149", "II/b", some 3⟩, rules := [{ kind := .effect, who := "alíquotas do IBS e da CBS", what := "reduzidas a zero na venda a pessoas com deficiência mental severa/profunda", amt := "0%", quote := "deficiência mental severa ou profunda" }] },

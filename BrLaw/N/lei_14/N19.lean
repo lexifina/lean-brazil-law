@@ -34,8 +34,8 @@ noncomputable def c_lei_14370_2022_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "VII", some 6⟩, rules := [{ kind := .power, who := "Poder Executivo municipal ou distrital", what := "dispor sobre carga horária do curso de qualificação", refs := [⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 4, "5", "II", some 1⟩], quote := "a carga horária do curso de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "VIII", some 7⟩, rules := [{ kind := .power, who := "Poder Executivo municipal ou distrital", what := "encaminhar beneficiários para intermediação de mão de obra", quote := "o encaminhamento dos beneficiários para os" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "p1", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "p1/I", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "p1/II", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "p1/I", some 9⟩, rules := [{ kind := .prohibition, who := "beneficiários", what := "executar atividades insalubres", quote := "insalubres" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "p1/II", some 10⟩, rules := [{ kind := .prohibition, who := "beneficiários", what := "executar atividades perigosas", quote := "perigosas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "p1/III", some 11⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "p1/III/a", some 12⟩, rules := [{ kind := .prohibition, who := "beneficiários", what := "vedado substituir servidores públicos em atividades privativas de profissões regulamentadas", quote := "privativas de profissões regulamentadas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "p1/III/b", some 13⟩, rules := [{ kind := .prohibition, who := "beneficiários", what := "vedado substituir servidores em atribuições de cargos ou empregos públicos do ente", quote := "de competência de cargos ou empregos" }] },
@@ -98,7 +98,7 @@ noncomputable def c_lei_14370_2022_11 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 11, "12", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "beneficiário", what := "vedar emissão de cheque", quote := "vedação de emissão de cheque." }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 11, "12", "p1", some 4⟩, rules := [{ kind := .prohibition, who := "instituições financeiras", what := "efetuar descontos compensações ou pagamentos que reduzam a bolsa", refs := [⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "IV", some 3⟩], quote := "É vedado às instituições financeiras, independentemente" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 11, "12", "p2", some 5⟩, rules := [{ kind := .effect, who := "recursos da bolsa", what := "retornar ao ente federativo responsável", cond := ["creditados e não movimentados em 1 ano"], refs := [⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "IV", some 3⟩], quote := "creditados e não movimentados no prazo" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 11, "12", "p3", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 11, "12", "p3", some 6⟩, rules := [{ kind := .duty, who := "Município ou Distrito Federal", what := "assumir custos operacionais relativos ao pagamento da bolsa", refs := [⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 5, "6", "IV", some 3⟩], quote := "serão assumidos pelo Município ou pelo Distrito" }] }] }
 
 noncomputable def c_lei_14370_2022_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 370, "lei-14370-2022", some 12, "13", "", none⟩, lo := 0, hi := 4,
@@ -240,7 +240,7 @@ noncomputable def c_lei_14375_2022_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "II", some 1⟩, rules := [{ kind := .effect, who := "transação relativa ao Fies", what := "ser rescindida por dolo fraude simulação ou erro", quote := "a ocorrência de dolo, de fraude," }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "III", some 2⟩, rules := [{ kind := .effect, who := "transação relativa ao Fies", what := "ser rescindida por hipótese adicionalmente prevista", quote := "ocorrência das hipóteses rescisórias adicionalmente" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "IV", some 3⟩, rules := [{ kind := .effect, who := "transação relativa ao Fies", what := "ser rescindida por inobservância à Lei ou regulamento", quote := "a inobservância ao disposto nesta Lei" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "p1", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "p1", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "p1/I", some 5⟩, rules := [{ kind := .right, who := "devedor do Fies", what := "ser notificado das hipóteses de rescisão da transação", quote := "será notificado da incidência das hipóteses" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "p1/II", some 6⟩, rules := [{ kind := .right, who := "devedor do Fies", what := "impugnar ato de rescisão em 30 dias", when := "em 30 dias do recebimento", quote := "poderá impugnar o ato de rescisão," }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "p2", some 7⟩, rules := [{ kind := .permission, who := "devedor do Fies", what := "regularizar vício ensejador da rescisão", when := "no prazo do p1/II", refs := [⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 2, "3", "p1/II", some 6⟩], quote := "admitida a regularização do vício que" }] },
@@ -261,7 +261,7 @@ noncomputable def c_lei_14375_2022_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "III", some 2⟩, rules := [{ kind := .permission, who := "CG-Fies", what := "oferecer prazos e formas de pagamento especiais", quote := "o oferecimento de prazos e de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "IV", some 3⟩, rules := [{ kind := .permission, who := "CG-Fies", what := "oferecer ou substituir garantias", quote := "o oferecimento ou a substituição de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "p1", some 4⟩, rules := [{ kind := .permission, who := "partes da transação", what := "cumular alternativas dos incisos I a IV", refs := [⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "I", some 0⟩, ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "II", some 1⟩, ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "III", some 2⟩, ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "IV", some 3⟩], quote := "É permitida a utilização de uma" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "p2", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "p2", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "p2/I", some 6⟩, rules := [{ kind := .prohibition, who := "partes da transação", what := "transacionar com redução superior a 77% dos créditos", amt := "superior a 77%", quote := "redução superior a 77% (setenta e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "p2/II", some 7⟩, rules := [{ kind := .prohibition, who := "partes da transação", what := "parcelar créditos em prazo superior a 150 meses", exc := ["cobrança por consignação à renda"], amt := "superior a 150 meses", quote := "parcelamento dos créditos superior a 150" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "p3", some 8⟩, rules := [{ kind := .effect, who := "redução máxima de créditos", what := "ser de até 99% para inscritos no CadÚnico", cond := ["devedor inscrito no CadÚnico ou Auxílio 2021"], amt := "99%", refs := [⟨BrLaw.S.lei_14.cat, 375, "lei-14375-2022", some 4, "5", "p2/I", some 6⟩], quote := "redução máxima de que trata o" }] },
@@ -532,7 +532,7 @@ noncomputable def c_lei_14377_2022_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 377, "lei-14377-2022", some 17, "18", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 377, "lei-14377-2022", some 17, "18", "", none⟩, rules := [{ kind := .duty, who := "Defensoria Pública da União", what := "destinar no mínimo 60% dos cargos a efetivos", amt := "no mínimo 60% dos cargos em comissão", quote := "destinará, no mínimo, 60% (sessenta" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 377, "lei-14377-2022", some 17, "18", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 377, "lei-14377-2022", some 17, "18", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Defensoria Pública da União", what := "aplicar a destinação mínima somente após provimento de 50% dos efetivos", amt := "min 50%", refs := [⟨BrLaw.S.lei_14.cat, 377, "lei-14377-2022", some 17, "18", "", none⟩], quote := "somente será aplicado após o provimento" }] }] }
 
 noncomputable def c_lei_14377_2022_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 377, "lei-14377-2022", some 18, "19", "", none⟩, lo := 0, hi := 0,
@@ -711,7 +711,7 @@ noncomputable def c_lei_14382_2022_7 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 382, "lei-14382-2022", some 7, "8", "p1/II", some 2⟩, rules := [{ kind := .right, who := "contratante como credor, cessionário ou arrendador", what := "apresentar extratos eletrônicos relativos a negócios", quote := "as pessoas físicas ou jurídicas, nos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 382, "lei-14382-2022", some 7, "8", "p1/III", some 3⟩, rules := [{ kind := .right, who := "pessoas autorizadas pelo CNJ", what := "apresentar extratos eletrônicos de outros bens", quote := "as pessoas autorizadas pelo Conselho Nacional" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 382, "lei-14382-2022", some 7, "8", "p2", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 382, "lei-14382-2022", some 7, "8", "p2/I", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 382, "lei-14382-2022", some 7, "8", "p2/I", some 5⟩, rules := [{ kind := .exemption, who := "registro e ônus do Código de Trânsito Brasileiro", what := "não aplicação do disposto no artigo", quote := "Lei nº 9.503, de 23" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 382, "lei-14382-2022", some 7, "8", "p2/II", some 6⟩, rules := [{ kind := .exemption, who := "constituição de gravames específicos", what := "afasta aplicação do artigo", refs := [⟨BrLaw.S.lei_12.cat, 810, "lei-12810-2013", some 25, "26", "", none⟩], quote := "no art. 26 da Lei nº" }] }] }
 
 noncomputable def c_lei_14382_2022_8 : Coverage :=

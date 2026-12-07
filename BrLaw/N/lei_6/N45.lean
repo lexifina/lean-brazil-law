@@ -37,7 +37,7 @@ noncomputable def c_lei_6834_1980_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 834, "lei-6834-1980", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 834, "lei-6834-1980", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 834, "lei-6834-1980", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 834, "lei-6834-1980", some 0, "1", "I", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "promover a reversão de terreno ao Município de Jaguari", amt := "1.000,00 m²", scope := "Jaguari - RS", quote := "ao Município de Jaguari, Estado do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 834, "lei-6834-1980", some 0, "1", "II", some 1⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "promover reversão de terreno ao Município de Pelotas", amt := "1200 m²", scope := "Município de Pelotas, RS", quote := "ao Município de Pelotas, Estado do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 834, "lei-6834-1980", some 0, "1", "III", some 2⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "promover reversão de terreno ao Município de Marcelino Ramos", amt := "740 m²", scope := "Município de Marcelino Ramos, RS", quote := "ao Município de Marcelino Ramos, Estado" }] }] }
 
@@ -502,7 +502,7 @@ noncomputable def c_lei_6855_1980_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 855, "lei-6855-1980", some 0, "1", "p4", some 3⟩, rules := [{ kind := .effect, who := "FHE e POUPEx", what := "regem-se pela Lei, estatutos e normas do SFH", scope := "Brasília - DF", quote := "são regidas por esta Lei, por" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 855, "lei-6855-1980", some 0, "1", "p5", some 4⟩, rules := [{ kind := .procedure, who := "Fundação Habitacional do Exército", what := "elaborar Estatuto da POUPEx para aprovação pelo BNH", quote := "será elaborado pela Fundação Habitacional do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 855, "lei-6855-1980", some 0, "1", "p6", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 855, "lei-6855-1980", some 0, "1", "p6/I", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 855, "lei-6855-1980", some 0, "1", "p6/I", some 6⟩, rules := [{ kind := .effect, who := "Fundação Habitacional do Exército", what := "adquirir personalidade jurídica na publicação do decreto de aprovação estatutária", quote := "a Fudação Habitacional do Exército -" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 855, "lei-6855-1980", some 0, "1", "p6/II", some 7⟩, rules := [{ kind := .effect, who := "Associação de Poupança e Empréstimo", what := "adquire personalidade jurídica com registro no Registro Civil", quote := "com o registro dos seus atos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 855, "lei-6855-1980", some 0, "1", "p7", some 8⟩, rules := [{ kind := .effect, who := "FHE e POUPEx", what := "funcionamento independe de qualquer outra condição", quote := "funcionamento da Fundação Habitacional do Exército" }] }] }
 

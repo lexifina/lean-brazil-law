@@ -217,8 +217,8 @@ noncomputable def c_lei_8494_1992_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 494, "lei-8494-1992", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 494, "lei-8494-1992", some 2, "3", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_8.cat, 494, "lei-8494-1992", some 2, "3", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 494, "lei-8494-1992", some 2, "3", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 494, "lei-8494-1992", some 2, "3", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 494, "lei-8494-1992", some 2, "3", "III", some 2⟩, rules := [{ kind := .prohibition, who := "partes", what := "vincular reajuste à TR", quote := "à Taxa Referencial de Juros - TR" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 494, "lei-8494-1992", some 2, "3", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "partes", what := "vincular reajuste à Ufir", quote := "à Unidade Fiscal de Referência - Ufir" }] }] }
 
 noncomputable def c_lei_8494_1992_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 494, "lei-8494-1992", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -502,7 +502,7 @@ noncomputable def c_lei_8531_1992_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 531, "lei-8531-1992", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 531, "lei-8531-1992", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Tribunal Regional do Trabalho da 1ª Região", what := "aumentar composição para 54 juízes", amt := "54 juízes", quote := "composição aumentada para cinqüenta e quatro" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 531, "lei-8531-1992", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 531, "lei-8531-1992", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "cargos de Juízes Togados Vitalícios", what := "destinar 24 à carreira, 6 a advogados e 6 ao MPT", amt := "24 magistratura, 6 OAB, 6 MPT", quote := "vinte e quatro são destinados à magistratura" }] }] }
 
 noncomputable def c_lei_8531_1992_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 531, "lei-8531-1992", some 1, "2", "", none⟩, lo := 0, hi := 2,
@@ -608,7 +608,7 @@ noncomputable def c_lei_8538_1992_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 538, "lei-8538-1992", some 0, "1", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 538, "lei-8538-1992", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 538, "lei-8538-1992", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 538, "lei-8538-1992", some 0, "1", "I", some 0⟩, rules := [{ kind := .right, who := "Procurador Autárquico do INSS", what := "receber a Gefa", quote := "ocupantes de cargo efetivo de Procurador" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 538, "lei-8538-1992", some 0, "1", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 538, "lei-8538-1992", some 0, "1", "II/a", some 2⟩, rules := [{ kind := .right, who := "Fiscal do Trabalho", what := "receber Gefa na forma de regulamento", when := "a partir de 01/11/1992", quote := "Fiscal do Trabalho" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 538, "lei-8538-1992", some 0, "1", "II/b", some 3⟩, rules := [{ kind := .right, who := "Médico do Trabalho fiscal", what := "receber Gefa na forma de regulamento", when := "a partir de 01/11/1992", quote := "Médico do Trabalho encarregado da fiscalização" }] },

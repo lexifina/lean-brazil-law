@@ -19,7 +19,7 @@ noncomputable def c_dl_1384_1974_8 : Coverage :=
 noncomputable def c_dl_1384_1974_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 764, "dl-1384-1974", some 9, "10", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 764, "dl-1384-1974", some 9, "10", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 764, "dl-1384-1974", some 9, "10", "", none⟩, rules := [{ kind := .appropriation, who := "Justiça Federal de Primeira Instância", what := "custear despesa decorrente deste Decreto-lei", quote := "correrá à conta de recursos orçamentários" }] }] }
 
 noncomputable def c_dl_1384_1974_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 764, "dl-1384-1974", some 10, "11", "", none⟩, lo := 0, hi := 0,
@@ -85,7 +85,7 @@ noncomputable def c_dl_1385_1974_9 : Coverage :=
 noncomputable def c_dl_1385_1974_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 766, "dl-1385-1974", some 10, "11", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 766, "dl-1385-1974", some 10, "11", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 766, "dl-1385-1974", some 10, "11", "", none⟩, rules := [{ kind := .appropriation, who := "Tribunal de Justiça do Distrito Federal", what := "atender despesa com recursos orçamentários próprios", quote := "será atendida pelos recursos orçamentários" }] }] }
 
 noncomputable def c_dl_1385_1974_11 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 766, "dl-1385-1974", some 11, "12", "", none⟩, lo := 0, hi := 0,
@@ -510,7 +510,7 @@ noncomputable def c_dl_1402_1939_12 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 12, "13", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 12, "13", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 12, "13", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 12, "13", "a", some 0⟩, rules := [{ kind := .procedure, who := "assembleia geral", what := "deliberar eleição por escrutínio secreto", quote := "eleição para cargos de administração" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 12, "13", "b", some 1⟩, rules := [{ kind := .procedure, who := "assembléia geral", what := "tomar e aprovar contas por escrutínio secreto", quote := "tomada e aprovação de contas da" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 12, "13", "c", some 2⟩, rules := [{ kind := .procedure, who := "assembléia geral", what := "deliberar sobre aplicação patrimonial por escrutínio secreto", quote := "aplicação do patrimônio" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 799, "dl-1402-1939", some 12, "13", "d", some 3⟩, rules := [{ kind := .procedure, who := "assembléia geral", what := "julgar penalidades a associados por escrutínio secreto", quote := "julgamento de atos da diretoria relativos" }] }] }

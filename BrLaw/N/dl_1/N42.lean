@@ -47,22 +47,22 @@ noncomputable def c_dl_1608_1939_326 : Coverage :=
 noncomputable def c_dl_1608_1939_327 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 327, "328", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 327, "328", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 327, "328", "", none⟩, rules := [{ kind := .power, who := "presidente do tribunal competente", what := "autorizar a execução do ato impugnado", cond := ["requerido por representante público para evitar lesão grave"], quote := "poderá o presidente do Supremo Tribunal" }] }] }
 
 noncomputable def c_dl_1608_1939_328 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 328, "329", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 328, "329", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 328, "329", "", none⟩, rules := [{ kind := .right, who := "requerente", what := "pleitear por ação própria direito e efeitos patrimoniais", quote := "pleiteie o seu direito e os" }] }] }
 
 noncomputable def c_dl_1608_1939_329 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 329, "330", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 329, "330", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 329, "330", "", none⟩, rules := [{ kind := .permission, who := "impetrante", what := "renovar pedido de mandado de segurança", cond := ["decisão denegatória não houver apreciado o mérito"], quote := "Poderá renovar-se o pedido do mandado" }] }] }
 
 noncomputable def c_dl_1608_1939_330 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 330, "331", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 330, "331", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 330, "331", "", none⟩, rules := [{ kind := .effect, who := "direito de requerer mandado de segurança", what := "extinguir-se decorrido o prazo legal", when := "após 120 dias da ciência do ato", quote := "extinguir-se-á depois de cento e vinte" }] }] }
 
 noncomputable def c_dl_1608_1939_331 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 331, "332", "", none⟩, lo := 0, hi := 4,
@@ -76,22 +76,22 @@ noncomputable def c_dl_1608_1939_331 : Coverage :=
 noncomputable def c_dl_1608_1939_332 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 332, "333", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 332, "333", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 332, "333", "", none⟩, rules := [{ kind := .power, who := "juiz", what := "suspender efeitos do privilégio e uso da invenção", cond := ["contrários à lei moral saúde ou segurança pública"], quote := "poderá suspender, até decisão final, os" }] }] }
 
 noncomputable def c_dl_1608_1939_333 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 333, "334", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 333, "334", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 333, "334", "", none⟩, rules := [{ kind := .power, who := "MPF e quem tem direito a recurso administrativo", what := "promover ação de nulidade de marca de indústria ou comércio", quote := "são competentes para promover a ação" }] }] }
 
 noncomputable def c_dl_1608_1939_334 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 334, "335", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 334, "335", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 334, "335", "", none⟩, rules := [{ kind := .procedure, who := "autor", what := "seguir rito ordinário e cumular com pedido de indenização", quote := "terão o curso ordinário e qualquer" }] }] }
 
 noncomputable def c_dl_1608_1939_335 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 335, "336", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 335, "336", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 335, "336", "", none⟩, rules := [{ kind := .duty, who := "pessoa desapossada", what := "declarar especificações dos títulos na petição inicial", quote := "declarará, na petição inicial, a quantidade" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 335, "336", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 335, "336", "pu/a", some 1⟩, rules := [{ kind := .procedure, who := "desapossado de título", what := "pedir notificação do devedor para não pagar", quote := "a notificação do devedor do título" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 335, "336", "pu/b", some 2⟩, rules := [{ kind := .procedure, who := "desapossado de título", what := "pedir notificação para impedir negociação dos títulos", quote := "a notificação do presidente da junta" }] },
@@ -100,41 +100,41 @@ noncomputable def c_dl_1608_1939_335 : Coverage :=
 noncomputable def c_dl_1608_1939_336 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 336, "337", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 336, "337", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 336, "337", "", none⟩, rules := [{ kind := .duty, who := "juiz", what := "ordenar citação e notificações requeridas antes de providência favorável", cond := ["justificado o pedido"], quote := "ordenará a citação e as notificações" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 336, "337", "p1", some 0⟩, rules := [{ kind := .procedure, who := "juiz", what := "citar terceiros interessados por edital com prazo trimestral", cond := ["detentor desconhecido incerto ou em lugar inacessível"], when := "prazo de três meses", quote := "citar-se-ão desde logo, no mesmo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 336, "337", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juiz", what := "citar terceiros interessados somente após revelia do detentor", cond := ["conhecido o detentor que não contesta em 10 dias"], quote := "só se fará a citação de" }] }] }
 
 noncomputable def c_dl_1608_1939_337 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 337, "338", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 337, "338", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 337, "338", "", none⟩, rules := [{ kind := .right, who := "terceiro comparecente", what := "contestar o pedido no prazo de dez dias", cond := ["comparecer como detentor"], quote := "terá dez (10) dias para contestar" }] }] }
 
 noncomputable def c_dl_1608_1939_338 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 338, "339", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 338, "339", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 338, "339", "", none⟩, rules := [{ kind := .procedure, who := "juízo", what := "prosseguir o feito com o rito ordinário", when := "recebida a contestação", quote := "prosseguirá o feito com o rito" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 338, "339", "p1", some 0⟩, rules := [{ kind := .procedure, who := "juiz", what := "admitir contestação somente com exibição do título", quote := "Admitir-se-á a contestação somente quando acompanhada" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 338, "339", "p2", some 1⟩, rules := [{ kind := .procedure, who := "escrivão e juiz", what := "apenso e julgamento restrito a contestação parcial", quote := "Será processada em apenso a contestação" }] }] }
 
 noncomputable def c_dl_1608_1939_339 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 339, "340", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 339, "340", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 339, "340", "", none⟩, rules := [{ kind := .duty, who := "dono que pretender restituição", what := "pagar ao possuidor o preço da compra", cond := ["título comprado em leilão ou bolsa"], quote := "pagará ao possuidor o preço da" }] }] }
 
 noncomputable def c_dl_1608_1939_340 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 340, "341", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 340, "341", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 340, "341", "", none⟩, rules := [{ kind := .power, who := "juiz", what := "declarar caducos os títulos ordenando emissão de novos substitutos", cond := ["sem contestação ou se improcedente"], when := "no prazo de sete meses", quote := "declarar caducos os títulos, ordenando ao" }] }] }
 
 noncomputable def c_dl_1608_1939_341 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 341, "342", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 341, "342", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 341, "342", "", none⟩, rules := [{ kind := .power, who := "desapossado", what := "reaver títulos ao portador por meio de ação reivindicatória", cond := ["tiver perdido ou houverem sido furtados"], quote := "poderá rehavê-los, em ação reivindicatória" }] }] }
 
 noncomputable def c_dl_1608_1939_342 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 342, "343", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 342, "343", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 342, "343", "", none⟩, rules := [{ kind := .power, who := "vendedor", what := "exigir pagamento das prestações vencidas e vincendas", quote := "exigir o pagamento das prestações vencidas" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 342, "343", "p1", some 0⟩, rules := [{ kind := .right, who := "partes", what := "requerer venda imediata em leilão", cond := ["ação iniciar pela penhora da coisa"], quote := "poderá requerer, no curso do processo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 342, "343", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 342, "343", "p2/a", some 2⟩, rules := [{ kind := .procedure, who := "juízo", what := "anunciar leilão três vezes seguidas em diário", amt := "3 vezes", scope := "comarcas com jornal diário", quote := "três (3) vezes seguidas, em" }] },
@@ -145,7 +145,7 @@ noncomputable def c_dl_1608_1939_342 : Coverage :=
 noncomputable def c_dl_1608_1939_343 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 343, "344", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 343, "344", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 343, "344", "", none⟩, rules := [{ kind := .permission, who := "vendedor", what := "requerer apreensão e depósito judicial da coisa vendida", cond := ["mora comprovada com título e protesto"], quote := "poderá requerer previamente a apreensão" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 343, "344", "p1", some 0⟩, rules := [{ kind := .procedure, who := "juiz", what := "nomear perito para vistoria e arbitramento", when := "no mesmo despacho do depósito", quote := "No mesmo despacho em que ordenar" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 343, "344", "p2", some 1⟩, rules := [{ kind := .procedure, who := "réu", what := "ser citado para oferecer defesa em cinco dias", when := "em cinco dias", quote := "citado para, em cinco (5) dias" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 343, "344", "p3", some 2⟩, rules := [{ kind := .right, who := "comprador", what := "requerer prazo de 30 dias para purgar mora", cond := ["houver pago mais de 40% do preço"], when := "no prazo de contestação", amt := "mais de 40%", quote := "poderá requerer ao juiz que lhe" }] },
@@ -156,7 +156,7 @@ noncomputable def c_dl_1608_1939_343 : Coverage :=
 noncomputable def c_dl_1608_1939_344 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 344, "345", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 344, "345", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 344, "345", "", none⟩, rules := [{ kind := .duty, who := "oficial", what := "fazer conclusão dos autos ao juiz competente", cond := ["impugnação de terceiro ou dúvida do oficial"], quote := "autos serão conclusos ao juiz competente" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 344, "345", "p1", some 0⟩, rules := [{ kind := .procedure, who := "juiz", what := "rejeitar in limine impugnação sem prova real", quote := "impugnação não fundada em direito real" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 344, "345", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juiz", what := "abrir vista por 5 dias e decidir impugnação", when := "prazo de cinco dias", quote := "dará vista ao impugnado pelo prazo" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 344, "345", "p3", some 2⟩, rules := [{ kind := .power, who := "juiz", what := "ouvir quem promoveu o registro", cond := ["dúvida manifestada pelo oficial"], quote := "poderá ouvir quem promoveu o registo" }] }] }
@@ -164,11 +164,11 @@ noncomputable def c_dl_1608_1939_344 : Coverage :=
 noncomputable def c_dl_1608_1939_345 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "", none⟩, rules := [{ kind := .duty, who := "compromitente", what := "ser intimado para outorgar escritura em cartório", cond := ["recusar-se a outorgar escritura"], when := "nos cinco dias seguintes", quote := "será intimado, si o requerer" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p1/a", some 1⟩, rules := [{ kind := .duty, who := "escrivão", what := "consignar no termo cláusulas do compromisso", cond := ["compromitente nada alegar e depositado saldo"], quote := "consignem no termo, além de outras" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p1/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p1/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p1/b", some 2⟩, rules := [{ kind := .duty, who := "juiz", what := "mandar expedir carta de adjudicação após pagos impostos", cond := ["compromitente nada alegar e depositado preço"], quote := "que se expeça a carta" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p1/c", some 3⟩, rules := [{ kind := .duty, who := "juiz", what := "mandar cancelar inscrição hipotecária relativa aos lotes", cond := ["compromitente nada alegar e depositado preço"], quote := "que se cancele a inscrição hipotecária" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p2", some 4⟩, rules := [{ kind := .procedure, who := "compromissário", what := "contestar matéria relevante alegada pelo compromitente", when := "em cinco dias", quote := "compromissário a conteste em cinco (5)" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p3", some 5⟩, rules := [{ kind := .procedure, who := "juiz", what := "aplicar rito probatório do art. 685", cond := ["alegações dependerem de prova"], refs := [⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 684, "685", "", none⟩], quote := "proceder-se-á de conformidade com o" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 345, "346", "p4", some 6⟩, rules := [{ kind := .procedure, who := "compromissário", what := "citar credor hipotecário para autorizar cancelamento parcial", cond := ["propriedade hipotecada"], quote := "citado o credor para autorizar o" }] }] }
@@ -193,7 +193,7 @@ noncomputable def c_dl_1608_1939_349 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 349, "350", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 349, "350", "", none⟩, rules := [{ kind := .procedure, who := "juiz", what := "prosseguir pelo rito ordinário ou fazer autos conclusos", quote := "prosseguirá com o rito ordinário, e" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 349, "350", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 349, "350", "pu", some 0⟩, rules := [{ kind := .power, who := "juiz", what := "conhecer diretamente do pedido proferindo sentença definitiva", cond := ["mérito de direito ou sem prova em audiência"], quote := "juiz conhecerá, entretanto, diretamente do" }] }] }
 
 noncomputable def c_dl_1608_1939_350 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 350, "351", "", none⟩, lo := 0, hi := 0,
@@ -204,8 +204,8 @@ noncomputable def c_dl_1608_1939_351 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 351, "352", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 351, "352", "", none⟩, rules := [{ kind := .procedure, who := "autor", what := "notificar réu e ocupantes para desocupar em dez dias", quote := "far-se-á por notificação ao réu" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 351, "352", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 351, "352", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 351, "352", "p1", some 0⟩, rules := [{ kind := .procedure, who := "oficiais de justiça", what := "efetuar despejo inclusive com arrombamento", when := "findo o prazo", quote := "prédio será despejado por dois oficiais" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 351, "352", "p2", some 1⟩, rules := [{ kind := .duty, who := "oficiais de justiça", what := "entregar móveis à guarda de depositário judicial", cond := ["despejado não os quiser retirar"], quote := "entregarão os móveis à guarda de" }] }] }
 
 noncomputable def c_dl_1608_1939_352 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 352, "353", "", none⟩, lo := 0, hi := 0,
@@ -216,14 +216,14 @@ noncomputable def c_dl_1608_1939_353 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 353, "354", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 353, "354", "", none⟩, rules := [{ kind := .effect, who := "réu", what := "aceitação imediata da proposta do autor por revelia", cond := ["réu revel ou não contestar em 10 dias"], refs := [⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 291, "292", "", none⟩], quote := "induzirá a aceitação imediata da proposta" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 353, "354", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 353, "354", "pu", some 0⟩, rules := [{ kind := .procedure, who := "ação", what := "segue o curso ordinário", cond := ["contestada"], quote := "ação seguirá o curso ordinário" }] }] }
 
 noncomputable def c_dl_1608_1939_354 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 354, "355", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 354, "355", "", none⟩, rules := [{ kind := .procedure, who := "oficial do Registo de Títulos e Documentos", what := "registrar prorrogação mediante mandado do juízo da ação", when := "passada em julgado a sentença", quote := "registará a prorrogação, contando-se da data" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 354, "355", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 354, "355", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 354, "355", "p1", some 0⟩, rules := [{ kind := .effect, who := "prazo renovado", what := "desconta o tempo excedido", cond := ["sentença não transitada até vencimento da locação"], quote := "descontar-se-á do prazo renovado o" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 354, "355", "p2", some 1⟩, rules := [{ kind := .duty, who := "mandado", what := "reproduzir integralmente decisão exequenda e condições do contrato", quote := "reproduzirá integralmente a decisão exequenda" }] }] }
 
 noncomputable def c_dl_1608_1939_355 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 355, "356", "", none⟩, lo := 0, hi := 0,

@@ -465,7 +465,7 @@ noncomputable def c_dl_9085_1946_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 85, "dl-9085-1946", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 85, "dl-9085-1946", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 85, "dl-9085-1946", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 85, "dl-9085-1946", some 0, "1", "I", some 0⟩, rules := [{ kind := .duty, who := "oficial do registro", what := "inscrever contratos, atos constitutivos, estatutos e compromissos", quote := "os contratos, os atos constitutivos" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 85, "dl-9085-1946", some 0, "1", "II", some 1⟩, rules := [{ kind := .duty, who := "Oficial do Registro Civil das Pessoas Jurídicas", what := "inscrever sociedades civis com formas de leis comerciais", quote := "as sociedades civis que revestirem" }] }] }
 
 noncomputable def c_dl_9085_1946_1 : Coverage :=

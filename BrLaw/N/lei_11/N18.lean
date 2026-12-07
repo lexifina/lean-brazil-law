@@ -106,7 +106,7 @@ noncomputable def c_lei_11355_2006_9 : Coverage :=
 noncomputable def c_lei_11355_2006_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 10, "5-D", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 10, "5-D", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 10, "5-D", "", none⟩, rules := [{ kind := .establishment, who := "Carreira da Previdência, da Saúde e do Trabalho", what := "institui a Gratificação Específica de Atividades Auxiliares - GEAAPST", when := "a partir de 1º de fevereiro de 2009", quote := "fica instituída a Gratificação Específica" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 10, "5-D", "p1", some 1⟩, rules := [{ kind := .effect, who := "GEAAPST", what := "tem valores fixados no Anexo IV-C", quote := "Os valores da GEAAPST são os estabelecidos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 10, "5-D", "p2", some 2⟩, rules := [{ kind := .effect, who := "GEAAPST", what := "integra proventos de aposentadoria e pensões", quote := "integrará os proventos da aposentadoria e as" }] }] }
 
@@ -411,7 +411,7 @@ noncomputable def c_lei_11355_2006_49 : Coverage :=
 noncomputable def c_lei_11355_2006_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 50, "36", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 50, "36", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 50, "36", "", none⟩, rules := [{ kind := .effect, who := "servidores com direito à GDACTSP", what := "perceber GDACTSP convertida de gratificação anterior", refs := [⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 46, "34-A", "", none⟩, ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 49, "35", "", none⟩, ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 47, "34-B", "", none⟩], quote := "deverão percebê-la em valor correspondente" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 50, "36", "p1", some 1⟩, rules := [{ kind := .effect, who := "servidores que fazem jus à GDACTSP", what := "Produz efeitos a partir do ato do art. 34-A", refs := [⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 46, "34-A", "", none⟩], quote := "O resultado da primeira avaliação gera" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 50, "36", "p2", some 2⟩, rules := [{ kind := .effect, who := "ocupantes de cargos comissionados", what := "Sujeitam-se ao disposto no caput do artigo", refs := [⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 50, "36", "", none⟩], quote := "O disposto no caput deste artigo" }] }] }
 
@@ -947,13 +947,13 @@ noncomputable def c_lei_11355_2006_111 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "I/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "I/a", some 1⟩, rules := [{ kind := .effect, who := "titulares de cargos de nível superior", what := "ter Vencimento Básico na estrutura remuneratória", quote := "Vencimento Básico;" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "I/b", some 2⟩, rules := [{ kind := .effect, who := "titulares de cargos de nível superior", what := "ter GDIBGE na estrutura remuneratória", quote := "Gratificação de Desempenho de Atividade" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "I/c", some 3⟩, rules := [{ kind := .effect, who := "titulares de cargos de nível superior", what := "ter Retribuição por Titulação na estrutura remuneratória", quote := "Retribuição por Titulação - RT;" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "II", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "II/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "II/b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "II/c", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "II/a", some 5⟩, rules := [{ kind := .effect, who := "titulares de cargos de níveis intermediário e auxiliar", what := "ter Vencimento Básico na estrutura remuneratória", quote := "Vencimento Básico;" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "II/b", some 6⟩, rules := [{ kind := .effect, who := "titulares de cargos de níveis intermediário e auxiliar", what := "ter GDIBGE na estrutura remuneratória", quote := "Gratificação de Desempenho de Atividade" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "II/c", some 7⟩, rules := [{ kind := .effect, who := "titulares de cargos de níveis intermediário e auxiliar", what := "ter Gratificação por Qualificação na estrutura remuneratória", quote := "Gratificação por Qualificação - GQ." }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 111, "79-A", "pu", some 8⟩, rules := [{ kind := .prohibition, who := "servidor do Plano de Carreiras do IBGE", what := "perceber Vantagem Pecuniária Individual", quote := "não fazem jus à percepção da" }] }] }
 
 noncomputable def c_lei_11355_2006_112 : Coverage :=

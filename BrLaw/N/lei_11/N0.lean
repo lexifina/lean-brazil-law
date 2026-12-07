@@ -285,7 +285,7 @@ noncomputable def c_lei_11033_2004_23 : Coverage :=
 noncomputable def c_lei_11033_2004_24 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 33, "lei-11033-2004", some 24, "24", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 33, "lei-11033-2004", some 24, "24", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 33, "lei-11033-2004", some 24, "24", "", none⟩, rules := [{ kind := .revocation, who := "destinatário da norma", what := "revogação de dispositivos especificados", when := "a partir de 1º de janeiro de 2005", quote := "Ficam revogados o art. 63 da" }] }] }
 
 noncomputable def c_lei_11034_2004_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 34, "lei-11034-2004", some 2, "3", "", none⟩, lo := 0, hi := 3,
@@ -739,8 +739,8 @@ noncomputable def c_lei_11051_2004_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "I", some 0⟩, rules := [{ kind := .effect, who := "pessoa jurídica encomendante", what := "aplicam-se alíquotas dos incisos I a III do art. 4º", cond := ["venda de gasolinas, exceto aviação, diesel e GLP"], refs := [⟨BrLaw.S.lei_9.cat, 718, "lei-9718-1998", some 3, "4", "I", some 0⟩, ⟨BrLaw.S.lei_9.cat, 718, "lei-9718-1998", some 3, "4", "III", some 2⟩], quote := "nos incisos I a III do art. 4º" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "II", some 1⟩, rules := [{ kind := .effect, who := "pessoa jurídica encomendante", what := "aplicam-se alíquotas do art. 1º", cond := ["venda de máquinas e veículos classificados nos códigos especificados"], refs := [⟨BrLaw.S.lei_10.cat, 485, "lei-10485-2002", some 0, "1", "", none⟩], quote := "no art. 1º da Lei nº 10.485" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "III", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "III/a", some 3⟩, rules := [{ kind := .effect, who := "pessoa jurídica encomendante", what := "aplicar alíquotas de autopeças a compradores especificados", refs := [⟨BrLaw.S.lei_10.cat, 485, "lei-10485-2002", some 2, "3", "I", some 1⟩], quote := "no caso de venda para as pessoas" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 9, "10", "III/b", some 4⟩, rules := [{ kind := .effect, who := "pessoa jurídica encomendante", what := "aplicar alíquotas de autopeças a compradores especificados", refs := [⟨BrLaw.S.lei_10.cat, 485, "lei-10485-2002", some 2, "3", "II", some 4⟩], quote := "no caso de venda para as pessoas" }] },
@@ -781,7 +781,7 @@ noncomputable def c_lei_11051_2004_16 : Coverage :=
 noncomputable def c_lei_11051_2004_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 17, "18", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 17, "18", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 17, "18", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "altera o art. 4º da Lei nº 9.718/1998", refs := [⟨BrLaw.S.lei_9.cat, 718, "lei-9718-1998", some 3, "4", "", none⟩], quote := "O art. 4º da Lei nº 9.718" }] }] }
 
 noncomputable def c_lei_11051_2004_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 51, "lei-11051-2004", some 18, "19", "", none⟩, lo := 0, hi := 0,

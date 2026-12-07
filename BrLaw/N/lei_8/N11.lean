@@ -152,7 +152,7 @@ noncomputable def c_lei_8112_1990_231 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 231, "217", "", none⟩, lo := 0, hi := 28,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 231, "217", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 231, "217", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 231, "217", "I", some 0⟩, rules := [{ kind := .right, who := "cônjuge", what := "ser beneficiário de pensão", quote := "o cônjuge" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 231, "217", "II", some 6⟩, rules := [{ kind := .right, who := "cônjuge divorciado ou separado", what := "ser beneficiário de pensão se percebia pensão alimentícia", quote := "o cônjuge divorciado ou separado judicialmente" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 231, "217", "III", some 11⟩, rules := [{ kind := .right, who := "companheiro ou companheira", what := "ser beneficiário comprovando união estável como entidade familiar", quote := "o companheiro ou companheira que comprove" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 231, "217", "IV", some 12⟩, rules := [] },
@@ -399,7 +399,7 @@ noncomputable def c_lei_8114_1990_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 114, "lei-8114-1990", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 114, "lei-8114-1990", some 4, "5", "", none⟩, rules := [{ kind := .right, who := "segurado e dependente", what := "receber abono anual", cond := ["recebeu auxílio-acidente auxílio-doença aposentadoria pensão auxílio-reclusão"], quote := "É devido abono anual ao segurado" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 114, "lei-8114-1990", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 114, "lei-8114-1990", some 4, "5", "pu", some 0⟩, rules := [{ kind := .effect, who := "abono anual", what := "calculado com base no benefício de dezembro", when := "a partir de 1990", quote := "A partir de 1990 o abono" }] }] }
 
 noncomputable def c_lei_8114_1990_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 114, "lei-8114-1990", some 10, "11", "", none⟩, lo := 0, hi := 0,
@@ -459,7 +459,7 @@ noncomputable def c_lei_8116_1990_5 : Coverage :=
 noncomputable def c_lei_8116_1990_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 116, "lei-8116-1990", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 116, "lei-8116-1990", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 116, "lei-8116-1990", some 6, "7", "", none⟩, rules := [{ kind := .permission, who := "administração pública", what := "manter servidores de funções a serem extintas", when := "até 30 dias após publicação dos decretos", quote := "poderão, no interesse da administração, ser" }] }] }
 
 noncomputable def c_lei_8116_1990_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 116, "lei-8116-1990", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -479,7 +479,7 @@ noncomputable def c_lei_8116_1990_9 : Coverage :=
 noncomputable def c_lei_8117_1990_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 117, "lei-8117-1990", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 117, "lei-8117-1990", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 117, "lei-8117-1990", some 1, "2", "", none⟩, rules := [{ kind := .purpose, who := "unidades industriais da região Nordeste", what := "atender prioritariamente quota de exportação aos EUA", scope := "região Nordeste", quote := "quota de exportação de açúcar para o" }] }] }
 
 noncomputable def c_lei_8117_1990_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 117, "lei-8117-1990", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -517,7 +517,7 @@ noncomputable def c_lei_8128_1990_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 0, "1", "", none⟩, rules := [{ kind := .duty, who := "instituições financeiras", what := "converter recursos em cruzados novos para cruzeiros", cond := ["saldo global por titular igual ou inferior a NCz$ 5.000,00"], amt := "até NCz$ 5.000,00", quote := "As instituições financeiras deverão converter para" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 0, "1", "p1", some 0⟩, rules := [{ kind := .duty, who := "instituições que realizarem conversões", what := "manter depositados no Bacen recursos equivalentes às conversões", quote := "serão obrigadas a manter depositados no" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 0, "1", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 0, "1", "p2/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 0, "1", "p2/a", some 2⟩, rules := [{ kind := .procedure, who := "Bacen", what := "liberar depósitos em doze parcelas mensais", when := "a partir de 16 de setembro de 1991", quote := "liberados, a partir de 16 de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 0, "1", "p2/b", some 3⟩, rules := [{ kind := .effect, who := "depósitos das instituições financeiras", what := "atualizados pelo BTN Fiscal com juros de seis por cento", amt := "6% ao ano", quote := "atualizados monetariamente pela variação do BTN" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 0, "1", "p3", some 4⟩, rules := [{ kind := .prohibition, who := "titular ou depositante", what := "utilizar depósitos no Bacen para fins do art. 9º", refs := [⟨BrLaw.S.lei_8.cat, 24, "lei-8024-1990", some 8, "9", "", none⟩], quote := "não poderão ser utilizados para fins" }] }] }
 
@@ -530,10 +530,10 @@ noncomputable def c_lei_8128_1990_1 : Coverage :=
 noncomputable def c_lei_8128_1990_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "", none⟩, rules := [{ kind := .permission, who := "titulares com mais de 65 anos", what := "converter cruzados novos em cruzeiros", when := "a partir de 17 de dezembro de 1990", refs := [⟨BrLaw.S.lei_8.cat, 24, "lei-8024-1990", some 8, "9", "", none⟩], quote := "autorizada, na forma a ser estabelecida" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "I", some 0⟩, rules := [{ kind := .effect, who := "limite de conversão", what := "menor entre saldo da conta e NCz$ 300.000,00", quote := "saldo da conta atualizado em 30" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "II", some 1⟩, rules := [{ kind := .effect, who := "limite de conversão", what := "valor de NCz$ 300.000,00", amt := "NCz$ 300.000,00", quote := "Ncz$ 300.000,00 (trezentos mil cruzados novos)" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "pu", some 2⟩, rules := [{ kind := .definition, who := "saldo da conta com múltiplos titulares", what := "divisão do saldo global pelo número de titulares", refs := [⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 2, "3", "I", some 0⟩], quote := "considera-se como saldo da conta, para" }] }] }
 
 noncomputable def c_lei_8128_1990_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 128, "lei-8128-1990", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -733,7 +733,7 @@ noncomputable def c_lei_8134_1990_13 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 134, "lei-8134-1990", some 13, "14", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 134, "lei-8134-1990", some 13, "14", "I", some 0⟩, rules := [{ kind := .effect, who := "contribuinte", what := "pagar quota mínima de 35 BTN e cota única se inferior a 70", amt := "mín 35 BTN", quote := "nenhuma quota será inferior a trinta" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 134, "lei-8134-1990", some 13, "14", "II", some 1⟩, rules := [{ kind := .duty, who := "contribuinte", what := "pagar primeira quota ou quota única em abril subsequente", quote := "primeira quota ou quota única será" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 134, "lei-8134-1990", some 13, "14", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 134, "lei-8134-1990", some 13, "14", "III", some 2⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "pagar quotas até o dia vinte e cinco de cada mês", when := "dia vinte e cinco de cada mês", quote := "as quotas vencerão no dia vinte" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 134, "lei-8134-1990", some 13, "14", "IV", some 3⟩, rules := [{ kind := .permission, who := "contribuinte", what := "antecipar pagamento do imposto ou de quotas após encerramento do ano-base", quote := "facultado ao contribuinte, após o encerramento" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 134, "lei-8134-1990", some 13, "14", "pu", some 4⟩, rules := [{ kind := .effect, who := "contribuinte", what := "reconverter BTN em cruzeiros pelo valor no mês do pagamento", quote := "reconvertida em cruzeiros pelo valor do" }] }] }
 

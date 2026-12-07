@@ -147,7 +147,7 @@ noncomputable def c_lei_13269_2016_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 269, "lei-13269-2016", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 269, "lei-13269-2016", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 269, "lei-13269-2016", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 269, "lei-13269-2016", some 1, "2", "I", some 0⟩, rules := [{ kind := .permission, who := "pacientes diagnosticados com neoplasia maligna", what := "fazer uso da fosfoetanolamina sintética por livre escolha", quote := "laudo médico que comprove o diagnóstico" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 269, "lei-13269-2016", some 1, "2", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 269, "lei-13269-2016", some 1, "2", "pu", some 2⟩, rules := [{ kind := .right, who := "paciente com neoplasia maligna", what := "ter acesso a outras modalidades terapêuticas", quote := "não exclui o direito de" }] }] }
 
@@ -436,7 +436,7 @@ noncomputable def c_lei_13284_2016_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 12, "13", "p1/III", some 3⟩, rules := [{ kind := .duty, who := "veículos de comunicação interessados", what := "comunicar intenção por escrito até 72 horas antes do início", quote := "comunicarão ao COI, ao IPC" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 12, "13", "p1/IV", some 4⟩, rules := [{ kind := .duty, who := "veículos de comunicação interessados", what := "retransmitir sinais somente em canais e meios exclusivos no território nacional", quote := "ocorrerá somente na programação dos canais" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 12, "13", "p2", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 12, "13", "p2/I", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 12, "13", "p2/I", some 6⟩, rules := [{ kind := .prohibition, who := "veículos de comunicação solicitantes", what := "realizar atividade promocional associada aos sons e imagens", quote := "organizar, aprovar, realizar ou patrocinar qualquer" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 12, "13", "p2/II", some 7⟩, rules := [{ kind := .prohibition, who := "veículos de comunicação solicitantes", what := "explorar comercialmente o conteúdo fornecido", quote := "explorar comercialmente o conteúdo fornecido" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 12, "13", "p3", some 8⟩, rules := [{ kind := .permission, who := "radiodifusores solicitantes", what := "distribuir conteúdo para suas retransmissoras", refs := [⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 13, "14", "", none⟩], quote := "poderá ser por eles distribuído" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 12, "13", "p4", some 9⟩, rules := [{ kind := .duty, who := "veículo de comunicação solicitante", what := "utilizar material televisivo apenas por si com exibição limitada ao território nacional", exc := ["§ 3º"], refs := [⟨BrLaw.S.lei_13.cat, 284, "lei-13284-2016", some 13, "14", "", none⟩], quote := "deverá ser utilizado apenas pelo veículo" }] }] }

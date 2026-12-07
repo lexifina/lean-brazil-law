@@ -229,7 +229,7 @@ noncomputable def c_lei_7783_1989_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 783, "lei-7783-1989", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 783, "lei-7783-1989", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "trabalhadores", what := "exercer o direito de greve", quote := "É assegurado o direito de greve" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 783, "lei-7783-1989", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 783, "lei-7783-1989", some 0, "1", "pu", some 0⟩, rules := [{ kind := .procedure, who := "trabalhadores", what := "exercer direito de greve nesta forma", quote := "será exercido na forma estabelecida nesta" }] }] }
 
 noncomputable def c_lei_7783_1989_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 783, "lei-7783-1989", some 1, "2", "", none⟩, lo := 0, hi := 0,

@@ -256,7 +256,7 @@ noncomputable def c_lei_8443_1992_30 : Coverage :=
 noncomputable def c_lei_8443_1992_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 31, "32", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 31, "32", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 31, "32", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 31, "32", "I", some 0⟩, rules := [{ kind := .right, who := "responsável ou interessado", what := "cabimento de recurso de reconsideração", quote := "reconsideração" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 31, "32", "II", some 1⟩, rules := [{ kind := .right, who := "responsável ou interessado", what := "cabimento de embargos de declaração", quote := "embargos de declaração" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 31, "32", "III", some 2⟩, rules := [], read := false },
@@ -728,10 +728,10 @@ noncomputable def c_lei_8443_1992_103 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "", none⟩, rules := [{ kind := .duty, who := "ordenadores de despesas e dirigentes públicos", what := "remeter ao TCU cópia de declarações de rendimentos e bens", quote := "remeterão ao Tribunal de Contas da União" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "p4", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "p1", some 0⟩, rules := [{ kind := .effect, who := "Tribunal de Contas da União", what := "ensejar aplicação da multa do art. 58 e manter sigilo", refs := [⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 57, "58", "", none⟩], quote := "ensejará a aplicação da multa estabelecida" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "p2", some 1⟩, rules := [{ kind := .power, who := "Plenário do TCU", what := "quebrar sigilo das declarações de rendimentos e bens", cond := ["comprovado enriquecimento ilícito por exercício irregular"], quote := "poderá ser quebrado por decisão do Plenário" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "p3", some 2⟩, rules := [{ kind := .effect, who := "infrator", what := "incorrer em infração funcional punível por quebra de sigilo", refs := [⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 143, "132", "IX", some 8⟩], quote := "constitui infração funcional punível na forma" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 103, "104", "p4", some 3⟩, rules := [{ kind := .effect, who := "autoridade do art. 52", what := "submeter-se ao disposto neste artigo", refs := [⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 51, "52", "", none⟩], quote := "aplica-se à autoridade a que se refere" }] }] }
 
 noncomputable def c_lei_8443_1992_104 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 104, "105", "", none⟩, lo := 0, hi := 3,

@@ -468,7 +468,7 @@ noncomputable def c_lei_7706_1988_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 706, "lei-7706-1988", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 706, "lei-7706-1988", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "data-base", what := "mês de janeiro fixado como data-base das revisões", when := "a partir de 1989", quote := "o mês de janeiro será considerado" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 706, "lei-7706-1988", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 706, "lei-7706-1988", some 0, "1", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Administração Pública", what := "calcular revisão considerando variação do IPC e compensação", when := "em janeiro de 1989", quote := "será feita considerando a variação do Índice" }] }] }
 
 noncomputable def c_lei_7706_1988_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 706, "lei-7706-1988", some 2, "3", "", none⟩, lo := 0, hi := 1,
@@ -510,7 +510,7 @@ noncomputable def c_lei_7707_1988_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 707, "lei-7707-1988", some 3, "4", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 707, "lei-7707-1988", some 3, "4", "", none⟩, rules := [{ kind := .right, who := "Agente de Segurança Judiciária", what := "concorrer por progressão funcional ao primeiro provimento", refs := [⟨BrLaw.S.lei_7.cat, 707, "lei-7707-1988", some 2, "3", "", none⟩], quote := "concorrerão, por progressão funcional, observadas" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 707, "lei-7707-1988", some 3, "4", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 707, "lei-7707-1988", some 3, "4", "pu", some 0⟩, rules := [{ kind := .effect, who := "vagas de Inspetor de Segurança", what := "destinar um terço a ocupantes remanescentes por progressão", when := "após o primeiro provimento", amt := "1/3 das vagas", quote := "destinar-se-á 1/3 (um terço) das vagas registradas" }] }] }
 
 noncomputable def c_lei_7707_1988_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 707, "lei-7707-1988", some 4, "5", "", none⟩, lo := 0, hi := 1,

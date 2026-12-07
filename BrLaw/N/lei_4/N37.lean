@@ -181,7 +181,7 @@ noncomputable def c_lei_4737_1965_163 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 163, "160", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 163, "160", "", none⟩, rules := [{ kind := .permission, who := "Junta Eleitoral", what := "subdividir-se em até cinco turmas presididas por componentes", cond := ["conveniência pelo número de urnas"], quote := "poderá subdividir-se em turmas, até" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 163, "160", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 163, "160", "pu", some 0⟩, rules := [{ kind := .power, who := "Junta Eleitoral", what := "decidir dúvidas levantadas nas turmas por maioria", quote := "As dúvidas que forem levantadas" }] }] }
 
 noncomputable def c_lei_4737_1965_164 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 164, "161", "", none⟩, lo := 0, hi := 2,
@@ -596,7 +596,7 @@ noncomputable def c_lei_4737_1965_212 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 212, "209", "", none⟩, rules := [{ kind := .procedure, who := "Tribunal Superior Eleitoral", what := "julgar feito de preferência a qualquer outro processo", when := "na sessão designada", quote := "chamado a julgamento de preferência a" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 212, "209", "p1", some 0⟩, rules := [{ kind := .right, who := "partidos interessados", what := "sustentar oralmente conclusões no prazo de 15 minutos", cond := ["relatório tiver sido impugnado"], amt := "15 minutos", quote := "poderão, no prazo de 15 (quinze)" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 212, "209", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 212, "209", "p2", some 1⟩, rules := [{ kind := .procedure, who := "Secretaria do TSE", what := "levantar folhas parciais e mapa geral alterados", when := "dentro em 5 dias", quote := "determinará que a Secretaria, dentro em 5" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 212, "209", "p3", some 2⟩, rules := [{ kind := .right, who := "legitimado", what := "impugnar mapa por erro de conta em 48 horas", amt := "48 horas", quote := "admitir-se-á, dentro em 48 (quarenta" }] }] }
 
 noncomputable def c_lei_4737_1965_213 : Coverage :=
@@ -689,9 +689,9 @@ noncomputable def c_lei_4737_1965_226 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 226, "223", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 226, "223", "", none⟩, rules := [{ kind := .procedure, who := "interessado", what := "arguir nulidade no momento de sua prática", exc := ["motivo superveniente ou de ordem constitucional"], quote := "só poderá ser argüida quando de" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 226, "223", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 226, "223", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 226, "223", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 226, "223", "p1", some 0⟩, rules := [{ kind := .permission, who := "interessado", what := "arguir nulidade na primeira oportunidade que se apresente", cond := ["nulidade ocorrer em fase imprópria para alegação imediata"], quote := "poderá ser argüida na primeira oportunidade" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 226, "223", "p2", some 1⟩, rules := [{ kind := .duty, who := "interessado", what := "alegar nulidade por motivo superveniente imediatamente ao conhecê-la", quote := "Se se basear em motivo superveniente" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 226, "223", "p3", some 2⟩, rules := [{ kind := .prohibition, who := "órgão julgador", what := "conhecer de nulidade constitucional em recurso fora do prazo", quote := "não poderá ser conhecida em recurso interposto" }] }] }
 
 noncomputable def c_lei_4737_1965_227 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 227, "224", "", none⟩, lo := 0, hi := 6,
@@ -882,7 +882,7 @@ noncomputable def c_lei_4737_1965_262 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 262, "256", "", none⟩, rules := [{ kind := .duty, who := "autoridade administrativa", what := "proporcionar igualdade de facilidades na propaganda", quote := "proporcionarão aos partidos, em igualdade de" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 262, "256", "p1", some 0⟩, rules := [{ kind := .duty, who := "prestadora de serviço telefônico", what := "instalar telefones necessários para diretórios partidários", when := "período da campanha eleitoral", quote := "serviços telefônicos, oficiais ou concedidos, farão" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 262, "256", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 262, "256", "p2", some 1⟩, rules := [{ kind := .power, who := "Tribunal Superior Eleitoral", what := "baixar instruções necessárias ao cumprimento do parágrafo anterior", quote := "baixará as instruções necessárias ao cumprimento" }] }] }
 
 noncomputable def c_lei_4737_1965_263 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 263, "257", "", none⟩, lo := 0, hi := 4,

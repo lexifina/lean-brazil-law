@@ -660,7 +660,7 @@ noncomputable def c_lc_87_1996_12 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 86, "lc-87-1996", some 12, "13", "p6", some 31⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 86, "lc-87-1996", some 12, "13", "p6/I", some 32⟩, rules := [{ kind := .effect, who := "sujeito passivo", what := "utiliza-se alíquota interestadual para estabelecer base na origem", quote := "a alíquota prevista para a operação" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 86, "lc-87-1996", some 12, "13", "p6/II", some 33⟩, rules := [{ kind := .effect, who := "sujeito passivo", what := "utiliza-se alíquota interna para estabelecer base no destino", quote := "a alíquota prevista para a operação" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 86, "lc-87-1996", some 12, "13", "p7", some 34⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 86, "lc-87-1996", some 12, "13", "p7", some 34⟩, rules := [{ kind := .procedure, who := "sujeito passivo", what := "utilizar alíquota interna do destino para estabelecer a base", refs := [⟨BrLaw.S.lc_0.cat, 86, "lc-87-1996", some 12, "13", "X", some 18⟩], quote := "a alíquota prevista para a operação" }] }] }
 
 noncomputable def c_lc_87_1996_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 86, "lc-87-1996", some 13, "14", "", none⟩, lo := 0, hi := 1,

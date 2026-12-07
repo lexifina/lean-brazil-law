@@ -606,7 +606,7 @@ noncomputable def c_lei_3434_1958_15 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 15, "16", "XXI", some 33⟩, rules := [{ kind := .duty, who := "Procurador Geral", what := "exercer funções de Presidente do Conselho", quote := "exercer as funções de Presidente do Conselho" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 15, "16", "XXII", some 34⟩, rules := [{ kind := .power, who := "Procurador Geral", what := "expedir provimento para regular deveres e disciplina dos estagiários", quote := "expedir provimento para regular os deveres" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 15, "16", "XXIII", some 35⟩, rules := [{ kind := .duty, who := "Procurador Geral", what := "fazer publicar no Diário da Justiça o quadro ministerial", when := "anualmente, até 31 de janeiro", quote := "fazer publicar anualmente, até 31 de janeiro" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 15, "16", "pu", some 36⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 15, "16", "pu", some 36⟩, rules := [{ kind := .permission, who := "Procurador-Geral", what := "exercer atribuições específicas de outros órgãos do MP", quote := "O Procurador Geral poderá exercer qualquer" }] }] }
 
 noncomputable def c_lei_3434_1958_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 16, "17", "", none⟩, lo := 0, hi := 0,
@@ -656,7 +656,7 @@ noncomputable def c_lei_3434_1958_20 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 20, "21", "III/f", some 8⟩, rules := [{ kind := .power, who := "Procuradores da Justiça", what := "exercer atribuições processuais delegadas do Procurador Geral", quote := "exercer, em geral, as atribuições que" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 20, "21", "III/g", some 9⟩, rules := [{ kind := .power, who := "Procuradores da Justiça", what := "impetrar graça a condenados distritais por delegação", quote := "impetrar graça, em favor de condenados" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 20, "21", "III/h", some 10⟩, rules := [{ kind := .duty, who := "Procuradores da Justiça", what := "assistir e auxiliar o Procurador Geral", quote := "assistir e auxiliar o Procurador-Geral" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 20, "21", "III/i", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 20, "21", "III/i", some 11⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 20, "21", "IV", some 12⟩, rules := [{ kind := .duty, who := "Procuradores da Justiça", what := "fiscalizar permanentemente os serviços das demais classes ministeriais", quote := "exercer fiscalização permanente dos serviços a" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 20, "21", "V", some 13⟩, rules := [{ kind := .power, who := "Procuradores da Justiça", what := "superintender serviços a cargo dos Defensores Públicos", quote := "superintender os serviços a cargo dos" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 20, "21", "pu", some 14⟩, rules := [] }] }
@@ -747,7 +747,7 @@ noncomputable def c_lei_3434_1958_28 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 28, "29", "XIII", some 12⟩, rules := [{ kind := .duty, who := "Curadores de Ausentes", what := "recolher valores móveis de ausente aos estabelecimentos legais", quote := "promover o recolhimento, aos estabelecimentos indicados" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 28, "29", "XIV", some 13⟩, rules := [{ kind := .duty, who := "Curadores de Ausentes", what := "prestar contas judiciais e relatar valores administrados sob falta grave", quote := "prestar contas, em juízo, da administração" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 28, "29", "XV", some 14⟩, rules := [{ kind := .duty, who := "Curadores de Ausentes", what := "representar réus presos ou citados fictamente revéis no cível", quote := "representar os presos e os que, citados" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 28, "29", "pu", some 15⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 28, "29", "pu", some 15⟩, rules := [{ kind := .duty, who := "Curadores de Órfãos", what := "Funcionar nas prestações de contas de bens", quote := "funcionarão os Curadores de Órfãos" }] }] }
 
 noncomputable def c_lei_3434_1958_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 29, "30", "", none⟩, lo := 0, hi := 16,
@@ -778,7 +778,7 @@ noncomputable def c_lei_3434_1958_30 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 30, "31", "II", some 1⟩, rules := [{ kind := .duty, who := "Curadores de Acidentes do Trabalho", what := "prestar assistência jurídica gratuita às vítimas e beneficiários", quote := "prestar assistência jurídica gratuíta" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 30, "31", "III", some 2⟩, rules := [{ kind := .duty, who := "Curadores de Acidentes do Trabalho", what := "impugnar convenções ou acordos contrários à lei", quote := "impugnar convenções ou acôrdos contrários" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 30, "31", "IV", some 3⟩, rules := [{ kind := .duty, who := "Curadores de Acidentes do Trabalho", what := "requerer providências para tratamento médico e hospitalar", quote := "requerer as providências necessárias ao" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 30, "31", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 30, "31", "pu", some 4⟩, rules := [{ kind := .procedure, who := "feitos", what := "distribuir alternadamente entre Curadores conforme determinado pelo Procurador-Geral", quote := "Os feitos serão distribuídos alternadamente entre" }] }] }
 
 noncomputable def c_lei_3434_1958_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 31, "32", "", none⟩, lo := 0, hi := 10,
@@ -793,7 +793,7 @@ noncomputable def c_lei_3434_1958_31 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 31, "32", "VII", some 6⟩, rules := [{ kind := .duty, who := "Curadores de Menores", what := "promover processos por atos infracionais de menores", quote := "promover os processos relativos a menores" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 31, "32", "VIII", some 7⟩, rules := [{ kind := .duty, who := "Curadores de Menores", what := "promover processo por infração a leis de proteção", quote := "promover o processo por infração" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 31, "32", "IX", some 8⟩, rules := [{ kind := .duty, who := "Curadores de Menores", what := "representar sobre atuação dos comissários de menores", quote := "representar à autoridade competente sôbre" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 31, "32", "pu", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 31, "32", "pu", some 9⟩, rules := [{ kind := .procedure, who := "feitos", what := "distribuir pelos Curadores na forma que determinar o Procurador-Geral", quote := "Os feitos serão distribuídos pelos Curadores" }] }] }
 
 noncomputable def c_lei_3434_1958_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 32, "33", "", none⟩, lo := 0, hi := 5,
@@ -803,7 +803,7 @@ noncomputable def c_lei_3434_1958_32 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 32, "33", "II", some 1⟩, rules := [{ kind := .duty, who := "Curadores de Registros Públicos", what := "recorrer de sentenças e despachos", quote := "recorrer, quando fôr o caso" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 32, "33", "III", some 2⟩, rules := [{ kind := .duty, who := "Curadores de Registros Públicos", what := "opinar sobre dúvidas e reclamações dos serventuários", quote := "opinar sôbre dúvidas e reclamações" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 32, "33", "IV", some 3⟩, rules := [{ kind := .duty, who := "Curadores de Registros Públicos", what := "exercer fiscalização permanente sobre os cartórios", quote := "exercer fiscalização permanente sôbre os" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 32, "33", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 32, "33", "pu", some 4⟩, rules := [{ kind := .duty, who := "Curadores de Registros Públicos", what := "oficiar nos feitos conforme cartórios fiscalizados ou determinação do Procurador-Geral", quote := "Os Curadores oficiarão nos feitos relativos" }] }] }
 
 noncomputable def c_lei_3434_1958_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 33, "34", "", none⟩, lo := 0, hi := 0,
@@ -828,7 +828,7 @@ noncomputable def c_lei_3434_1958_34 : Coverage :=
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 34, "35", "XII", some 11⟩, rules := [{ kind := .duty, who := "Promotores junto aos juízos criminais", what := "fiscalizar cumprimento dos mandados de prisão", quote := "fiscalizar o cumprimento dos mandados" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 34, "35", "XIII", some 12⟩, rules := [{ kind := .duty, who := "Promotores junto aos juízos criminais", what := "acompanhar inquéritos em repartições públicas se conveniente", cond := ["requisitada assistência do Ministério Público"], quote := "acompanhar inquéritos em repartições públicas" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 34, "35", "XIV", some 13⟩, rules := [{ kind := .duty, who := "Promotores junto aos juízos criminais", what := "oficiar e acompanhar inquéritos da Corregedoria de Justiça", quote := "oficiar e acompanhar os inquéritos" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 34, "35", "pu", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 34, "35", "pu", some 14⟩, rules := [{ kind := .duty, who := "Promotores junto aos juízos criminais", what := "representar perante varas cíveis e promover ação civil", exc := ["atribuição couber a juízos privativos"], refs := [⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", none, "", "", none⟩], quote := "Incumbe-lhes, ainda, representar o Ministério" }] }] }
 
 noncomputable def c_lei_3434_1958_35 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 446, "lei-3434-1958", some 35, "36", "", none⟩, lo := 0, hi := 0,

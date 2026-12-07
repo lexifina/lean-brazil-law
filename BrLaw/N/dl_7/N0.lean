@@ -139,7 +139,8 @@ noncomputable def c_dl_7038_1944_17 : Coverage :=
       { loc := ⟨BrLaw.S.dl_7.cat, 38, "dl-7038-1944", some 17, "18", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_7.cat, 38, "dl-7038-1944", some 17, "18", "a", some 0⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa de Cr$ 50,00 a Cr$ 100,00 dobrada na reincidência", amt := "Cr$ 50,00 a Cr$ 2.000,00", quote := "multa de Cr$ 50,00 a" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 38, "dl-7038-1944", some 17, "18", "b", some 1⟩, rules := [{ kind := .penalty, who := "diretores", what := "suspensão de diretores por até trinta dias", quote := "suspensão de diretores por prazo" }] },
-      { loc := ⟨BrLaw.S.dl_7.cat, 38, "dl-7038-1944", some 17, "18", "c", some 2⟩, rules := [{ kind := .penalty, who := "diretores ou membros de conselho", what := "destituição de seus cargos", quote := "destituição de diretores ou de membros" }] },
+      { loc := ⟨BrLaw.S.dl_7.cat, 38, "dl-7038-1944", some 17, "18", "c", some 2⟩, rules := [{ kind := .penalty, who := "diretores ou membros de conselho", what := "destituição de seus cargos", quote := "destituição de diretores ou de membros" },
+        { kind := .penalty, who := "diretores ou membros do conselho", what := "sofrer destituição do cargo", quote := "destituição de diretores ou de" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 38, "dl-7038-1944", some 17, "18", "d", some 3⟩, rules := [{ kind := .penalty, who := "entidade sindical", what := "fechamento por prazo até seis meses", quote := "fechamento da entidade, por prazo" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 38, "dl-7038-1944", some 17, "18", "c", some 4⟩, rules := [], read := false }] }
 
@@ -707,7 +708,7 @@ noncomputable def c_dl_7343_1945_11 : Coverage :=
       { loc := ⟨BrLaw.S.dl_7.cat, 343, "dl-7343-1945", some 11, "12", "g", some 6⟩, rules := [{ kind := .prohibition, who := "brasileiro maior de 19 anos", what := "inscrever-se em concurso público ou exercer cargo sem quitação", quote := "inscrever-se em concurso para provimento" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 343, "dl-7343-1945", some 11, "12", "h", some 7⟩, rules := [{ kind := .prohibition, who := "brasileiro maior de 19 anos", what := "ser eleitor ou exercer cargos eletivos sem quitação militar", quote := "ser eleitor ou exercer cargos eletivos;.." }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 343, "dl-7343-1945", some 11, "12", "i", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_7.cat, 343, "dl-7343-1945", some 11, "12", "i/1", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_7.cat, 343, "dl-7343-1945", some 11, "12", "i/1", some 9⟩, rules := [{ kind := .prohibition, who := "brasileiro com mais de 19 anos", what := "exercer função estipendiada por cofres públicos", exc := ["apresentar prova de quitação militar"], quote := "estipendiado pelos cofres públicos federais" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 343, "dl-7343-1945", some 11, "12", "i/2", some 10⟩, rules := [{ kind := .prohibition, who := "brasileiro maior de 19 anos", what := "exercer função em entidade paraestatal ou subvencionada sem quitação", quote := "de entidades para estatais, bem assim" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 343, "dl-7343-1945", some 11, "12", "j", some 11⟩, rules := [{ kind := .prohibition, who := "brasileiro maior de 19 anos", what := "receber prêmio ou favor de governos sem quitação militar", quote := "receber qualquer prêmio ou favor do" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 343, "dl-7343-1945", some 11, "12", "k", some 12⟩, rules := [{ kind := .prohibition, who := "brasileiro maior de 19 anos", what := "realizar atos translativos ou constitutivos de direito sobre imóveis", quote := "adquirir, alienar ou hipotecar imóveis," }] },

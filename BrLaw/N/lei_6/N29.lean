@@ -60,7 +60,7 @@ noncomputable def c_lei_6515_1977_49 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 515, "lei-6515-1977", some 49, "50", "pu/VIII", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 515, "lei-6515-1977", some 49, "50", "pu/VIII/7", some 11⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 515, "lei-6515-1977", some 49, "50", "pu/VIII/8", some 12⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 515, "lei-6515-1977", some 49, "50", "pu/III", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 515, "lei-6515-1977", some 49, "50", "pu/III", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 515, "lei-6515-1977", some 49, "50", "pu/IV", some 14⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 515, "lei-6515-1977", some 49, "50", "pu/IV/9", some 15⟩, rules := [] }] }
 
@@ -626,7 +626,8 @@ noncomputable def c_lei_6532_1978_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 532, "lei-6532-1978", some 4, "6", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 532, "lei-6532-1978", some 4, "6", "", none⟩, rules := [{ kind := .effect, who := "Universidade Federal de Uberlândia", what := "transferir integralidade dos bens patrimoniais das instituições incorporadas", quote := "Serão transferidos à Universidade Federal de" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 532, "lei-6532-1978", some 4, "6", "pu", some 0⟩, rules := [{ kind := .duty, who := "Ministério da Educação e Cultura", what := "adotar medidas administrativas e transcrições para integração patrimonial", quote := "Ministério da Educação e Cultura adotará" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 532, "lei-6532-1978", some 4, "6", "pu", some 0⟩, rules := [{ kind := .duty, who := "Ministério da Educação e Cultura", what := "adotar medidas administrativas e transcrições para integração patrimonial", quote := "Ministério da Educação e Cultura adotará" },
+        { kind := .duty, who := "Ministério da Educação e Cultura", what := "adotar medidas administrativas de integração patrimonial", quote := "adotará as medidas administrativas necessárias" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 532, "lei-6532-1978", some 4, "6", "pu", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_6.cat, 532, "lei-6532-1978", some 4, "6", "pu", some 2⟩, rules := [], read := false }] }
 

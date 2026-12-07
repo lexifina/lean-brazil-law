@@ -362,9 +362,9 @@ noncomputable def c_lei_10233_2001_28 : Coverage :=
       { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "XVIII", some 17⟩, rules := [{ kind := .power, who := "ANTT", what := "dispor sobre infrações, sanções e medidas administrativas", quote := "dispor sobre as infrações, sanções" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "XIX", some 18⟩, rules := [{ kind := .power, who := "ANTT", what := "declarar utilidade pública para desapropriação ou servidão", quote := "declarar a utilidade pública para fins" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "pu", some 19⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "pu/I", some 20⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "pu/II", some 21⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "pu/III", some 22⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "pu/I", some 20⟩, rules := [{ kind := .permission, who := "ANTT", what := "firmar convênios com órgãos da Administração Pública", quote := "firmar convênios de cooperação técnica" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "pu/II", some 21⟩, rules := [{ kind := .permission, who := "ANTT", what := "participar de foros internacionais sob coordenação ministerial", quote := "participar de foros internacionais, sob" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 28, "24", "pu/III", some 22⟩, rules := [{ kind := .permission, who := "ANTT", what := "firmar convênios de cooperação técnica internacionais", quote := "firmar convênios de cooperação técnica com" }] }] }
 
 noncomputable def c_lei_10233_2001_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 29, "25", "", none⟩, lo := 0, hi := 10,
@@ -431,9 +431,9 @@ noncomputable def c_lei_10233_2001_31 : Coverage :=
       { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "XXX", some 31⟩, rules := [{ kind := .power, who := "ANTAQ", what := "combater condutas anticoncorrenciais na oferta de embarcações", refs := [⟨BrLaw.S.lei_9.cat, 432, "lei-9432-1997", some 9, "9", "I", some 0⟩], quote := "fomentar a competição e tomar as" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "XXXI", some 32⟩, rules := [{ kind := .power, who := "ANTAQ", what := "participar da comissão sobre praticagem", refs := [⟨BrLaw.S.lei_9.cat, 537, "lei-9537-1997", some 17, "15-A", "p5", some 6⟩], quote := "participar da comissão prevista no §" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "p1", some 33⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "p1/I", some 34⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "p1/II", some 35⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "p1/III", some 36⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "p1/I", some 34⟩, rules := [{ kind := .permission, who := "ANTAQ", what := "firmar convênios com órgãos da Administração Pública para descentralização", quote := "firmar convênios de cooperação técnica e" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "p1/II", some 35⟩, rules := [{ kind := .permission, who := "ANTAQ", what := "participar de foros internacionais sob coordenação do Poder Executivo", quote := "participar de foros internacionais, sob a" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "p1/III", some 36⟩, rules := [{ kind := .permission, who := "ANTAQ", what := "firmar convênios de cooperação técnica com entidades internacionais", quote := "firmar convênios de cooperação técnica com" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 31, "27", "p2", some 37⟩, rules := [{ kind := .duty, who := "ANTAQ", what := "observar prerrogativas da Marinha e atuar sob sua orientação", quote := "A ANTAQ observará as prerrogativas específicas" }] }] }
 
 noncomputable def c_lei_10233_2001_32 : Coverage :=

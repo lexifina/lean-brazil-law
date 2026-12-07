@@ -163,7 +163,7 @@ noncomputable def c_lei_6577_1978_6 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 6, "7", "", none⟩, rules := [{ kind := .procedure, who := "presidente do Conselho de Justificação", what := "autuar ato de nomeação qualificar e interrogar", quote := "manda proceder à leitura e à" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 6, "7", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 6, "7", "pu/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 6, "7", "pu/a", some 1⟩, rules := [{ kind := .procedure, who := "Conselho de Justificação", what := "publicar intimação em órgão de divulgação do domicílio", cond := ["oficial da reserva ou reformado", "não localizado ou não atender intimação"], quote := "a intimação é publicada em órgão" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 6, "7", "pu/b", some 2⟩, rules := [{ kind := .effect, who := "processo", what := "correr à revelia se inativo não atender", quote := "processo corre à revelia, se o" }] }] }
 
 noncomputable def c_lei_6577_1978_7 : Coverage :=
@@ -174,7 +174,7 @@ noncomputable def c_lei_6577_1978_7 : Coverage :=
 noncomputable def c_lei_6577_1978_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 8, "9", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 8, "9", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 8, "9", "", none⟩, rules := [{ kind := .right, who := "justificante", what := "ter ampla defesa e prazo de cinco dias para razões", when := "após o interrogatório", amt := "5 dias", quote := "é assegurada ampla defesa, tendo ele" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 8, "9", "p1", some 0⟩, rules := [{ kind := .duty, who := "justificante", what := "comparecer às sessões exceto deliberação do relatório", exc := ["sessão secreta de deliberação"], quote := "estar presente a todas as sessões" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 8, "9", "p2", some 1⟩, rules := [{ kind := .right, who := "justificante", what := "requerer provas permitidas no Código Processo Penal Militar", quote := "requerer a produção, perante o Conselho" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 8, "9", "p3", some 2⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "cumprir carta precatória por autoridade policial ou juiz", quote := "As provas a serem realizadas mediante" }] }] }
@@ -212,7 +212,7 @@ noncomputable def c_lei_6577_1978_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 12, "13", "IV", some 3⟩, rules := [{ kind := .power, who := "Governador do Distrito Federal", what := "remeter autos à autoridade competente se crime", when := "no prazo de vinte dias", quote := "remessa ao processo à instância competente" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 12, "13", "V", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 12, "13", "V/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 12, "13", "V/b", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 12, "13", "V/b", some 6⟩, rules := [{ kind := .power, who := "Governador do Distrito Federal", what := "remeter processo à 2ª Instância Militar", cond := ["incapaz de permanecer na ativa ou inatividade"], when := "dentro de vinte dias", refs := [⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 1, "2", "", none⟩], quote := "pelo crime cometido, previsto no item" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 12, "13", "pu", some 7⟩, rules := [{ kind := .procedure, who := "Governador do Distrito Federal", what := "publicar despacho procedente e assentar no registro", cond := ["justificante for da ativa"], quote := "publicado oficialmente e transcrito nos assentamentos" }] }] }
 
 noncomputable def c_lei_6577_1978_13 : Coverage :=
@@ -232,7 +232,7 @@ noncomputable def c_lei_6577_1978_15 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 15, "16", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 15, "16", "I", some 0⟩, rules := [{ kind := .duty, who := "Tribunal de Justiça do Distrito Federal", what := "declarar indignidade ou incompatibilidade com oficialato", quote := "declará-lo indigno do oficialato ou" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 15, "16", "II", some 1⟩, rules := [{ kind := .duty, who := "Tribunal de Justiça do Distrito Federal", what := "determinar a reforma do oficial", quote := "determinar sua reforma" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 15, "16", "p1", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 15, "16", "p1", some 2⟩, rules := [{ kind := .effect, who := "oficial reformado", what := "efetuar reforma com proventos proporcionais ao serviço", quote := "reforma do oficial é efetuada no" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 577, "lei-6577-1978", some 15, "16", "p2", some 3⟩, rules := [{ kind := .duty, who := "Governador do Distrito Federal", what := "efetuar reforma ou demissão ex-officio do oficial", when := "publicado acórdão do TJDF", quote := "efetuada por ato do Governador" }] }] }
 
 noncomputable def c_lei_6577_1978_16 : Coverage :=
@@ -341,7 +341,7 @@ noncomputable def c_lei_6583_1978_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 3, "4", "", none⟩, rules := [{ kind := .definition, who := "Conselho Federal de Nutrição", what := "membros efetivos e suplentes igual aos Regionais", quote := "será constituído de tantos membros efetivos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 3, "4", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Colégio Eleitoral", what := "eleger membros do CFN por 3 anos", quote := "serão eleitos por um Colégio Eleitoral" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 3, "4", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 3, "4", "p2", some 1⟩, rules := [{ kind := .procedure, who := "Colégio Eleitoral", what := "reunir-se preliminarmente e realizar eleição vinte-quatro horas após", when := "24 horas após sessão preliminar", quote := "realizando-se a eleição 24 (vinte" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 3, "4", "p3", some 2⟩, rules := [{ kind := .right, who := "técnicos em nutrição e dietética", what := "participar com 1 representante nos Conselhos Regionais", cond := ["técnicos ativos superarem 10% do total"], quote := "É assegurada a participação de 1" }] }] }
 
 noncomputable def c_lei_6583_1978_4 : Coverage :=
@@ -451,7 +451,7 @@ noncomputable def c_lei_6583_1978_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 15, "16", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 15, "16", "", none⟩, rules := [{ kind := .duty, who := "ocupante de cargo ou função", what := "apresentar Carteira de Identidade Profissional de Nutricionista", quote := "será exigida, como condição essencial, a" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 15, "16", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 15, "16", "pu", some 0⟩, rules := [{ kind := .duty, who := "candidato a concurso público", what := "apresentar Carteira de Identidade Profissional ou certidão", scope := "concurso público", quote := "inscrição em concurso público dependerá de" }] }] }
 
 noncomputable def c_lei_6583_1978_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 16, "17", "", none⟩, lo := 0, hi := 0,
@@ -483,8 +483,8 @@ noncomputable def c_lei_6583_1978_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "", none⟩, lo := 0, hi := 17,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "I", some 0⟩, rules := [{ kind := .penalty, who := "profissional infrator", what := "advertência", quote := "advertência;" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "II", some 1⟩, rules := [{ kind := .penalty, who := "profissional infrator", what := "repreensão", quote := "repreensão;" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "III", some 2⟩, rules := [{ kind := .penalty, who := "profissional infrator", what := "pagamento de multa", amt := "até 10 vezes a anuidade", quote := "multa equivalente a até 10" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "IV", some 3⟩, rules := [{ kind := .penalty, who := "profissional infrator", what := "suspensão no exercício profissional", amt := "até 3 anos", quote := "suspensão no exercício profissional pelo prazo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 583, "lei-6583-1978", some 19, "20", "V", some 4⟩, rules := [{ kind := .penalty, who := "profissional infrator", what := "cancelamento da inscrição e proibição do exercício", quote := "cancelamento da inscrição e proibição do" }] },
@@ -735,7 +735,7 @@ noncomputable def c_lei_6604_1978_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 604, "lei-6604-1978", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 604, "lei-6604-1978", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Quadro de Pessoal dos Serviços Auxiliares do TCDF", what := "cria 26 cargos de Técnico e 34 de Auxiliar", amt := "26 cargos, 34 cargos", quote := "Ficam criados, no Grupo-Atividades de" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 604, "lei-6604-1978", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 604, "lei-6604-1978", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "Quadro de Pessoal do TCDF", what := "distribuir cargos criados conforme o Anexo I", quote := "distribuição dos cargos criados por este artigo" }] }] }
 
 noncomputable def c_lei_6604_1978_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 604, "lei-6604-1978", some 1, "2", "", none⟩, lo := 0, hi := 0,

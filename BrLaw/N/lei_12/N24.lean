@@ -781,8 +781,8 @@ noncomputable def c_lei_12543_2011_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 543, "lei-12543-2011", some 5, "6", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 543, "lei-12543-2011", some 5, "6", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 543, "lei-12543-2011", some 5, "6", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 543, "lei-12543-2011", some 5, "6", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 543, "lei-12543-2011", some 5, "6", "I", some 0⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "produzir efeitos a partir de 16 de setembro de 2011", when := "a partir de 16 de setembro de 2011", refs := [⟨BrLaw.S.lei_8.cat, 894, "lei-8894-1994", some 1, "2", "p4", some 10⟩, ⟨BrLaw.S.lei_8.cat, 894, "lei-8894-1994", some 1, "2", "p7", some 13⟩, ⟨BrLaw.S.lei_12.cat, 543, "lei-12543-2011", some 2, "3", "", none⟩], quote := "de 16 de setembro de 2011" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 543, "lei-12543-2011", some 5, "6", "II", some 1⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entrar em vigor e produzir efeitos na data de publicação", when := "na data de sua publicação", quote := "da data de sua publicação" }] }] }
 
 noncomputable def c_lei_12544_2011_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 544, "lei-12544-2011", some 0, "1", "", none⟩, lo := 0, hi := 0,

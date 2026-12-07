@@ -231,7 +231,7 @@ noncomputable def c_lei_6227_1975_13 : Coverage :=
 noncomputable def c_lei_6227_1975_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 227, "lei-6227-1975", some 14, "15", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 227, "lei-6227-1975", some 14, "15", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 227, "lei-6227-1975", some 14, "15", "", none⟩, rules := [{ kind := .procedure, who := "funcionário ou oficial do cartório", what := "registrar transferência de imóveis para a IMBEL mediante simples menção", refs := [⟨BrLaw.S.lei_6.cat, 227, "lei-6227-1975", some 2, "3", "p1", some 0⟩, ⟨BrLaw.S.lei_6.cat, 227, "lei-6227-1975", some 3, "4", "", none⟩], quote := "fazer o competente registro em nome" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 227, "lei-6227-1975", some 14, "15", "pu", some 0⟩, rules := [{ kind := .definition, who := "instrumentos competentes de transferência imobiliária", what := "atos constitutivos e relações indicativas organizadas pela IMBEL e aprovadas", refs := [⟨BrLaw.S.lei_6.cat, 227, "lei-6227-1975", some 3, "4", "", none⟩, ⟨BrLaw.S.lei_6.cat, 227, "lei-6227-1975", some 2, "3", "p1", some 0⟩], quote := "Constituem instrumentos competentes para operar as" }] }] }
 
 noncomputable def c_lei_6227_1975_15 : Coverage :=

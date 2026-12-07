@@ -69,9 +69,9 @@ noncomputable def c_lei_14819_2024_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p1", some 0⟩, rules := [{ kind := .purpose, who := "Política Nacional de Atenção Psicossocial", what := "integrar educação, assistência e saúde para atenção psicossocial", refs := [⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "", none⟩], quote := "constitui estratégia para a integração e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p2/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p2/III", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p2/IV", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p2/II", some 3⟩, rules := [{ kind := .definition, who := "integrantes da comunidade escolar", what := "professores", quote := "professores" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p2/III", some 4⟩, rules := [{ kind := .definition, who := "integrantes da comunidade escolar", what := "profissionais que atuam na escola", quote := "profissionais que atuam na escola" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 0, "1", "p2/IV", some 5⟩, rules := [{ kind := .definition, who := "integrantes da comunidade escolar", what := "pais e responsáveis pelos alunos matriculados na escola", quote := "pais e responsáveis pelos alunos" }] }] }
 
 noncomputable def c_lei_14819_2024_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 819, "lei-14819-2024", some 1, "2", "", none⟩, lo := 0, hi := 7,
@@ -769,7 +769,7 @@ noncomputable def c_lei_14827_2024_1 : Coverage :=
 noncomputable def c_lei_14828_2024_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 828, "lei-14828-2024", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 828, "lei-14828-2024", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 828, "lei-14828-2024", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "União", what := "alterar o art. 5º da Lei nº 11.326/2006", refs := [⟨BrLaw.S.lei_11.cat, 326, "lei-11326-2006", some 4, "5", "", none⟩], quote := "altera o art. 5º da Lei" }] }] }
 
 noncomputable def c_lei_14828_2024_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 828, "lei-14828-2024", some 1, "2", "", none⟩, lo := 0, hi := 0,

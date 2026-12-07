@@ -168,7 +168,7 @@ noncomputable def c_lei_11977_2009_31 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "", none⟩, rules := [{ kind := .permission, who := "União", what := "participar do Fundo Garantidor da Habitação Popular - FGHab", quote := "Fica a União autorizada a participar" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "p2", some 7⟩, rules := [{ kind := .definition, who := "FGHab", what := "ter natureza privada e patrimônio próprio em cotas", quote := "FGHab terá natureza privada e patrimônio" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "p3", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "p3/I", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "p3/I", some 9⟩, rules := [{ kind := .definition, who := "patrimônio do FGHab", what := "recursos oriundos da integralização de cotas", refs := [⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "", none⟩], quote := "recursos oriundos da integralização de cotas" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "p3/II", some 10⟩, rules := [{ kind := .definition, who := "patrimônio do FGHab", what := "rendimentos de aplicações financeiras autorizadas em estatuto", quote := "os rendimentos obtidos com a aplicação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "p3/III", some 11⟩, rules := [{ kind := .definition, who := "patrimônio do FGHab", what := "recursos da recuperação de prestações honradas", quote := "os recursos provenientes da recuperação de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "p3/IV", some 12⟩, rules := [{ kind := .definition, who := "patrimônio do FGHab", what := "comissões cobradas com fundamento no caput", refs := [⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 31, "20", "", none⟩], quote := "as comissões cobradas com fundamento" }] },
@@ -274,7 +274,7 @@ noncomputable def c_lei_11977_2009_64 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 64, "39", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 64, "39", "", none⟩, rules := [{ kind := .duty, who := "serviços de registros públicos", what := "inserir atos no registro eletrônico até cinco anos", when := "até 07/07/2014", quote := "serão inseridos no sistema de registro" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 64, "39", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 64, "39", "pu", some 0⟩, rules := [{ kind := .duty, who := "oficiais de registro", what := "inserir no sistema eletrônico atos e documentos anteriores", quote := "deverão ser inseridos no sistema eletrônico" }] }] }
 
 noncomputable def c_lei_11977_2009_65 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 65, "40", "", none⟩, lo := 0, hi := 0,
@@ -392,7 +392,7 @@ noncomputable def c_lei_11977_2009_114 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 114, "79-A", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 114, "79-A", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 114, "79-A", "I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 114, "79-A", "I", some 2⟩, rules := [{ kind := .power, who := "Caixa Econômica Federal", what := "adquirir direitos de posse imitidos em desapropriação em curso", quote := "os direitos de posse em que" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 114, "79-A", "II", some 3⟩, rules := [{ kind := .permission, who := "Caixa Econômica Federal", what := "adquirir direitos reais de uso de imóvel público", scope := "âmbito do PMCMV", refs := [⟨BrLaw.S.dl_0.cat, 537, "dl-271-1967", some 6, "7", "", none⟩], quote := "os direitos reais de uso de imóvel público" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 114, "79-A", "p1", some 4⟩, rules := [{ kind := .effect, who := "aquisição do inciso I", what := "condicionar-se a compromisso de transferir propriedade ao FAR", refs := [⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 114, "79-A", "I", some 2⟩], quote := "condicionada ao compromisso do ente público" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 977, "lei-11977-2009", some 114, "79-A", "p2", some 5⟩, rules := [{ kind := .effect, who := "transferência ao beneficiário final", what := "condicionar-se ao adimplemento de obrigações com o FAR", quote := "condicionada ao adimplemento das obrigações" }] },

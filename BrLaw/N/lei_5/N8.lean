@@ -127,7 +127,7 @@ noncomputable def c_lei_5172_1966_205 : Coverage :=
 noncomputable def c_lei_5172_1966_206 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 206, "193", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 206, "193", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 206, "193", "", none⟩, rules := [{ kind := .prohibition, who := "departamento da administração pública ou autarquia", what := "celebrar contrato ou aceitar proposta sem prova de quitação", exc := ["expressamente autorizado por lei"], quote := "nenhum departamento da administração pública da União," }] }] }
 
 noncomputable def c_lei_5172_1966_207 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 207, "194", "", none⟩, lo := 0, hi := 11,
@@ -351,7 +351,7 @@ noncomputable def c_lei_5172_1966_231 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 231, "208-H", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 231, "208-H", "", none⟩, rules := [{ kind := .duty, who := "administração", what := "anular seus próprios atos", cond := ["eivados de vício de legalidade"], quote := "A administração deverá anular seus próprios" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 231, "208-H", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 231, "208-H", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 231, "208-H", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "atos e termos lavrados por autoridade incompetente", what := "são nulos", quote := "os atos e os termos lavrados" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 231, "208-H", "p1/III", some 3⟩, rules := [{ kind := .effect, who := "lançamentos sem fundamentação legal", what := "são nulos", quote := "os lançamentos sem fundamentação legal" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 176, "lei-5172-1966", some 231, "208-H", "p2", some 5⟩, rules := [{ kind := .effect, who := "intimações", what := "são nulas se descumpridas prescrições legais", exc := ["comparecimento do administrado ou da Fazenda"], quote := "As intimações serão nulas quando feitas" }] },
@@ -455,7 +455,8 @@ noncomputable def c_lei_5173_1966_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_5.cat, 177, "lei-5173-1966", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_5.cat, 177, "lei-5173-1966", some 3, "4", "a", some 0⟩, rules := [{ kind := .purpose, who := "Plano de Valorização Econômica da Amazônia", what := "realizar pesquisas e levantamento do potencial econômico", scope := "Amazônia", quote := "realização de programas de pesquisas e" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 177, "lei-5173-1966", some 3, "4", "b", some 1⟩, rules := [{ kind := .purpose, who := "Plano de Valorização Econômica da Amazônia", what := "definir espaços econômicos e fixar polos de crescimento", scope := "Amazônia", quote := "definição dos espaços econômicos suscetíveis de" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 177, "lei-5173-1966", some 3, "4", "e", some 2⟩, rules := [{ kind := .purpose, who := "Plano de Valorização Econômica da Amazônia", what := "concentrar recursos em áreas selecionadas", scope := "Amazônia", quote := "concentração de recursos em áreas selecionadas" }] },
+      { loc := ⟨BrLaw.S.lei_5.cat, 177, "lei-5173-1966", some 3, "4", "e", some 2⟩, rules := [{ kind := .purpose, who := "Plano de Valorização Econômica da Amazônia", what := "concentrar recursos em áreas selecionadas", scope := "Amazônia", quote := "concentração de recursos em áreas selecionadas" },
+        { kind := .purpose, who := "Plano de Valorização Econômica da Amazônia", what := "concentrar recursos em áreas selecionadas por potencial e populações", quote := "concentração de recursos em áreas selecionadas" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 177, "lei-5173-1966", some 3, "4", "d", some 3⟩, rules := [{ kind := .purpose, who := "Plano de Valorização Econômica da Amazônia", what := "formar grupos populacionais estáveis auto-sustentáveis", scope := "Amazônia", quote := "formação de grupos populacionais estáveis, tendente" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 177, "lei-5173-1966", some 3, "4", "e", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_5.cat, 177, "lei-5173-1966", some 3, "4", "f", some 5⟩, rules := [{ kind := .purpose, who := "Plano de Valorização Econômica da Amazônia", what := "fixar populações regionais especialmente em fronteiras", scope := "Amazônia", quote := "fixação de populações regionais, especialmente no" }] },

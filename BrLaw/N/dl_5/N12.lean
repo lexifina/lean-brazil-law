@@ -69,11 +69,13 @@ noncomputable def c_dl_5893_1943_117 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 117, "106", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 117, "106", "", none⟩, rules := [{ kind := .duty, who := "União", what := "garantir operações da Caixa e de suas filiais", quote := "A União garantirá as operações da" },
-        { kind := .duty, who := "União", what := "garantir operações da Caixa e suas filiais", quote := "A União garantirá as operações da" }] },
+        { kind := .duty, who := "União", what := "garantir operações da Caixa e suas filiais", quote := "A União garantirá as operações da" },
+        { kind := .duty, who := "União", what := "garantir operações da Caixa financiando com recursos necessários", quote := "A União garantirá as operações da" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 117, "106", "p1", some 0⟩, rules := [{ kind := .appropriation, who := "Governo", what := "abrir crédito distribuído ao Ministério da Agricultura", amt := "até Cr$ 300.000.000,00", quote := "Govêrno abrirá um crédito até" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 117, "106", "p2", some 1⟩, rules := [{ kind := .procedure, who := "Tesouro", what := "emitir notas circulantes resgatáveis anualmente com lucro da Caixa", amt := "50% do lucro líquido", quote := "O suprimento do referido crédito será" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 117, "106", "p3", some 2⟩, rules := [{ kind := .purpose, who := "saldo do crédito", what := "formar lastro das caixas após despesas de instalação", refs := [⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 123, "111", "", none⟩], quote := "O saldo do crédito a que" },
-        { kind := .purpose, who := "saldo do crédito", what := "formar lastro das caixas após despesas de instalação", refs := [⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 123, "111", "", none⟩], quote := "servirá também para formar o lastro" }] },
+        { kind := .purpose, who := "saldo do crédito", what := "formar lastro das caixas após despesas de instalação", refs := [⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 123, "111", "", none⟩], quote := "servirá também para formar o lastro" },
+        { kind := .purpose, who := "saldo do crédito deduzidas despesas", what := "formar lastro das caixas nos termos do art. 111", refs := [⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 123, "111", "", none⟩], quote := "servirá também para formar o lastro" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 117, "106", "p4", some 3⟩, rules := [{ kind := .duty, who := "Tesouro Nacional", what := "incinerar notas no montante dos recolhimentos efetuados", quote := "providenciando-se a imediata incineração de" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 891, "dl-5893-1943", some 117, "106", "p5", some 4⟩, rules := [{ kind := .penalty, who := "infrator", what := "incorrer nas penas do Decreto-Lei nº 869/1938 por desvio", quote := "constitue crime punível na forma do" }] }] }
 

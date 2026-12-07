@@ -70,7 +70,7 @@ noncomputable def c_lei_7713_1988_20 : Coverage :=
 noncomputable def c_lei_7713_1988_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 713, "lei-7713-1988", some 21, "20", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 713, "lei-7713-1988", some 21, "20", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 713, "lei-7713-1988", some 21, "20", "", none⟩, rules := [{ kind := .power, who := "autoridade lançadora", what := "arbitrar o valor ou preço mediante processo regular", cond := ["preço informado notoriamente diferente do mercado"], exc := ["avaliação contraditória administrativa ou judicial"], quote := "arbitrará o valor ou preço" }] }] }
 
 noncomputable def c_lei_7713_1988_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 713, "lei-7713-1988", some 22, "21", "", none⟩, lo := 0, hi := 0,

@@ -384,7 +384,7 @@ noncomputable def c_lei_7324_1985_20 : Coverage :=
 noncomputable def c_lei_7324_1985_21 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 324, "lei-7324-1985", some 21, "22", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 324, "lei-7324-1985", some 21, "22", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 324, "lei-7324-1985", some 21, "22", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir créditos especiais para instalação do TRT13", amt := "Cr$ 450.000.000 e Cr$ 200.000.000", quote := "abrir créditos especiais até os limites" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 324, "lei-7324-1985", some 21, "22", "p1", some 0⟩, rules := [{ kind := .effect, who := "créditos especiais", what := "serem consignados ao TST e ao MPU", quote := "Os créditos a que se refere este" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 324, "lei-7324-1985", some 21, "22", "p2", some 1⟩, rules := [{ kind := .permission, who := "Poder Executivo", what := "cancelar dotações ou utilizar dotações do MJ", quote := "poderá cancelar dotações consignadas nos orçamentos" }] }] }
 
@@ -634,7 +634,7 @@ noncomputable def c_lei_7332_1985_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 332, "lei-7332-1985", some 15, "16", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 332, "lei-7332-1985", some 15, "16", "", none⟩, rules := [{ kind := .prohibition, who := "administração pública direta e indireta", what := "praticar atos de provimento e movimentação de pessoal", when := "de 15/07/1985 a 01/01/1986", quote := "Ficam vedados e considerados nulos de" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 332, "lei-7332-1985", some 15, "16", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 332, "lei-7332-1985", some 15, "16", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 332, "lei-7332-1985", some 15, "16", "p1/I", some 1⟩, rules := [{ kind := .exemption, who := "administração pública", what := "prover concursados homologados, comissão, magistratura, MP e TC", quote := "nomeação de aprovados em concurso público" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 332, "lei-7332-1985", some 15, "16", "p2", some 2⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "fundamentar ato de nomeação na publicação oficial", quote := "O ato de nomeação deverá ser" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 332, "lei-7332-1985", some 15, "16", "p3", some 3⟩, rules := [{ kind := .effect, who := "atos de pessoal", what := "declarar nulos por atraso de publicação oficial", when := "nos 30 dias antecedentes ao prazo", quote := "O atraso, por qualquer motivo, da" }] }] }

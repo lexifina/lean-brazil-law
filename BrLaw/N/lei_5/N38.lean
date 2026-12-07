@@ -17,7 +17,7 @@ noncomputable def c_lei_5913_1973_1 : Coverage :=
 noncomputable def c_lei_5913_1973_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 929, "lei-5913-1973", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 929, "lei-5913-1973", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 929, "lei-5913-1973", some 2, "3", "", none⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entra em vigor na data de sua publicação", quote := "entrará em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_5914_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 930, "lei-5914-1973", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -53,7 +53,7 @@ noncomputable def c_lei_5914_1973_5 : Coverage :=
 noncomputable def c_lei_5914_1973_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 930, "lei-5914-1973", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 930, "lei-5914-1973", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 930, "lei-5914-1973", some 6, "7", "", none⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entra em vigor na data de sua publicação", quote := "entrará em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_5915_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 931, "lei-5915-1973", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -73,7 +73,7 @@ noncomputable def c_lei_5915_1973_2 : Coverage :=
 noncomputable def c_lei_5915_1973_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 931, "lei-5915-1973", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 931, "lei-5915-1973", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 931, "lei-5915-1973", some 3, "4", "", none⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entra em vigor na data de sua publicação", quote := "entrará em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_5916_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 932, "lei-5916-1973", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -110,7 +110,7 @@ noncomputable def c_lei_5916_1973_5 : Coverage :=
 noncomputable def c_lei_5916_1973_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 932, "lei-5916-1973", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 932, "lei-5916-1973", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 932, "lei-5916-1973", some 6, "7", "", none⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entra em vigor na data de sua publicação", quote := "entrará em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_5919_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 935, "lei-5919-1973", some 0, "1", "", none⟩, lo := 0, hi := 1,

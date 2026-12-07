@@ -33,7 +33,7 @@ noncomputable def c_lei_10406_2002_91 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 91, "90", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 91, "90", "", none⟩, rules := [{ kind := .definition, who := "universalidade de fato", what := "pluralidade de bens singulares da mesma pessoa com destinação unitária", quote := "Constitui universalidade de fato a pluralidade" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 91, "90", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 91, "90", "pu", some 0⟩, rules := [{ kind := .right, who := "bens que formam universalidade de fato", what := "podem ser objeto de relações jurídicas próprias", quote := "podem ser objeto de relações jurídicas" }] }] }
 
 noncomputable def c_lei_10406_2002_92 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 92, "91", "", none⟩, lo := 0, hi := 0,
@@ -63,7 +63,7 @@ noncomputable def c_lei_10406_2002_96 : Coverage :=
 noncomputable def c_lei_10406_2002_97 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 97, "96", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 97, "96", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 97, "96", "", none⟩, rules := [{ kind := .definition, who := "benfeitorias", what := "podem ser voluptuárias, úteis ou necessárias", quote := "As benfeitorias podem ser voluptuárias," }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 97, "96", "p1", some 0⟩, rules := [{ kind := .definition, who := "benfeitorias voluptuárias", what := "de mero deleite ou recreio que não aumentam uso habitual", quote := "São voluptuárias as de mero" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 97, "96", "p2", some 1⟩, rules := [{ kind := .definition, who := "benfeitorias úteis", what := "as que aumentam ou facilitam o uso do bem", quote := "São úteis as que aumentam" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 97, "96", "p3", some 2⟩, rules := [{ kind := .definition, who := "benfeitorias necessárias", what := "as que conservam o bem ou evitam sua deterioração", quote := "São necessárias as que têm" }] }] }
@@ -81,7 +81,7 @@ noncomputable def c_lei_10406_2002_99 : Coverage :=
 noncomputable def c_lei_10406_2002_100 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 100, "99", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 100, "99", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 100, "99", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 100, "99", "I", some 0⟩, rules := [{ kind := .definition, who := "bens de uso comum do povo", what := "bens públicos destinados ao uso de toda a população", quote := "os de uso comum do povo" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 100, "99", "II", some 1⟩, rules := [{ kind := .definition, who := "bens de uso especial", what := "destinados a serviço ou estabelecimento da administração pública", quote := "os de uso especial, tais como" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 100, "99", "III", some 2⟩, rules := [{ kind := .definition, who := "bens dominicais", what := "patrimônio disponível das pessoas jurídicas de direito público", quote := "os dominicais, que constituem o" }] },
@@ -110,8 +110,8 @@ noncomputable def c_lei_10406_2002_104 : Coverage :=
 noncomputable def c_lei_10406_2002_105 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 105, "104", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 105, "104", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 105, "104", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 105, "104", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 105, "104", "I", some 0⟩, rules := [{ kind := .effect, who := "negócio jurídico", what := "requer agente capaz para sua validade", quote := "agente capaz;" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 105, "104", "II", some 1⟩, rules := [{ kind := .definition, who := "validade do negócio jurídico", what := "exigência de objeto lícito possível determinado ou determinável", quote := "objeto lícito, possível, determinado ou" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 105, "104", "III", some 2⟩, rules := [{ kind := .definition, who := "validade do negócio jurídico", what := "exigência de forma prescrita ou não defesa em lei", quote := "forma prescrita ou não defesa" }] }] }
 
@@ -159,7 +159,7 @@ noncomputable def c_lei_10406_2002_114 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 114, "113", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 114, "113", "", none⟩, rules := [{ kind := .procedure, who := "intérprete", what := "interpretar negócios jurídicos conforme boa-fé e usos do local", quote := "interpretados conforme a boa-fé e" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 114, "113", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 114, "113", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 114, "113", "p1/I", some 1⟩, rules := [{ kind := .procedure, who := "intérprete", what := "atribuir sentido confirmado pelo comportamento posterior das partes", quote := "confirmado pelo comportamento das partes posterior" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 114, "113", "p1/II", some 2⟩, rules := [{ kind := .procedure, who := "intérprete", what := "atribuir sentido correspondente aos usos costumes e práticas de mercado", quote := "corresponder aos usos, costumes e práticas" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 114, "113", "p1/III", some 3⟩, rules := [{ kind := .procedure, who := "intérprete", what := "atribuir sentido correspondente à boa-fé", quote := "corresponder à boa-fé" }] },
@@ -217,7 +217,7 @@ noncomputable def c_lei_10406_2002_123 : Coverage :=
 noncomputable def c_lei_10406_2002_124 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 124, "123", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 124, "123", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 124, "123", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 124, "123", "I", some 0⟩, rules := [{ kind := .effect, who := "negócio subordinado", what := "restar invalidado por condição impossível suspensiva", quote := "impossíveis, quando suspensivas" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 124, "123", "II", some 1⟩, rules := [{ kind := .effect, who := "negócio subordinado", what := "restar invalidado por condição ilícita", quote := "condições ilícitas, ou de fazer" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 124, "123", "III", some 2⟩, rules := [{ kind := .effect, who := "negócio subordinado", what := "restar invalidado por condição incompreensível ou contraditória", quote := "condições incompreensíveis ou contraditórias" }] }] }
@@ -578,30 +578,30 @@ noncomputable def c_lei_10406_2002_188 : Coverage :=
 noncomputable def c_lei_10406_2002_189 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 189, "188", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 189, "188", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 189, "188", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 189, "188", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 189, "188", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 189, "188", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 189, "188", "II", some 1⟩, rules := [{ kind := .effect, who := "ato praticado", what := "não constitui ato ilícito", cond := ["deterioração, destruição ou lesão para remoção"], quote := "deterioração ou destruição da coisa alheia" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 189, "188", "pu", some 2⟩, rules := [{ kind := .effect, who := "ato praticado", what := "é legítimo", cond := ["absolutamente necessário e indispensável para remoção perigo"], quote := "ato será legítimo somente quando as" }] }] }
 
 noncomputable def c_lei_10406_2002_190 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 190, "189", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 190, "189", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 190, "189", "", none⟩, rules := [{ kind := .effect, who := "titular do direito", what := "tem pretensão extinta pela prescrição", cond := ["violado o direito"], refs := [⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 206, "205", "", none⟩, ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 207, "206", "", none⟩], quote := "Violado o direito, nasce para o" }] }] }
 
 noncomputable def c_lei_10406_2002_191 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 191, "190", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 191, "190", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 191, "190", "", none⟩, rules := [{ kind := .effect, who := "exceção", what := "prescreve no mesmo prazo da pretensão", quote := "A exceção prescreve no mesmo prazo" }] }] }
 
 noncomputable def c_lei_10406_2002_192 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 192, "191", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 192, "191", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 192, "191", "", none⟩, rules := [{ kind := .permission, who := "interessado", what := "renunciar a prescrição expressa ou tacitamente", cond := ["depois de consumada e sem prejuízo"], quote := "A renúncia da prescrição pode ser" }] }] }
 
 noncomputable def c_lei_10406_2002_193 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 193, "192", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 193, "192", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 193, "192", "", none⟩, rules := [{ kind := .prohibition, who := "partes", what := "alterar prazos de prescrição por acordo", quote := "prazos de prescrição não podem ser" }] }] }
 
 noncomputable def c_lei_10406_2002_194 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 194, "193", "", none⟩, lo := 0, hi := 0,

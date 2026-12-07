@@ -803,7 +803,7 @@ noncomputable def c_dl_82_1966_9 : Coverage :=
 noncomputable def c_dl_82_1966_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 10, "11", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 10, "11", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 10, "11", "", none⟩, rules := [{ kind := .duty, who := "serventuários de justiça", what := "enviar ao Cadastro Imobiliário Fiscal extratos de atos sobre imóveis", when := "até o dia 10 de cada mês", quote := "os servertuários de justiça enviarão" }] }] }
 
 noncomputable def c_dl_82_1966_11 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 11, "12", "", none⟩, lo := 0, hi := 0,

@@ -544,7 +544,7 @@ noncomputable def c_dl_5452_1943_748 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 748, "580", "p2", some 7⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "considerar valor de referência vigente arredondando para Cr$ 1,00", quote := "considerar-se-á o valor de referência fixado" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 748, "580", "p3", some 8⟩, rules := [{ kind := .effect, who := "contribuição sindical de empregadores", what := "ter piso de 60% e teto em 800.000 MVR", amt := "60% MVR; 800.000 MVR", quote := "fixada em 60% (sessenta por cento)" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 748, "580", "p4", some 9⟩, rules := [{ kind := .duty, who := "autônomos organizados em empresa", what := "recolher contribuição sindical conforme tabela progressiva do item III", quote := "recolherão a contribuição sindical de acordo" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 748, "580", "p5", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 748, "580", "p5", some 10⟩, rules := [{ kind := .duty, who := "entidades desobrigadas de registro de capital", what := "considerar como capital 40% do movimento econômico anterior", amt := "40% do movimento econômico", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 748, "580", "p3", some 8⟩], quote := "consideração, como capital, para efeito" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 748, "580", "p6", some 11⟩, rules := [{ kind := .exemption, who := "entidades sem fins lucrativos", what := "dispensar da regra do § 5º mediante requerimento comprovado", quote := "Excluem-se da regra do § 5º" }] }] }
 
 noncomputable def c_dl_5452_1943_749 : Coverage :=
@@ -561,7 +561,7 @@ noncomputable def c_dl_5452_1943_750 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 750, "582", "p1", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 750, "582", "p1/a", some 5⟩, rules := [{ kind := .definition, who := "um dia de trabalho", what := "equivalente a uma jornada normal para remuneração por tempo", quote := "jornada normal de trabalho, se o pagamento" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 750, "582", "p1/b", some 6⟩, rules := [{ kind := .definition, who := "um dia de trabalho", what := "equivalente a 1/30 da remuneração do mês anterior", quote := "quantia percebida no mês anterior" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 750, "582", "p2", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 750, "582", "p2", some 7⟩, rules := [{ kind := .effect, who := "empregadores", what := "contribuição sindical corresponderá a 1/30 da base da Previdência Social", cond := ["salário pago em utilidades ou com gorjetas habituais"], when := "mês de janeiro", amt := "1/30", quote := "corresponderá a 1/30 (um trinta avos)" }] }] }
 
 noncomputable def c_dl_5452_1943_751 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 751, "583", "", none⟩, lo := 0, hi := 2,
@@ -643,7 +643,7 @@ noncomputable def c_dl_5452_1943_760 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "I/d", some 49⟩, rules := [{ kind := .purpose, who := "sindicato de empregadores e agentes autônomos", what := "manter agências de colocação", quote := "agências de colocação" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "I/e", some 50⟩, rules := [{ kind := .purpose, who := "sindicato de empregadores e agentes autônomos", what := "manter cooperativas", quote := "cooperativas" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "I/f", some 51⟩, rules := [{ kind := .purpose, who := "sindicato de empregadores e agentes autônomos", what := "manter bibliotecas", quote := "bibliotecas" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "I/g", some 52⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "I/g", some 52⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "I/h", some 53⟩, rules := [{ kind := .purpose, who := "sindicato de empregadores e agentes autônomos", what := "promover congressos e conferências", quote := "congressos e conferências" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "I/i", some 54⟩, rules := [{ kind := .purpose, who := "sindicato de empregadores e agentes autônomos", what := "adotar medidas de divulgação comercial e industrial e incentivo produtivo", quote := "medidas de divulgação comercial e industrial" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "I/j", some 55⟩, rules := [{ kind := .purpose, who := "sindicato de empregadores e agentes autônomos", what := "organizar feiras e exposições", quote := "feiras e exposições" }] },
@@ -656,7 +656,7 @@ noncomputable def c_dl_5452_1943_760 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "II/d", some 62⟩, rules := [{ kind := .purpose, who := "sindicato de empregados", what := "manter agências de colocação", quote := "agências de colocação" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "II/e", some 63⟩, rules := [{ kind := .purpose, who := "sindicato de empregados", what := "manter cooperativas", quote := "cooperativas" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "II/f", some 64⟩, rules := [{ kind := .purpose, who := "sindicato de empregados", what := "manter bibliotecas", quote := "bibliotecas" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "II/g", some 65⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "II/g", some 65⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "II/h", some 66⟩, rules := [{ kind := .purpose, who := "sindicato de empregados", what := "promover congressos e conferências", quote := "congressos e conferências" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "II/i", some 67⟩, rules := [{ kind := .purpose, who := "sindicato de empregados", what := "conceder auxílio-funeral", quote := "auxilio-funeral" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "II/j", some 68⟩, rules := [{ kind := .purpose, who := "sindicato de empregados", what := "manter colônias de férias e centros de recreação", quote := "colônias de férias e centros de" }] },
@@ -671,7 +671,7 @@ noncomputable def c_dl_5452_1943_760 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "III/d", some 77⟩, rules := [{ kind := .purpose, who := "sindicato de profissionais liberais", what := "conceder bolsas de estudo", quote := "bolsas de estudo" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "III/e", some 78⟩, rules := [{ kind := .purpose, who := "sindicato de profissionais liberais", what := "manter cooperativas", quote := "cooperativas" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "III/f", some 79⟩, rules := [{ kind := .purpose, who := "sindicato de profissionais liberais", what := "manter bibliotecas", quote := "bibiotecas" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "III/g", some 80⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "III/g", some 80⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "III/h", some 81⟩, rules := [{ kind := .purpose, who := "sindicato de profissionais liberais", what := "promover congressos e conferências", quote := "congressos e conferências" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "III/i", some 82⟩, rules := [{ kind := .purpose, who := "sindicato de profissionais liberais", what := "conceder auxílio-funeral", quote := "auxílio-funeral" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "III/j", some 83⟩, rules := [{ kind := .purpose, who := "sindicato de profissionais liberais", what := "manter colônias de férias e centros de recreação", quote := "colônias de férias e centros de" }] },
@@ -686,7 +686,7 @@ noncomputable def c_dl_5452_1943_760 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "IV/d", some 92⟩, rules := [{ kind := .purpose, who := "sindicato de trabalhadores autônomos", what := "conceder bolsas de estudo", quote := "bolsas de estudo" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "IV/e", some 93⟩, rules := [{ kind := .purpose, who := "sindicato de trabalhadores autônomos", what := "manter cooperativas", quote := "cooperativas" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "IV/f", some 94⟩, rules := [{ kind := .purpose, who := "sindicato de trabalhadores autônomos", what := "manter bibliotecas", quote := "bibliotecas" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "IV/g", some 95⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "IV/g", some 95⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "IV/h", some 96⟩, rules := [{ kind := .purpose, who := "sindicato de trabalhadores autônomos", what := "promover congressos e conferências", quote := "congressos e conferências" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "IV/i", some 97⟩, rules := [{ kind := .purpose, who := "sindicato de trabalhadores autônomos", what := "conceder auxílio-funeral", quote := "auxílio-funeral" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 760, "592", "IV/j", some 98⟩, rules := [{ kind := .purpose, who := "sindicato de trabalhadores autônomos", what := "manter colônias de férias e centros de recreação", quote := "colônias de férias e centros de" }] },
@@ -742,7 +742,7 @@ noncomputable def c_dl_5452_1943_775 : Coverage :=
 noncomputable def c_dl_5452_1943_777 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 777, "605", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 777, "605", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 777, "605", "", none⟩, rules := [{ kind := .duty, who := "entidades sindicais", what := "publicar editais sobre recolhimento do imposto sindical", when := "até 10 dias antes do depósito", quote := "são obrigadas a promover a publicação" }] }] }
 
 noncomputable def c_dl_5452_1943_778 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 778, "606", "", none⟩, lo := 0, hi := 2,

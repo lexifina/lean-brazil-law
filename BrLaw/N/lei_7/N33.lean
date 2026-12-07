@@ -307,7 +307,7 @@ noncomputable def c_lei_7596_1987_3 : Coverage :=
 noncomputable def c_lei_7596_1987_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 596, "lei-7596-1987", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 596, "lei-7596-1987", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 596, "lei-7596-1987", some 4, "5", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "fixar requisitos e normas sobre pessoal em regulamento", quote := "requisitos e normas sobre ingresso de" }] }] }
 
 noncomputable def c_lei_7596_1987_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 596, "lei-7596-1987", some 5, "6", "", none⟩, lo := 0, hi := 1,

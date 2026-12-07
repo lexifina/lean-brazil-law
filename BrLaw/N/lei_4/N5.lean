@@ -296,7 +296,7 @@ noncomputable def c_lei_4117_1962_38 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 38, "38", "d", some 3⟩, rules := [{ kind := .duty, who := "empresas de radiodifusão", what := "subordinar programação às finalidades educativas e culturais", quote := "subordinadas às finalidades educativas e culturais" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 38, "38", "e", some 4⟩, rules := [{ kind := .duty, who := "emissoras de radiodifusão sonora", what := "retransmitir diariamente programa oficial de sessenta minutos", exc := ["sábados, domingos e feriados"], when := "entre 19h e 22h", amt := "60 minutos", quote := "retransmitir, diariamente, no horário compreendido" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 38, "38", "f", some 5⟩, rules := [{ kind := .duty, who := "empresas de radiodifusão", what := "criar condições eficazes para evitar infrações legais", quote := "devem criar as condições mais eficazes" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 38, "38", "g", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 38, "38", "g", some 6⟩, rules := [{ kind := .prohibition, who := "qualquer pessoa", what := "participar de administração de múltiplas concessionárias locais", scope := "na mesma localidade", quote := "a mesma pessoa não poderá participar" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 38, "38", "h", some 7⟩, rules := [{ kind := .duty, who := "emissoras de radiodifusão", what := "destinar mínimo de cinco por cento a serviço noticioso", amt := "5%", quote := "destinando um mínimo de 5% (cinco" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 38, "38", "i", some 8⟩, rules := [{ kind := .duty, who := "concessionárias e permissionárias", what := "apresentar declaração da composição societária quando solicitada", quote := "apresentar ao órgão do Poder Executivo" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 38, "38", "j", some 9⟩, rules := [{ kind := .duty, who := "dirigentes e sócios", what := "apresentar declaração sobre inocorrência de condenações por inelegibilidade", quote := "declaração de que nenhum dos dirigentes" }] },
@@ -413,19 +413,19 @@ noncomputable def c_lei_4117_1962_55 : Coverage :=
 noncomputable def c_lei_4117_1962_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 56, "54", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 56, "54", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 56, "54", "", none⟩, rules := [{ kind := .right, who := "qualquer pessoa", what := "manifestar críticas, conceitos desfavoráveis e narrativa de fatos verdadeiros", quote := "São livres as críticas e os conceitos" }] }] }
 
 noncomputable def c_lei_4117_1962_57 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 57, "55", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 57, "55", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 57, "55", "", none⟩, rules := [{ kind := .right, who := "qualquer pessoa", what := "ter inviolável a telecomunicação", quote := "É inviolável a telecomunicação nos têrmos" }] }] }
 
 noncomputable def c_lei_4117_1962_58 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 58, "56", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 58, "56", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 58, "56", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 58, "56", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 58, "56", "p1", some 0⟩, rules := [{ kind := .definition, who := "crime de violação de telecomunicações", what := "receber, divulgar ou utilizar telecomunicação interceptada ilegalmente", quote := "Pratica, também, crime de violação" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 58, "56", "p2", some 1⟩, rules := [{ kind := .power, who := "serviços fiscais das estações e postos oficiais", what := "interceptar telecomunicação", quote := "Sòmente os serviços fiscais das estações" }] }] }
 
 noncomputable def c_lei_4117_1962_59 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 59, "57", "", none⟩, lo := 0, hi := 8,
@@ -522,7 +522,7 @@ noncomputable def c_lei_4117_1962_68 : Coverage :=
 noncomputable def c_lei_4117_1962_69 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "", none⟩, lo := 0, hi := 17,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "", none⟩, rules := [{ kind := .duty, who := "CONTEL", what := "notificar a interessada para exercer direito de defesa", when := "prazo de 5 dias", quote := "o CONTEL notificará a interessada" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "p1", some 0⟩, rules := [{ kind := .penalty, who := "Presidente do CONTEL", what := "considerar reincidência e suspender provisoriamente emissora por falta repetida", refs := [⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 55, "53", "", none⟩], quote := "Presidente do CONTEL suspenderá a emissora" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "p2/I", some 2⟩, rules := [] },
@@ -539,7 +539,7 @@ noncomputable def c_lei_4117_1962_69 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "p2/II/d", some 13⟩, rules := [{ kind := .procedure, who := "Presidente do CONTEL", what := "verificar representação de Chefe do MP Estadual in limine", quote := "Chefe do Ministério Público Estadual. (Substituída" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "p2/III", some 14⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "p2/III/a", some 15⟩, rules := [{ kind := .procedure, who := "Presidente do CONTEL", what := "verificar representação da Mesa da Câmara Municipal in limine", quote := "Mesa da Câmara Municipal; (Substituída pelo" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "p2/III/b", some 16⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 69, "66", "p2/III/b", some 16⟩, rules := [] }] }
 
 noncomputable def c_lei_4117_1962_70 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 119, "lei-4117-1962", some 70, "67", "", none⟩, lo := 0, hi := 1,

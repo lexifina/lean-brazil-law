@@ -236,7 +236,7 @@ noncomputable def c_lei_2095_1953_9 : Coverage :=
 noncomputable def c_lei_2104_1953_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 108, "lei-2104-1953", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 108, "lei-2104-1953", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 108, "lei-2104-1953", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "permutar área de terreno por outra igual", amt := "29,60 m2", quote := "autorizado a permutar área de terreno" }] }] }
 
 noncomputable def c_lei_2104_1953_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 108, "lei-2104-1953", some 1, "2", "", none⟩, lo := 0, hi := 0,

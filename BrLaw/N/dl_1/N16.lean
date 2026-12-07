@@ -217,7 +217,7 @@ noncomputable def c_dl_1187_1939_40 : Coverage :=
 noncomputable def c_dl_1187_1939_41 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 41, "42", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 41, "42", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 41, "42", "", none⟩, rules := [{ kind := .prohibition, who := "cidadãos maiores de 18 anos e 8 meses", what := "ter exclusão do Exército por primeira matrícula de pescador", exc := ["destinados ao Serviço Militar na Marinha"], quote := "não poderá de forma alguma excluí-los" }] }] }
 
 noncomputable def c_dl_1187_1939_42 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 42, "43", "", none⟩, lo := 0, hi := 0,
@@ -649,7 +649,7 @@ noncomputable def c_dl_1187_1939_109 : Coverage :=
 noncomputable def c_dl_1187_1939_110 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 110, "112", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 110, "112", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 110, "112", "", none⟩, rules := [{ kind := .prohibition, who := "autoridade competente", what := "transferir incorporação entre armas ou Regiões Militares", when := "após 30 dias do início da instrução", quote := "São vedadas, após 30 dias da data" }] }] }
 
 noncomputable def c_dl_1187_1939_111 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 111, "113", "", none⟩, lo := 0, hi := 2,

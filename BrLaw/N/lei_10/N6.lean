@@ -126,7 +126,7 @@ noncomputable def c_lei_10233_2001_135 : Coverage :=
 noncomputable def c_lei_10233_2001_136 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 136, "105", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 136, "105", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 136, "105", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "transferir atividades do SESEF para entidades autônomas ou privadas", quote := "Fica o Poder Executivo autorizado a promover" }] }] }
 
 noncomputable def c_lei_10233_2001_139 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 233, "lei-10233-2001", some 139, "108", "", none⟩, lo := 0, hi := 1,

@@ -337,7 +337,7 @@ noncomputable def c_lei_13324_2016_58 : Coverage :=
 noncomputable def c_lei_13324_2016_59 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 324, "lei-13324-2016", some 59, "59", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 324, "lei-13324-2016", some 59, "59", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 324, "lei-13324-2016", some 59, "59", "", none⟩, rules := [{ kind := .power, who := "administração pública", what := "apurar desempenho individual dos ocupantes do PCTAF", quote := "desempenho individual dos ocupantes dos cargos" }] }] }
 
 noncomputable def c_lei_13324_2016_60 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 324, "lei-13324-2016", some 60, "60", "", none⟩, lo := 0, hi := 1,

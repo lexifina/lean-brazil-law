@@ -584,7 +584,7 @@ noncomputable def c_cf_1988_28 : Coverage :=
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 28, "29", "V", some 28⟩, rules := [{ kind := .power, who := "Câmara Municipal", what := "fixar subsídios de Prefeito, Vice e Secretários", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 37, "37", "", none⟩], quote := "subsídios do Prefeito, do Vice-Prefeito" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 28, "29", "VI", some 29⟩, rules := [] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 28, "29", "VI/a", some 30⟩, rules := [{ kind := .effect, who := "Vereador", what := "subsídio máximo de vinte por cento do Deputado Estadual", amt := "20%; até 10.000 habitantes", quote := "subsídio máximo dos Vereadores corresponderá a" }] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 28, "29", "VI/b", some 31⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 28, "29", "VI/b", some 31⟩, rules := [{ kind := .effect, who := "Vereador", what := "limitar subsídio máximo a trinta por cento do Deputado Estadual", amt := "30%", scope := "10.001 a 50.000 habitantes", quote := "corresponderá a trinta por cento do" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 28, "29", "VI/c", some 32⟩, rules := [{ kind := .effect, who := "Vereador", what := "subsídio máximo de quarenta por cento do Deputado Estadual", amt := "40%; 50.001 a 100.000 habitantes", quote := "subsídio máximo dos Vereadores corresponderá a" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 28, "29", "VI/d", some 33⟩, rules := [{ kind := .effect, who := "Vereador", what := "subsídio máximo de cinquenta por cento do Deputado Estadual", amt := "50%; 100.001 a 300.000 habitantes", quote := "subsídio máximo dos Vereadores corresponderá a" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 28, "29", "VI/e", some 34⟩, rules := [{ kind := .effect, who := "Vereador", what := "subsídio máximo de sessenta por cento do Deputado Estadual", amt := "60%; 300.001 a 500.000 habitantes", quote := "subsídio máximo dos Vereadores corresponderá a" }] },
@@ -779,7 +779,7 @@ noncomputable def c_cf_1988_40 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "", none⟩, rules := [{ kind := .establishment, who := "ente federativo", what := "instituir regime próprio de previdência social contributivo e solidário", quote := "O regime próprio de previdência social" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p1", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p1/I", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p1/I", some 8⟩, rules := [{ kind := .right, who := "servidor público", what := "aposentar-se por incapacidade permanente para o trabalho", cond := ["insuscetível de readaptação"], quote := "por incapacidade permanente para o trabalho" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p1/II", some 9⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p1/III", some 12⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 40, "40", "p2", some 13⟩, rules := [{ kind := .effect, who := "proventos de aposentadoria", what := "respeitar valor mínimo do RGPS e limite máximo do RGPS", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 224, "201", "p2", some 8⟩], quote := "Os proventos de aposentadoria não poderão" }] },
@@ -1033,7 +1033,7 @@ noncomputable def c_cf_1988_57 : Coverage :=
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p5", some 8⟩, rules := [{ kind := .establishment, who := "Mesa do Congresso Nacional", what := "composição presidida pelo Presidente do Senado Federal", quote := "A Mesa do Congresso Nacional será" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p6", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p6/I", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p6/II", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p6/II", some 11⟩, rules := [{ kind := .power, who := "legitimados", what := "convocar extraordinariamente o Congresso Nacional com aprovação da maioria", quote := "em caso de urgência ou interesse público" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p7", some 12⟩, rules := [{ kind := .duty, who := "Congresso Nacional", what := "deliberar apenas sobre matéria objeto da convocação", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p8", some 13⟩], quote := "somente deliberará sobre a matéria para" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 57, "57", "p8", some 13⟩, rules := [{ kind := .effect, who := "medidas provisórias em vigor", what := "inclusão automática na pauta de convocação extraordinária", quote := "serão elas automaticamente incluídas na pauta" }] }] }
 
@@ -1076,10 +1076,10 @@ noncomputable def c_cf_1988_60 : Coverage :=
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p2", some 4⟩, rules := [{ kind := .procedure, who := "Congresso Nacional", what := "aprovar proposta em dois turnos por três quintos", quote := "considerando-se aprovada se obtiver, em" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p3", some 5⟩, rules := [{ kind := .duty, who := "Mesas da Câmara e do Senado", what := "promulgar emenda à Constituição conjuntamente", quote := "A emenda à Constituição será promulgada" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4/I", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4/II", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4/III", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4/IV", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4/I", some 7⟩, rules := [{ kind := .prohibition, who := "Congresso Nacional", what := "deliberar proposta de emenda tendente a abolir federação", quote := "forma federativa de Estado" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4/II", some 8⟩, rules := [{ kind := .prohibition, who := "Congresso Nacional", what := "deliberar proposta tendente a abolir voto direto periódico", quote := "voto direto, secreto, universal e periódico" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4/III", some 9⟩, rules := [{ kind := .prohibition, who := "Congresso Nacional", what := "deliberar proposta tendente a abolir separação dos Poderes", quote := "separação dos Poderes" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p4/IV", some 10⟩, rules := [{ kind := .prohibition, who := "Congresso Nacional", what := "deliberar proposta tendente a abolir direitos e garantias", quote := "direitos e garantias individuais" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 60, "60", "p5", some 11⟩, rules := [{ kind := .prohibition, who := "proponente", what := "reapresentar matéria rejeitada na mesma sessão legislativa", quote := "não pode ser objeto de nova" }] }] }
 
 noncomputable def c_cf_1988_61 : Coverage :=
@@ -1103,13 +1103,13 @@ noncomputable def c_cf_1988_62 : Coverage :=
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "", none⟩, rules := [{ kind := .power, who := "Presidente da República", what := "adotar medidas provisórias com força de lei", cond := ["relevância e urgência"], quote := "poderá adotar medidas provisórias, com" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I/a", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I/b", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I/c", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I/d", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/II", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/III", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/IV", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I/a", some 3⟩, rules := [{ kind := .prohibition, who := "Presidente da República", what := "editar medida provisória sobre estas matérias", quote := "nacionalidade, cidadania, direitos políticos" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I/b", some 4⟩, rules := [{ kind := .prohibition, who := "Presidente da República", what := "editar medida provisória sobre direito penal", quote := "direito penal, processual penal e" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I/c", some 5⟩, rules := [{ kind := .prohibition, who := "Presidente da República", what := "editar medida provisória sobre organização judiciária", quote := "organização do Poder Judiciário e" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/I/d", some 6⟩, rules := [{ kind := .prohibition, who := "Presidente da República", what := "editar medida provisória sobre orçamento e créditos", exc := ["art. 167, § 3º"], refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 183, "167", "p3", some 16⟩], quote := "planos plurianuais, diretrizes orçamentárias, orçamento" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/II", some 7⟩, rules := [{ kind := .prohibition, who := "Presidente da República", what := "editar medida visando detenção ou sequestro de ativos", quote := "vise a detenção ou seqüestro" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/III", some 8⟩, rules := [{ kind := .prohibition, who := "Presidente da República", what := "editar medida provisória reservada a lei complementar", quote := "reservada a lei complementar" }] },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p1/IV", some 9⟩, rules := [{ kind := .prohibition, who := "Presidente da República", what := "editar medida sobre matéria em projeto aprovado", quote := "já disciplinada em projeto de" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p2", some 10⟩, rules := [{ kind := .effect, who := "medida provisória", what := "condicionar eficácia tributária à conversão legislativa anterior", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 163, "153", "", none⟩], quote := "só produzirá efeitos no exercício financeiro" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p3", some 11⟩, rules := [{ kind := .effect, who := "medidas provisórias", what := "perder eficácia se não convertidas em sessenta dias", quote := "perderão eficácia, desde a edição, se" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 62, "62", "p4", some 12⟩, rules := [{ kind := .procedure, who := "prazo de medida provisória", what := "suspender contagem durante recesso do Congresso Nacional", quote := "O prazo a que se refere o" }] },
@@ -1127,7 +1127,7 @@ noncomputable def c_cf_1988_63 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 63, "63", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 63, "63", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 63, "63", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 63, "63", "II", some 1⟩, rules := [{ kind := .prohibition, who := "Congresso Nacional", what := "admitir aumento de despesa em serviços administrativos", quote := "nos projetos sobre organização dos serviços" }] }] }
 
 noncomputable def c_cf_1988_64 : Coverage :=
   { at_ := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 64, "64", "", none⟩, lo := 0, hi := 4,
@@ -1166,7 +1166,7 @@ noncomputable def c_cf_1988_68 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 68, "68", "", none⟩, rules := [{ kind := .procedure, who := "Presidente da República", what := "elaborar leis delegadas mediante prévia solicitação ao Congresso", quote := "serão elaboradas pelo Presidente da República" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 68, "68", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 68, "68", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 68, "68", "p1/I", some 1⟩, rules := [{ kind := .prohibition, who := "Congresso Nacional", what := "delegar legislação sobre organização do Judiciário e MP", quote := "organização do Poder Judiciário e do" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 68, "68", "p1/II", some 2⟩, rules := [{ kind := .prohibition, who := "Congresso Nacional", what := "delegar matérias de nacionalidade, cidadania e direitos políticos", quote := "nacionalidade, cidadania, direitos individuais" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 68, "68", "p1/III", some 3⟩, rules := [{ kind := .prohibition, who := "Congresso Nacional", what := "delegar planos plurianuais, diretrizes orçamentárias e orçamentos", quote := "planos plurianuais, diretrizes orçamentárias" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 68, "68", "p2", some 4⟩, rules := [{ kind := .effect, who := "delegação ao Presidente da República", what := "ter a forma de resolução do Congresso Nacional", quote := "terá a forma de resolução do" }] },
@@ -1234,7 +1234,7 @@ noncomputable def c_cf_1988_74 : Coverage :=
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 74, "74", "III", some 2⟩, rules := [{ kind := .purpose, who := "sistema de controle interno", what := "exercer controle de operações financeiras e haveres da União", quote := "exercer o controle das operações de" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 74, "74", "IV", some 3⟩, rules := [{ kind := .purpose, who := "sistema de controle interno", what := "apoiar o controle externo em sua missão institucional", quote := "apoiar o controle externo no exercício" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 74, "74", "p1", some 4⟩, rules := [{ kind := .duty, who := "responsáveis pelo controle interno", what := "comunicar irregularidades ao TCU sob pena de responsabilidade solidária", quote := "dela darão ciência ao Tribunal" }] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 74, "74", "p2", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 74, "74", "p2", some 5⟩, rules := [{ kind := .right, who := "cidadão, partido, associação ou sindicato", what := "denunciar irregularidades perante o Tribunal de Contas da União", quote := "parte legítima para, na forma da" }] }] }
 
 noncomputable def c_cf_1988_75 : Coverage :=
   { at_ := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 75, "75", "", none⟩, lo := 0, hi := 1,
@@ -1253,7 +1253,7 @@ noncomputable def c_cf_1988_77 : Coverage :=
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 77, "77", "", none⟩, rules := [{ kind := .procedure, who := "Justiça Eleitoral", what := "realizar eleições de Presidente e Vice em turnos de outubro", quote := "realizar-se-á, simultaneamente, no primeiro" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 77, "77", "p1", some 0⟩, rules := [{ kind := .effect, who := "eleição do Presidente da República", what := "importar a do Vice-Presidente com ele registrado", quote := "importará a do Vice-Presidente com" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 77, "77", "p2", some 1⟩, rules := [{ kind := .effect, who := "candidato a Presidente", what := "considerar-se eleito obtendo maioria absoluta de votos válidos", quote := "Será considerado eleito Presidente o candidato" }] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 77, "77", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 77, "77", "p3", some 2⟩, rules := [{ kind := .procedure, who := "Justiça Eleitoral", what := "realizar segundo turno entre dois mais votados em até vinte dias", cond := ["nenhum candidato alcançar maioria absoluta no 1º turno"], quote := "far-se-á nova eleição em até" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 77, "77", "p4", some 3⟩, rules := [{ kind := .procedure, who := "Justiça Eleitoral", what := "convocar o remanescente mais votado havendo impedimento de candidato", cond := ["antes de realizado o segundo turno"], quote := "convocar-se-á, dentre os remanescentes" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 77, "77", "p5", some 4⟩, rules := [{ kind := .effect, who := "candidato mais idoso", what := "qualificar-se para segundo turno em caso de empate", cond := ["remanescer, em segundo lugar, mais de um"], quote := "qualificar-se-á o mais idoso" }] }] }
 
@@ -1544,7 +1544,7 @@ noncomputable def c_cf_1988_100 : Coverage :=
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p18", some 23⟩, rules := [{ kind := .definition, who := "receita corrente líquida", what := "somatório das receitas correntes deduzidas parcelas constitucionais", quote := "Entende-se como receita corrente líquida" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p18/I", some 24⟩, rules := [{ kind := .definition, who := "receita corrente líquida da União", what := "deduzir parcelas entregues a Estados, DF, Municípios", quote := "na União, as parcelas entregues" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p18/II", some 25⟩, rules := [{ kind := .definition, who := "receita corrente líquida dos Estados", what := "deduzir parcelas entregues aos Municípios", quote := "nos Estados, as parcelas entregues" }] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p18/III", some 26⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p18/III", some 26⟩, rules := [{ kind := .definition, who := "receita corrente líquida", what := "somatório deduzidas contribuições previdenciárias e compensação financeira do art. 201, § 9º", quote := "na União, nos Estados, no Distrito" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p19", some 27⟩, rules := [{ kind := .permission, who := "ente federado", what := "financiar excesso de precatórios fora de limites", quote := "parcela que exceder esse percentual poderá" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p19-A", some 28⟩, rules := [{ kind := .power, who := "União", what := "instituir linha de crédito especial para precatórios", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p19", some 27⟩], quote := "fica autorizada a instituir linha" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p20", some 29⟩, rules := [{ kind := .effect, who := "precatório superior a 15%", what := "pagar 15% e restante em cinco parcelas", amt := "15%", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 100, "100", "p5", some 5⟩], quote := "15% (quinze por cento) do valor" }] },
@@ -1753,7 +1753,7 @@ noncomputable def c_cf_1988_111 : Coverage :=
   { at_ := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 111, "109", "", none⟩, lo := 0, hi := 17,
     items := [
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 111, "109", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 111, "109", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 111, "109", "I", some 0⟩, rules := [{ kind := .power, who := "juízes federais", what := "processar e julgar causas com União, autarquias ou empresas públicas federais", exc := ["causas de falência", "acidentes de trabalho", "sujeitas à Justiça Eleitoral ou do Trabalho"], quote := "as causas em que a União" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 111, "109", "II", some 1⟩, rules := [{ kind := .power, who := "juízes federais", what := "julgar causas entre Estado estrangeiro e residente", quote := "causas entre Estado estrangeiro ou organismo" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 111, "109", "III", some 2⟩, rules := [{ kind := .power, who := "juízes federais", what := "julgar causas fundadas em tratado internacional", quote := "causas fundadas em tratado ou contrato" }] },
       { loc := ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 111, "109", "IV", some 3⟩, rules := [{ kind := .power, who := "juízes federais", what := "julgar crimes contra União e autarquias federais", exc := ["contravenções", "competência Militar e Eleitoral"], quote := "crimes políticos e as infrações penais" }] },

@@ -124,12 +124,12 @@ noncomputable def c_dl_1713_1939_15 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "", none⟩, rules := [{ kind := .definition, who := "estágio probatório", what := "período de 730 dias para verificar confirmação no cargo", amt := "730 dias", quote := "Estágio probatório é o período de setecentos" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "VI", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "II", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "III", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "IV", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "V", some 4⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "VI", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "p1", some 6⟩, rules := [{ kind := .duty, who := "chefe de repartição", what := "informar reservadamente à Comissão de Eficiência sobre estagiário", quote := "quatro meses antes da terminação deste, informarão" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "p2", some 7⟩, rules := [{ kind := .duty, who := "Comissão de Eficiência", what := "emitir parecer escrito sobre merecimento do estagiário", quote := "Comissão de Eficiência formulará parecer escrito, opinando" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 15, "16", "p3", some 8⟩, rules := [{ kind := .right, who := "estagiário", what := "ter vista do parecer contrário pelo prazo de 5 dias", when := "no prazo de 5 dias", amt := "5 dias", quote := "será dada vista ao estagiário pelo prazo" }] },
@@ -168,7 +168,7 @@ noncomputable def c_dl_1713_1939_19 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 19, "20", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 19, "20", "a", some 0⟩, rules := [{ kind := .power, who := "regulamento", what := "determinar carreiras cujo ingresso dependa de curso especializado", quote := "as carreiras em que o ingresso dependa" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 19, "20", "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 19, "20", "b", some 1⟩, rules := [{ kind := .duty, who := "regulamentos", what := "determinar carreiras com ingresso mediante concurso entre carreiras inferiores", quote := "ingresso se deva processar mediante concurso" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 19, "20", "c", some 2⟩, rules := [{ kind := .power, who := "regulamento", what := "definir exigência de curso secundário ou curso superior", quote := "aquelas cujas funções, alem de outras exigências" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 19, "20", "d", some 3⟩, rules := [{ kind := .power, who := "regulamento", what := "dispor sobre condições de provimento de cargos isolados", quote := "as condições que, em cada caso, devem" }] }] }
 
@@ -789,7 +789,7 @@ noncomputable def c_dl_1713_1939_115 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 115, "116", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 115, "116", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 115, "116", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 115, "116", "I", some 0⟩, rules := [{ kind := .procedure, who := "administração pública", what := "apurar frequência pelo ponto", quote := "Pelo ponto" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 115, "116", "II", some 1⟩, rules := [{ kind := .procedure, who := "administração pública", what := "apurar frequência na forma regimental para funcionários sem ponto", quote := "Pela forma determinada nos regimentos, quanto" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1419, "dl-1713-1939", some 115, "116", "pu", some 2⟩, rules := [{ kind := .establishment, who := "administração pública", what := "boletim padronizado para comunicação da frequência funcional", quote := "Haverá um boletim padronizado para a" }] }] }
 

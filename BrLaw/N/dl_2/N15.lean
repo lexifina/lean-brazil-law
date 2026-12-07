@@ -379,7 +379,7 @@ noncomputable def c_dl_2320_1987_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 640, "dl-2320-1987", some 10, "11", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 640, "dl-2320-1987", some 10, "11", "", none⟩, rules := [{ kind := .effect, who := "interessado", what := "prescrever em 1 ano ação contra ato de processo seletivo", when := "em 1 (um) ano", quote := "Prescreve em 1 (um) ano o" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 640, "dl-2320-1987", some 10, "11", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 640, "dl-2320-1987", some 10, "11", "pu", some 0⟩, rules := [{ kind := .permission, who := "Academia Nacional de Polícia", what := "incinerar provas, exames e material inservível", cond := ["decorrido o prazo prescricional sem ação"], quote := "as provas, os exames e o material inservível poderão" }] }] }
 
 noncomputable def c_dl_2320_1987_11 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 640, "dl-2320-1987", some 11, "12", "", none⟩, lo := 0, hi := 0,

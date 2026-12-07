@@ -532,7 +532,7 @@ noncomputable def c_dl_1028_1969_3 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 55, "dl-1028-1969", some 3, "4", "p1", some 0⟩, rules := [{ kind := .effect, who := "Presidente da FEFIEG", what := "fixar mandato de 4 anos vedada recondução consecutiva", quote := "mandato do Presidente será de 4" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 55, "dl-1028-1969", some 3, "4", "p2", some 1⟩, rules := [{ kind := .effect, who := "Presidente da FEFIEG", what := "condicionar indicação a sufrágio por maioria absoluta", quote := "só se fará quando o mesmo fôr" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 55, "dl-1028-1969", some 3, "4", "p3", some 2⟩, rules := [{ kind := .power, who := "Diretor de Unidade mais antigo", what := "substituir o Presidente em impedimentos eventuais", quote := "será substituído pelo Diretor de Unidade" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 55, "dl-1028-1969", some 3, "4", "p4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 55, "dl-1028-1969", some 3, "4", "p4", some 3⟩, rules := [{ kind := .duty, who := "substituto eventual do Presidente", what := "assumir presidência e providenciar nova lista em 30 dias", cond := ["vacância definitiva do cargo"], amt := "30 dias", quote := "assumirá o exercício da Presidência, com o dever" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 55, "dl-1028-1969", some 3, "4", "p5", some 4⟩, rules := [{ kind := .duty, who := "Presidente da FEFIEG", what := "exercer mandato sob tempo integral e dedicação exclusiva", quote := "exercerá seu mandato em regime de tempo integral" }] }] }
 
 noncomputable def c_dl_1028_1969_4 : Coverage :=

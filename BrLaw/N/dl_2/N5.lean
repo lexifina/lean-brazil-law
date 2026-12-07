@@ -237,7 +237,7 @@ noncomputable def c_dl_2108_1984_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 216, "dl-2108-1984", some 1, "2", "", none⟩, rules := [{ kind := .definition, who := "interessado", what := "requisito para reconhecimento da isenção de bens doados", quote := "É requisito para o reconhecimento do" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 216, "dl-2108-1984", some 1, "2", "p1", some 0⟩, rules := [{ kind := .exemption, who := "interessado", what := "dispensa comprovação se premiação de conhecimento público", cond := ["premiação de conhecimento público e notório"], quote := "Dispensa-se a comprovação quando a premiação" }] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 216, "dl-2108-1984", some 1, "2", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 216, "dl-2108-1984", some 1, "2", "p2", some 1⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "estabelecer outras condições ou requisitos para fruição", quote := "autorizado a estabelecer outras condições" }] }] }
 
 noncomputable def c_dl_2108_1984_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 216, "dl-2108-1984", some 2, "3", "", none⟩, lo := 0, hi := 0,

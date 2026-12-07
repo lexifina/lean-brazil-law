@@ -608,7 +608,7 @@ noncomputable def c_lei_2210_1954_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 216, "lei-2210-1954", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 216, "lei-2210-1954", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 216, "lei-2210-1954", some 0, "1", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 216, "lei-2210-1954", some 0, "1", "a", some 0⟩, rules := [{ kind := .exemption, who := "Companhia Paulista de Estradas de Ferro e empresas ferroviárias", what := "isenção de direitos aduaneiros, imposto de consumo e taxas", cond := ["importados diretamente", "destinados à modernização dos freios"], exc := ["taxa de previdência social"], quote := "jogos completos de equipamentos de freios" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 216, "lei-2210-1954", some 0, "1", "b", some 1⟩, rules := [{ kind := .exemption, who := "empresas ferroviárias", what := "isenção aduaneira para choque e tração", exc := ["taxa de previdência social"], quote := "conjuntos de aparelhos de choque e tração" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 216, "lei-2210-1954", some 0, "1", "c", some 2⟩, rules := [{ kind := .exemption, who := "empresas ferroviárias", what := "isenção aduaneira para vagões de cargas", exc := ["taxa de previdência social"], quote := "vagões de cargas, metálicos, abertos ou" }] }] }
 

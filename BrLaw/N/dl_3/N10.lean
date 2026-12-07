@@ -264,7 +264,7 @@ noncomputable def c_dl_3689_1941_819 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 819, "777", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 819, "777", "", none⟩, rules := [{ kind := .power, who := "tribunal", what := "ordenar exame de verificação da periculosidade a requerimento", quote := "ordenar o exame, para a verificação" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 819, "777", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 819, "777", "p1", some 0⟩, rules := [{ kind := .procedure, who := "tribunal, câmara ou turma", what := "julgar pedido de exame na primeira sessão", quote := "pedido será julgado na primeira sessão" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 819, "777", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juiz", what := "requisitar relatório, exame ou ordenar diligências", refs := [⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 817, "775", "", none⟩], quote := "requisitará, marcando prazo, o relatório" }] }] }
 
 noncomputable def c_dl_3689_1941_820 : Coverage :=
@@ -579,9 +579,12 @@ noncomputable def c_dl_3709_1941_10 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "b", some 1⟩, rules := [{ kind := .establishment, who := "S.A.P.S.", what := "compreender Delegação de Controle e Restaurantes da cadeia", quote := "Delegação de Controle" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "c", some 2⟩, rules := [{ kind := .establishment, who := "S.A.P.S.", what := "compreender Secção de Administração e Restaurantes gregários", quote := "Secção de Administração" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "d", some 3⟩, rules := [{ kind := .establishment, who := "S.A.P.S.", what := "compreender Secção de Pesquisas e Restaurantes fiscalizados", quote := "Secção de Pesquisas, Educação, Propaganda" }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "b", some 1⟩, rules := [{ kind := .establishment, who := "S.A.P.S.", what := "compreender Delegação de Controle e Restaurantes da cadeia", quote := "Delegação de Controle" },
+        { kind := .establishment, who := "Serviço de Alimentação da Previdência Social", what := "integrar Delegação de Controle e Restaurantes cadeia", quote := "Delegação de Controle" }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "c", some 2⟩, rules := [{ kind := .establishment, who := "S.A.P.S.", what := "compreender Secção de Administração e Restaurantes gregários", quote := "Secção de Administração" },
+        { kind := .establishment, who := "Serviço de Alimentação da Previdência Social", what := "integrar Secção de Administração e Restaurantes gregários", quote := "Secção de Administração" }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "d", some 3⟩, rules := [{ kind := .establishment, who := "S.A.P.S.", what := "compreender Secção de Pesquisas e Restaurantes fiscalizados", quote := "Secção de Pesquisas, Educação, Propaganda" },
+        { kind := .establishment, who := "Serviço de Alimentação da Previdência Social", what := "integrar Secção de Pesquisas e Restaurantes fiscalizados", quote := "Secção de Pesquisas, Educação, Propaganda" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "e", some 4⟩, rules := [{ kind := .establishment, who := "S.A.P.S.", what := "compreender Inspeção de restaurantes na organização", quote := "Inspeção de restaurantes" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "a", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_3.cat, 709, "dl-3709-1941", some 10, "11", "b", some 6⟩, rules := [], read := false },

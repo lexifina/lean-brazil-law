@@ -252,7 +252,7 @@ noncomputable def c_lei_9472_1997_199 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 472, "lei-9472-1997", some 199, "195", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 472, "lei-9472-1997", some 199, "195", "", none⟩, rules := [{ kind := .power, who := "Presidente da República", what := "aprovar modelo de reestruturação e desestatização após consulta pública", refs := [⟨BrLaw.S.lei_9.cat, 472, "lei-9472-1997", some 191, "187", "", none⟩], quote := "aprovado pelo Presidente da República, ficando" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 472, "lei-9472-1997", some 199, "195", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 472, "lei-9472-1997", some 199, "195", "p1", some 0⟩, rules := [{ kind := .permission, who := "Administração Federal", what := "cometer execução de procedimentos operacionais a instituição financeira federal", quote := "poderá ser cometida, mediante contrato" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 472, "lei-9472-1997", some 199, "195", "p2", some 1⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "pagar remuneração da contratada com parte do valor das alienações", quote := "remuneração da contratada será paga com" }] }] }
 
 noncomputable def c_lei_9472_1997_200 : Coverage :=
@@ -747,7 +747,7 @@ noncomputable def c_lei_9477_1997_1 : Coverage :=
 noncomputable def c_lei_9477_1997_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 477, "lei-9477-1997", some 2, "3", "", none⟩, lo := 0, hi := 18,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 477, "lei-9477-1997", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 477, "lei-9477-1997", some 2, "3", "", none⟩, rules := [{ kind := .permission, who := "instituições financeiras ou sociedades seguradoras", what := "instituir e administrar Fundos referidos no art. 1º", refs := [⟨BrLaw.S.lei_9.cat, 477, "lei-9477-1997", some 0, "1", "", none⟩], quote := "podem ser instituídos e administrados" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 477, "lei-9477-1997", some 2, "3", "p1", some 0⟩, rules := [{ kind := .power, who := "Conselho Monetário Nacional", what := "aprovar regulamento disciplinando a constituição dos FAPI", quote := "Compete ao Conselho Monetário Nacional aprovar" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 477, "lei-9477-1997", some 2, "3", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 477, "lei-9477-1997", some 2, "3", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "regulamento do FAPI", what := "dispor sobre constituição e características do fundo", quote := "constituição e suas características" }] },

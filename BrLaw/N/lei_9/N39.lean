@@ -209,7 +209,7 @@ noncomputable def c_lei_9704_1998_1 : Coverage :=
 noncomputable def c_lei_9704_1998_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 704, "lei-9704-1998", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 704, "lei-9704-1998", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 704, "lei-9704-1998", some 2, "3", "", none⟩, rules := [{ kind := .power, who := "Advogado-Geral da União", what := "promover ou determinar apuração de irregularidade em autarquias federais e fundações", quote := "poderá promover ou determinar que se promova" }] }] }
 
 noncomputable def c_lei_9704_1998_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 704, "lei-9704-1998", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -580,7 +580,7 @@ noncomputable def c_lei_9714_1998_3 : Coverage :=
 noncomputable def c_lei_9714_1998_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 714, "lei-9714-1998", some 4, "47", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 714, "lei-9714-1998", some 4, "47", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 714, "lei-9714-1998", some 4, "47", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 714, "lei-9714-1998", some 4, "47", "IV", some 0⟩, rules := [{ kind := .amendment, who := "legislador", what := "acrescenta inciso IV ao art. 47", quote := "proibição de freqüentar determinados lugares" }] }] }
 
 noncomputable def c_lei_9715_1998_0 : Coverage :=

@@ -466,9 +466,9 @@ noncomputable def c_lei_11890_2008_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "II", some 1⟩, rules := [{ kind := .effect, who := "titulares de Analista e Técnico de Planejamento e Orçamento", what := "passam a ser remunerados exclusivamente por subsídio em parcela única", when := "a partir de 1º de julho de 2008", quote := "Analista de Planejamento e Orçamento e" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "III", some 2⟩, rules := [{ kind := .effect, who := "titulares de Analista de Comércio Exterior", what := "passam a ser remunerados exclusivamente por subsídio em parcela única", when := "a partir de 1º de julho de 2008", quote := "Analista de Comércio Exterior da Carreira" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "IV", some 3⟩, rules := [{ kind := .effect, who := "titulares de Especialista em Políticas Públicas e Gestão Governamental", what := "passam a ser remunerados exclusivamente por subsídio em parcela única", when := "a partir de 1º de julho de 2008", quote := "Especialista em Políticas Públicas e Gestão" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "pu", some 4⟩, rules := [{ kind := .effect, who := "titulares dos cargos do caput", what := "receber subsídio fixado no Anexo IV", refs := [⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 10, "10", "", none⟩], quote := "Os valores do subsídio dos" }] }] }
 
 noncomputable def c_lei_11890_2008_11 : Coverage :=
@@ -480,20 +480,20 @@ noncomputable def c_lei_11890_2008_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "I", some 0⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 10", what := "vencimento básico compreende-se no subsídio e deixa de ser devido", when := "a partir de 1º de julho de 2008", quote := "Vencimento Básico;" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "II", some 1⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 10", what := "terem compreendida no subsídio e extinta a GCG", when := "a partir de 1º de julho de 2008", quote := "Gratificação de Desempenho de Atividade" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "III", some 2⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 10", what := "terem compreendida no subsídio e extinta a VPI", when := "a partir de 1º de julho de 2008", quote := "Vantagem Pecuniária Individual - VPI" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "pu", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "pu/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "pu/II", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "pu/III", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "pu/I", some 4⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 10", what := "não fazem jus à GDP", refs := [⟨BrLaw.S.lei_9.cat, 625, "lei-9625-1998", some 0, "1", "", none⟩], quote := "Gratificação de Desempenho e Produtividade -" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "pu/II", some 5⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 10", what := "não fazem jus à Gratificação de Planejamento, Orçamento e de Finanças e Controle", quote := "Gratificação de Planejamento, Orçamento e de" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "pu/III", some 6⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 10", what := "não fazem jus à GDE", refs := [⟨BrLaw.S.lei_9.cat, 620, "lei-9620-1998", some 9, "10", "", none⟩], quote := "Gratificação de Desempenho e Eficiência -" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 12, "11", "pu/IV", some 7⟩, rules := [{ kind := .exemption, who := "titulares dos cargos do art. 10", what := "não fazerem jus à Gratificação de Atividade", quote := "Gratificação de Atividade - GAE" }] }] }
 
 noncomputable def c_lei_11890_2008_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 13, "12", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 13, "12", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 13, "12", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 13, "12", "I", some 0⟩, rules := [{ kind := .effect, who := "titulares dos cargos do art. 10", what := "não são devidas vantagens pessoais e VPNI de qualquer origem", when := "a partir de 1º de julho de 2008", quote := "vantagens pessoais e Vantagens Pessoais Nominalmente" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 13, "12", "II", some 1⟩, rules := [{ kind := .prohibition, who := "titular de cargo do art. 10", what := "não receber diferenças individuais e resíduos", when := "a partir de 1º de julho de 2008", quote := "diferenças individuais e resíduos, de qualquer" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 13, "12", "III", some 2⟩, rules := [{ kind := .prohibition, who := "titular de cargo do art. 10", what := "não receber valores incorporados por função ou comissão", when := "a partir de 1º de julho de 2008", quote := "valores incorporados à remuneração decorrentes" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 890, "lei-11890-2008", some 13, "12", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "titular de cargo do art. 10", what := "não receber valores incorporados referentes a quintos/décimos", when := "a partir de 1º de julho de 2008", quote := "valores incorporados à remuneração referentes" }] },

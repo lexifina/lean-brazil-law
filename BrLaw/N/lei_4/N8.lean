@@ -655,9 +655,9 @@ noncomputable def c_lei_4191_1962_58 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 58, "59", "", none⟩, rules := [{ kind := .procedure, who := "autoridade fiscal", what := "estabelecer multas em grau mínimo, médio, máximo", quote := "As multas serão estabelecidas em grau mínimo," }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 58, "59", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 58, "59", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 58, "59", "pu/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 58, "59", "pu/III", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 58, "59", "pu/I", some 1⟩, rules := [{ kind := .procedure, who := "autoridade fiscal", what := "considerar gravidade da infração para graduar multa", quote := "maior ou menor gravidade da infração" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 58, "59", "pu/II", some 2⟩, rules := [{ kind := .procedure, who := "autoridade fiscal", what := "considerar atenuantes e agravantes para graduar multa", quote := "suas circunstâncias atenuantes e agravantes" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 58, "59", "pu/III", some 3⟩, rules := [{ kind := .procedure, who := "autoridade fiscal", what := "considerar antecedentes fiscais do infrator para graduar", quote := "antecedentes do infrator com relação as" }] }] }
 
 noncomputable def c_lei_4191_1962_59 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 59, "60", "", none⟩, lo := 0, hi := 4,

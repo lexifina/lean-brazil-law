@@ -383,7 +383,7 @@ noncomputable def c_lei_9719_1998_14 : Coverage :=
 noncomputable def c_lei_9719_1998_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 719, "lei-9719-1998", some 15, "15", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 719, "lei-9719-1998", some 15, "15", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 719, "lei-9719-1998", some 15, "15", "", none⟩, rules := [{ kind := .effect, who := "atos praticados", what := "convalidar atos praticados com base na Medida Provisória nº 1.679-18/1998", quote := "Ficam convalidados os atos praticados" }] }] }
 
 noncomputable def c_lei_9719_1998_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 719, "lei-9719-1998", some 16, "16", "", none⟩, lo := 0, hi := 0,
@@ -418,7 +418,7 @@ noncomputable def c_lei_9720_1998_3 : Coverage :=
 noncomputable def c_lei_9720_1998_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 720, "lei-9720-1998", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 720, "lei-9720-1998", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 720, "lei-9720-1998", some 4, "5", "", none⟩, rules := [{ kind := .effect, who := "atos praticados", what := "convalidar atos praticados com base na Medida Provisória nº 1.599-50/1998", quote := "Ficam convalidados os atos praticados" }] }] }
 
 noncomputable def c_lei_9720_1998_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 720, "lei-9720-1998", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -640,7 +640,7 @@ noncomputable def c_lei_9755_1998_3 : Coverage :=
 noncomputable def c_lei_9756_1998_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 756, "lei-9756-1998", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 756, "lei-9756-1998", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 756, "lei-9756-1998", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "alterar a Lei nº 5.869/1973", quote := "passa a vigorar com as seguintes alterações" }] }] }
 
 noncomputable def c_lei_9756_1998_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 756, "lei-9756-1998", some 1, "2", "", none⟩, lo := 0, hi := 0,

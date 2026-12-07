@@ -391,7 +391,7 @@ noncomputable def c_lei_11697_2008_36 : Coverage :=
 noncomputable def c_lei_11697_2008_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 37, "37", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 37, "37", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 37, "37", "", none⟩, rules := [{ kind := .establishment, who := "Justiça Militar do Distrito Federal", what := "composta de 1 Auditoria e Conselhos de Justiça", scope := "Distrito Federal", quote := "A Justiça Militar será composta de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 37, "37", "pu", some 0⟩, rules := [{ kind := .power, who := "Juiz-Auditor", what := "preenchido por Juiz de Direito de Brasília para presidir Conselhos", scope := "Circunscrição Judiciária de Brasília", quote := "presidir e relatar todos os processos" }] }] }
 
 noncomputable def c_lei_11697_2008_38 : Coverage :=
@@ -523,7 +523,7 @@ noncomputable def c_lei_11697_2008_55 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 55, "55", "", none⟩, rules := [{ kind := .procedure, who := "TJDFT", what := "prover Desembargador por promoção e quinto constitucional", amt := "1/5", quote := "O provimento de cargo de Desembargador" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 55, "55", "p1", some 0⟩, rules := [{ kind := .right, who := "Juízes de Direito", what := "concorrer à promoção a Desembargador", quote := "Concorrerão à promoção os Juízes de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 55, "55", "p2", some 1⟩, rules := [{ kind := .duty, who := "OAB e MP", what := "indicar lista sêxtupla com mais de 10 anos", amt := "10 anos", quote := "indicados em lista sêxtupla pelos órgãos" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 55, "55", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 55, "55", "p3", some 2⟩, rules := [{ kind := .procedure, who := "Tribunal de Justiça do DF e Territórios e Poder Executivo", what := "formar lista tríplice e nomear integrante em vinte dias", when := "em 20 dias subsequentes", quote := "Tribunal formará lista tríplice, enviando-a" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 697, "lei-11697-2008", some 55, "55", "p4", some 3⟩, rules := [{ kind := .procedure, who := "TJDFT", what := "alternar indicação entre MP e OAB iniciando por advogado", quote := "critério de alternatividade, iniciando-se por advogado" }] }] }
 
 noncomputable def c_lei_11697_2008_56 : Coverage :=

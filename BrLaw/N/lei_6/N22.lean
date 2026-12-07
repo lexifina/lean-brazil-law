@@ -101,7 +101,7 @@ noncomputable def c_lei_6404_1976_107 : Coverage :=
 noncomputable def c_lei_6404_1976_108 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 108, "107", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 108, "107", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 108, "107", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 108, "107", "I", some 0⟩, rules := [{ kind := .permission, who := "companhia", what := "promover processo de execução contra acionista remisso e responsáveis solidários", cond := ["verificada a mora do acionista"], refs := [⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 109, "108", "", none⟩], quote := "promover contra o acionista, e os" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 108, "107", "II", some 1⟩, rules := [{ kind := .permission, who := "companhia", what := "mandar vender ações em bolsa de valores por conta do acionista", cond := ["verificada a mora do acionista"], quote := "mandar vender as ações em bolsa" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 108, "107", "p1", some 2⟩, rules := [{ kind := .effect, who := "cláusula restritiva da opção", what := "nulidade relativa à companhia da exclusão ou limitação da opção", quote := "Será havida como não escrita, relativamente" }] },
@@ -549,7 +549,7 @@ noncomputable def c_lei_6404_1976_150 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 150, "146", "", none⟩, rules := [{ kind := .prohibition, who := "pessoas não naturais", what := "ser eleitas para órgãos de administração", quote := "Apenas pessoas naturais poderão ser eleitas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 150, "146", "p1", some 0⟩, rules := [{ kind := .duty, who := "assembléia-geral ou conselho de administração", what := "lavrar ata com qualificação, prazo, arquivar e publicar", quote := "deverá conter a qualificação e o prazo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 150, "146", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 150, "146", "p2/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 150, "146", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "administrador domiciliado no exterior", what := "constituir representante residente com poderes para receber citações", amt := "3 anos", quote := "citações em ações contra ele propostas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 150, "146", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "administrador domiciliado no exterior", what := "constituir representante no País para citações e intimações CVM", when := "exercício em companhia aberta", amt := "mínimo de 3 anos", quote := "citações e intimações em processos administrativos" }] }] }
 
 noncomputable def c_lei_6404_1976_151 : Coverage :=
@@ -653,7 +653,7 @@ noncomputable def c_lei_6404_1976_162 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 162, "158", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 162, "158", "", none⟩, rules := [{ kind := .exemption, who := "administrador", what := "não ser pessoalmente responsável por atos regulares de gestão", quote := "não é pessoalmente responsável pelas obrigações" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 162, "158", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 162, "158", "I", some 0⟩, rules := [{ kind := .effect, who := "administrador", what := "responde civilmente pelos prejuízos que causar com culpa ou dolo", quote := "dentro de suas atribuições ou poderes" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 162, "158", "II", some 1⟩, rules := [{ kind := .effect, who := "administrador", what := "responder civilmente quando proceder com violação da lei ou estatuto", quote := "com violação da lei ou do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 162, "158", "p1", some 2⟩, rules := [{ kind := .exemption, who := "administrador", what := "não responder por ilícito alheio salvo conivência, negligência ou omissão", quote := "não é responsável por atos ilícitos" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 162, "158", "p2", some 3⟩, rules := [{ kind := .effect, who := "administradores", what := "responderem solidariamente por prejuízos decorrentes do descumprimento de deveres legais", quote := "solidariamente responsáveis pelos prejuízos causados" }] },

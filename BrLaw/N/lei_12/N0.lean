@@ -35,7 +35,7 @@ noncomputable def c_lei_12001_2009_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 1, "lei-12001-2009", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 1, "lei-12001-2009", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "TRT da 15ª Região", what := "composição aumentada para 55 juízes", amt := "55 juízes", quote := "tem sua composição aumentada para 55" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 1, "lei-12001-2009", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 1, "lei-12001-2009", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "cargos do TRT da 15ª Região", what := "destinar um quinto a OAB e MPT", amt := "1/5", quote := "1/5 (um quinto) é destinado à representação" }] }] }
 
 noncomputable def c_lei_12001_2009_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 1, "lei-12001-2009", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -497,7 +497,7 @@ noncomputable def c_lei_12016_2009_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 16, "lei-12016-2009", some 5, "6", "", none⟩, rules := [{ kind := .procedure, who := "impetrante", what := "apresentar petição inicial em 2 vias instruídas e qualificadas", amt := "2 vias", quote := "petição inicial, que deverá preencher" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 16, "lei-12016-2009", some 5, "6", "p1", some 0⟩, rules := [{ kind := .power, who := "juiz", what := "ordenar exibição de documento recusado por terceiro ou repartição", amt := "10 dias", quote := "juiz ordenará, preliminarmente, por ofício" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 16, "lei-12016-2009", some 5, "6", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juiz", what := "expedir ordem no próprio instrumento da notificação", cond := ["autoridade recusante for a própria coatora"], quote := "ordem far-se-á no próprio instrumento" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 16, "lei-12016-2009", some 5, "6", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 16, "lei-12016-2009", some 5, "6", "p3", some 2⟩, rules := [{ kind := .definition, who := "autoridade coatora", what := "aquela que praticou o ato impugnado ou ordenou prática", quote := "Considera-se autoridade coatora aquela que" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 16, "lei-12016-2009", some 5, "6", "p5", some 4⟩, rules := [{ kind := .effect, who := "juiz", what := "denegar mandado de segurança nos casos do CPC", quote := "Denega-se o mandado de segurança nos" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 16, "lei-12016-2009", some 5, "6", "p6", some 5⟩, rules := [{ kind := .right, who := "impetrante", what := "renovar pedido de mandado de segurança", cond := ["decisão denegatória não houver apreciado mérito"], when := "dentro do prazo decadencial", quote := "pedido de mandado de segurança poderá" }] }] }
 

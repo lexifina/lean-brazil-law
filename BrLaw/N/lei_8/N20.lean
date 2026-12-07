@@ -84,7 +84,7 @@ noncomputable def c_lei_8245_1991_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 50, "51", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 50, "51", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 50, "51", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 50, "51", "I", some 0⟩, rules := [{ kind := .right, who := "locatário", what := "ter contrato por escrito com prazo determinado", quote := "celebrado por escrito e com prazo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 50, "51", "II", some 1⟩, rules := [{ kind := .right, who := "locatário de imóvel comercial", what := "renovação compulsória do contrato por igual prazo", cond := ["prazo do contrato ou soma atingir cinco anos"], quote := "prazo mínimo do contrato a renovar ou" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 50, "51", "III", some 2⟩, rules := [{ kind := .right, who := "locatário de imóvel comercial", what := "renovação compulsória do contrato por igual prazo", cond := ["exploração do ramo por mínimo de três anos"], quote := "explorando seu comércio, no mesmo ramo, pelo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 50, "51", "p1", some 3⟩, rules := [{ kind := .right, who := "cessionário, sucessor ou sublocatário total", what := "exercer o direito à renovação", quote := "direito assegurado neste artigo poderá ser exercido" }] },
@@ -97,7 +97,7 @@ noncomputable def c_lei_8245_1991_51 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 51, "52", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 51, "52", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 51, "52", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 51, "52", "I", some 0⟩, rules := [{ kind := .exemption, who := "locador", what := "não renovar contrato para obras determinadas ou modificações", quote := "obras que importarem na sua radical" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 51, "52", "II", some 1⟩, rules := [{ kind := .exemption, who := "locador", what := "não obrigação de renovar o contrato", cond := ["uso próprio ou fundo de comércio societário majoritário"], quote := "imóvel vier a ser utilizado por ele próprio" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 51, "52", "p1", some 2⟩, rules := [{ kind := .prohibition, who := "locador", what := "destinar imóvel ao mesmo ramo do locatário", cond := ["retomada com base no inciso II"], exc := ["locação envolvia fundo de comércio e instalações"], quote := "imóvel não poderá ser destinado ao uso" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 51, "52", "p2", some 3⟩, rules := [{ kind := .prohibition, who := "locador", what := "recusar renovação com base no inciso II", scope := "shopping centers", refs := [⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 51, "52", "II", some 1⟩], quote := "locador não poderá recusar a renovação do" }] },
@@ -107,7 +107,7 @@ noncomputable def c_lei_8245_1991_52 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 52, "53", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 52, "53", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 52, "53", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 52, "53", "I", some 0⟩, rules := [{ kind := .permission, who := "locador", what := "rescindir contrato nas hipóteses do art. 9º", refs := [⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 8, "9", "", none⟩], quote := "nas hipóteses do art. 9º" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 52, "53", "II", some 1⟩, rules := [{ kind := .power, who := "proprietário, promissário comprador ou cessionário", what := "rescindir contrato para demolição edificação ou reforma", cond := ["aumento mínimo de cinquenta por cento da área"], quote := "pedir o imóvel para demolição, edificação" }] }] }
 
 noncomputable def c_lei_8245_1991_53 : Coverage :=
@@ -116,7 +116,7 @@ noncomputable def c_lei_8245_1991_53 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 53, "54", "", none⟩, rules := [{ kind := .effect, who := "locação em shopping center", what := "prevalência das condições livremente pactuadas e procedimentais", quote := "prevalecerão as condições livremente pactuadas nos contratos" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 53, "54", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 53, "54", "p1/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 53, "54", "p1/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 53, "54", "p1/b", some 2⟩, rules := [{ kind := .prohibition, who := "empreendedor", what := "cobrar despesas com obras que alterem projeto ou paisagismo comum", scope := "shopping center", quote := "despesas com obras ou substituições" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 245, "lei-8245-1991", some 53, "54", "p2", some 3⟩, rules := [{ kind := .right, who := "locatário em shopping center", what := "exigir comprovação de despesas previstas em orçamento", exc := ["urgência ou força maior demonstradas"], when := "a cada sessenta dias", quote := "locatário, a cada sessenta dias, por si" }] }] }
 
 noncomputable def c_lei_8245_1991_54 : Coverage :=
@@ -453,7 +453,7 @@ noncomputable def c_lei_8246_1991_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 246, "lei-8246-1991", some 7, "8", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 246, "lei-8246-1991", some 7, "8", "", none⟩, rules := [{ kind := .duty, who := "Conselho de Administração", what := "aprovar regulamento do Serviço Social Autônomo", when := "prazo de noventa dias após extinção", quote := "Conselho de Administração aprovará o regulamento" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 246, "lei-8246-1991", some 7, "8", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 246, "lei-8246-1991", some 7, "8", "pu", some 0⟩, rules := [{ kind := .duty, who := "regulamento da Associação das Pioneiras Sociais", what := "dispor sobre plano de seguridade privada para empregados", quote := "disporá, entre outros assuntos, sobre" }] }] }
 
 noncomputable def c_lei_8246_1991_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 246, "lei-8246-1991", some 8, "9", "", none⟩, lo := 0, hi := 0,
@@ -913,7 +913,7 @@ noncomputable def c_lei_8255_1991_27 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 255, "lei-8255-1991", some 27, "23-A", "II", some 1⟩, rules := [{ kind := .duty, who := "instituto no Gabinete do Comandante-Geral", what := "organizar e administrar provas e testes de habilitação", quote := "a organização e a administração de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 255, "lei-8255-1991", some 27, "23-A", "III", some 2⟩, rules := [{ kind := .duty, who := "instituto no Gabinete do Comandante-Geral", what := "promover e organizar simpósios seminários pesquisas", quote := "a promoção e a organização de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 255, "lei-8255-1991", some 27, "23-A", "IV", some 3⟩, rules := [{ kind := .duty, who := "instituto no Gabinete do Comandante-Geral", what := "organizar e administrar biblioteca museu e centro documentação", quote := "a organização e administração de biblioteca" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 255, "lei-8255-1991", some 27, "23-A", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 255, "lei-8255-1991", some 27, "23-A", "pu", some 4⟩, rules := [{ kind := .power, who := "Poder Executivo federal", what := "dispor sobre organização, funcionamento e atribuições do instituto", quote := "Ato do Poder Executivo federal disporá" }] }] }
 
 noncomputable def c_lei_8255_1991_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 255, "lei-8255-1991", some 28, "24", "", none⟩, lo := 0, hi := 15,

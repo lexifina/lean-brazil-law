@@ -153,7 +153,7 @@ noncomputable def c_lei_8069_1990_116 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 116, "100", "pu/VIII", some 8⟩, rules := [{ kind := .purpose, who := "aplicador da medida", what := "dosar medida com proporcionalidade e adequação temporal", quote := "proporcionalidade e atualidade: a intervenção deve" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 116, "100", "pu/IX", some 9⟩, rules := [{ kind := .purpose, who := "aplicador da medida", what := "estimular responsabilização e deveres inerentes ao poder parental", quote := "intervenção deve ser efetuada de modo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 116, "100", "pu/X", some 10⟩, rules := [{ kind := .purpose, who := "aplicador da medida", what := "priorizar acolhimento familiar natural ou colocação substituta", quote := "dada prevalência às medidas que os" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 116, "100", "pu/XI", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 116, "100", "pu/XI", some 11⟩, rules := [{ kind := .duty, who := "aplicador da medida", what := "informar criança, adolescente, pais ou responsável sobre direitos e intervenção", quote := "obrigatoriedade da informação: a criança e" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 116, "100", "pu/XII", some 12⟩, rules := [{ kind := .right, who := "criança, adolescente e responsáveis", what := "participar e serem ouvidos em processo deliberativo", refs := [⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 34, "28", "p1", some 0⟩, ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 34, "28", "p2", some 1⟩], quote := "direito a ser ouvidos e a" }] }] }
 
 noncomputable def c_lei_8069_1990_117 : Coverage :=
@@ -437,7 +437,7 @@ noncomputable def c_lei_8069_1990_150 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 150, "134", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 150, "134", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 150, "134", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 150, "134", "I", some 0⟩, rules := [{ kind := .right, who := "conselheiros tutelares", what := "cobertura previdenciária", quote := "cobertura previdenciária" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 150, "134", "II", some 1⟩, rules := [{ kind := .right, who := "conselheiro tutelar", what := "gozar de férias anuais remuneradas com terço", amt := "1/3 do valor da remuneração mensal", quote := "gozo de férias anuais remuneradas, acrescidas" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 150, "134", "III", some 2⟩, rules := [{ kind := .right, who := "conselheiro tutelar", what := "usufruir de licença-maternidade", quote := "licença-maternidade" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 150, "134", "IV", some 3⟩, rules := [{ kind := .right, who := "conselheiro tutelar", what := "usufruir de licença-paternidade", quote := "licença-paternidade" }] },
@@ -733,8 +733,8 @@ noncomputable def c_lei_8069_1990_185 : Coverage :=
 noncomputable def c_lei_8069_1990_186 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 186, "170", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 186, "170", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 186, "170", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 186, "170", "", none⟩, rules := [{ kind := .procedure, who := "autoridade judiciária", what := "observar o art. 32 ou o art. 47", refs := [⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 38, "32", "", none⟩, ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 53, "47", "", none⟩], quote := "Concedida a guarda ou a tutela" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 186, "170", "pu", some 0⟩, rules := [{ kind := .duty, who := "autoridade judiciária", what := "comunicar guarda à entidade responsável pelo acolhimento familiar", when := "no prazo máximo de 5 dias", quote := "será comunicada pela autoridade judiciária" }] }] }
 
 noncomputable def c_lei_8069_1990_187 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 187, "171", "", none⟩, lo := 0, hi := 0,

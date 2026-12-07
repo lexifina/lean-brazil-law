@@ -145,7 +145,7 @@ noncomputable def c_lei_9279_1996_57 : Coverage :=
 noncomputable def c_lei_9279_1996_58 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 58, "59", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 58, "59", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 58, "59", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 58, "59", "I", some 0⟩, rules := [{ kind := .duty, who := "INPI", what := "anotar cessão com qualificação do cessionário", quote := "da cessão, fazendo constar a qualificação" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 58, "59", "II", some 1⟩, rules := [{ kind := .duty, who := "INPI", what := "anotar limitação ou ônus sobre pedido/patente", quote := "de qualquer limitação ou ônus" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 58, "59", "III", some 2⟩, rules := [{ kind := .duty, who := "INPI", what := "anotar alterações de nome sede ou endereço", quote := "das alterações de nome, sede ou" }] }] }
@@ -396,7 +396,7 @@ noncomputable def c_lei_9279_1996_91 : Coverage :=
         { kind := .right, who := "empregado", what := "justa remuneração pela exploração da patente", quote := "assegurada ao empregado a justa remuneração" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 91, "91", "p3", some 2⟩, rules := [{ kind := .duty, who := "empregador", what := "iniciar exploração do objeto da patente", exc := ["falta de exploração por razões legítimas"], when := "dentro de 1 ano da concessão", quote := "deverá ser iniciada pelo empregador dentro" },
         { kind := .penalty, who := "empregador", what := "titularidade passar à exclusiva propriedade do empregado", cond := ["não iniciar exploração da patente"], when := "prazo de 1 ano da concessão", quote := "sob pena de passar à exclusiva" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 91, "91", "p4", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 91, "91", "p4", some 3⟩, rules := [{ kind := .right, who := "co-titular", what := "exercer o direito de preferência em igualdade de condições", cond := ["no caso de cessão"], quote := "poderá exercer o direito de preferência" }] }] }
 
 noncomputable def c_lei_9279_1996_92 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 279, "lei-9279-1996", some 92, "92", "", none⟩, lo := 0, hi := 0,

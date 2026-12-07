@@ -9,7 +9,7 @@ open BrLaw
 noncomputable def c_dl_9760_1946_209 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 209, "193", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 209, "193", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 209, "193", "", none⟩, rules := [{ kind := .permission, who := "procuradores das partes", what := "realizar pronunciamento oral em sessão", cond := ["constando do processo o mandato"], quote := "aos quais será permitido pronunciamento oral" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 209, "193", "p1", some 0⟩, rules := [{ kind := .duty, who := "representante da Fazenda Nacional", what := "ter vista dos processos por 15 dias", amt := "15 dias", quote := "Fazenda Nacional será representada por servidor" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 209, "193", "p2", some 1⟩, rules := [{ kind := .duty, who := "suplente do representante da Fazenda", what := "substituir o titular em faltas e impedimentos", quote := "Representante da Fazenda terá Suplente" }] }] }
 
@@ -90,7 +90,7 @@ noncomputable def c_dl_9760_1946_222 : Coverage :=
 noncomputable def c_dl_9760_1946_223 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 223, "207", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 223, "207", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 223, "207", "", none⟩, rules := [{ kind := .duty, who := "D T. C.", what := "remeter ao SPU plantas e documentos coloniais", when := "no prazo de 180 dias da publicação", quote := "remeterá ao S. P U., no" }] }] }
 
 noncomputable def c_dl_9760_1946_224 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 760, "dl-9760-1946", some 224, "208", "", none⟩, lo := 0, hi := 1,

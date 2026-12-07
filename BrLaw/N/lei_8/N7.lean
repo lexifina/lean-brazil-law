@@ -189,7 +189,7 @@ noncomputable def c_lei_8078_1990_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 12, "13", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 12, "13", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 12, "13", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 12, "13", "I", some 0⟩, rules := [{ kind := .effect, who := "comerciante", what := "responder nos termos do artigo anterior", cond := ["fabricante construtor produtor ou importador não identificados"], quote := "o fabricante, o construtor, o produtor" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 12, "13", "II", some 1⟩, rules := [{ kind := .effect, who := "comerciante", what := "responde nos termos do art. 12", cond := ["produto fornecido sem identificação clara dos responsáveis"], quote := "produto for fornecido sem identificação clara" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 12, "13", "III", some 2⟩, rules := [{ kind := .effect, who := "comerciante", what := "responde nos termos do art. 12", cond := ["não conservar adequadamente os produtos perecíveis"], quote := "não conservar adequadamente os produtos perecíveis" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 12, "13", "pu", some 3⟩, rules := [{ kind := .right, who := "pagador do prejuízo", what := "exercer direito de regresso contra demais responsáveis segundo participação", quote := "poderá exercer o direito de regresso" }] }] }
@@ -325,7 +325,7 @@ noncomputable def c_lei_8078_1990_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 31, "32", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 31, "32", "", none⟩, rules := [{ kind := .duty, who := "fabricantes e importadores", what := "assegurar oferta de componentes e peças de reposição | until: cessar a fabricação ou importação", quote := "deverão assegurar a oferta de componentes" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 31, "32", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 31, "32", "pu", some 0⟩, rules := [{ kind := .duty, who := "fabricantes e importadores", what := "manter oferta por período razoável de tempo", cond := ["cessadas produção ou importação"], quote := "a oferta deverá ser mantida" }] }] }
 
 noncomputable def c_lei_8078_1990_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 78, "lei-8078-1990", some 32, "33", "", none⟩, lo := 0, hi := 1,

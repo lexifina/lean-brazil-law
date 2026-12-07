@@ -398,7 +398,7 @@ noncomputable def c_lei_5025_1966_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 15, "16", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 15, "16", "", none⟩, rules := [{ kind := .duty, who := "Ministério das Relações Exteriores", what := "executar no âmbito externo a política de comércio exterior", quote := "caberá a execução, no âmbito externo," }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 15, "16", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 15, "16", "pu", some 0⟩, rules := [{ kind := .duty, who := "repartições diplomáticas, autarquias e sociedades de economia mista", what := "trabalhar coordenadamente fornecendo colaboração e informações ao Conselho", quote := "As repartições Diplomáticas e os Consulados" }] }] }
 
 noncomputable def c_lei_5025_1966_16 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 16, "17", "", none⟩, lo := 0, hi := 1,
@@ -615,7 +615,7 @@ noncomputable def c_lei_5025_1966_53 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 53, "54", "", none⟩, rules := [{ kind := .revocation, who := "mercadoria destinada à exportação", what := "extinção de tributos incidentes sobre exportação", exc := ["imposto de exportação"], quote := "ficam extintos todos os impostos" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 53, "54", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 53, "54", "p1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 53, "54", "p1/a", some 1⟩, rules := [{ kind := .effect, who := "isenções de exportação", what := "abranger registros, contratos, guias, certificados, licenças e declarações", quote := "os registros, contratos, guias, certificados" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 53, "54", "p1/b", some 2⟩, rules := [{ kind := .exemption, who := "exportador", what := "isenção sobre adicionais portuários, fretes e transportes", quote := "as contribuições e taxas específicas" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 53, "54", "p1/c", some 3⟩, rules := [{ kind := .exemption, who := "exportador", what := "isenção de serviços extraordinários", quote := "os serviços extraordinários a que se" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 25, "lei-5025-1966", some 53, "54", "p1/d", some 4⟩, rules := [{ kind := .exemption, who := "exportador", what := "isenção da taxa de desinfecção", quote := "taxa de desinfecção de que trata" }] },

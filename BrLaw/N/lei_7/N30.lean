@@ -9,11 +9,11 @@ noncomputable def c_lei_7565_1986_25 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "I", some 0⟩, rules := [{ kind := .effect, who := "pistas de pouso", what := "integram os aeródromos brasileiros", quote := "as pistas de pouso;" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "II", some 1⟩, rules := [{ kind := .effect, who := "pistas de táxi", what := "integram os aeródromos brasileiros", quote := "as pistas de táxi;" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "III", some 2⟩, rules := [{ kind := .effect, who := "pátio de estacionamento de aeronave", what := "integra os aeródromos brasileiros", quote := "o pátio de estacionamento de aeronave;" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "IV", some 3⟩, rules := [{ kind := .effect, who := "terminal de carga", what := "integra os aeródromos brasileiros", quote := "o terminal de carga;" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "V", some 4⟩, rules := [{ kind := .effect, who := "terminal de passageiros e suas facilidades", what := "integram os aeródromos brasileiros", quote := "o terminal de passageiros e suas facilidades." }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 25, "26", "pu", some 5⟩, rules := [{ kind := .definition, who := "facilidades aeroportuárias", what := "serviços, estruturas e equipamentos de apoio autorizados pela autoridade aeronáutica", quote := "São facilidades: o balisamento diurno e" }] }] }
 
 noncomputable def c_lei_7565_1986_26 : Coverage :=
@@ -405,7 +405,7 @@ noncomputable def c_lei_7565_1986_95 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 95, "88-E", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 95, "88-E", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 95, "88-E", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 95, "88-E", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 95, "88-E", "II", some 1⟩, rules := [{ kind := .duty, who := "autoridade de investigação Sipaer", what := "colocar especialistas à disposição para exames", cond := ["pedida diligência", "não existir técnico capacitado no solicitante", "discriminados exames", "existir técnico e equipamento no Sipaer", "solicitante custear despesas decorrentes"], quote := "discrimine os exames a serem" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 95, "88-E", "III", some 2⟩, rules := [{ kind := .duty, who := "autoridade de investigação Sipaer", what := "colocar especialistas à disposição para exames", cond := ["pedida diligência", "não existir técnico capacitado no solicitante", "discriminados exames", "existir técnico e equipamento no Sipaer", "solicitante custear despesas decorrentes"], quote := "exista, no quadro de pessoal" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 95, "88-E", "IV", some 3⟩, rules := [{ kind := .duty, who := "autoridade de investigação Sipaer", what := "colocar especialistas à disposição para exames", cond := ["pedida diligência", "não existir técnico capacitado no solicitante", "discriminados exames", "existir técnico e equipamento no Sipaer", "solicitante custear despesas decorrentes"], quote := "a entidade solicitante custeie todas" }] },
@@ -473,7 +473,7 @@ noncomputable def c_lei_7565_1986_103 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 103, "88-M", "", none⟩, rules := [{ kind := .power, who := "autoridade de investigação Sipaer", what := "interditar aeronave civil envolvida em ocorrência", quote := "poderá ser interditada pela autoridade" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 103, "88-M", "I", some 0⟩, rules := [{ kind := .procedure, who := "autoridade e operador", what := "assinar auto de interdição aeronave", quote := "será assinado pela autoridade de" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 103, "88-M", "II", some 1⟩, rules := [{ kind := .permission, who := "operador da aeronave", what := "funcionar aeronave interditada para manutenção", cond := ["mediante autorização do Sipaer"], quote := "a aeronave interditada poderá funcionar" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 103, "88-M", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 103, "88-M", "III", some 2⟩, rules := [{ kind := .duty, who := "operador", what := "permanecer responsável pelo adimplemento de quaisquer obrigações sobre a aeronave", quote := "permanecerá responsável pelo adimplemento de" }] }] }
 
 noncomputable def c_lei_7565_1986_104 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 104, "88-N", "", none⟩, lo := 0, hi := 0,
@@ -551,7 +551,7 @@ noncomputable def c_lei_7565_1986_116 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 116, "96", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 116, "96", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 116, "96", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 116, "96", "I/a", some 1⟩, rules := [{ kind := .purpose, who := "órgão de coordenação", what := "assegurar desenvolvimento harmônico do transporte aéreo civil", quote := "assegurar o desenvolvimento harmônico do" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 116, "96", "I/b", some 2⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "regulamentar sistema para fiscalização de programas", quote := "acompanhar e fiscalizar a execução" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 116, "96", "II", some 3⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "regulamentar sistema para apreciar comércio aeronaves", quote := "apreciar, sob os aspectos técnico-aeronáuticos" }] }] }
 
@@ -601,7 +601,7 @@ noncomputable def c_lei_7565_1986_128 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 128, "105", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 128, "105", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 128, "105", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 128, "105", "I", some 0⟩, rules := [{ kind := .purpose, who := "órgão ou Comissão", what := "promover planejamento integrado da infraestrutura aeronáutica", quote := "promover o planejamento integrado da" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 128, "105", "II", some 1⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "instalar órgão para coordenar sistemas infraestrutura", quote := "coordenar os diversos sistemas ou" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 128, "105", "III", some 2⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "instalar órgão para funcionamento harmônico sistemas", quote := "estudar e propor as medidas" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 128, "105", "IV", some 3⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "instalar órgão para coordenar registros homologações", quote := "coordenar os diversos registros e" }] }] }
@@ -647,7 +647,7 @@ noncomputable def c_lei_7565_1986_135 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 135, "112", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 135, "112", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 135, "112", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 135, "112", "I", some 0⟩, rules := [{ kind := .effect, who := "autoridade aeronáutica", what := "cancelar marcas de matrícula a pedido", cond := ["deva inscrevê-la em outro Estado", "não exista proibição legal"], quote := "a pedido do proprietário ou" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 135, "112", "II", some 1⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "cancelar marcas ex officio se estrangeira", cond := ["matriculada em outro país"], quote := "ex officio quando matriculada em" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 135, "112", "III", some 2⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "cancelar marcas por abandono ou perecimento", cond := ["ocorrer abandono ou perecimento"], quote := "quando ocorrer o abandono ou" }] }] }
 
@@ -661,33 +661,33 @@ noncomputable def c_lei_7565_1986_137 : Coverage :=
 noncomputable def c_lei_7565_1986_138 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "p1", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "p2", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "", none⟩, rules := [{ kind := .effect, who := "adquirente", what := "adquire propriedade por construção, usucapião, sucessão, registro ou transferência", quote := "Adquire-se a propriedade da aeronave" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "I", some 0⟩, rules := [{ kind := .definition, who := "modos de aquisição de propriedade", what := "construção", quote := "por construção" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "II", some 1⟩, rules := [{ kind := .definition, who := "modos de aquisição de propriedade", what := "usucapião", quote := "por usucapião" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "III", some 2⟩, rules := [{ kind := .definition, who := "modos de aquisição de propriedade", what := "direito hereditário", quote := "por direito hereditário" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "IV", some 3⟩, rules := [{ kind := .definition, who := "modos de aquisição de propriedade", what := "inscrição de título no Registro Aeronáutico Brasileiro", quote := "por inscrição do título de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "V", some 4⟩, rules := [{ kind := .definition, who := "modos de aquisição de propriedade", what := "transferência legal", refs := [⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 168, "145", "", none⟩], quote := "por transferência legal (artigos 145" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "p1", some 5⟩, rules := [{ kind := .effect, who := "motores, equipamentos e instalações internas", what := "compreendem-se na transferência da aeronave", exc := ["cláusula expressa em contrário"], quote := "Na transferência da aeronave estão" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 138, "115", "p2", some 6⟩, rules := [{ kind := .effect, who := "título translativo por ato entre vivos", what := "transfere domínio apenas a partir da inscrição no Registro", quote := "Os títulos translativos da propriedade" }] }] }
 
 noncomputable def c_lei_7565_1986_141 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 141, "118", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 141, "118", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 141, "118", "", none⟩, rules := [{ kind := .permission, who := "interessado", what := "inscrever projetos, contratos de construção e hipotecas no Registro", quote := "Os projetos de construção de" }] }] }
 
 noncomputable def c_lei_7565_1986_143 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "", none⟩, rules := [{ kind := .effect, who := "proprietário", what := "perde propriedade por alienação, renúncia, abandono, perecimento, desapropriação ou lei", quote := "Perde-se a propriedade da aeronave" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "p1", some 0⟩, rules := [{ kind := .definition, who := "abandono de aeronave", what := "impossibilidade de determinar origem legítima ou expressa manifestação de abandono", quote := "Ocorre o abandono da aeronave" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "p2", some 1⟩, rules := [{ kind := .definition, who := "aeronave perecida", what := "recuperação impossível ou mais de 180 dias sem notícia oficial", amt := "180 dias", quote := "Considera-se perecida a aeronave" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 143, "120", "p3", some 2⟩, rules := [{ kind := .effect, who := "autoridade aeronáutica", what := "cancelar ex officio matrícula após verificado abandono ou perecimento", cond := ["verificado abandono ou perecimento em inquérito"], quote := "Verificado, em inquérito administrativo, o" }] }] }
 
 noncomputable def c_lei_7565_1986_144 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 144, "121", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 144, "121", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 144, "121", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 144, "121", "", none⟩, rules := [{ kind := .permission, who := "partes contratantes", what := "elaborar contrato de transferência ou direito real por instrumento público ou particular", quote := "O contrato que objetive a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 144, "121", "pu", some 0⟩, rules := [{ kind := .effect, who := "contrato realizado no exterior", what := "sujeita-se ao disposto no artigo 73, item III", quote := "No caso de contrato realizado" }] }] }
 
 noncomputable def c_lei_7565_1986_145 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 145, "122", "", none⟩, lo := 0, hi := 0,
@@ -697,28 +697,28 @@ noncomputable def c_lei_7565_1986_145 : Coverage :=
 noncomputable def c_lei_7565_1986_146 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "I", some 0⟩, rules := [{ kind := .definition, who := "operador ou explorador de aeronave", what := "pessoa natural ou jurídica prestadora de serviços aéreos", quote := "a pessoa natural ou jurídica" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "II", some 1⟩, rules := [{ kind := .definition, who := "operador ou explorador de aeronave", what := "pessoa que utilize aeronave sem prestar serviços a terceiros", quote := "a pessoa natural ou jurídica que utilize aeronave" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "III", some 2⟩, rules := [{ kind := .definition, who := "operador ou explorador de aeronave", what := "fretador que reservou condução técnica, direção e autoridade sobre tripulação", quote := "o fretador que reservou a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 146, "123", "IV", some 3⟩, rules := [{ kind := .definition, who := "operador ou explorador de aeronave", what := "arrendatário que adquiriu condução técnica e autoridade sobre tripulação", quote := "o arrendatário que adquiriu a" }] }] }
 
 noncomputable def c_lei_7565_1986_147 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 147, "124", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 147, "124", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 147, "124", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 147, "124", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 147, "124", "", none⟩, rules := [{ kind := .exemption, who := "proprietário da aeronave", what := "não responde pela exploração da aeronave", cond := ["explorador inscrito no RAB"], quote := "exclui-se o proprietário da aeronave da responsabilidade" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 147, "124", "p1", some 0⟩, rules := [{ kind := .effect, who := "proprietário da aeronave", what := "é presumido explorador até prova em contrário", cond := ["explorador não constar no RAB"], quote := "será reputado explorador, até prova em contrário" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 147, "124", "p2", some 1⟩, rules := [{ kind := .effect, who := "explorador e proprietário", what := "respondem solidariamente por infrações e danos da exploração", cond := ["explorador não inscrito no RAB"], quote := "haverá solidariedade do explorador e do proprietário" }] }] }
 
 noncomputable def c_lei_7565_1986_149 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 149, "126", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 149, "126", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 149, "126", "", none⟩, rules := [{ kind := .right, who := "contratante encomendante", what := "adquire propriedade originária, pode dispor e reaver aeronave", cond := ["contrato inscrito no RAB"], quote := "adquire, originariamente, a propriedade da aeronave" }] }] }
 
 noncomputable def c_lei_7565_1986_150 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 150, "127", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 150, "127", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 150, "127", "", none⟩, rules := [{ kind := .definition, who := "arrendamento", what := "cessão onerosa temporária do uso e gozo de aeronave ou motores", quote := "Dá-se o arrendamento quando uma das partes" }] }] }
 
 noncomputable def c_lei_7565_1986_151 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 151, "128", "", none⟩, lo := 0, hi := 0,
@@ -729,32 +729,32 @@ noncomputable def c_lei_7565_1986_152 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 152, "129", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 152, "129", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 152, "129", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 152, "129", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 152, "129", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 152, "129", "I", some 0⟩, rules := [{ kind := .duty, who := "arrendador", what := "entregar aeronave ou motor apto e mantê-lo assim", exc := ["cláusula expressa em contrário"], quote := "a entregar ao arrendatário a aeronave ou o motor" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 152, "129", "II", some 1⟩, rules := [{ kind := .duty, who := "arrendador", what := "garantir o uso pacífico da aeronave ou motor", quote := "a garantir, durante o tempo do contrato" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 152, "129", "pu", some 2⟩, rules := [{ kind := .permission, who := "arrendador", what := "obrigar-se a entregar aeronave equipada e tripulada", cond := ["direção técnica a cargo do arrendatário"], quote := "obrigar-se, também, a entregar a aeronave" }] }] }
 
 noncomputable def c_lei_7565_1986_153 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "I", some 0⟩, rules := [{ kind := .duty, who := "arrendatário", what := "usar conforme pactuado e cuidar como sua", quote := "a fazer uso da coisa arrendada" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "II", some 1⟩, rules := [{ kind := .duty, who := "arrendatário", what := "pagar pontualmente o aluguel acordado", quote := "a pagar, pontualmente, o aluguel" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 153, "130", "III", some 2⟩, rules := [{ kind := .duty, who := "arrendatário", what := "restituir o bem ressalvado o desgaste natural", quote := "a restituir ao arrendador a coisa arrendada" }] }] }
 
 noncomputable def c_lei_7565_1986_154 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 154, "131", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 154, "131", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 154, "131", "", none⟩, rules := [{ kind := .prohibition, who := "partes do arrendamento", what := "ceder ou subarrendar", exc := ["contrato escrito", "consentimento do arrendador", "inscrição no RAB"], quote := "só poderão ser realizados por contrato escrito" }] }] }
 
 noncomputable def c_lei_7565_1986_155 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 155, "132", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 155, "132", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 155, "132", "", none⟩, rules := [{ kind := .effect, who := "arrendador, arrendatário e subarrendatário", what := "respondem pelos danos e prejuízos causados pela aeronave", cond := ["contrato de arrendamento não inscrito"], quote := "determina que o arrendador, o arrendatário" }] }] }
 
 noncomputable def c_lei_7565_1986_156 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 156, "133", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 156, "133", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 156, "133", "", none⟩, rules := [{ kind := .definition, who := "fretamento", what := "cessão remunerada com voos ou tempo preestabelecidos e condução técnica do fretador", quote := "Dá-se o fretamento quando uma das partes" }] }] }
 
 noncomputable def c_lei_7565_1986_157 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 157, "134", "", none⟩, lo := 0, hi := 0,
@@ -765,35 +765,35 @@ noncomputable def c_lei_7565_1986_158 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 158, "135", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 158, "135", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 158, "135", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 158, "135", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 158, "135", "I", some 0⟩, rules := [{ kind := .duty, who := "fretador", what := "disponibilizar aeronave equipada, tripulada, documentada e aeronavegável", quote := "a colocar à disposição do afretador aeronave equipada" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 158, "135", "II", some 1⟩, rules := [{ kind := .duty, who := "fretador", what := "realizar viagens acordadas ou manter aeronave disponível", quote := "a realizar as viagens acordadas ou a manter" }] }] }
 
 noncomputable def c_lei_7565_1986_159 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 159, "136", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 159, "136", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 159, "136", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 159, "136", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 159, "136", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 159, "136", "I", some 0⟩, rules := [{ kind := .duty, who := "afretador", what := "limitar o emprego da aeronave ao pactuado", quote := "a limitar o emprego da aeronave ao uso" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 159, "136", "II", some 1⟩, rules := [{ kind := .duty, who := "afretador", what := "pagar o frete nos termos acordados", quote := "a pagar o frete no lugar, tempo" }] }] }
 
 noncomputable def c_lei_7565_1986_161 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p5", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "", none⟩, rules := [{ kind := .permission, who := "interessados", what := "hipotecar aeronaves, motores, partes e acessórios, inclusive em construção", quote := "Poderão ser objeto de hipoteca" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p1", some 0⟩, rules := [{ kind := .prohibition, who := "interessados", what := "hipotecar aeronave com matrícula provisória", exc := ["para garantir contrato que gerou matrícula"], when := "enquanto não houver matrícula definitiva", quote := "Não pode ser objeto de hipoteca" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p2", some 1⟩, rules := [{ kind := .definition, who := "referência à aeronave", what := "abrange equipamentos, motores, instalações e acessórios dos certificados", exc := ["ressalva expressa"], quote := "A referência à aeronave, sem ressalva" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p3", some 2⟩, rules := [{ kind := .duty, who := "credor", what := "inscrever e individuar motores no Registro Aeronáutico", exc := ["cláusula prevendo rotatividade dos motores"], when := "no ato da inscrição da hipoteca", quote := "deverão eles ser inscritos e individuados" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p4", some 3⟩, rules := [{ kind := .effect, who := "hipoteca", what := "estender-se à aeronave construída ou gravar apenas partes individuadas", when := "concluída a construção", quote := "Concluída a construção, a hipoteca" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 161, "138", "p5", some 4⟩, rules := [{ kind := .permission, who := "credor", what := "inspecionar estado dos bens hipotecados", when := "durante o contrato", quote := "credor poderá inspecionar o estado" }] }] }
 
 noncomputable def c_lei_7565_1986_162 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 162, "139", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 162, "139", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 162, "139", "", none⟩, rules := [{ kind := .permission, who := "titular", what := "hipotecar aeronave alienável sendo pessoa com capacidade para aliená-la", quote := "Só aquele que pode alienar" }] }] }
 
 noncomputable def c_lei_7565_1986_163 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 163, "140", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 163, "140", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 163, "140", "", none⟩, rules := [{ kind := .permission, who := "condôminos", what := "hipotecar aeronave comum mediante consentimento expresso de todos", quote := "só poderá ser dada em hipoteca" }] }] }
 
 noncomputable def c_lei_7565_1986_164 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 164, "141", "", none⟩, lo := 0, hi := 0,
@@ -804,23 +804,23 @@ noncomputable def c_lei_7565_1986_165 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "p1", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "p2", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "I", some 0⟩, rules := [{ kind := .duty, who := "partes contratantes", what := "fazer constar nome e domicílio das partes no contrato", quote := "o nome e domicílio das partes" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "II", some 1⟩, rules := [{ kind := .duty, who := "partes contratantes", what := "fazer constar valor da dívida, juros, encargos, termo e lugar", quote := "a importância da dívida garantida" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "III", some 2⟩, rules := [{ kind := .duty, who := "partes contratantes", what := "fazer constar marcas de nacionalidade, matrícula e números de série", quote := "as marcas de nacionalidade e matrícula" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "IV", some 3⟩, rules := [{ kind := .duty, who := "partes contratantes", what := "fazer constar no contrato seguros que garantem o bem", quote := "os seguros que garantem o bem" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "p1", some 4⟩, rules := [{ kind := .duty, who := "partes contratantes", what := "descrever estágio de fabricação ou individuar componentes de aeronave em construção", when := "aeronave em construção", quote := "do instrumento deverá constar a descrição" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 165, "142", "p2", some 5⟩, rules := [{ kind := .duty, who := "contratantes", what := "observar indicações legais no contrato de hipoteca celebrado no exterior", quote := "devem ser observadas as indicações previstas" }] }] }
 
 noncomputable def c_lei_7565_1986_166 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "pu", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "pu/a", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "pu/b", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "pu/c", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "pu", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "pu/a", some 3⟩, rules := [{ kind := .right, who := "credor hipotecário", what := "exercer preferência sobre valor do seguro por perda ou avaria", quote := "no caso de perda ou avaria" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "pu/b", some 4⟩, rules := [{ kind := .right, who := "credor hipotecário", what := "exercer preferência sobre materiais recuperados ou indenizações de terceiros", quote := "no caso de destruição ou inutilização" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 166, "143", "pu/c", some 5⟩, rules := [{ kind := .right, who := "credor hipotecário", what := "exercer preferência sobre valor da indenização em desapropriação", quote := "no caso de desapropriação" }] }] }
 
 noncomputable def c_lei_7565_1986_167 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 167, "144", "", none⟩, lo := 0, hi := 0,
@@ -830,21 +830,21 @@ noncomputable def c_lei_7565_1986_167 : Coverage :=
 noncomputable def c_lei_7565_1986_168 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 168, "145", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 168, "145", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 168, "145", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 168, "145", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 168, "145", "II", some 1⟩, rules := [], read := false }] }
 
 noncomputable def c_lei_7565_1986_169 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p5", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p6", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p7", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "", none⟩, rules := [{ kind := .effect, who := "União ou seus agentes financeiros", what := "cobrar débito pago do adquirente ou da massa falida", quote := "será cobrado do adquirente ou da" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p1", some 0⟩, rules := [{ kind := .procedure, who := "União ou seus agentes financeiros", what := "converter moeda estrangeira pelo câmbio do dia", cond := ["for o caso"], quote := "será feita pelo câmbio do dia" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p2", some 1⟩, rules := [{ kind := .effect, who := "valor das aeronaves adjudicadas à União", what := "fixar na data da referida adjudicação", quote := "será o da data da referida adjudicação" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p3", some 2⟩, rules := [{ kind := .effect, who := "crédito da União", what := "deduzir o valor das aeronaves adjudicadas cobrando o saldo", quote := "Do valor do crédito previsto neste artigo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p4", some 3⟩, rules := [{ kind := .permission, who := "União", what := "vender em leilão aeronaves pelo valor da avaliação", cond := ["valor das aeronaves for maior que importâncias despendidas"], quote := "poderá aquela vender em leilão as referidas" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p5", some 4⟩, rules := [{ kind := .procedure, who := "União", what := "pagar quantias despendidas e depositar saldo à massa falida", quote := "pagar-se-ão as quantias despendidas ou" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p6", some 5⟩, rules := [{ kind := .procedure, who := "União", what := "realizar novo leilão condicional pelo maior preço", cond := ["primeiro leilão não alcançar lance igual à avaliação"], when := "no mesmo dia", quote := "far-se-á, no mesmo dia, novo leilão" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 169, "146", "p7", some 6⟩, rules := [{ kind := .power, who := "União", what := "optar pela adjudicação a seu favor", cond := ["preço alcançado não for superior ao seu crédito"], quote := "poderá esta optar pela adjudicação a seu" }] }] }
 
 noncomputable def c_lei_7565_1986_171 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 171, "148", "", none⟩, lo := 0, hi := 0,
@@ -854,25 +854,25 @@ noncomputable def c_lei_7565_1986_171 : Coverage :=
 noncomputable def c_lei_7565_1986_172 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "p1", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "p2", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "", none⟩, rules := [{ kind := .duty, who := "partes", what := "celebrar alienação fiduciária em garantia por instrumento público ou particular", quote := "deve ser feita por instrumento público" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "I", some 0⟩, rules := [{ kind := .duty, who := "partes", what := "indicar valor da dívida, juros, comissões, multa e correção", quote := "o valor da dívida, a taxa" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "II", some 1⟩, rules := [{ kind := .duty, who := "partes", what := "indicar data de vencimento e local do pagamento", quote := "a data do vencimento e o local" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "III", some 2⟩, rules := [{ kind := .duty, who := "partes", what := "descrever aeronave ou motores com dados de registro e certificados", quote := "a descrição da aeronave ou de seus" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "p1", some 3⟩, rules := [{ kind := .duty, who := "partes", what := "descrever bem conforme contrato e etapa em que se encontra", cond := ["aeronave em construção ou seus componentes"], quote := "constará a descrição conforme o respectivo contrato" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 172, "149", "p2", some 4⟩, rules := [{ kind := .effect, who := "domínio fiduciário", what := "transferir-se sobre componentes e estender-se à aeronave construída", when := "no ato do registro", quote := "transferir-se-á, no ato do registro, sobre" }] }] }
 
 noncomputable def c_lei_7565_1986_173 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 173, "150", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 173, "150", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 173, "150", "", none⟩, rules := [{ kind := .effect, who := "alienação fiduciária", what := "ter validade e eficácia", when := "após inscrição no Registro Aeronáutico Brasileiro", quote := "só tem validade e eficácia após a" }] }] }
 
 noncomputable def c_lei_7565_1986_174 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "", none⟩, rules := [{ kind := .permission, who := "credor fiduciário", what := "alienar objeto da garantia a terceiros e saldar crédito", cond := ["inadimplemento da obrigação garantida"], quote := "poderá alienar o objeto da garantia a" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "p1", some 0⟩, rules := [{ kind := .duty, who := "devedor", what := "pagar saldo remanescente", cond := ["preço não bastar para pagar crédito e despesas"], quote := "o devedor continuará obrigado pelo pagamento" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "p2", some 1⟩, rules := [{ kind := .right, who := "credor", what := "pedir restituição do bem alienado fiduciariamente", cond := ["falência, liquidação ou insolvência do devedor"], quote := "assegurado ao credor o direito de pedir" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 565, "lei-7565-1986", some 174, "151", "p3", some 2⟩, rules := [{ kind := .power, who := "proprietário fiduciário ou credor", what := "proceder à busca e apreensão judicial do bem", cond := ["diante da mora ou inadimplemento do devedor"], quote := "proceder à busca e apreensão judicial do" }] }] }
 
 noncomputable def all : List Coverage := [c_lei_7565_1986_25, c_lei_7565_1986_26, c_lei_7565_1986_27, c_lei_7565_1986_28, c_lei_7565_1986_29, c_lei_7565_1986_30, c_lei_7565_1986_31, c_lei_7565_1986_32, c_lei_7565_1986_34, c_lei_7565_1986_35, c_lei_7565_1986_36, c_lei_7565_1986_37, c_lei_7565_1986_38, c_lei_7565_1986_39, c_lei_7565_1986_40, c_lei_7565_1986_41, c_lei_7565_1986_43, c_lei_7565_1986_44, c_lei_7565_1986_45, c_lei_7565_1986_46, c_lei_7565_1986_47, c_lei_7565_1986_48, c_lei_7565_1986_49, c_lei_7565_1986_50, c_lei_7565_1986_51, c_lei_7565_1986_52, c_lei_7565_1986_53, c_lei_7565_1986_54, c_lei_7565_1986_55, c_lei_7565_1986_56, c_lei_7565_1986_57, c_lei_7565_1986_58, c_lei_7565_1986_59, c_lei_7565_1986_60, c_lei_7565_1986_61, c_lei_7565_1986_62, c_lei_7565_1986_63, c_lei_7565_1986_64, c_lei_7565_1986_65, c_lei_7565_1986_66, c_lei_7565_1986_67, c_lei_7565_1986_68, c_lei_7565_1986_69, c_lei_7565_1986_70, c_lei_7565_1986_71, c_lei_7565_1986_72, c_lei_7565_1986_73, c_lei_7565_1986_87, c_lei_7565_1986_88, c_lei_7565_1986_89, c_lei_7565_1986_90, c_lei_7565_1986_91, c_lei_7565_1986_92, c_lei_7565_1986_93, c_lei_7565_1986_94, c_lei_7565_1986_95, c_lei_7565_1986_96, c_lei_7565_1986_97, c_lei_7565_1986_98, c_lei_7565_1986_99, c_lei_7565_1986_100, c_lei_7565_1986_101, c_lei_7565_1986_102, c_lei_7565_1986_103, c_lei_7565_1986_104, c_lei_7565_1986_105, c_lei_7565_1986_106, c_lei_7565_1986_107, c_lei_7565_1986_108, c_lei_7565_1986_110, c_lei_7565_1986_113, c_lei_7565_1986_114, c_lei_7565_1986_115, c_lei_7565_1986_116, c_lei_7565_1986_117, c_lei_7565_1986_122, c_lei_7565_1986_123, c_lei_7565_1986_124, c_lei_7565_1986_125, c_lei_7565_1986_126, c_lei_7565_1986_127, c_lei_7565_1986_128, c_lei_7565_1986_129, c_lei_7565_1986_130, c_lei_7565_1986_131, c_lei_7565_1986_133, c_lei_7565_1986_134, c_lei_7565_1986_135, c_lei_7565_1986_137, c_lei_7565_1986_138, c_lei_7565_1986_141, c_lei_7565_1986_143, c_lei_7565_1986_144, c_lei_7565_1986_145, c_lei_7565_1986_146, c_lei_7565_1986_147, c_lei_7565_1986_149, c_lei_7565_1986_150, c_lei_7565_1986_151, c_lei_7565_1986_152, c_lei_7565_1986_153, c_lei_7565_1986_154, c_lei_7565_1986_155, c_lei_7565_1986_156, c_lei_7565_1986_157, c_lei_7565_1986_158, c_lei_7565_1986_159, c_lei_7565_1986_161, c_lei_7565_1986_162, c_lei_7565_1986_163, c_lei_7565_1986_164, c_lei_7565_1986_165, c_lei_7565_1986_166, c_lei_7565_1986_167, c_lei_7565_1986_168, c_lei_7565_1986_169, c_lei_7565_1986_171, c_lei_7565_1986_172, c_lei_7565_1986_173, c_lei_7565_1986_174]
 /-- Every rule sits on a dispositivo that exists, every place it cites exists, and every dispositivo in force is accounted for (one theorem per group of about 300 items). -/

@@ -72,7 +72,7 @@ noncomputable def c_dl_155_1967_1 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "bens e direitos da autarquia", what := "formarão capital social das sociedades a serem constituídas", refs := [⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 0, "1", "", none⟩], quote := "formarão o capital social das" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 1, "2", "p1", some 0⟩, rules := [{ kind := .duty, who := "autarquia extinta", what := "manter sob gestão bens não incorporados até avaliação", quote := "serão mantidos sob sua gestão" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 1, "2", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 1, "2", "p2/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 1, "2", "p2/a", some 2⟩, rules := [{ kind := .effect, who := "bens imóveis não integralizados", what := "ficarão no patrimônio da União", quote := "se forem imóveis, ficarão no" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 1, "2", "p2/b", some 3⟩, rules := [{ kind := .permission, who := "Ministério da Viação e Obras Públicas", what := "alienar ou transferir bens móveis ou embarcações", cond := ["não integralizarem o capital"], quote := "poderão, atendidas às disposições legais" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 1, "2", "p3", some 4⟩, rules := [{ kind := .duty, who := "cada uma das sociedades", what := "adotar medidas administrativas para arrolamento e avaliação", quote := "cada uma das sociedades adotará" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 1, "2", "p4", some 5⟩, rules := [{ kind := .duty, who := "Presidente da República", what := "aprovar avaliação mencionada no parágrafo anterior", quote := "submetida a aprovação do Presidente" }] }] }
@@ -150,7 +150,7 @@ noncomputable def c_dl_155_1967_13 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 13, "14", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 13, "14", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 13, "14", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 13, "14", "I", some 0⟩, rules := [{ kind := .right, who := "empregados da sociedade", what := "ter preferência em primeiro lugar para transferência ou subscrição", quote := "os empregados da sociedade" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 13, "14", "II", some 1⟩, rules := [{ kind := .right, who := "pessoas jurídicas de direito público", what := "segunda preferência para transferência ou subscrição de ações", quote := "pessoas jurídicas de direito público" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 307, "dl-155-1967", some 13, "14", "III", some 2⟩, rules := [{ kind := .right, who := "sociedades de economia mista sob controle público", what := "terceira preferência para transferência ou subscrição de ações", quote := "sociedades de economia mista que" }] }] }
 

@@ -464,7 +464,7 @@ noncomputable def c_lei_13794_2019_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 794, "lei-13794-2019", some 1, "2", "II", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_13.cat, 794, "lei-13794-2019", some 1, "2", "III", some 2⟩, rules := [{ kind := .right, who := "pós-graduado com especialização em Psicomotricidade", what := "intitular-se psicomotricista e exercer a atividade", when := "até 48 meses após promulgação", amt := "48 meses", quote := "especialização em Psicomotricidade, até 48" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 794, "lei-13794-2019", some 1, "2", "IV", some 3⟩, rules := [{ kind := .right, who := "atuante prévio de psicomotricidade", what := "intitular-se psicomotricista e exercer a atividade", cond := ["comprovado exercício até início de vigência"], quote := "aqueles que até a data do" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 794, "lei-13794-2019", some 1, "2", "V", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 794, "lei-13794-2019", some 1, "2", "V", some 4⟩, rules := [{ kind := .right, who := "diplomados no exterior com revalidação", what := "intitular-se psicomotricista e exercer atividade", quote := "revalidado na forma da legislação" }] }] }
 
 noncomputable def c_lei_13794_2019_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 794, "lei-13794-2019", some 2, "3", "", none⟩, lo := 0, hi := 7,
@@ -532,7 +532,7 @@ noncomputable def c_lei_13799_2019_0 : Coverage :=
 noncomputable def c_lei_13799_2019_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 799, "lei-13799-2019", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_13.cat, 799, "lei-13799-2019", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 799, "lei-13799-2019", some 1, "2", "", none⟩, rules := [{ kind := .amendment, who := "art. 19 da Lei nº 8.167/1991", what := "altera redação do dispositivo citado", refs := [⟨BrLaw.S.lei_8.cat, 167, "lei-8167-1991", some 18, "19", "", none⟩], quote := "passa a vigorar com as seguintes" }] }] }
 
 noncomputable def c_lei_13799_2019_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 799, "lei-13799-2019", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -679,7 +679,7 @@ noncomputable def c_lei_13800_2019_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 800, "lei-13800-2019", some 12, "13", "IX", some 8⟩, rules := [{ kind := .effect, who := "receitas do fundo patrimonial", what := "compreendem venda de bens com marca da apoiada", quote := "a venda de bens com a marca" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 800, "lei-13800-2019", some 12, "13", "X", some 9⟩, rules := [{ kind := .effect, who := "receitas do fundo patrimonial", what := "compreendem recursos provenientes de outros fundos patrimoniais", quote := "os recursos provenientes de outros fundos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 800, "lei-13800-2019", some 12, "13", "p1", some 10⟩, rules := [{ kind := .duty, who := "organização gestora de fundo patrimonial", what := "observar termo, condição e encargo na utilização", quote := "observará os instrumentos respectivos, especialmente quanto" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 800, "lei-13800-2019", some 12, "13", "p2", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 800, "lei-13800-2019", some 12, "13", "p2", some 11⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 800, "lei-13800-2019", some 12, "13", "p2/I", some 12⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 800, "lei-13800-2019", some 12, "13", "p2/II", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 800, "lei-13800-2019", some 12, "13", "p2/III", some 14⟩, rules := [] },

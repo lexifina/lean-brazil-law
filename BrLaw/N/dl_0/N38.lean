@@ -156,7 +156,7 @@ noncomputable def c_dl_579_1938_1 : Coverage :=
 noncomputable def c_dl_579_1938_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1142, "dl-579-1938", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 1142, "dl-579-1938", some 2, "3", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1142, "dl-579-1938", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1142, "dl-579-1938", some 2, "3", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Ministério da Fazenda", what := "elaborar proposta orçamentária assistido por delegado do DASP | until: organização da Divisão do Orçamento", quote := "Até que seja organizada a Divisão" }] }] }
 
 noncomputable def c_dl_579_1938_3 : Coverage :=

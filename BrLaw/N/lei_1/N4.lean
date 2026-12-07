@@ -266,7 +266,7 @@ noncomputable def c_lei_1229_1950_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 236, "lei-1229-1950", some 18, "19", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_1.cat, 236, "lei-1229-1950", some 18, "19", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_1.cat, 236, "lei-1229-1950", some 18, "19", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_1.cat, 236, "lei-1229-1950", some 18, "19", "a", some 0⟩, rules := [{ kind := .effect, who := "condutores e baldeadores de malas postais", what := "inclusão como extranumerários-mensalistas em caráter definitivo", quote := "os condutores e baldeadores de malas postais" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 236, "lei-1229-1950", some 18, "19", "b", some 1⟩, rules := [{ kind := .effect, who := "atuais interinos e extranumerários", what := "incluídos em Série Funcional correlata", cond := ["admitidos na vigência do Decreto-lei 8.560/1946", "prestarem prova no prazo de 120 dias"], exc := ["houverem feito prova antes"], quote := "deverão prestar prova de classificação" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 236, "lei-1229-1950", some 18, "19", "p1", some 2⟩, rules := [{ kind := .right, who := "condutores e baldeadores admitidos anteriormente", what := "mesmos direitos concedidos aos beneficiados por ato", quote := "terão os mesmos direitos e vantagens" }] },
       { loc := ⟨BrLaw.S.lei_1.cat, 236, "lei-1229-1950", some 18, "19", "p2", some 3⟩, rules := [{ kind := .right, who := "condutores de malas", what := "benefício do art. 11 desta Lei", refs := [⟨BrLaw.S.lei_1.cat, 236, "lei-1229-1950", some 10, "11", "", none⟩], quote := "extensivo o benefício contido ao Art. 11" }] }] }

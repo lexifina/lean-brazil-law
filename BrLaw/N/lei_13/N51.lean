@@ -1,4 +1,5 @@
 import BrLaw.Kernel.Norm
+import BrLaw.S.cf_1
 import BrLaw.S.dl_5
 import BrLaw.S.lei_10
 import BrLaw.S.lei_11
@@ -773,23 +774,23 @@ noncomputable def c_lei_13885_2019_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "II", some 1⟩, rules := [{ kind := .duty, who := "União", what := "transferir 3% aos Estados confrontantes", amt := "3%", quote := "3% (três por cento) aos Estados confrontantes" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "III", some 2⟩, rules := [{ kind := .duty, who := "União", what := "transferir 15% aos Municípios conforme FPM", amt := "15%", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 171, "159", "I/b", some 2⟩], quote := "15% (quinze por cento) aos Municípios" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/I", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/I", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/I/a", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/I/b", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/II", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/II", some 7⟩, rules := [{ kind := .duty, who := "Estados e Distrito Federal", what := "destinar recursos para despesas com investimento", quote := "com investimento" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p2", some 8⟩, rules := [{ kind := .duty, who := "Estados e Distrito Federal", what := "criar reserva previdenciária prévia para investir", refs := [⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/II", some 7⟩, ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/I/a", some 5⟩, ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1/I/b", some 6⟩], quote := "fica condicionada à criação de reserva" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p3", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p3/I", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p3/II", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p3/I", some 10⟩, rules := [{ kind := .permission, who := "Municípios", what := "destinar recursos para reserva financeira de despesas previdenciárias", refs := [⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 10, "11", "pu/a", some 4⟩, ⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 10, "11", "pu/c", some 6⟩], quote := "criação de reserva financeira específica" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p3/II", some 11⟩, rules := [{ kind := .permission, who := "Municípios", what := "destinar recursos para despesas com investimento", quote := "investimento" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4", some 12⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/I", some 13⟩, rules := [{ kind := .procedure, who := "União", what := "repassar parcela única no exercício da receita", refs := [⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p1", some 3⟩, ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p2", some 8⟩, ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p3", some 9⟩], quote := "repasse dar-se-á em parcela única" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/II", some 14⟩, rules := [{ kind := .duty, who := "União", what := "entregar 75% ao Estado e 25% a Municípios", amt := "75% e 25%", quote := "entregará, diretamente, da parcela devida" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/III", some 15⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/III/a", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/III/b", some 17⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/III/a", some 16⟩, rules := [{ kind := .procedure, who := "União", what := "partilhar metade das parcelas conforme coeficientes da coluna C", amt := "50%", quote := "os contidos na coluna C" }] },
+      { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/III/b", some 17⟩, rules := [{ kind := .procedure, who := "União", what := "partilhar metade das parcelas conforme coeficientes do Protocolo ICMS 69/2008", amt := "50%", quote := "apurados periodicamente na forma do Protocolo" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/IV", some 18⟩, rules := [{ kind := .effect, who := "Municípios", what := "partilhar parcelas por critérios de rateio de ICMS", quote := "partilhadas conforme os critérios de rateio" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 885, "lei-13885-2019", some 0, "1", "p4/V", some 19⟩, rules := [{ kind := .effect, who := "União", what := "repassar 2 bilhões por exercício em parcelas únicas", cond := ["leilões de Atapu e Sépia ocorrerem em anos distintos"], amt := "R$ 2.000.000.000,00", quote := "repasse será de R$ 2.000.000.000,00" }] }] }
 

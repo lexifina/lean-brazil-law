@@ -692,12 +692,12 @@ noncomputable def c_lei_10549_2002_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "", none⟩, rules := [{ kind := .effect, who := "aposentado e pensionista", what := "aplicar disposições da Lei a aposentadorias e pensões", exc := ["pro labore do art. 4º para concedidas até a publicação"], refs := [⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 3, "4", "", none⟩], quote := "Aplicam-se as disposições desta Lei às" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "pro labore", what := "incorporar a proventos ou pensões se percebido por 60 meses", when := "há pelo menos sessenta meses", quote := "somente será devido, se percebido há" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "pro labore", what := "calcular provento ou pensão pela média dos 60 meses", when := "últimos sessenta meses", quote := "será calculado pela média aritmética dos últimos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p2", some 3⟩, rules := [{ kind := .effect, who := "atual Procurador da Fazenda Nacional", what := "garantir irredutibilidade proporcional como VPNI em aposentadoria prévia a 60 meses", quote := "devendo eventual diferença ser paga a título" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p3", some 4⟩, rules := [{ kind := .effect, who := "aposentado e pensionista", what := "proibir redução de proventos e pensões pela aplicação desta Lei", quote := "não poderá implicar redução de proventos e" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p4", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p4", some 5⟩, rules := [{ kind := .effect, who := "servidor ou pensionista", what := "pagar diferença como vantagem pessoal nominalmente identificada", cond := ["constatada redução de proventos e pensões"], quote := "a diferença será paga a título" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 549, "lei-10549-2002", some 6, "7", "p5", some 6⟩, rules := [{ kind := .effect, who := "aposentado e pensionista", what := "calcular vantagem pessoal na aplicação e atualizar por revisão geral", quote := "vantagem pessoal de que tratam os §§" }] }] }
 
 noncomputable def c_lei_10549_2002_7 : Coverage :=

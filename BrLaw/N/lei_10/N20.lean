@@ -350,8 +350,8 @@ noncomputable def c_lei_10406_2002_1279 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1279, "1268", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1279, "1268", "", none⟩, rules := [{ kind := .effect, who := "tradição non domino", what := "não aliena a propriedade", exc := ["pública em leilão ou comércio aparentando dono"], quote := "não aliena a propriedade, exceto se" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1279, "1268", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1279, "1268", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1279, "1268", "p1", some 0⟩, rules := [{ kind := .effect, who := "transferência da propriedade", what := "considera-se realizada desde o momento em que ocorreu tradição", cond := ["adquirente de boa-fé e alienante adquirir propriedade"], quote := "considera-se realizada a transferência desde o" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1279, "1268", "p2", some 1⟩, rules := [{ kind := .effect, who := "tradição", what := "não transfere propriedade se tiver por título negócio jurídico nulo", quote := "Não transfere a propriedade a tradição" }] }] }
 
 noncomputable def c_lei_10406_2002_1280 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1280, "1269", "", none⟩, lo := 0, hi := 0,
@@ -362,8 +362,8 @@ noncomputable def c_lei_10406_2002_1281 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1281, "1270", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1281, "1270", "", none⟩, rules := [{ kind := .right, who := "especificador de boa-fé", what := "adquire espécie nova", cond := ["matéria toda alheia", "impossível redução à forma antecedente"], quote := "será do especificador de boa-fé" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1281, "1270", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1281, "1270", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1281, "1270", "p1", some 0⟩, rules := [{ kind := .effect, who := "dono da matéria-prima", what := "adquire a espécie nova", cond := ["redução praticável ou obtenção de má-fé"], quote := "pertencerá ao dono da matéria-prima" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1281, "1270", "p2", some 1⟩, rules := [{ kind := .effect, who := "especificador", what := "adquire a espécie nova", cond := ["valor exceder consideravelmente o da matéria-prima"], quote := "a espécie nova será do especificador" }] }] }
 
 noncomputable def c_lei_10406_2002_1282 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1282, "1271", "", none⟩, lo := 0, hi := 0,
@@ -374,8 +374,8 @@ noncomputable def c_lei_10406_2002_1283 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1283, "1272", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1283, "1272", "", none⟩, rules := [{ kind := .effect, who := "donos de coisas misturadas", what := "continuam a pertencer-lhes as coisas se separáveis sem deterioração", quote := "continuam a pertencer-lhes, sendo possível" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1283, "1272", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1283, "1272", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1283, "1272", "p1", some 0⟩, rules := [{ kind := .effect, who := "cada dono", what := "tem quinhão proporcional ao valor da coisa", cond := ["impossível separação ou exigindo dispêndio excessivo"], quote := "subsiste indiviso o todo, cabendo a" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1283, "1272", "p2", some 1⟩, rules := [{ kind := .effect, who := "dono de coisa principal", what := "adquire o todo, indenizando os outros", cond := ["uma das coisas puder considerar-se principal"], quote := "o dono sê-lo-á do todo" }] }] }
 
 noncomputable def c_lei_10406_2002_1284 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1284, "1273", "", none⟩, lo := 0, hi := 0,
@@ -402,8 +402,8 @@ noncomputable def c_lei_10406_2002_1287 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1287, "1276", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1287, "1276", "", none⟩, rules := [{ kind := .right, who := "Município ou Distrito Federal", what := "arrecadar imóvel urbano abandonado e adquirir sua propriedade após 3 anos", cond := ["proprietário abandonar com intenção", "sem posse de outrem"], quote := "poderá ser arrecadado, como bem vago" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1287, "1276", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1287, "1276", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1287, "1276", "p1", some 0⟩, rules := [{ kind := .power, who := "União", what := "arrecadar imóvel rural abandonado e adquirir propriedade", cond := ["abandonado nas mesmas circunstâncias"], when := "três anos depois", quote := "poderá ser arrecadado, como bem vago" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1287, "1276", "p2", some 1⟩, rules := [{ kind := .effect, who := "intenção de abandono do imóvel", what := "presume-se de modo absoluto", cond := ["cessados atos de posse e inadimplidos ônus"], quote := "Presumir-se-á de modo absoluto a intenção" }] }] }
 
 noncomputable def c_lei_10406_2002_1288 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1288, "1277", "", none⟩, lo := 0, hi := 1,
@@ -451,9 +451,9 @@ noncomputable def c_lei_10406_2002_1296 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1296, "1285", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1296, "1285", "", none⟩, rules := [{ kind := .right, who := "dono de prédio encravado", what := "constranger vizinho a dar passagem mediante indenização cabal", quote := "constranger o vizinho a lhe dar" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1296, "1285", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1296, "1285", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1296, "1285", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1296, "1285", "p1", some 0⟩, rules := [{ kind := .duty, who := "vizinho cujo imóvel mais natural e facilmente prestar", what := "sofrer o constrangimento de passagem", quote := "Sofrerá o constrangimento o vizinho cujo" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1296, "1285", "p2", some 1⟩, rules := [{ kind := .duty, who := "proprietário da outra parte do prédio", what := "tolerar a passagem", cond := ["alienação parcial provocar encravamento"], quote := "o proprietário da outra deve tolerar" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1296, "1285", "p3", some 2⟩, rules := [{ kind := .exemption, who := "proprietário do prédio vizinho", what := "desobrigado de dar nova passagem", cond := ["alienação parcial de imóvel com passagem anterior"], quote := "não estando o proprietário deste constrangido" }] }] }
 
 noncomputable def c_lei_10406_2002_1297 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1297, "1286", "", none⟩, lo := 0, hi := 1,

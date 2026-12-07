@@ -41,7 +41,7 @@ noncomputable def c_lei_4089_1962_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 19, "20", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 19, "20", "", none⟩, rules := [{ kind := .permission, who := "D.N.O.S.", what := "transferir encargo de extração de areia mediante contribuição de terceiro", quote := "encargo de extração de areia dos" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 19, "20", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 19, "20", "pu", some 0⟩, rules := [{ kind := .procedure, who := "DNOS", what := "regular transferência e contribuição mediante contrato de prestação", quote := "As condições de transferência dêsse encargo" }] }] }
 
 noncomputable def c_lei_4089_1962_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 91, "lei-4089-1962", some 20, "21", "", none⟩, lo := 0, hi := 12,
@@ -644,7 +644,8 @@ noncomputable def c_lei_4115_1962_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 117, "lei-4115-1962", some 2, "3", "", none⟩, rules := [{ kind := .procedure, who := "eleitor", what := "observar regras de assinalação na votação", quote := "Na votação, observar-se-á o seguinte:" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 117, "lei-4115-1962", some 2, "3", "I", some 0⟩, rules := [{ kind := .procedure, who := "eleitor", what := "assinalar quadriláteros de candidatos majoritários e estender ao suplente", quote := "assinalará os quadriláteros correspondentes a" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 117, "lei-4115-1962", some 2, "3", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 117, "lei-4115-1962", some 2, "3", "II/a", some 2⟩, rules := [{ kind := .permission, who := "eleitor", what := "escrever nome ou número do candidato de sua preferência", scope := "proporcionais", quote := "escrever sòmente o nome ou o" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 117, "lei-4115-1962", some 2, "3", "II/a", some 2⟩, rules := [{ kind := .permission, who := "eleitor", what := "escrever nome ou número do candidato de sua preferência", scope := "proporcionais", quote := "escrever sòmente o nome ou o" },
+        { kind := .permission, who := "eleitor", what := "escrever sòmente nome ou número do candidato de preferência", quote := "escrever sòmente o nome ou o" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 117, "lei-4115-1962", some 2, "3", "II/a", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_4.cat, 117, "lei-4115-1962", some 2, "3", "p1", some 4⟩, rules := [{ kind := .permission, who := "eleitor", what := "manifestar preferência por prenome cognome ou alcunha registrados", quote := "poderá limitar-se a escrever o pronome," }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 117, "lei-4115-1962", some 2, "3", "p2", some 5⟩, rules := [{ kind := .effect, who := "voto", what := "contar para legenda da coligação se indicadas iniciais coligadas", scope := "eleições proporcionais", quote := "o voto será contado para a" }] }] }

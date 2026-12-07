@@ -581,7 +581,7 @@ noncomputable def c_dl_224_1967_2 : Coverage :=
 noncomputable def c_dl_224_1967_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 444, "dl-224-1967", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 444, "dl-224-1967", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 444, "dl-224-1967", some 3, "4", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "declarar extinta por decreto a personalidade jurídica do SAPS", cond := ["ultimada a transferência do § 3º"], quote := "fica o Poder Executivo, autorizado a" }] }] }
 
 noncomputable def c_dl_224_1967_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 444, "dl-224-1967", some 4, "5", "", none⟩, lo := 0, hi := 7,

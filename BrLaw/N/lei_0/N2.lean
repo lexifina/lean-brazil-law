@@ -340,7 +340,7 @@ noncomputable def c_lei_48_1935_212 : Coverage :=
 noncomputable def c_lei_48_1935_213 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 213, "214", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 213, "214", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 213, "214", "", none⟩, rules := [{ kind := .effect, who := "apuracao das eleicoes municipaes", what := "reger-se pelas disposicoes deste Codigo", quote := "A apuração das eleições municipaes reger-ae-á" }] }] }
 
 noncomputable def c_lei_48_1935_214 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_0.cat, 83, "lei-48-1935", some 214, "215", "", none⟩, lo := 0, hi := 0,
@@ -568,7 +568,7 @@ noncomputable def c_lei_62_1935_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_0.cat, 111, "lei-62-1935", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "empregado", what := "receber indenização de um mês por ano", exc := ["antes de completo primeiro ano"], quote := "indemnização será de um mez" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 111, "lei-62-1935", some 1, "2", "p1", some 0⟩, rules := [{ kind := .effect, who := "cálculo da indenização", what := "basear-se em vinte e cinco dias", cond := ["pagamento for realizado por dia"], quote := "vinte e cinco dias servirão" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 111, "lei-62-1935", some 1, "2", "p2", some 1⟩, rules := [{ kind := .effect, who := "cálculo da indenização", what := "apurar-se na base de duzentas horas", cond := ["pagamento for realizado por hora"], quote := "duzentas horas por mez" }] },
-      { loc := ⟨BrLaw.S.lei_0.cat, 111, "lei-62-1935", some 1, "2", "p3", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_0.cat, 111, "lei-62-1935", some 1, "2", "p3", some 2⟩, rules := [{ kind := .effect, who := "empregado comissionado", what := "indenização calculada pela média da comissão dos últimos doze meses", quote := "calculada na base da commissão total" }] },
       { loc := ⟨BrLaw.S.lei_0.cat, 111, "lei-62-1935", some 1, "2", "p4", some 3⟩, rules := [{ kind := .effect, who := "cálculo da indenização", what := "basear-se na média costumeira do serviço", cond := ["trabalhar por tarefa ou serviço feito"], quote := "média do tempo costumeiramente gasto" }] }] }
 
 noncomputable def c_lei_62_1935_2 : Coverage :=

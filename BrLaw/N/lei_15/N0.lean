@@ -415,7 +415,7 @@ noncomputable def c_lei_15021_2024_13 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p1/IX", some 9⟩, rules := [{ kind := .penalty, who := "infrator", what := "esterilização dos clones de animais domésticos", quote := "esterilização dos clones de animais domésticos" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p2", some 10⟩, rules := [{ kind := .power, who := "autoridade competente", what := "aplicar imediatamente penalidades de advertência, multa, apreensão e suspensão", refs := [⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p1/I", some 1⟩, ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p1/II", some 2⟩, ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p1/III", some 3⟩, ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p1/IV", some 4⟩], quote := "poderão ser aplicadas imediatamente à constatação" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p3", some 11⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p3/I", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p3/I", some 12⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "observar a gravidade do dano resultante da infração", quote := "a gravidade do dano resultante da infração" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 21, "lei-15021-2024", some 13, "14", "p3/II", some 13⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "observar o risco de dano à sanidade, saúde, ambiente e terceiros", quote := "o risco de dano à sanidade" }] }] }
 
 noncomputable def c_lei_15021_2024_14 : Coverage :=
@@ -534,7 +534,7 @@ noncomputable def c_lei_15022_2024_5 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 5, "6", "", none⟩, rules := [{ kind := .duty, who := "fabricantes e importadores", what := "cadastrar substâncias químicas no Inventário Nacional", amt := ">= 1 t/ano", quote := "Deverão ser cadastradas no Inventário Nacional" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 5, "6", "p1", some 0⟩, rules := [{ kind := .power, who := "Comitê Deliberativo de Substâncias Químicas", what := "definir quantidades inferiores para prestação de informações", refs := [⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 5, "6", "", none⟩], quote := "poderá, para determinadas substâncias químicas, definir" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 5, "6", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 5, "6", "p2", some 1⟩, rules := [{ kind := .duty, who := "fabricantes e importadores", what := "cadastrar substâncias químicas UVCBs como substância única", quote := "deverão ser cadastradas como uma única" }] }] }
 
 noncomputable def c_lei_15022_2024_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 6, "7", "", none⟩, lo := 0, hi := 5,
@@ -550,7 +550,7 @@ noncomputable def c_lei_15022_2024_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 7, "8", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 7, "8", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 7, "8", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 7, "8", "I", some 0⟩, rules := [{ kind := .exemption, who := "misturas", what := "não ser cadastradas", quote := "misturas" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 7, "8", "II", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 7, "8", "III", some 2⟩, rules := [{ kind := .prohibition, who := "declarante", what := "cadastrar monômeros em polímeros e aditivos estabilizantes", quote := "unidades monoméricas quando fizerem parte" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 22, "lei-15022-2024", some 7, "8", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "declarante", what := "cadastrar polímeros de baixa preocupação", quote := "polímeros de baixa preocupação, conforme" }] },

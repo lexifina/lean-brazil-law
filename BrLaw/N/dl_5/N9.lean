@@ -209,7 +209,7 @@ noncomputable def c_dl_5625_1943_17 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 17, "18", "", none⟩, lo := 0, hi := 17,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 17, "18", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 17, "18", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 17, "18", "a", some 0⟩, rules := [{ kind := .definition, who := "merecimento", what := "caráter", quote := "caráter;" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 17, "18", "b", some 1⟩, rules := [{ kind := .definition, who := "merecimento", what := "demonstração de capacidade de ação", quote := "capacidade de ação" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 17, "18", "c", some 2⟩, rules := [{ kind := .definition, who := "merecimento", what := "demonstração de inteligência", quote := "inteligência" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 17, "18", "d", some 3⟩, rules := [{ kind := .definition, who := "merecimento", what := "demonstração de cultura profissional e geral", quote := "cultura profissional e geral" }] },
@@ -301,7 +301,7 @@ noncomputable def c_dl_5625_1943_27 : Coverage :=
 noncomputable def c_dl_5625_1943_28 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 28, "29", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 28, "29", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 28, "29", "", none⟩, rules := [{ kind := .right, who := "oficiais do Magistério Militar", what := "ter gradual acesso na Reserva até Coronel conforme tempo", quote := "terão gradual acesso na Reserva até" }] }] }
 
 noncomputable def c_dl_5625_1943_29 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 624, "dl-5625-1943", some 29, "31", "", none⟩, lo := 0, hi := 0,

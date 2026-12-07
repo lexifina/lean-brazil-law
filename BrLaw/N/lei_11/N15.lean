@@ -287,9 +287,10 @@ noncomputable def c_lei_11320_2006_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "Comando da Aeronáutica", what := "fixar limites máximos para o efetivo de pessoal militar", quote := "limites máximos:" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "II/b", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "II/c", some 5⟩, rules := [{ kind := .effect, who := "Comando da Aeronáutica", what := "limitar efetivo de Oficiais Intermediários e Subalternos a 7.800", amt := "7.800", quote := "Intermediários e Subalternos: 7.800" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "I/a", some 1⟩, rules := [{ kind := .effect, who := "efetivo de Oficiais Generais", what := "fixar limite máximo em 87", amt := "87", scope := "Aeronáutica em tempo de paz", quote := "Generais: 87 (oitenta e sete)" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "II/b", some 4⟩, rules := [{ kind := .effect, who := "efetivo de Oficiais Superiores", what := "fixar limite máximo em 3.200", amt := "3200", scope := "Aeronáutica em tempo de paz", quote := "Superiores: 3.200 (três mil" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "II/c", some 5⟩, rules := [{ kind := .effect, who := "Comando da Aeronáutica", what := "limitar efetivo de Oficiais Intermediários e Subalternos a 7.800", amt := "7.800", quote := "Intermediários e Subalternos: 7.800" },
+        { kind := .effect, who := "efetivo de Oficiais Intermediários e Subalternos", what := "fixar limite máximo em 7.800", amt := "7800", scope := "Aeronáutica em tempo de paz", quote := "Intermediários e Subalternos: 7.800 (sete" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "II", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "II/a", some 7⟩, rules := [{ kind := .effect, who := "Comando da Aeronáutica", what := "limitar efetivo de Suboficiais e Sargentos a 34.000", amt := "34.000", quote := "Suboficiais e Sargentos: 34.000" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 320, "lei-11320-2006", some 0, "1", "II/b", some 8⟩, rules := [], read := false },
@@ -374,7 +375,7 @@ noncomputable def c_lei_11322_2006_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "III/a", some 19⟩, rules := [{ kind := .effect, who := "mutuário", what := "aplicar inciso I ou II à parcela até R$ 15.000,00", amt := "até R$ 15.000,00", refs := [⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "", none⟩], quote := "aplica-se o disposto no inciso I" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "III/b", some 20⟩, rules := [{ kind := .procedure, who := "mutuário", what := "alongar excedente a R$ 15.000,00 em até 10 anos com juros de 3%", amt := "3% a.a.", quote := "excedente ao limite de R$ 15.000,00" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "p1", some 21⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "p1/I", some 22⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "p1/I", some 22⟩, rules := [{ kind := .definition, who := "operação formalizada com cooperativa ou associação", what := "cômputo por instrumento individual firmado por beneficiário final", quote := "cada cédula-filha ou instrumento de crédito individual" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "p1/II", some 23⟩, rules := [{ kind := .definition, who := "operação com cooperativa ou associação", what := "considerar divisão do financiado pelo total de associados, respeitado teto de R$ 35.000,00", amt := "até R$ 35.000,00", quote := "como limite, no caso de operação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "p2", some 24⟩, rules := [{ kind := .effect, who := "mutuário", what := "aplicar bônus adicional de 10% na liquidação antecipada e total", when := "até 31 de dezembro de 2008", amt := "10%", refs := [⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "", none⟩], quote := "aplicar-se-á bônus adicional de 10%" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "p3", some 25⟩, rules := [{ kind := .power, who := "gestor do FNE", what := "adquirir operações do FAT não equalizadas e assumir ônus", refs := [⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 1, "2", "II", some 5⟩], quote := "fica o gestor do Fundo Constitucional" }] },
@@ -406,7 +407,7 @@ noncomputable def c_lei_11322_2006_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 2, "3", "IV", some 5⟩, rules := [{ kind := .effect, who := "mútuo", what := "prazo de até 10 anos", amt := "até 10 anos", quote := "prazo de até 10 (dez) anos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 2, "3", "V", some 6⟩, rules := [{ kind := .duty, who := "mutuário", what := "pagar 1% do saldo devedor atualizado", amt := "1% do saldo", quote := "pagamento de 1% (um por cento)" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 2, "3", "p1", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 2, "3", "p1/I", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 2, "3", "p1/I", some 8⟩, rules := [{ kind := .definition, who := "cooperativa ou associação de produtores", what := "considerar cada cédula-filha ou instrumento de crédito individual", quote := "cada cédula-filha ou instrumento de crédito" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 2, "3", "p1/II", some 9⟩, rules := [{ kind := .effect, who := "limite", what := "calcular divisão do financiado por associados ativos", amt := "até R$ 25.000,00", quote := "como limite, no caso de operação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 2, "3", "p2", some 10⟩, rules := [{ kind := .power, who := "FNE", what := "adquirir operações e arcar com custos", refs := [⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 2, "3", "", none⟩], quote := "sendo autorizada a sua aquisição pelo" }] }] }
 
@@ -429,7 +430,7 @@ noncomputable def c_lei_11322_2006_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 3, "4", "p1", some 12⟩, rules := [{ kind := .duty, who := "mutuário", what := "pagar mínimo de 32,5% da prestação", amt := "32,5% da prestação", quote := "mutuários deverão efetuar o pagamento" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 3, "4", "p2", some 13⟩, rules := [{ kind := .effect, who := "débito", what := "incidir juros de 3% ao ano", cond := ["pagamento posterior a 31/10/2006"], amt := "3% ao ano", refs := [⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 3, "4", "p1", some 12⟩], quote := "incidirão juros de 3% (três" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 3, "4", "p3", some 14⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 3, "4", "p3/I", some 15⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 3, "4", "p3/I", some 15⟩, rules := [{ kind := .definition, who := "operação com cooperativa ou associação", what := "cada cédula-filha ou instrumento individual do beneficiário", quote := "cada cédula-filha ou instrumento de crédito" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 3, "4", "p3/II", some 16⟩, rules := [{ kind := .effect, who := "limite", what := "dividir financiado por número de cooperados ativos", amt := "até R$ 25.000,00", quote := "como limite, no caso de operação" }] }] }
 
 noncomputable def c_lei_11322_2006_4 : Coverage :=
@@ -469,9 +470,9 @@ noncomputable def c_lei_11322_2006_9 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "", none⟩, rules := [{ kind := .permission, who := "agente financeiro", what := "individualizar operações de crédito rural com aval", refs := [⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 284, "282", "", none⟩, ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 286, "284", "", none⟩], quote := "autorizada a individualização das operações" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "p1", some 0⟩, rules := [{ kind := .power, who := "Conselho Monetário Nacional", what := "autorizar substituição ou liberação de garantias", quote := "autorizada a substituição ou a liberação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "p2/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "p2/III", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "p2/I", some 2⟩, rules := [{ kind := .power, who := "Conselho Monetário Nacional", what := "definir casos de garantia apenas por obrigação pessoal", quote := "os casos em que as operações poderão" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "p2/II", some 3⟩, rules := [{ kind := .power, who := "Conselho Monetário Nacional", what := "definir prazos para pagamento", quote := "os prazos para pagamento" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 9, "10", "p2/III", some 4⟩, rules := [{ kind := .power, who := "Conselho Monetário Nacional", what := "definir demais condições de implementação", quote := "as demais condições para viabilizar a implementação" }] }] }
 
 noncomputable def c_lei_11322_2006_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 322, "lei-11322-2006", some 10, "11", "", none⟩, lo := 0, hi := 1,

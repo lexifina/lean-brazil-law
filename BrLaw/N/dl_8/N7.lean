@@ -97,7 +97,7 @@ noncomputable def c_dl_8547_1946_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 541, "dl-8547-1946", some 6, "7", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 541, "dl-8547-1946", some 6, "7", "", none⟩, rules := [{ kind := .establishment, who := "Ministério da Agricultura", what := "Fica criado no Quadro Permanente mais um cargo de Diretor", quote := "Fica criado no Quadro Permanente do Ministério" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 541, "dl-8547-1946", some 6, "7", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 541, "dl-8547-1946", some 6, "7", "pu", some 0⟩, rules := [{ kind := .appropriation, who := "Ministério da Agricultura", what := "despesa do cargo criada corre por dotação própria ou crédito", when := "a partir de 1 de janeiro de 1946", quote := "correrá à conta de dotação própria" }] }] }
 
 noncomputable def c_dl_8547_1946_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 541, "dl-8547-1946", some 7, "8", "", none⟩, lo := 0, hi := 1,
@@ -257,7 +257,7 @@ noncomputable def c_dl_8590_1946_6 : Coverage :=
 noncomputable def c_dl_8590_1946_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 584, "dl-8590-1946", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 584, "dl-8590-1946", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 584, "dl-8590-1946", some 7, "8", "", none⟩, rules := [{ kind := .power, who := "Ministro da Educação e Saúde", what := "estender por portaria o regime do Decreto-lei a institutos federais", quote := "poderá, mediante portaria, estender o" }] }] }
 
 noncomputable def c_dl_8590_1946_8 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 584, "dl-8590-1946", some 8, "9", "", none⟩, lo := 0, hi := 0,
@@ -424,7 +424,7 @@ noncomputable def c_dl_8620_1946_18 : Coverage :=
 noncomputable def c_dl_8620_1946_19 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 612, "dl-8620-1946", some 19, "20", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 612, "dl-8620-1946", some 19, "20", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 612, "dl-8620-1946", some 19, "20", "", none⟩, rules := [{ kind := .effect, who := "denominações de Prático de Engenharia ou equivalentes", what := "substituição pela denominação de Auxiliar de Engenheiro em território nacional", scope := "todo o território nacional", quote := "Ficam substituídas em todo o território" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 612, "dl-8620-1946", some 19, "20", "pu", some 0⟩, rules := [{ kind := .duty, who := "Auxiliares de Engenheiro", what := "registrar-se nos Conselhos Regionais e limitar atuação a conduzir trabalhos", quote := "Os Auxiliares de Engenheiro serão" }] }] }
 
 noncomputable def c_dl_8620_1946_20 : Coverage :=

@@ -1,6 +1,7 @@
 import BrLaw.Kernel.Norm
 import BrLaw.S.lei_10
 import BrLaw.S.lei_11
+import BrLaw.S.lei_4
 import BrLaw.S.lei_7
 import BrLaw.S.lei_8
 import BrLaw.S.lei_9
@@ -152,7 +153,7 @@ noncomputable def c_lei_11182_2005_44 : Coverage :=
 noncomputable def c_lei_11182_2005_45 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 182, "lei-11182-2005", some 45, "42", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 182, "lei-11182-2005", some 45, "42", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 182, "lei-11182-2005", some 45, "42", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "extinguir DAC e órgãos com atribuições transferidas para ANAC e remanejar cargos", cond := ["instalada a ANAC"], quote := "fica o Poder Executivo autorizado a extinguir" }] }] }
 
 noncomputable def c_lei_11182_2005_49 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 182, "lei-11182-2005", some 49, "45", "", none⟩, lo := 0, hi := 0,
@@ -523,7 +524,7 @@ noncomputable def c_lei_11196_2005_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p6", some 17⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "substituir compromisso por investimento adicional de 10% em PD&I", amt := "10%", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p1/V/a", some 6⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p1/V/b", some 7⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p1/V/c", some 8⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p1/V/d", some 9⟩], quote := "poderá ser substituído pelo investimento adicional" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p7", some 18⟩, rules := [{ kind := .effect, who := "compromissos dos incisos I e V", what := "reduzir em 20% nas Regiões Norte, Nordeste e Centro-Oeste", amt := "20%", scope := "Regiões Norte, Nordeste e Centro-Oeste", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p1/I", some 1⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p1/V", some 5⟩], quote := "serão reduzidos em 20% (vinte" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p8", some 19⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p8/I", some 20⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p8/I", some 20⟩, rules := [{ kind := .power, who := "regulamento", what := "estabelecer fator multiplicador da cessão sem ônus", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p3", some 13⟩], quote := "o fator multiplicador de que trata" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p8/II", some 21⟩, rules := [{ kind := .power, who := "regulamento", what := "estabelecer prazos e termos de comprovação e cumprimento", quote := "os termos e os prazos de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p8/III", some 22⟩, rules := [{ kind := .power, who := "regulamento", what := "estabelecer procedimento de exclusão do Redata por descumprimento", quote := "o procedimento de exclusão do Redata," }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 12, "11-B", "p9", some 23⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "cumprir compromisso mediante centralização dos aportes em fundo privado", quote := "poderá ser cumprido por meio da" }] },
@@ -653,107 +654,107 @@ noncomputable def c_lei_11196_2005_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "", none⟩, lo := 0, hi := 21,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "VI", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p1", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p2", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p3", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p4", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p6", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p7", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p8", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p9", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p10", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p11", some 20⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "I", some 0⟩, rules := [{ kind := .right, who := "pessoa jurídica", what := "deduzir dispêndios com pesquisa e inovação tecnológica do lucro líquido", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p2", some 9⟩], quote := "dedução, para efeito de apuração do lucro líquido" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "II", some 1⟩, rules := [{ kind := .right, who := "pessoa jurídica", what := "usufruir redução de 50% do IPI sobre bens para pesquisa", amt := "50%", quote := "redução de 50% (cinqüenta por cento) do Imposto" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "III", some 2⟩, rules := [{ kind := .right, who := "pessoa jurídica", what := "realizar depreciação integral de bens novos para pesquisa e inovação", when := "no próprio ano da aquisição", quote := "depreciação integral, no próprio ano da aquisição" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "IV", some 3⟩, rules := [{ kind := .right, who := "pessoa jurídica", what := "amortizar aceleradamente dispêndios com intangíveis para pesquisa e inovação", when := "no período em que forem efetuados", quote := "amortização acelerada, mediante dedução como custo" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "VI", some 7⟩, rules := [{ kind := .effect, who := "contribuinte", what := "alíquota zero de IRRF nas remessas para marcas, patentes e cultivares", amt := "0%", quote := "redução a 0 (zero) da alíquota" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p1", some 8⟩, rules := [{ kind := .definition, who := "inovação tecnológica", what := "concepção de produto ou processo novo ou agregação que traga melhorias", quote := "Considera-se inovação tecnológica a concepção" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p2", some 9⟩, rules := [{ kind := .right, who := "pessoa jurídica", what := "deduzir dispêndios de pesquisa contratados com universidade, instituição ou inventor", cond := ["assumir responsabilidade, risco, gestão e controle dos resultados"], refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "I", some 0⟩, ⟨BrLaw.S.lei_10.cat, 973, "lei-10973-2004", some 1, "2", "IX", some 9⟩], quote := "aplica-se também aos dispêndios com pesquisa" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p3", some 10⟩, rules := [{ kind := .effect, who := "contribuinte", what := "dedutibilidade de assistência e royalties no exterior condicionada a normas específicas", refs := [⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 71, "71", "", none⟩], quote := "a dedutibilidade fica condicionada à observância" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p4", some 11⟩, rules := [{ kind := .effect, who := "dispêndios de pesquisa e inovação", what := "excluir montantes não reembolsáveis de órgãos do Poder Público", quote := "não serão computados os montantes alocados" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p6", some 15⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "dedução do inciso I aplica-se à base de cálculo da CSLL", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "I", some 0⟩], quote := "A dedução de que trata o inciso" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p7", some 16⟩, rules := [{ kind := .duty, who := "pessoa jurídica beneficiária", what := "prestar informações eletrônicas sobre programas de pesquisa e inovação", quote := "fica obrigada a prestar, em meio" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p8", some 17⟩, rules := [{ kind := .effect, who := "quota de depreciação acelerada", what := "constituir exclusão do lucro líquido e controle em livro fiscal", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "III", some 2⟩], quote := "constituirá exclusão do lucro líquido para" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p9", some 18⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "ultrapassar custo de aquisição na soma de depreciação contábil e acelerada", quote := "não poderá ultrapassar o custo de aquisição" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p10", some 19⟩, rules := [{ kind := .duty, who := "contribuinte", what := "adicionar depreciação da escrituração comercial ao lucro líquido no lucro real", when := "a partir de atingido o limite", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p9", some 18⟩], quote := "o valor da depreciação registrado na" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p11", some 20⟩, rules := [{ kind := .effect, who := "quotas de amortização acelerada", what := "submeter-se às regras de exclusão, teto e adição da depreciação", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p8", some 17⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p9", some 18⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p10", some 19⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "IV", some 3⟩], quote := "As disposições dos §§ 8º, 9º" }] }] }
 
 noncomputable def c_lei_11196_2005_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "", none⟩, rules := [{ kind := .permission, who := "pessoa jurídica que transfere", what := "deduzir como despesas operacionais importâncias transferidas a MPE", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "I", some 0⟩], quote := "Poderão ser deduzidas como despesas operacionais" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "p1", some 0⟩, rules := [{ kind := .effect, who := "inventor independente", what := "aplicar dedução às transferências de recursos a inventor independente", refs := [⟨BrLaw.S.lei_10.cat, 973, "lei-10973-2004", some 1, "2", "IX", some 9⟩], quote := "aplica-se às transferências de recursos efetuadas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "p2", some 1⟩, rules := [{ kind := .exemption, who := "microempresas, empresas de pequeno porte e inventor independente", what := "não constituir receita ou rendimento as importâncias recebidas", cond := ["utilizadas integralmente na pesquisa ou desenvolvimento"], refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "", none⟩], quote := "Não constituem receita das microempresas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "p3", some 2⟩, rules := [{ kind := .prohibition, who := "microempresas e empresas de pequeno porte no lucro real", what := "deduzir dispêndios com pesquisa na apuração do lucro real e CSLL", cond := ["na hipótese do § 2º deste artigo"], refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "p2", some 1⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "", none⟩], quote := "não serão dedutíveis na apuração" }] }] }
 
 noncomputable def c_lei_11196_2005_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "", none⟩, lo := 0, hi := 9,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p5", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p6", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "", none⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "excluir do lucro líquido até 60% dos dispêndios com pesquisa e inovação", when := "a partir do ano-calendário de 2006", amt := "até 60%", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "", none⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "I", some 0⟩], quote := "poderá excluir do lucro líquido" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p1", some 0⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "majorar exclusão para até 80% conforme empregados pesquisadores", amt := "até 80%", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "", none⟩], quote := "poderá chegar a até 80%" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p2", some 1⟩, rules := [{ kind := .permission, who := "pessoa jurídica exclusiva de P&D", what := "considerar sócios pesquisadores para majoração de exclusão", quote := "poderão também ser considerados" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p3", some 2⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "excluir até 20% dos dispêndios de patente concedida ou cultivar", amt := "até 20%", quote := "poderá excluir do lucro líquido" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p4", some 3⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "registrar dispêndios em livro fiscal e excluir na concessão ou registro", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p3", some 2⟩], quote := "serão registrados em livro fiscal" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p5", some 4⟩, rules := [{ kind := .effect, who := "exclusão do art. 19", what := "limitar exclusão ao lucro real e CSLL antes dela, vedado aproveitamento", quote := "fica limitada ao valor do lucro" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p6", some 5⟩, rules := [{ kind := .exemption, who := "pessoa jurídica do § 2º", what := "afastar limite do § 5º para dedicação exclusiva a P&D", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p5", some 4⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "p2", some 1⟩], quote := "não se aplica à pessoa jurídica" }] }] }
 
 noncomputable def c_lei_11196_2005_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "", none⟩, lo := 0, hi := 18,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "", none⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "excluir dispêndios com projetos em ICT do lucro líquido", refs := [⟨BrLaw.S.lei_10.cat, 973, "lei-10973-2004", some 1, "2", "V", some 5⟩], quote := "poderá excluir do lucro líquido" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p1/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p1/III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p2", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p3", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p4", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p5", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p6", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p7", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p8", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p9", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p10", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p11", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p12", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "calcular exclusão entre 0,5 e 2,5 vezes os dispêndios", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p6", some 8⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p7", some 9⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p8", some 10⟩], quote := "corresponderá, à opção da pessoa jurídica" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p1/II", some 2⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "realizar exclusão no período em que recursos forem despendidos", quote := "deverá ser realizada no período" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p1/III", some 3⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "limitar exclusão ao lucro real e base da CSLL prévios", quote := "fica limitada ao valor do lucro" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p2", some 4⟩, rules := [{ kind := .exemption, who := "pessoa jurídica não sujeita ao lucro real", what := "afastar aplicação do incentivo fiscal do caput", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "", none⟩], quote := "somente se aplica às pessoas jurídicas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p3", some 5⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "adicionar dispêndios registrados como despesa ou custo operacional", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "", none⟩], quote := "Deverão ser adicionados na apuração" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p4", some 6⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "calcular adições proporcionalmente quando exclusões forem inferiores a 100%", cond := ["exclusões inferiores a 100%"], refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p3", some 5⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p1", some 0⟩], quote := "serão proporcionais ao valor das exclusões" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p5", some 7⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "creditar dispêndios em conta específica da ICT em banco oficial", quote := "serão creditados em conta corrente bancária" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p6", some 8⟩, rules := [{ kind := .effect, who := "pessoa jurídica e ICT", what := "fixar participação na titularidade de criação e propriedade intelectual", quote := "corresponderá à razão entre a diferença" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p7", some 9⟩, rules := [{ kind := .permission, who := "pessoa jurídica e ICT", what := "pactuar transferência, licenciamento, exploração ou prestação de serviços", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p6", some 8⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p8", some 10⟩], quote := "podem ser objeto de contrato" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p8", some 10⟩, rules := [{ kind := .permission, who := "projetos apresentados pela ICT", what := "receber recursos se previamente aprovados por comitê permanente", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "", none⟩], quote := "Somente poderão receber recursos" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p9", some 11⟩, rules := [{ kind := .effect, who := "ICT beneficiária", what := "considerar recurso recebido como receita própria", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "", none⟩, ⟨BrLaw.S.lei_10.cat, 973, "lei-10973-2004", some 24, "18", "", none⟩], quote := "constitui receita própria da ICT beneficiária" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p10", some 12⟩, rules := [{ kind := .effect, who := "pessoa jurídica e ICT", what := "aplicar subsidiariamente a Lei nº 10.973/2004 ao incentivo", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 5, "6", "", none⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 27, "18", "", none⟩], quote := "Aplica-se ao disposto neste artigo" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p11", some 13⟩, rules := [{ kind := .prohibition, who := "pessoa jurídica", what := "cumular incentivo com outros incentivos fiscais e deduções", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "", none⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 28, "19", "", none⟩, ⟨BrLaw.S.lei_9.cat, 249, "lei-9249-1995", some 13, "13", "p2/II", some 11⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "", none⟩], quote := "não pode ser cumulado com" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 29, "19-A", "p12", some 14⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "regulamentar este artigo", quote := "Poder Executivo regulamentará este artigo" }] }] }
 
 noncomputable def c_lei_11196_2005_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "", none⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "depreciar ou amortizar dispêndios e excluir saldo não depreciado do lucro real", quote := "poderão ser depreciados ou amortizados" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "p1", some 0⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "controlar saldo excluído e adicionar depreciação normal ao lucro real", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "", none⟩], quote := "deverá ser controlado em livro fiscal" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "p2", some 1⟩, rules := [{ kind := .prohibition, who := "pessoa jurídica beneficiária", what := "utilizar benefício do caput nos mesmos ativos", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "III", some 2⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "IV", some 3⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "", none⟩], quote := "não poderá utilizar-se do benefício" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "p3", some 2⟩, rules := [{ kind := .exemption, who := "pessoa jurídica", what := "não aplicar depreciação acelerada e exclusão de saldo na apuração da CSLL", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "III", some 2⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "IV", some 3⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 30, "20", "", none⟩], quote := "não se aplicam para efeito de apuração" }] }] }
 
 noncomputable def c_lei_11196_2005_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "", none⟩, rules := [{ kind := .power, who := "União", what := "subvencionar remuneração de pesquisadores mestres ou doutores em inovação tecnológica", quote := "poderá subvencionar o valor da remuneração" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "pu/II", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "pu/I", some 1⟩, rules := [{ kind := .effect, who := "valor da subvenção", what := "limitar subvenção a até 60% para pessoas jurídicas da Sudene e Sudam", amt := "até 60%", scope := "áreas da Sudene e Sudam", quote := "até 60% (sessenta por cento)" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "pu/II", some 2⟩, rules := [{ kind := .effect, who := "valor da subvenção", what := "limitar subvenção a até 40% nas demais regiões", amt := "até 40%", scope := "demais regiões", quote := "até 40% (quarenta por cento)" }] }] }
 
 noncomputable def c_lei_11196_2005_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 32, "22", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 32, "22", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 32, "22", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 32, "22", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 32, "22", "I", some 0⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "controlar contabilmente dispêndios e pagamentos em contas específicas", quote := "serão controlados contabilmente em contas específicas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 32, "22", "II", some 1⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "deduzir dispêndios e pagamentos", cond := ["pagos a residentes ou domiciliados no País", "salvo incisos V e VI do art. 17"], refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "VI", some 7⟩], quote := "somente poderão ser deduzidos se pagos" }] }] }
 
 noncomputable def c_lei_11196_2005_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 33, "23", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 33, "23", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 33, "23", "", none⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "condicionar gozo dos benefícios fiscais e da subvenção à regularidade fiscal", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "", none⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 31, "21", "", none⟩], quote := "fica condicionado à comprovação da regularidade" }] }] }
 
 noncomputable def c_lei_11196_2005_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 34, "24", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 34, "24", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 34, "24", "", none⟩, rules := [{ kind := .penalty, who := "pessoa jurídica infratora", what := "perder incentivos e recolher tributos com juros e multa cabíveis", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "", none⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 32, "22", "", none⟩], quote := "implicam perda do direito aos incentivos" }] }] }
 
 noncomputable def c_lei_11196_2005_35 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 35, "25", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 35, "25", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 35, "25", "", none⟩, rules := [{ kind := .effect, who := "PDTI, PDTA e projetos aprovados", what := "reger-se por legislação anterior facultada migração para regime desta Lei", when := "aprovados até 31 de dezembro de 2005", quote := "ficarão regidos pela legislação em vigor" }] }] }
 
 noncomputable def c_lei_11196_2005_36 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p4", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "", none⟩, rules := [{ kind := .exemption, who := "pessoas jurídicas que utilizarem os benefícios", what := "não se aplica o disposto neste Capítulo", quote := "O disposto neste Capítulo não se aplica" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p1", some 0⟩, rules := [{ kind := .permission, who := "pessoa jurídica de que trata o caput", what := "deduzir até 160% dos dispêndios com pesquisa e inovação tecnológica", amt := "até 160%", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "", none⟩], quote := "poderá deduzir, para efeito de apuração" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p2", some 1⟩, rules := [{ kind := .effect, who := "dedução de que trata o § 1º", what := "chegar a até 180% dos dispêndios conforme regulamento", amt := "até 180%", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p1", some 0⟩], quote := "poderá chegar a até 180%" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p3", some 2⟩, rules := [{ kind := .duty, who := "pessoa jurídica de que trata o caput", what := "adicionar depreciação ou amortização ao lucro líquido na determinação do lucro real", when := "a partir da dedução do § 1º", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p1", some 0⟩], quote := "deverá ser adicionado ao lucro líquido" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "p4", some 3⟩, rules := [{ kind := .permission, who := "pessoa jurídica de que trata o caput", what := "usufruir benefícios deste Capítulo em relação a outras atividades", cond := ["exercer outras atividades além daquelas beneficiadas"], refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 36, "26", "", none⟩], quote := "poderá usufruir, em relação a essas" }] }] }
 
 noncomputable def c_lei_11196_2005_38 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "", none⟩, lo := 0, hi := 14,
@@ -762,17 +763,17 @@ noncomputable def c_lei_11196_2005_38 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "II", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "IV", some 3⟩, rules := [{ kind := .effect, who := "receita bruta de venda a varejo", what := "aplicam-se alíquotas de PIS/Pasep e Cofins conforme art. 28-A", cond := ["quando acompanharem unidade classificada no código 8471.50.10"], when := "a partir de 1º de janeiro de 2016", quote := "quando acompanharem a unidade de processamento" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "V", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "VI", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "VII", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p1", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p2", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p3", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p4", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p5", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p6", some 13⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p1", some 8⟩, rules := [{ kind := .duty, who := "produtos deste artigo", what := "atender aos termos e condições estabelecidos em regulamento", quote := "atenderão aos termos e condições estabelecidos" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p2", some 9⟩, rules := [{ kind := .effect, who := "aquisições pelas entidades listadas", what := "sujeitam-se ao disposto neste artigo", quote := "aplica-se também às aquisições realizadas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p3", some 10⟩, rules := [{ kind := .effect, who := "vendas a sociedades de leasing", what := "sujeitam-se ao disposto no caput", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "", none⟩], quote := "aplica-se igualmente nas vendas efetuadas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p4", some 11⟩, rules := [{ kind := .duty, who := "produtor, atacadista e varejista", what := "constar expressão especificada e ato de aprovação de processo produtivo básico", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "II", some 1⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "III", some 2⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "VI", some 5⟩], quote := "deverá constar a expressão \" Produto" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p5", some 12⟩, rules := [{ kind := .permission, who := "administração pública e entidades controladas", what := "adquirir máquinas acompanhadas de múltiplos monitores, teclados e mouses", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "III", some 2⟩], quote := "poderão estar acompanhadas de mais de" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 38, "28", "p6", some 13⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "regulamentar disposto no § 5º inclusive quantidade de periféricos com benefício", quote := "será regulamentado pelo Poder Executivo" }] }] }
 
 noncomputable def c_lei_11196_2005_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 39, "28-A", "", none⟩, lo := 0, hi := 3,

@@ -62,7 +62,7 @@ noncomputable def c_lei_2720_1956_0 : Coverage :=
 noncomputable def c_lei_2720_1956_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 738, "lei-2720-1956", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 738, "lei-2720-1956", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 738, "lei-2720-1956", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "esta lei entra em vigor na data de publicação", quote := "Esta lei entrerá em vigor na data" }] }] }
 
 noncomputable def c_lei_2721_1956_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 739, "lei-2721-1956", some 0, "1", "", none⟩, lo := 0, hi := 4,
@@ -584,7 +584,7 @@ noncomputable def c_lei_2744_1956_10 : Coverage :=
 noncomputable def c_lei_2744_1956_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 763, "lei-2744-1956", some 11, "12", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 763, "lei-2744-1956", some 11, "12", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 763, "lei-2744-1956", some 11, "12", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial ao Tribunal Regional Eleitoral do Rio de Janeiro", when := "no vigente exercício", amt := "Cr$ 746.400,00", quote := "É ainda, aberto ao Poder Judiciário" }] }] }
 
 noncomputable def c_lei_2744_1956_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 763, "lei-2744-1956", some 12, "13", "", none⟩, lo := 0, hi := 0,
@@ -595,9 +595,9 @@ noncomputable def c_lei_2745_1956_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 764, "lei-2745-1956", some 0, "1", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 764, "lei-2745-1956", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "padrões e referências de servidores civis", what := "vigorar com novos valores mensais", quote := "passam a ter os seguintes valores" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 764, "lei-2745-1956", some 0, "1", "C", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 764, "lei-2745-1956", some 0, "1", "C", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_2.cat, 764, "lei-2745-1956", some 0, "1", "I", some 1⟩, rules := [{ kind := .effect, who := "padrões I e J", what := "fixar valores mensais", quote := "e 25 J e 26" }] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 764, "lei-2745-1956", some 0, "1", "L", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 764, "lei-2745-1956", some 0, "1", "L", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_2.cat, 764, "lei-2745-1956", some 0, "1", "pu", some 3⟩, rules := [{ kind := .right, who := "funcionários em padrões extintos", what := "perceber vencimentos de padrão O com acréscimo", refs := [⟨BrLaw.S.lei_0.cat, 957, "lei-488-1948", some 2, "3", "p1", some 0⟩], quote := "perceberão os vencimentos fixados para êste" }] }] }
 
 noncomputable def c_lei_2745_1956_1 : Coverage :=

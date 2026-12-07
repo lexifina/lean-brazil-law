@@ -445,7 +445,7 @@ noncomputable def c_lei_11343_2006_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 56, "43", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 56, "43", "", none⟩, rules := [{ kind := .duty, who := "juiz", what := "determinar número e valor dos dias-multa", amt := "1/30 a 5 vezes maior salário-mínimo", refs := [⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 45, "33", "", none⟩, ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 51, "39", "", none⟩, ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 55, "42", "", none⟩], quote := "Na fixação da multa a que" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 56, "43", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 56, "43", "pu", some 0⟩, rules := [{ kind := .permission, who := "juiz", what := "aumentar as multas até o décuplo", cond := ["consideradas ineficazes pela situação econômica"], amt := "até o décuplo", quote := "podem ser aumentadas até o décuplo" }] }] }
 
 noncomputable def c_lei_11343_2006_57 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 57, "44", "", none⟩, lo := 0, hi := 1,
@@ -623,7 +623,7 @@ noncomputable def c_lei_11343_2006_79 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 79, "63", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 79, "63", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 79, "63", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 79, "63", "I", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "decidir sobre o perdimento de produto, bem, direito ou valor", when := "ao proferir a sentença", quote := "o perdimento do produto, bem, direito" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 79, "63", "II", some 1⟩, rules := [{ kind := .power, who := "juiz", what := "decidir sobre levantamento de valores e liberação de bens", when := "ao proferir sentença", refs := [⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 77, "62", "", none⟩], quote := "o levantamento dos valores depositados" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 79, "63", "p1", some 2⟩, rules := [{ kind := .effect, who := "bens, direitos ou valores com perdimento decretado", what := "reverter diretamente ao Funad", quote := "serão revertidos diretamente ao Funad" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 343, "lei-11343-2006", some 79, "63", "p2", some 3⟩, rules := [{ kind := .duty, who := "juiz", what := "remeter ao Funad relação dos bens declarados perdidos", quote := "O juiz remeterá ao órgão" }] },
@@ -763,8 +763,10 @@ noncomputable def c_lei_11344_2006_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "", none⟩, lo := 0, hi := 18,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "", none⟩, rules := [{ kind := .establishment, who := "Banco Central do Brasil", what := "quantificar e distribuir Funções Comissionadas do Banco Central", refs := [⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 68, "62", "", none⟩], quote := "Funções Comissionadas do Banco Central- FCBC" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "I", some 8⟩, rules := [{ kind := .effect, who := "Carreira de Magistério", what := "estruturar remuneração com vencimento básico do Anexo IV-B", quote := "vencimento básico, na forma do" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "II", some 9⟩, rules := [{ kind := .effect, who := "Carreira de Magistério", what := "estruturar remuneração com Retribuição por Titulação do Anexo V-C", quote := "Retribuição por Titulação, na forma" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "I", some 8⟩, rules := [{ kind := .effect, who := "Carreira de Magistério", what := "estruturar remuneração com vencimento básico do Anexo IV-B", quote := "vencimento básico, na forma do" },
+        { kind := .effect, who := "servidor", what := "receber vencimento básico na forma do Anexo IV-B", quote := "vencimento básico, na forma" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "II", some 9⟩, rules := [{ kind := .effect, who := "Carreira de Magistério", what := "estruturar remuneração com Retribuição por Titulação do Anexo V-C", quote := "Retribuição por Titulação, na forma" },
+        { kind := .effect, who := "servidor", what := "receber Retribuição por Titulação na forma do Anexo V-C", quote := "Retribuição por Titulação, na forma" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "I", some 10⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "II", some 11⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 1, "12", "III", some 12⟩, rules := [{ kind := .establishment, who := "Carreira de Magistério", what := "estruturar Classe C", quote := "Classe C;" }] },
@@ -849,7 +851,7 @@ noncomputable def c_lei_11344_2006_11 : Coverage :=
 noncomputable def c_lei_11344_2006_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 13, "19-A", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 13, "19-A", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 13, "19-A", "", none⟩, rules := [{ kind := .effect, who := "servidores das Carreiras do art. 18", what := "receber GDACT segundo metas individual e institucional", when := "a partir de 1º de julho de 2008", refs := [⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 8, "18", "", none⟩], quote := "a GDACT, devida aos servidores" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 13, "19-A", "p1", some 0⟩, rules := [{ kind := .purpose, who := "avaliação de desempenho individual", what := "aferir desempenho do servidor visando metas institucionais", quote := "avaliação de desempenho individual visa a" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 344, "lei-11344-2006", some 13, "19-A", "p2", some 1⟩, rules := [{ kind := .purpose, who := "avaliação de desempenho institucional", what := "aferir alcance de metas organizacionais", quote := "avaliação de desempenho institucional visa a" }] }] }
 

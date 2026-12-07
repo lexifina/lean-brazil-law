@@ -336,7 +336,7 @@ noncomputable def c_lei_11152_2005_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 152, "lei-11152-2005", some 5, "6", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 152, "lei-11152-2005", some 5, "6", "", none⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "cria cargos de direção e funções gratificadas para UFTM", amt := "1 CD-1, 3 CD-3, 11 FG-1, 15 FG-3", quote := "ficam criados, no âmbito do Ministério" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 152, "lei-11152-2005", some 5, "6", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 152, "lei-11152-2005", some 5, "6", "pu", some 0⟩, rules := [{ kind := .effect, who := "cargos e funções da UFTM", what := "ficam alocados de acordo com o Anexo I", quote := "ficam alocados de acordo com o" }] }] }
 
 noncomputable def c_lei_11152_2005_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 152, "lei-11152-2005", some 6, "7", "", none⟩, lo := 0, hi := 3,
@@ -579,7 +579,7 @@ noncomputable def c_lei_11154_2005_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 154, "lei-11154-2005", some 11, "12", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 154, "lei-11154-2005", some 11, "12", "", none⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 80 cargos efetivos de Professor", amt := "80 cargos", scope := "Ministério da Educação", quote := "Ficam criados, no âmbito do Ministério" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 154, "lei-11154-2005", some 11, "12", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 154, "lei-11154-2005", some 11, "12", "pu", some 0⟩, rules := [{ kind := .effect, who := "cargos criados", what := "sujeitam-se à Lei 7.596/1987 e à Lei 8.112/1990", refs := [⟨BrLaw.S.lei_11.cat, 154, "lei-11154-2005", some 11, "12", "", none⟩], quote := "Aplicam-se aos cargos criados no caput" }] }] }
 
 noncomputable def c_lei_11154_2005_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 154, "lei-11154-2005", some 12, "13", "", none⟩, lo := 0, hi := 0,

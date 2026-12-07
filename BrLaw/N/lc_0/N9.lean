@@ -29,7 +29,7 @@ noncomputable def c_lc_78_1993_0 : Coverage :=
 noncomputable def c_lc_78_1993_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 77, "lc-78-1993", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 77, "lc-78-1993", some 1, "2", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 77, "lc-78-1993", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "Estado membro", what := "ter no mínimo oito deputados federais", amt := ">= 8 deputados", quote := "Nenhum dos Estados membros da Federação" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 77, "lc-78-1993", some 1, "2", "pu", some 0⟩, rules := [{ kind := .effect, who := "Território Federal", what := "fixar representação em quatro deputados federais", amt := "4", quote := "representado por quatro deputados federais" }] }] }
 
 noncomputable def c_lc_78_1993_2 : Coverage :=
@@ -422,7 +422,7 @@ noncomputable def c_lc_80_1994_28 : Coverage :=
 noncomputable def c_lc_80_1994_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 79, "lc-80-1994", some 29, "26-A", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 79, "lc-80-1994", some 29, "26-A", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 79, "lc-80-1994", some 29, "26-A", "", none⟩, rules := [{ kind := .duty, who := "Defensoria Pública", what := "ministrar curso oficial de preparação aos aprovados no concurso", quote := "Aos aprovados no concurso deverá ser" }] }] }
 
 noncomputable def c_lc_80_1994_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 79, "lc-80-1994", some 30, "27", "", none⟩, lo := 0, hi := 0,

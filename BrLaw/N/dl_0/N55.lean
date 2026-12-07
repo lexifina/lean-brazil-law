@@ -287,7 +287,7 @@ noncomputable def c_dl_986_1938_33 : Coverage :=
 noncomputable def c_dl_986_1938_34 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1951, "dl-986-1938", some 34, "35", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 1951, "dl-986-1938", some 34, "35", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1951, "dl-986-1938", some 34, "35", "", none⟩, rules := [{ kind := .duty, who := "Procuradores Regionais", what := "representar contra funcionário cuja atuação seja nociva e promover ações criminais", quote := "Os Procuradores Regionais representarão às autoridades" }] }] }
 
 noncomputable def c_dl_986_1938_35 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1951, "dl-986-1938", some 35, "36", "", none⟩, lo := 0, hi := 0,
@@ -473,7 +473,7 @@ noncomputable def c_dl_986_1969_24 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1952, "dl-986-1969", some 24, "24", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1952, "dl-986-1969", some 24, "24", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1952, "dl-986-1969", some 24, "24", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1952, "dl-986-1969", some 24, "24", "I", some 0⟩, rules := [{ kind := .permission, who := "qualquer pessoa", what := "empregar aditivo intencional", cond := ["comprovada a sua inocuidade"], quote := "Comprovada a sua inocuidade" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1952, "dl-986-1969", some 24, "24", "II", some 1⟩, rules := [{ kind := .permission, who := "qualquer pessoa", what := "empregar aditivo intencional", cond := ["previamente aprovado pela CNNPA", "dl-986-1969#24/I", "dl-986-1969#24/III", "dl-986-1969#24/IV"], quote := "Prèviamente aprovado pela Comissão Nacional de" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1952, "dl-986-1969", some 24, "24", "III", some 2⟩, rules := [{ kind := .permission, who := "qualquer pessoa", what := "empregar aditivo intencional", cond := ["não induzir consumidor a erro ou confusão", "dl-986-1969#24/I", "dl-986-1969#24/II", "dl-986-1969#24/IV"], quote := "Não induzir o consumidor a êrro" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1952, "dl-986-1969", some 24, "24", "IV", some 3⟩, rules := [{ kind := .permission, who := "qualquer pessoa", what := "empregar aditivo intencional", cond := ["utilizado no limite permitido", "dl-986-1969#24/I", "dl-986-1969#24/II", "dl-986-1969#24/III"], quote := "Utilizado no limite permitido." }] },

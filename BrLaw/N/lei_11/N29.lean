@@ -113,7 +113,7 @@ noncomputable def c_lei_11508_2007_41 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 508, "lei-11508-2007", some 41, "23", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 508, "lei-11508-2007", some 41, "23", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 508, "lei-11508-2007", some 41, "23", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 508, "lei-11508-2007", some 41, "23", "II", some 1⟩, rules := [{ kind := .penalty, who := "introdução em ZPE de mercadoria estrangeira não permitida", what := "sujeita-se à pena de perdimento por dano ao erário", quote := "em ZPE, de mercadoria estrangeira não" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 508, "lei-11508-2007", some 41, "23", "pu", some 3⟩, rules := [{ kind := .effect, who := "autoridade aduaneira", what := "aplicar Decreto-Lei 1.455/1976 ao perdimento", quote := "Aplica-se o disposto no Decreto-Lei" }] }] }
 
 noncomputable def c_lei_11508_2007_43 : Coverage :=
@@ -834,7 +834,7 @@ noncomputable def c_lei_11530_2007_9 : Coverage :=
 noncomputable def c_lei_11530_2007_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 530, "lei-11530-2007", some 10, "8-B", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 530, "lei-11530-2007", some 10, "8-B", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 530, "lei-11530-2007", some 10, "8-B", "", none⟩, rules := [{ kind := .purpose, who := "projeto Reservista-Cidadão", what := "capacitar jovens recém-licenciados do serviço militar como agentes comunitários", quote := "O projeto Reservista-Cidadão é destinado à" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 530, "lei-11530-2007", some 10, "8-B", "p1", some 0⟩, rules := [{ kind := .purpose, who := "projeto Reservista-Cidadão", what := "articular jovens para promoção da cidadania durante 12 meses", quote := "O trabalho desenvolvido pelo Reservista-Cidadão, que" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 530, "lei-11530-2007", some 10, "8-B", "p2", some 1⟩, rules := [{ kind := .right, who := "participantes do Reservista-Cidadão", what := "receber formação sociojurídica com atuação direta na comunidade", quote := "Os participantes do projeto de que" }] }] }
 

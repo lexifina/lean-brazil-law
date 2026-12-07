@@ -326,7 +326,7 @@ noncomputable def c_lei_8968_1994_1 : Coverage :=
 noncomputable def c_lei_8968_1994_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 968, "lei-8968-1994", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 968, "lei-8968-1994", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 968, "lei-8968-1994", some 2, "3", "", none⟩, rules := [{ kind := .power, who := "Tribunal de Contas da União", what := "escalonar transformar ou reclassificar funções comissionadas", exc := ["houver aumento de despesas"], refs := [⟨BrLaw.S.lei_8.cat, 443, "lei-8443-1992", some 109, "110", "V", some 4⟩], quote := "fica autorizado a estabelecer o escalonamento" }] }] }
 
 noncomputable def c_lei_8968_1994_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 968, "lei-8968-1994", some 3, "4", "", none⟩, lo := 0, hi := 0,

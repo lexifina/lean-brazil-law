@@ -166,7 +166,7 @@ noncomputable def c_lei_11094_2005_5 : Coverage :=
 noncomputable def c_lei_11094_2005_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 94, "lei-11094-2005", some 15, "16", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 94, "lei-11094-2005", some 15, "16", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 94, "lei-11094-2005", some 15, "16", "", none⟩, rules := [{ kind := .effect, who := "aposentadorias e pensões", what := "aplicar GDACT em 50% do percentual máximo", when := "a partir de 1º de junho de 2004", amt := "50%", refs := [⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 20, "19", "", none⟩], quote := "aplica-se às aposentadorias e às pensões" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 94, "lei-11094-2005", some 15, "16", "p1", some 0⟩, rules := [{ kind := .right, who := "aposentadorias e pensões após 29/06/2000", what := "cálculo da GDACT conforme regra geral cumprido tempo mínimo", cond := ["transcorridos ao menos 60 meses de percepção"], refs := [⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 61, "59", "II", some 1⟩], quote := "A GDACT aplica-se às aposentadorias" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 94, "lei-11094-2005", some 15, "16", "p2", some 1⟩, rules := [{ kind := .right, who := "aposentadorias e pensões anteriores a 60 meses de percepção", what := "perceber GDACT conforme regra do caput", refs := [⟨BrLaw.S.lei_11.cat, 94, "lei-11094-2005", some 15, "16", "", none⟩], quote := "A hipótese prevista no caput aplica-se" }] }] }
 
@@ -332,8 +332,8 @@ noncomputable def c_lei_11095_2005_18 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "III", some 2⟩, rules := [{ kind := .effect, who := "GDATPRF", what := "compor estrutura remuneratória", when := "a partir de 01/01/2009", quote := "Gratificação de Desempenho de Atividade" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "p1", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "p1/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "p1/II", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "p1/III", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "p1/II", some 5⟩, rules := [{ kind := .prohibition, who := "integrantes do Plano Especial de Cargos do DPRF", what := "perceber VPI", when := "a partir de 1º de janeiro de 2009", quote := "Vantagem Pecuniária Individual - VPI" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "p1/III", some 6⟩, rules := [{ kind := .prohibition, who := "integrantes do Plano Especial de Cargos do DPRF", what := "perceber GTEMPPRF", when := "a partir de 1º de janeiro de 2009", quote := "Gratificação Temporária de Apoio Técnico-Administrativo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "p2", some 7⟩, rules := [{ kind := .effect, who := "valor da GAE", what := "incorporar ao vencimento básico", when := "a partir de 01/01/2009", quote := "valor da GAE fica incorporado ao" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 95, "lei-11095-2005", some 18, "11-F", "p3", some 8⟩, rules := [{ kind := .effect, who := "valor da GTEMPPRF", what := "incorporar ao vencimento básico de intermediário e superior", when := "a partir de 01/01/2009", quote := "valor da GTEMPPRF fica incorporado ao" }] }] }
 
@@ -462,7 +462,7 @@ noncomputable def c_lei_11096_2005_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 96, "lei-11096-2005", some 0, "1", "p6", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 96, "lei-11096-2005", some 0, "1", "p6/I", some 6⟩, rules := [{ kind := .prohibition, who := "estudante", what := "acumular bolsas vinculadas ao Prouni", quote := "a acumulação de bolsas de estudo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 96, "lei-11096-2005", some 0, "1", "p6/II", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 96, "lei-11096-2005", some 0, "1", "p6/II/a", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 96, "lei-11096-2005", some 0, "1", "p6/II/a", some 8⟩, rules := [{ kind := .prohibition, who := "estudante", what := "receber bolsa Prouni se matriculado em instituição pública", quote := "em instituição pública e gratuita de ensino" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 96, "lei-11096-2005", some 0, "1", "p6/II/b", some 9⟩, rules := [{ kind := .prohibition, who := "estudante", what := "receber bolsa Prouni matriculado em instituição distinta", quote := "em curso, turno, local de oferta" }] }] }
 
 noncomputable def c_lei_11096_2005_1 : Coverage :=

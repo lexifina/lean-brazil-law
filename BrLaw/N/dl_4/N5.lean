@@ -87,7 +87,7 @@ noncomputable def c_dl_4655_1942_66 : Coverage :=
 noncomputable def c_dl_4655_1942_67 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 67, "68", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 67, "68", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 67, "68", "", none⟩, rules := [{ kind := .penalty, who := "infrator", what := "pagar multa de vinte vezes o imposto", cond := ["falta decorrer de dolo ou fraude"], amt := "min: 2:000$0", refs := [⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 64, "65", "", none⟩, ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 66, "67", "", none⟩], quote := "aplicar-se-á a multa de 20 vezes" }] }] }
 
 noncomputable def c_dl_4655_1942_68 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 68, "69", "", none⟩, lo := 0, hi := 4,

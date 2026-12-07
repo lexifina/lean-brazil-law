@@ -182,7 +182,7 @@ noncomputable def c_lei_6477_1977_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 1, "2", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 1, "2", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 1, "2", "I/a", some 1⟩, rules := [{ kind := .duty, who := "praça referida no art. 1º", what := "ser submetida a Conselho de Disciplina ex officio", cond := ["acusada de proceder incorretamente no cargo"], quote := "procedido incorretamente no desempenho do cargo" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 1, "2", "I/b", some 2⟩, rules := [{ kind := .duty, who := "praça referida no art. 1º", what := "submeter-se a Conselho de Disciplina", cond := ["acusada de ter tido conduta irregular"], quote := "tido conduta irregular; ou" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 1, "2", "I/c", some 3⟩, rules := [{ kind := .duty, who := "praça referida no art. 1º", what := "submeter-se a Conselho de Disciplina", cond := ["acusada de ter praticado ato contra honra pessoal"], quote := "ato que afete a honra pessoal" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 1, "2", "II", some 4⟩, rules := [{ kind := .duty, who := "praça referida no art. 1º", what := "submeter-se a Conselho de Disciplina", cond := ["afastada do cargo por incompatibilidade ou incapacidade"], exc := ["afastamento decorre de fatos que motivem processo"], quote := "afastada do cargo, na forma da" }] },
@@ -210,7 +210,7 @@ noncomputable def c_lei_6477_1977_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 4, "5", "", none⟩, rules := [{ kind := .establishment, who := "Conselho de Disciplina", what := "composto de 3 oficiais da Corporação", quote := "composto de 3 (três) oficiais" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 4, "5", "p1", some 0⟩, rules := [{ kind := .definition, who := "membros do Conselho de Disciplina", what := "composição funcional por antiguidade dos oficiais", quote := "membro mais antigo do Conselho de" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 4, "5", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 4, "5", "p2/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 4, "5", "p2/a", some 2⟩, rules := [{ kind := .prohibition, who := "oficial acusador", what := "participar do Conselho de Disciplina", quote := "o oficial que formulou a acusação" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 4, "5", "p2/b", some 3⟩, rules := [{ kind := .prohibition, who := "oficiais com parentesco com acusador ou acusado", what := "fazer parte do Conselho de Disciplina", quote := "parentesco consangüíneo ou afim, na" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 4, "5", "p2/c", some 4⟩, rules := [{ kind := .prohibition, who := "oficiais com interesse particular", what := "fazer parte do Conselho de Disciplina", quote := "tenham particular interesse na decisão" }] }] }
 
@@ -259,7 +259,7 @@ noncomputable def c_lei_6477_1977_11 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 11, "12", "", none⟩, rules := [{ kind := .procedure, who := "Conselho de Disciplina", what := "deliberar em sessão secreta sobre o relatório", when := "realizadas todas as diligências", quote := "passa a deliberar, em sessão secreta" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 11, "12", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 11, "12", "p1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 11, "12", "p1/a", some 1⟩, rules := [{ kind := .duty, who := "Conselho de Disciplina", what := "decidir no relatório se a praça é culpada", quote := "é, ou não, culpado da acusação" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 11, "12", "p1/b", some 2⟩, rules := [{ kind := .duty, who := "Conselho de Disciplina", what := "decidir se praça está incapaz de permanecer", refs := [⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 1, "2", "", none⟩], quote := "no caso do item III, do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 11, "12", "p2", some 3⟩, rules := [{ kind := .procedure, who := "Conselho de Disciplina", what := "tomar decisão por maioria de votos", quote := "tomada por maioria de votos de" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 477, "lei-6477-1977", some 11, "12", "p3", some 4⟩, rules := [{ kind := .permission, who := "membro com voto vencido", what := "justificar voto por escrito", quote := "é facultada a sua justificação por" }] },

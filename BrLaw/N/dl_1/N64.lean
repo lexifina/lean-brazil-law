@@ -81,7 +81,7 @@ noncomputable def c_dl_1940_1982_0 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1874, "dl-1940-1982", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "contribuição social", what := "instituída para custear investimentos assistenciais em áreas prioritárias", quote := "Fica instituída, na forma prevista neste decreto-lei" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1874, "dl-1940-1982", some 0, "1", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1874, "dl-1940-1982", some 0, "1", "p1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1874, "dl-1940-1982", some 0, "1", "p1/a", some 1⟩, rules := [{ kind := .effect, who := "pessoas jurídicas", what := "alíquota da contribuição social sobre receita bruta de vendas", amt := "0,5%", quote := "receita bruta das vendas de mercadorias" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1874, "dl-1940-1982", some 0, "1", "p1/b", some 2⟩, rules := [{ kind := .effect, who := "contribuição social", what := "alíquota de 0,5% sobre receitas de instituições financeiras com exclusões", amt := "0,5%", quote := "as rendas e receitas operacionais das instituições financeiras" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1874, "dl-1940-1982", some 0, "1", "p1/c", some 3⟩, rules := [{ kind := .effect, who := "contribuição social", what := "alíquota de 0,5% sobre receitas operacionais e patrimoniais de seguradoras", amt := "0,5%", quote := "as receitas operacionais e patrimoniais das sociedades seguradoras" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1874, "dl-1940-1982", some 0, "1", "p2", some 4⟩, rules := [{ kind := .effect, who := "empresas prestadoras exclusivas de serviços", what := "contribuição de 5% sobre o imposto de renda devido", amt := "5%", quote := "a contribuição será de 5% (cinco por cento)" }] },
@@ -128,13 +128,13 @@ noncomputable def c_dl_1941_1982_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "II", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "III", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "IV", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "V", some 4⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "VI", some 5⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "VII", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1876, "dl-1941-1982", some 0, "1", "pu", some 7⟩, rules := [{ kind := .procedure, who := "União", what := "lavrar termo no Serviço do Patrimônio da União", refs := [⟨BrLaw.S.dl_0.cat, 291, "dl-147-1967", some 12, "13", "VI", some 10⟩, ⟨BrLaw.S.lei_5.cat, 428, "lei-5421-1968", some 9, "10", "", none⟩], quote := "Far-se-á a incorporação dos imóveis" }] }] }
 
 noncomputable def c_dl_1941_1982_1 : Coverage :=

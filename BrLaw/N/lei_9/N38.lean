@@ -519,7 +519,7 @@ noncomputable def c_lei_9691_1998_4 : Coverage :=
 noncomputable def c_lei_9693_1998_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 693, "lei-9693-1998", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 693, "lei-9693-1998", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 693, "lei-9693-1998", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "Lei nº 9.693/1998", what := "modificar disciplina da punição de suspensão do Fundo Partidário", quote := "Esta lei modifica a Lei nº 9.096" }] }] }
 
 noncomputable def c_lei_9693_1998_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 693, "lei-9693-1998", some 1, "2", "", none⟩, lo := 0, hi := 0,

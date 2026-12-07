@@ -215,7 +215,7 @@ noncomputable def c_lei_15382_2026_2 : Coverage :=
 noncomputable def c_lei_15383_2026_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 383, "lei-15383-2026", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_15.cat, 383, "lei-15383-2026", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 383, "lei-15383-2026", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "Lei nº 15.383/2026", what := "altera Leis 11.340/2006, 13.756/2018 e 14.899/2024 sobre monitoração eletrônica", quote := "Esta Lei altera as Leis nºs" }] }] }
 
 noncomputable def c_lei_15383_2026_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 383, "lei-15383-2026", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -500,7 +500,7 @@ noncomputable def c_lei_15388_2026_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 388, "lei-15388-2026", some 19, "20", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 388, "lei-15388-2026", some 19, "20", "", none⟩, rules := [{ kind := .duty, who := "entes federativos", what := "observar diretrizes, objetivos, estratégias e metas dos planos educacionais", quote := "observará as diretrizes, os objetivos" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 388, "lei-15388-2026", some 19, "20", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 388, "lei-15388-2026", some 19, "20", "pu", some 0⟩, rules := [{ kind := .duty, who := "Ministério da Educação", what := "editar ato sobre marco referencial de equidade na educação", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 229, "206", "", none⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 231, "208", "", none⟩, ⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 234, "211", "", none⟩], quote := "editará ato sobre o marco referencial" }] }] }
 
 noncomputable def c_lei_15388_2026_20 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 388, "lei-15388-2026", some 20, "21", "", none⟩, lo := 0, hi := 0,
@@ -810,7 +810,7 @@ noncomputable def c_lei_15392_2026_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 392, "lei-15392-2026", some 2, "3", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 392, "lei-15392-2026", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 392, "lei-15392-2026", some 2, "3", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 392, "lei-15392-2026", some 2, "3", "I", some 0⟩, rules := [{ kind := .prohibition, who := "juiz", what := "deferir custódia compartilhada do animal de estimação", cond := ["histórico ou risco de violência doméstica e familiar"], quote := "histórico ou risco de violência doméstica" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 392, "lei-15392-2026", some 2, "3", "II", some 1⟩, rules := [{ kind := .prohibition, who := "juiz", what := "não deferir custódia compartilhada se identificada ocorrência de maus-tratos contra o animal", quote := "ocorrência de maus-tratos contra o animal" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 392, "lei-15392-2026", some 2, "3", "pu", some 2⟩, rules := [{ kind := .effect, who := "agressor", what := "perder posse e propriedade do animal sem indenização e responder por débitos", refs := [⟨BrLaw.S.lei_15.cat, 392, "lei-15392-2026", some 2, "3", "", none⟩, ⟨BrLaw.S.lei_15.cat, 392, "lei-15392-2026", some 5, "6", "p2", some 1⟩], quote := "o agressor perderá em favor da" }] }] }
 

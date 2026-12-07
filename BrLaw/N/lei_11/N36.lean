@@ -36,7 +36,7 @@ noncomputable def c_lei_11738_2008_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 1, "2", "p1", some 0⟩, rules := [{ kind := .prohibition, who := "União, Estados, DF e Municípios", what := "fixar vencimento inicial abaixo do piso salarial", quote := "não poderão fixar o vencimento inicial" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 1, "2", "p2", some 1⟩, rules := [{ kind := .definition, who := "profissionais do magistério público da educação básica", what := "quem desempenha atividades de docência ou suporte pedagógico", quote := "Por profissionais do magistério público da educação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 1, "2", "p3", some 2⟩, rules := [{ kind := .effect, who := "vencimentos iniciais", what := "ser no mínimo proporcionais ao valor do piso", refs := [⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 1, "2", "", none⟩], quote := "vencimentos iniciais referentes às demais jornadas" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 1, "2", "p4", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 1, "2", "p4", some 3⟩, rules := [{ kind := .duty, who := "poder público", what := "observar limite de dois terços para interação com educandos", amt := "máximo de 2/3 da carga horária", quote := "observar-se-á o limite máximo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 1, "2", "p5", some 4⟩, rules := [{ kind := .effect, who := "aposentadorias e pensões de profissionais do magistério", what := "aplicar disposições relativas ao piso salarial", quote := "serão aplicadas a todas as aposentadorias" }] }] }
 
 noncomputable def c_lei_11738_2008_5 : Coverage :=
@@ -50,8 +50,8 @@ noncomputable def c_lei_11738_2008_6 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "", none⟩, rules := [{ kind := .duty, who := "Ministro de Estado da Educação", what := "editar ato atualizando valor do piso salarial anualmente", when := "até o último dia útil de janeiro", quote := "Ministro de Estado da Educação editará ato" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p2", some 4⟩, rules := [{ kind := .commencement, who := "ato de atualização do piso salarial", what := "produzir efeitos a partir do mês de janeiro", refs := [⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "", none⟩], quote := "produzirá efeitos a partir do mês de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p3", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p3/I", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p3/II", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p3/I", some 6⟩, rules := [{ kind := .effect, who := "percentual de atualização", what := "somar variação acumulada do INPC no ano anterior", quote := "da variação acumulada do Índice Nacional" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p3/II", some 7⟩, rules := [{ kind := .effect, who := "percentual de atualização", what := "somar 50% da média quinquenal da variação real da receita", quote := "de 50% (cinquenta por cento) da" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p4", some 8⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p4/I", some 9⟩, rules := [{ kind := .prohibition, who := "percentual de atualização do piso", what := "ser inferior à variação acumulada do INPC", quote := "inferior à variação acumulada do INPC" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 738, "lei-11738-2008", some 6, "5", "p4/II", some 10⟩, rules := [{ kind := .prohibition, who := "percentual de atualização do piso", what := "ser superior à variação da receita nominal Fundeb", quote := "superior à variação percentual da receita nominal" }] }] }
@@ -80,8 +80,8 @@ noncomputable def c_lei_11739_2008_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "I", some 0⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 2.300 cargos efetivos de professor do Magistério Superior", amt := "2300 cargos", scope := "Instituições Federais de Ensino Superior", quote := "2.300 (dois mil e trezentos) cargos" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "II", some 1⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 1.075 cargos efetivos técnico-administrativos", amt := "1075 cargos", scope := "Instituições Federais de Ensino Superior", quote := "1.075 (mil e setenta e cinco)" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "pu", some 2⟩, rules := [{ kind := .procedure, who := "Ministério da Educação", what := "redistribuir cargos exclusivamente para compor universidades descentralizadas", refs := [⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 739, "lei-11739-2008", some 0, "1", "II", some 1⟩], quote := "redistribuição dos cargos de que tratam os" }] }] }
 
 noncomputable def c_lei_11739_2008_1 : Coverage :=
@@ -104,20 +104,20 @@ noncomputable def c_lei_11740_2008_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "I", some 0⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 9.430 cargos técnico-administrativos em educação", amt := "9430 cargos", scope := "educação profissional e tecnológica", quote := "9.430 (nove mil, quatrocentos e trinta)" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "II", some 1⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 12.300 cargos de Professor de 1º e 2º graus", amt := "12300 cargos", scope := "educação profissional e tecnológica", quote := "12.300 (doze mil e trezentos) cargos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "pu", some 2⟩, rules := [{ kind := .duty, who := "União", what := "fazer constar despesas de cargos em LDO e LOA", exc := ["exercício de 2008"], refs := [⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 0, "1", "II", some 1⟩], quote := "deverão constar de autorização expressa constante" }] }] }
 
 noncomputable def c_lei_11740_2008_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "VI", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "I", some 0⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 38 cargos de direção CD-1", amt := "38 cargos", scope := "educação profissional e tecnológica", quote := "38 (trinta e oito) cargos de" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "II", some 1⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 435 cargos de direção CD-2", amt := "435 cargos", scope := "educação profissional e tecnológica", quote := "435 (quatrocentos e trinta e cinco)" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "III", some 2⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 255 cargos de direção CD-3", amt := "255 cargos", scope := "educação profissional e tecnológica", quote := "255 (duzentos e cinqüenta e cinco)" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "IV", some 3⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 508 cargos de direção CD-4", amt := "508 cargos", scope := "educação profissional e tecnológica", quote := "508 (quinhentos e oito) cargos de" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "V", some 4⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 920 funções gratificadas FG-1", amt := "920 funções", scope := "educação profissional e tecnológica", quote := "920 (novecentas e vinte) funções gratificadas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "VI", some 5⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 2.139 Funções Gratificadas FG-2", amt := "2139 funções", scope := "educação profissional e tecnológica", quote := "2.139 (duas mil, cento e trinta" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "pu", some 6⟩, rules := [{ kind := .duty, who := "União", what := "fazer constar despesas dos cargos em LDO e LOA", exc := ["exercício de 2008"], refs := [⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 1, "2", "", none⟩], quote := "deverão constar de autorização expressa constante" }] }] }
 
 noncomputable def c_lei_11740_2008_2 : Coverage :=
@@ -130,22 +130,22 @@ noncomputable def c_lei_11740_2008_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 3, "4", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 3, "4", "II", some 1⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 10.654 cargos de técnico-administrativos em educação", quote := "cargos de técnico-administrativos do Plano de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 3, "4", "pu", some 2⟩, rules := [{ kind := .duty, who := "União", what := "fazer constar despesas de cargos em LDO e LOA", exc := ["exercício de 2008"], refs := [⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 3, "4", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 3, "4", "II", some 1⟩], quote := "deverão constar de autorização expressa constante" }] }] }
 
 noncomputable def c_lei_11740_2008_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "IX", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "I", some 0⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 300 cargos CD-3", quote := "300 (trezentos) CD-3" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "II", some 1⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 600 cargos CD-4", quote := "600 (seiscentos) CD-4" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "III", some 2⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 1.200 funções FG-1", quote := "1.200 (mil e duzentas) FG-1" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "IV", some 3⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 400 funções FG-2", quote := "400 (quatrocentas) FG-2" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "V", some 4⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 300 funções FG-3", quote := "300 (trezentas) FG-3" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "VI", some 5⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 150 funções FG-4", quote := "150 (cento e cinqüenta) FG-4" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "VII", some 6⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 150 funções FG-5", quote := "150 (cento e cinqüenta) FG-5" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "VIII", some 7⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 100 funções FG-6", quote := "100 (cem) FG-6" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "IX", some 8⟩, rules := [{ kind := .establishment, who := "Ministério da Educação", what := "criar 100 funções FG-7", quote := "100 (cem) FG-7" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "pu", some 9⟩, rules := [{ kind := .duty, who := "União", what := "fazer constar despesas de cargos e funções em LDO", exc := ["exercício de 2008"], refs := [⟨BrLaw.S.lei_11.cat, 740, "lei-11740-2008", some 4, "5", "", none⟩], quote := "deverão constar de autorização expressa constante" }] }] }
 
 noncomputable def c_lei_11740_2008_5 : Coverage :=
@@ -677,7 +677,7 @@ noncomputable def c_lei_11770_2008_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 770, "lei-11770-2008", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Programa Empresa Cidadã", what := "instituir programa para prorrogar licenças de maternidade e paternidade", quote := "É instituído o Programa Empresa Cidadã, destinado" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 770, "lei-11770-2008", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "Programa Empresa Cidadã", what := "prorrogar por 60 dias a licença-maternidade", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 6, "7", "XVIII", some 17⟩], quote := "por 60 (sessenta) dias a duração" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 770, "lei-11770-2008", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "Programa Empresa Cidadã", what := "prorrogar por 15 dias a licença-paternidade", refs := [⟨BrLaw.S.adct_1.cat, 0, "adct-1988", some 9, "10", "p1", some 4⟩], quote := "por 15 (quinze) dias a duração" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 770, "lei-11770-2008", some 0, "1", "p1", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 770, "lei-11770-2008", some 0, "1", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 770, "lei-11770-2008", some 0, "1", "p1/I", some 3⟩, rules := [{ kind := .right, who := "empregada de pessoa jurídica aderente", what := "fruir prorrogação da licença-maternidade requerida até mês pós-parto", cond := ["requerer até final do primeiro mês"], refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 6, "7", "XVIII", some 17⟩], quote := "será garantida à empregada da pessoa jurídica" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 770, "lei-11770-2008", some 0, "1", "p1/II", some 4⟩, rules := [{ kind := .right, who := "empregado de pessoa jurídica aderente", what := "fruir prorrogação da licença-paternidade comprovada participação em programa", cond := ["requerer em 2 dias úteis pós-parto"], quote := "será garantida ao empregado da pessoa jurídica" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 770, "lei-11770-2008", some 0, "1", "p2", some 5⟩, rules := [{ kind := .right, who := "empregada ou empregado adotante", what := "ter garantida a prorrogação na mesma proporção", quote := "A prorrogação será garantida, na mesma" }] },

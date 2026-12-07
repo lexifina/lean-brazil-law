@@ -202,7 +202,7 @@ noncomputable def c_lc_222_2025_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 221, "lc-222-2025", some 8, "9", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 221, "lc-222-2025", some 8, "9", "", none⟩, rules := [{ kind := .right, who := "contribuinte do IRPF ou do IRPJ sobre lucro real", what := "deduzir do imposto de renda valores despendidos em patrocínio ou doação", quote := "Poderão ser deduzidos do imposto" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 221, "lc-222-2025", some 8, "9", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 221, "lc-222-2025", some 8, "9", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 221, "lc-222-2025", some 8, "9", "p1/I", some 1⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "limitar dedução a 3% do imposto sobre a renda devido", amt := "3%", refs := [⟨BrLaw.S.lei_9.cat, 249, "lei-9249-1995", some 2, "3", "p4", some 3⟩], quote := "relativamente à pessoa jurídica, a 3%" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 221, "lc-222-2025", some 8, "9", "p1/II", some 2⟩, rules := [{ kind := .effect, who := "pessoa física", what := "limitar dedução a 7% do imposto devido na declaração", amt := "7%", refs := [⟨BrLaw.S.lei_9.cat, 250, "lei-9250-1995", some 14, "12", "I", some 0⟩, ⟨BrLaw.S.lei_9.cat, 250, "lei-9250-1995", some 14, "12", "II", some 1⟩, ⟨BrLaw.S.lei_9.cat, 250, "lei-9250-1995", some 14, "12", "III", some 2⟩], quote := "relativamente à pessoa física, a 7%" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 221, "lc-222-2025", some 8, "9", "p2", some 3⟩, rules := [{ kind := .prohibition, who := "pessoa jurídica", what := "deduzir doações ou patrocínios na apuração do lucro real e CSLL", refs := [⟨BrLaw.S.lc_0.cat, 221, "lc-222-2025", some 8, "9", "", none⟩], quote := "não poderão deduzir os valores de" }] },
@@ -418,8 +418,8 @@ noncomputable def c_lc_224_2025_4 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 4, "5", "", none⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "conceder, ampliar ou prorrogar incentivos e benefícios tributários", cond := ["incentivos tributários ultrapassarem 2% do PIB"], amt := "2% do PIB", quote := "fica vedada a concessão, ampliação" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 4, "5", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 4, "5", "p1/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 4, "5", "p1/II", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 4, "5", "p1/I", some 1⟩, rules := [{ kind := .procedure, who := "União", what := "utilizar valores do demonstrativo de gastos e regimes referidos", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 180, "165", "p6", some 11⟩, ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 3, "4", "p2/II", some 9⟩], quote := "os valores discriminados no demonstrativo de" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 4, "5", "p1/II", some 2⟩, rules := [{ kind := .procedure, who := "União", what := "utilizar estimativa do PIB divulgada pelo Ministério da Fazenda", quote := "a estimativa do PIB divulgada pelo" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 4, "5", "p2", some 3⟩, rules := [{ kind := .exemption, who := "administração pública", what := "aplicar vedação do caput", cond := ["concessão acompanhada de medidas de compensação"], refs := [⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 4, "5", "", none⟩], quote := "Não se aplica a vedação prevista" }] }] }
 
 noncomputable def c_lc_224_2025_5 : Coverage :=
@@ -461,7 +461,7 @@ noncomputable def c_lc_224_2025_13 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 13, "14", "", none⟩, rules := [{ kind := .commencement, who := "ato normativo", what := "entrar em vigor na data de sua publicação", quote := "entra em vigor na data de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 13, "14", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 13, "14", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 13, "14", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 13, "14", "I/b", some 2⟩, rules := [{ kind := .commencement, who := "arts. 7º e 9º", what := "produzir efeitos no primeiro dia do quarto mês subsequente", refs := [⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 6, "7", "", none⟩, ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 8, "9", "", none⟩], quote := "aos arts. 7º e 9º" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 223, "lc-224-2025", some 13, "14", "III", some 4⟩, rules := [{ kind := .commencement, who := "demais dispositivos", what := "produzir efeitos a partir de 1º de janeiro de 2026", when := "2026-01-01", quote := "a partir de 1º de janeiro" }] }] }
 
 noncomputable def c_lc_225_2026_0 : Coverage :=
@@ -577,7 +577,7 @@ noncomputable def c_lc_225_2026_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 7, "8", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 7, "8", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 7, "8", "I", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 7, "8", "I", some 0⟩, rules := [{ kind := .permission, who := "contribuintes bons pagadores e cooperativos", what := "ter acesso a canais de atendimento simplificados", quote := "o acesso a canais de atendimento" }] }] }
 
 noncomputable def c_lc_225_2026_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 8, "9", "", none⟩, lo := 0, hi := 0,
@@ -718,7 +718,7 @@ noncomputable def c_lc_225_2026_18 : Coverage :=
 noncomputable def c_lc_225_2026_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 19, "20", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 19, "20", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 19, "20", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 19, "20", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 19, "20", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 19, "20", "III", some 2⟩, rules := [] },
@@ -932,7 +932,7 @@ noncomputable def c_lc_225_2026_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 37, "38", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 37, "38", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 37, "38", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 37, "38", "I", some 0⟩, rules := [{ kind := .definition, who := "pagamento diferido", what := "abranger o Imposto de Importação", quote := "Imposto de Importação" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 37, "38", "II", some 1⟩, rules := [{ kind := .effect, who := "pagamento diferido", what := "abrange IPI incidente na importação", quote := "Imposto sobre Produtos Industrializados (IPI) incidente" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 37, "38", "III", some 2⟩, rules := [{ kind := .effect, who := "pagamento diferido", what := "abrange PIS/Pasep-Importação", quote := "incidente na Importação de Produtos Estrangeiros" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 224, "lc-225-2026", some 37, "38", "IV", some 3⟩, rules := [{ kind := .effect, who := "pagamento diferido", what := "abrange Cofins-Importação", quote := "devida pelo Importador de Bens Estrangeiros" }] },

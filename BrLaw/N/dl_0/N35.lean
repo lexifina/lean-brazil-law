@@ -400,9 +400,9 @@ noncomputable def c_dl_486_1969_0 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 0, "1", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 0, "1", "pu/a", some 1⟩, rules := [{ kind := .exemption, who := "pequeno comerciante", what := "dispensado da escrituração considerando natureza artesanal da atividade", quote := "natureza artezanal da atividade" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 0, "1", "pu/b", some 2⟩, rules := [{ kind := .exemption, who := "pequeno comerciante", what := "dispensado da escrituração considerando predominância do trabalho próprio e familiar", quote := "predominância do trabalho próprio e de familiares" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 0, "1", "pu/e", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 0, "1", "pu/e", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 0, "1", "pu/d", some 4⟩, rules := [{ kind := .exemption, who := "pequeno comerciante", what := "dispensado da escrituração considerando renda bruta anual", quote := "renda bruta anual" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 0, "1", "pu/e", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 0, "1", "pu/e", some 5⟩, rules := [] }] }
 
 noncomputable def c_dl_486_1969_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 961, "dl-486-1969", some 1, "2", "", none⟩, lo := 0, hi := 2,

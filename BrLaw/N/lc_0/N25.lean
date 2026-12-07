@@ -64,7 +64,7 @@ noncomputable def c_lc_214_2025_290 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 290, "285", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 290, "285", "I", some 0⟩, rules := [{ kind := .effect, who := "alíquotas do IBS e da CBS", what := "ficam reduzidas em 100% sobre transporte ferroviário e hidroviário local", amt := "100%", quote := "ficam reduzidas em 100% (cem" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 290, "285", "II", some 1⟩, rules := [{ kind := .prohibition, who := "fornecedor do serviço de transporte público local", what := "apropriar créditos de IBS e CBS nas aquisições", quote := "fica vedada a apropriação de créditos" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 290, "285", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 290, "285", "III", some 2⟩, rules := [{ kind := .prohibition, who := "adquirente dos serviços de transporte", what := "apropriar créditos de IBS e CBS", quote := "fica vedada a apropriação de créditos" }] }] }
 
 noncomputable def c_lc_214_2025_291 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 291, "286", "", none⟩, lo := 0, hi := 1,
@@ -573,8 +573,8 @@ noncomputable def c_lc_214_2025_347 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "I", some 0⟩, rules := [{ kind := .definition, who := "início do procedimento fiscal", what := "ciência do primeiro ato tendente à apuração de obrigação tributária", quote := "a ciência do sujeito passivo, seu" }] },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "II", some 1⟩, rules := [{ kind := .definition, who := "início do procedimento fiscal", what := "apreensão de bens", quote := "a apreensão de bens" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "III", some 2⟩, rules := [{ kind := .effect, who := "procedimento fiscal", what := "ter início com apreensão de documentos ou livros", quote := "apreensão de documentos ou livros, inclusive" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "IV", some 3⟩, rules := [{ kind := .effect, who := "procedimento fiscal", what := "ter início com começo do despacho aduaneiro de importação", quote := "o começo do despacho aduaneiro de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 347, "328", "p1", some 4⟩, rules := [{ kind := .effect, who := "início do procedimento fiscal", what := "excluir a espontaneidade do sujeito passivo e dos demais envolvidos", quote := "exclui a espontaneidade do sujeito passivo" }] },
@@ -935,11 +935,11 @@ noncomputable def c_lc_214_2025_377 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "I/a", some 1⟩, rules := [{ kind := .definition, who := "receita de referência da União", what := "inclui receitas das contribuições sociais federais especificadas", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 266, "239", "", none⟩], quote := "das contribuições previstas no art. 195" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "I/b", some 2⟩, rules := [{ kind := .definition, who := "receita de referência da União", what := "inclui imposto do art. 153, IV, da CF", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 163, "153", "IV", some 3⟩], quote := "do imposto previsto no art. 153" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "I/c", some 3⟩, rules := [{ kind := .definition, who := "receita de referência da União", what := "inclui IOF sobre seguros do art. 153, V, da CF", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 163, "153", "V", some 4⟩], quote := "sobre operações de seguros" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "II", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "II/a", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "II/a", some 5⟩, rules := [{ kind := .definition, who := "receita de referência dos Estados", what := "inclui receita do ICMS", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 165, "155", "II", some 4⟩], quote := "com o imposto previsto no art. 155, inciso II" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "II/b", some 6⟩, rules := [{ kind := .definition, who := "receita de referência dos Estados", what := "inclui contribuições a fundos estaduais em funcionamento em 30/04/2023", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 165, "155", "II", some 4⟩], quote := "com as contribuições destinadas ao financiamento" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "III", some 7⟩, rules := [{ kind := .definition, who := "receita de referência dos Municípios", what := "soma da receita dos Municípios e DF com ISS", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 166, "156", "III", some 2⟩], quote := "receita de referência dos Municípios" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 377, "350", "p1", some 8⟩, rules := [] },
@@ -1308,7 +1308,7 @@ noncomputable def c_lc_214_2025_403 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "I/b", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "II", some 3⟩, rules := [{ kind := .duty, who := "contratada", what := "formular pedido durante vigência contratual e antes de prorrogação", quote := "deverá ser formulado durante a vigência" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "III", some 4⟩, rules := [{ kind := .duty, who := "administração pública", what := "conferir tramitação prioritária ao procedimento de reequilíbrio", refs := [⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "", none⟩], quote := "deverá tramitar de forma prioritária" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "IV", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "IV", some 5⟩, rules := [{ kind := .duty, who := "contratada", what := "instruir pedido com cálculo e comprovação do desequilíbrio", quote := "deverá ser instruído com cálculo" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "V", some 6⟩, rules := [{ kind := .effect, who := "reequilíbrio econômico-financeiro", what := "concretização mediante revisão, compensação, prazos, encargos ou outros métodos", quote := "o reequilíbrio poderá ser feito por" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "V/a", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 213, "lc-214-2025", some 403, "376", "V/b", some 8⟩, rules := [] },

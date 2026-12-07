@@ -26,7 +26,7 @@ noncomputable def c_lei_12850_2013_6 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 6, "4", "p2", some 6⟩, rules := [{ kind := .power, who := "Ministério Público e delegado de polícia", what := "requerer ou representar por perdão judicial", refs := [⟨BrLaw.S.dl_3.cat, 689, "dl-3689-1941", some 36, "28", "", none⟩], quote := "poderão requerer ou representar ao juiz" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 6, "4", "p3", some 7⟩, rules := [{ kind := .effect, who := "prazo para oferecimento de denúncia ou processo", what := "suspender por até 6 meses prorrogáveis", amt := "até 6 meses", quote := "poderá ser suspenso por até 6" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 6, "4", "p4", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 6, "4", "p4/I", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 6, "4", "p4/I", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 6, "4", "p4/II", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 6, "4", "p4-A", some 11⟩, rules := [{ kind := .definition, who := "conhecimento prévio da infração", what := "instauração de inquérito ou procedimento investigatório", quote := "Considera-se existente o conhecimento prévio" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 850, "lei-12850-2013", some 6, "4", "p5", some 12⟩, rules := [{ kind := .power, who := "juiz", what := "reduzir pena até metade ou admitir progressão", cond := ["colaboração for posterior à sentença"], quote := "a pena poderá ser reduzida até" }] },

@@ -99,7 +99,7 @@ noncomputable def c_lei_9796_1999_7 : Coverage :=
 noncomputable def c_lei_9796_1999_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 796, "lei-9796-1999", some 8, "8-A", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 796, "lei-9796-1999", some 8, "8-A", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 796, "lei-9796-1999", some 8, "8-A", "", none⟩, rules := [{ kind := .procedure, who := "regimes próprios de previdência social", what := "obedecer no que couber a esta Lei", cond := ["contagem recíproca de tempos de contribuição"], quote := "compensação financeira entre os regimes próprios" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 796, "lei-9796-1999", some 8, "8-A", "p1", some 0⟩, rules := [{ kind := .power, who := "regulamento", what := "estabelecer normas específicas de compensação entre regimes próprios e regras de estoque", quote := "O regulamento estabelecerá as disposições específicas" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 796, "lei-9796-1999", some 8, "8-A", "p2", some 1⟩, rules := [{ kind := .penalty, who := "ente federativo", what := "ter suspenso repasse da compensação com RGPS por não adesão ou inadimplência", quote := "terá suspenso o recebimento dos valores" }] }] }
 
@@ -344,7 +344,7 @@ noncomputable def c_lei_9807_1999_8 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 8, "9", "", none⟩, rules := [{ kind := .power, who := "conselho deliberativo", what := "encaminhar requerimento do protegido para alteração de nome completo", cond := ["em casos excepcionais"], quote := "encaminhar requerimento da pessoa protegida" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 8, "9", "p1", some 0⟩, rules := [{ kind := .permission, who := "juiz competente", what := "estender alteração de nome completo aos familiares e filhos menores", refs := [⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 1, "2", "p1", some 0⟩], quote := "alteração de nome completo poderá estender-se" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 8, "9", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 8, "9", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juiz", what := "ouvir previamente Ministério Público e determinar rito sumaríssimo com segredo", quote := "juiz ouvirá previamente o Ministério Público" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 8, "9", "p3", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 8, "9", "p3/I", some 3⟩, rules := [{ kind := .duty, who := "juiz competente", what := "determinar averbação com menção da sentença sem nome alterado", quote := "averbação no registro original de nascimento" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 8, "9", "p3/II", some 4⟩, rules := [{ kind := .duty, who := "juiz competente", what := "determinar fornecimento de documentos decorrentes da alteração", quote := "determinação aos órgãos competentes para o" }] },
@@ -376,7 +376,7 @@ noncomputable def c_lei_9807_1999_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 12, "13", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 12, "13", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 12, "13", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 12, "13", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 12, "13", "II", some 1⟩, rules := [{ kind := .power, who := "juiz competente", what := "conceder perdão judicial se colaboração localizar vítima com integridade preservada", cond := ["acusado primário colaborou efetiva e voluntariamente"], quote := "localização da vítima com a sua" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 12, "13", "III", some 2⟩, rules := [{ kind := .power, who := "juiz competente", what := "conceder perdão judicial se colaboração recuperar produto do crime", cond := ["acusado primário colaborou efetiva e voluntariamente"], quote := "recuperação total ou parcial do produto" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 807, "lei-9807-1999", some 12, "13", "pu", some 3⟩, rules := [{ kind := .procedure, who := "juiz competente", what := "considerar personalidade do beneficiado gravidade e repercussão do fato", quote := "concessão do perdão judicial levará em" }] }] }

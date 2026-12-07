@@ -101,7 +101,7 @@ noncomputable def c_lc_75_1993_222 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 222, "223", "I/e", some 5⟩, rules := [{ kind := .effect, who := "indícios de lesões orgânicas ou funcionais", what := "ensejar inspeção médica", quote := "existência de indícios de lesões orgânicas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 222, "223", "II", some 6⟩, rules := [{ kind := .right, who := "membro do Ministério Público da União", what := "licenciar-se por acidente em serviço", quote := "por acidente em serviço, observadas as" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 222, "223", "II/a", some 7⟩, rules := [{ kind := .definition, who := "acidente em serviço", what := "dano físico ou mental relacionado às funções", quote := "configura acidente em serviço o dano" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 222, "223", "II/b", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 222, "223", "II/b", some 8⟩, rules := [{ kind := .definition, who := "acidente em serviço", what := "dano decorrente de agressão não provocada ou sofrido em trânsito", quote := "equipara-se ao acidente em serviço o" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 222, "223", "II/c", some 9⟩, rules := [{ kind := .right, who := "membro acidentado em serviço", what := "receber licença com remuneração integral", quote := "concedida sem prejuízo dos vencimentos e" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 222, "223", "II/d", some 10⟩, rules := [{ kind := .right, who := "acidentado em serviço", what := "receber tratamento privado custeado pela administração", cond := ["recomendado por junta", "indisponível público"], quote := "acidentado em serviço, que necessite de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 222, "223", "II/e", some 11⟩, rules := [{ kind := .duty, who := "interessado", what := "provar o acidente em serviço", amt := "10 dias", quote := "prova do acidente deverá ser feita" }] },
@@ -162,7 +162,7 @@ noncomputable def c_lc_75_1993_228 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 228, "229", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 228, "229", "", none⟩, rules := [{ kind := .duty, who := "ex-membro do MPU em débito", what := "quitar débito com o erário", cond := ["demitido, exonerado ou cassada aposentadoria"], when := "no prazo de sessenta dias", quote := "O membro do Ministério Público da" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 228, "229", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 228, "229", "pu", some 0⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "inscrever débito não quitado em dívida ativa", cond := ["não quitado o débito em sessenta dias"], quote := "deverá ele ser inscrito em dívida ativa" }] }] }
 
 noncomputable def c_lc_75_1993_229 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 229, "230", "", none⟩, lo := 0, hi := 0,
@@ -294,7 +294,7 @@ noncomputable def c_lc_75_1993_244 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 244, "245", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 244, "245", "I", some 0⟩, rules := [{ kind := .effect, who := "prazo prescricional", what := "iniciar do dia do cometimento da falta", quote := "do dia em que a falta for" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 244, "245", "II", some 1⟩, rules := [{ kind := .effect, who := "prazo prescricional", what := "iniciar da cessação em infrações continuadas ou permanentes", quote := "do dia em que tenha cessado" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 244, "245", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 244, "245", "pu", some 2⟩, rules := [{ kind := .effect, who := "prescrição", what := "interrompe-se por processo administrativo ou citação para perda do cargo", quote := "Interrompem a prescrição a instauração" }] }] }
 
 noncomputable def c_lc_75_1993_245 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 245, "246", "", none⟩, lo := 0, hi := 0,
@@ -387,7 +387,7 @@ noncomputable def c_lc_75_1993_258 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 258, "259", "IV", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 258, "259", "IV/a", some 4⟩, rules := [{ kind := .power, who := "Conselho Superior", what := "propor ação civil para demissão de vitalício", quote := "demissão de membro do Ministério Público" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 258, "259", "IV/b", some 5⟩, rules := [{ kind := .power, who := "Conselho Superior", what := "propor ação civil para cassação de aposentadoria", quote := "cassação de aposentadoria ou disponibilidade" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 258, "259", "pu", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 258, "259", "pu", some 6⟩, rules := [{ kind := .prohibition, who := "membro que oficiou na sindicância ou comissões", what := "participar da deliberação do Conselho Superior", quote := "Não poderá participar da deliberação" }] }] }
 
 noncomputable def c_lc_75_1993_259 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 259, "260", "", none⟩, lo := 0, hi := 3,
@@ -412,13 +412,13 @@ noncomputable def c_lc_75_1993_261 : Coverage :=
 noncomputable def c_lc_75_1993_262 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 262, "263", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 262, "263", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 262, "263", "", none⟩, rules := [{ kind := .power, who := "autoridade competente", what := "determinar instauração de revisão de ofício ou a requerimento", quote := "A instauração do processo de revisão" }] }] }
 
 noncomputable def c_lc_75_1993_263 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 263, "264", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 263, "264", "", none⟩, rules := [{ kind := .effect, who := "processo de revisão", what := "seguir rito do processo administrativo", quote := "O processo de revisão terá o" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 263, "264", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 263, "264", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "pessoa que atuou em fase do processo revisando", what := "integrar a comissão revisora", quote := "Não poderá integrar a comissão revisora" }] }] }
 
 noncomputable def c_lc_75_1993_264 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 264, "265", "", none⟩, lo := 0, hi := 0,

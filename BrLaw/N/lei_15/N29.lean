@@ -748,7 +748,7 @@ noncomputable def c_lei_15521_2026_5 : Coverage :=
 noncomputable def c_lei_15521_2026_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 521, "lei-15521-2026", some 6, "7", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.lei_15.cat, 521, "lei-15521-2026", some 6, "7", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 521, "lei-15521-2026", some 6, "7", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 521, "lei-15521-2026", some 6, "7", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 521, "lei-15521-2026", some 6, "7", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 521, "lei-15521-2026", some 6, "7", "III", some 2⟩, rules := [] },

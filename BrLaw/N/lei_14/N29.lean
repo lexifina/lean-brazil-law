@@ -1039,7 +1039,7 @@ noncomputable def c_lei_14601_2023_25 : Coverage :=
 noncomputable def c_lei_14601_2023_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 601, "lei-14601-2023", some 26, "26", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 601, "lei-14601-2023", some 26, "26", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 601, "lei-14601-2023", some 26, "26", "", none⟩, rules := [{ kind := .effect, who := "benefícios do art. 5º da Lei 14.284/2021", what := "ficam extintos", quote := "Ficam extintos os benefícios instituídos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 601, "lei-14601-2023", some 26, "26", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 601, "lei-14601-2023", some 26, "26", "p1/I", some 1⟩, rules := [{ kind := .duty, who := "agente pagador", what := "pagar 12 parcelas mensais do Auxílio Esporte Escolar", amt := "12 parcelas", quote := "Auxílio Esporte Escolar" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 601, "lei-14601-2023", some 26, "26", "p1/II", some 2⟩, rules := [{ kind := .duty, who := "agente pagador", what := "pagar 12 parcelas da Bolsa Iniciação Científica Júnior", amt := "12 parcelas", quote := "Bolsa de Iniciação Científica Júnior" }] },

@@ -90,7 +90,7 @@ noncomputable def c_lei_14801_2024_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 801, "lei-14801-2024", some 4, "5", "p1/III", some 6⟩, rules := [{ kind := .definition, who := "pessoas ligadas ao emissor", what := "fundo em que pessoa referida detenha mais de 10% das cotas", quote := "fundos dos quais alguma das pessoas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 801, "lei-14801-2024", some 4, "5", "p2", some 7⟩, rules := [{ kind := .penalty, who := "pessoa ligada adquirente", what := "multa de 20% do valor adquirido e dos rendimentos decorrentes", cond := ["descumprimento das vedações do art. 5º"], amt := "20%", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 64, "60", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 65, "61", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 66, "62", "", none⟩], quote := "sujeita a multa equivalente a 20%" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 801, "lei-14801-2024", some 4, "5", "p3", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 801, "lei-14801-2024", some 4, "5", "p3/I", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 801, "lei-14801-2024", some 4, "5", "p3/I", some 9⟩, rules := [{ kind := .effect, who := "emissor das debêntures", what := "responde solidariamente pela multa do § 2º", cond := ["dolo, fraude, conluio ou simulação"], quote := "de dolo, de fraude, de conluio" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 801, "lei-14801-2024", some 4, "5", "p3/II", some 10⟩, rules := [{ kind := .effect, who := "emissor das debêntures", what := "responde solidariamente pela multa se praticar atos do art. 6º, § 3º", refs := [⟨BrLaw.S.lei_14.cat, 801, "lei-14801-2024", some 5, "6", "p3", some 4⟩], quote := "prática dos atos ou das operações" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 801, "lei-14801-2024", some 4, "5", "p3/III", some 11⟩, rules := [{ kind := .effect, who := "emissor das debêntures", what := "responde solidariamente pela multa se pessoa ligada for domiciliada no exterior", quote := "pessoa ligada adquirente for residente ou" }] }] }
 
@@ -269,7 +269,7 @@ noncomputable def c_lei_14802_2024_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 802, "lei-14802-2024", some 11, "12", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 802, "lei-14802-2024", some 11, "12", "", none⟩, rules := [{ kind := .duty, who := "Poder Executivo federal", what := "incluir investimento superior a um exercício no valor global", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 183, "167", "p1", some 14⟩], quote := "investimento que ultrapassar um exercício financeiro" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 802, "lei-14802-2024", some 11, "12", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 802, "lei-14802-2024", some 11, "12", "pu", some 0⟩, rules := [{ kind := .duty, who := "leis orçamentárias e de créditos adicionais", what := "detalhar em anexos os investimentos plurianuais", refs := [⟨BrLaw.S.lei_14.cat, 802, "lei-14802-2024", some 11, "12", "", none⟩], quote := "detalharão, em seus anexos, os investimentos" }] }] }
 
 noncomputable def c_lei_14802_2024_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 802, "lei-14802-2024", some 12, "13", "", none⟩, lo := 0, hi := 4,

@@ -309,7 +309,7 @@ noncomputable def c_lei_14515_2022_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 2, "3", "II", some 1⟩, rules := [{ kind := .definition, who := "fiscalização agropecuária", what := "atividade de controle supervisão vigilância auditoria e inspeção agropecuária", quote := "atividade de controle, de supervisão" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 2, "3", "III", some 2⟩, rules := [{ kind := .definition, who := "produtos agropecuários", what := "insumos animais vegetais produtos resultantes subprodutos derivados e resíduos econômicos", quote := "insumos agropecuários, animais, vegetais" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 2, "3", "IV", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 2, "3", "IV/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 2, "3", "IV/a", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 2, "3", "IV/b", some 5⟩, rules := [{ kind := .definition, who := "agente", what := "pessoa que realiza importação exportação trânsito nacional internacional aduaneiro agropecuário", quote := "importação, exportação, trânsito nacional" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 2, "3", "IV/c", some 6⟩, rules := [{ kind := .definition, who := "agente", what := "pessoa que realiza transformação e industrialização no setor agropecuário", quote := "transformação e industrialização;" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 2, "3", "IV/d", some 7⟩, rules := [{ kind := .definition, who := "agente", what := "pessoa que realiza diagnóstico ensino pesquisa e experimentação agropecuários", quote := "diagnóstico, ensino, pesquisa e experimentação;" }] },
@@ -361,7 +361,7 @@ noncomputable def c_lei_14515_2022_7 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 7, "8", "", none⟩, rules := [{ kind := .duty, who := "agentes privados regulados", what := "desenvolver programas de autocontrole para inocuidade identidade qualidade e segurança", quote := "desenvolverão programas de autocontrole com" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 7, "8", "p1", some 0⟩, rules := [{ kind := .duty, who := "agentes privados regulados", what := "garantir implantação manutenção monitoramento e verificação dos programas de autocontrole", refs := [⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 7, "8", "", none⟩], quote := "garantirão a implantação, a manutenção" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 7, "8", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 7, "8", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 7, "8", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "programas de autocontrole", what := "conter registros sistematizados e auditáveis do processo produtivo", quote := "registros sistematizados e auditáveis do" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 7, "8", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "programas de autocontrole", what := "conter previsão de recolhimento de lotes com deficiências ou riscos", quote := "previsão de recolhimento de lotes" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 7, "8", "p2/III", some 4⟩, rules := [{ kind := .duty, who := "programas de autocontrole", what := "conter descrição dos procedimentos de autocorreção", quote := "descrição dos procedimentos de autocorreção" }] },
@@ -511,7 +511,7 @@ noncomputable def c_lei_14515_2022_26 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 26, "27", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 26, "27", "I", some 0⟩, rules := [{ kind := .penalty, who := "agente infrator", what := "advertência", quote := "advertência" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 26, "27", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 26, "27", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 26, "27", "III", some 2⟩, rules := [{ kind := .penalty, who := "agente infrator", what := "condenação do produto", quote := "condenação do produto" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 26, "27", "IV", some 3⟩, rules := [{ kind := .penalty, who := "agente infrator", what := "suspensão de registro, de cadastro ou de credenciamento", quote := "suspensão de registro, de cadastro ou" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 515, "lei-14515-2022", some 26, "27", "V", some 4⟩, rules := [{ kind := .penalty, who := "agente infrator", what := "cassação de registro, de cadastro ou de credenciamento", quote := "cassação de registro, de cadastro ou" }] },

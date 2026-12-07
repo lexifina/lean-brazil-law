@@ -22,7 +22,7 @@ noncomputable def c_lei_7209_1984_6 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 6, "7", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 6, "7", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 6, "7", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 6, "7", "I/a", some 1⟩, rules := [{ kind := .effect, who := "crimes contra a vida ou liberdade do Presidente", what := "sujeitar à lei brasileira", quote := "contra a vida ou a liberdade" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 6, "7", "I/b", some 2⟩, rules := [{ kind := .effect, who := "autor de crime", what := "submeter à lei brasileira crime contra entes públicos", quote := "patrimônio ou a fé pública da" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 6, "7", "I/c", some 3⟩, rules := [{ kind := .effect, who := "autor de crime", what := "submeter à lei brasileira crime contra a administração", quote := "contra a administração Pública, por" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 6, "7", "I/d", some 4⟩, rules := [{ kind := .effect, who := "autor de crime", what := "submeter à lei brasileira genocídio de agente ligado", cond := ["agente for brasileiro ou domiciliado no Brasil"], quote := "genocídio, quando o agente for brasileiro" }] },
@@ -437,7 +437,7 @@ noncomputable def c_lei_7209_1984_64 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 64, "65", "III/b", some 4⟩, rules := [{ kind := .effect, who := "circunstância atenuante", what := "atenuar pena por minorar consequências do crime ou reparar dano", quote := "procurado, por sua espontânea vontade" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 64, "65", "III/c", some 5⟩, rules := [{ kind := .effect, who := "circunstância atenuante", what := "atenuar pena por coação resistível ou ordem superior", quote := "sob coação a que podia resistir" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 64, "65", "III/d", some 6⟩, rules := [{ kind := .effect, who := "circunstância atenuante", what := "atenuar pena por confessar espontaneamente a autoria do crime", quote := "confessado espontaneamente, perante a autoridade" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 64, "65", "III/e", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 64, "65", "III/e", some 7⟩, rules := [{ kind := .effect, who := "circunstâncias atenuantes", what := "atenuar por atuação sob influência de multidão", exc := ["provocou o tumulto"], quote := "sob a influência de multidão" }] }] }
 
 noncomputable def c_lei_7209_1984_65 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 209, "lei-7209-1984", some 65, "66", "", none⟩, lo := 0, hi := 0,

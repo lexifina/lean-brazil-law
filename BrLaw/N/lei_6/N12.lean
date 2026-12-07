@@ -152,7 +152,7 @@ noncomputable def c_lei_6182_1974_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_6.cat, 182, "lei-6182-1974", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 182, "lei-6182-1974", some 1, "2", "I", some 0⟩, rules := [{ kind := .duty, who := "pessoal docente do Grupo-Magistério", what := "cumprir regime de 20 horas semanais em um turno diário completo", amt := "20 horas semanais", quote := "20 (vinte) horas semanais em um" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 182, "lei-6182-1974", some 1, "2", "II", some 1⟩, rules := [{ kind := .duty, who := "pessoal docente do Grupo-Magistério", what := "cumprir regime de 40 horas semanais em dois turnos diários completos", amt := "40 horas semanais", quote := "40 (quarenta) horas semanais, em dois" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 182, "lei-6182-1974", some 1, "2", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 182, "lei-6182-1974", some 1, "2", "pu", some 2⟩, rules := [{ kind := .power, who := "administração", what := "determinar destaque de horas de trabalho do docente", when := "no interesse da instituição", amt := "até 8 horas por semana", quote := "poderá ser determinado o destaque" }] }] }
 
 noncomputable def c_lei_6182_1974_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 182, "lei-6182-1974", some 2, "3", "", none⟩, lo := 0, hi := 8,

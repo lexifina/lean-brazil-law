@@ -168,12 +168,12 @@ noncomputable def c_lei_10410_2002_13 : Coverage :=
 noncomputable def c_lei_10410_2002_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "", none⟩, lo := 0, hi := 8,
     items := [
-      { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "I/a", some 1⟩, rules := [{ kind := .effect, who := "ocupante de cargo superior ou intermediário", what := "compõe remuneração com vencimento básico", quote := "Vencimento Básico" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "I/b", some 2⟩, rules := [{ kind := .effect, who := "ocupante de cargo superior ou intermediário", what := "compõe remuneração com GDAEM", quote := "Gratificação de Desempenho de Atividade" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "I/c", some 3⟩, rules := [{ kind := .effect, who := "ocupante de cargo superior ou intermediário", what := "compõe remuneração com GQ", refs := [⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 15, "13-B", "", none⟩], quote := "Gratificação de Qualificação - GQ" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "II", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "II", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "II/a", some 5⟩, rules := [{ kind := .effect, who := "ocupante de cargo de nível auxiliar", what := "compõe remuneração com vencimento básico", quote := "Vencimento Básico" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "II/b", some 6⟩, rules := [{ kind := .effect, who := "ocupante de cargo de nível auxiliar", what := "compõe remuneração com GDAEM", quote := "Gratificação de Desempenho de Atividade" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "pu", some 7⟩, rules := [{ kind := .prohibition, who := "integrantes da Carreira", what := "receber a Vantagem Pecuniária Individual", refs := [⟨BrLaw.S.lei_10.cat, 410, "lei-10410-2002", some 14, "13-A", "", none⟩], quote := "não fazem jus à percepção da" }] }] }

@@ -283,7 +283,7 @@ noncomputable def c_lei_6634_1979_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 634, "lei-6634-1979", some 10, "10", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 634, "lei-6634-1979", some 10, "10", "", none⟩, rules := [{ kind := .duty, who := "Desembargador-Corregedor da Justiça Estadual ou magistrado indicado", what := "realizar anualmente correição nos livros de tabeliães e oficiais imobiliários", scope := "comarcas com municípios na Faixa", quote := "Anualmente, o Desembargador - Corregedor" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 634, "lei-6634-1979", some 10, "10", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 634, "lei-6634-1979", some 10, "10", "pu", some 0⟩, rules := [{ kind := .duty, who := "Desembargador-Corregedor da Justiça do DF e Territórios", what := "realizar correição em livros de Tabeliães e Registradores nos Territórios", scope := "Territórios Federais", quote := "será realizada pelo Desembargador - Corregedor" }] }] }
 
 noncomputable def c_lei_6634_1979_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 634, "lei-6634-1979", some 11, "11", "", none⟩, lo := 0, hi := 0,

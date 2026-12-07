@@ -148,7 +148,7 @@ noncomputable def c_dl_1851_1981_0 : Coverage :=
 noncomputable def c_dl_1851_1981_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1696, "dl-1851-1981", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1696, "dl-1851-1981", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1696, "dl-1851-1981", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "percentagem para cálculo do benefício fiscal", what := "permanecer fixada em 12%", amt := "12%", refs := [⟨BrLaw.S.dl_1.cat, 712, "dl-1358-1974", some 0, "1", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1450, "dl-1728-1979", some 0, "1", "p1", some 0⟩], quote := "Fica mantida em 12% (doze" }] }] }
 
 noncomputable def c_dl_1851_1981_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1696, "dl-1851-1981", some 2, "3", "", none⟩, lo := 0, hi := 0,

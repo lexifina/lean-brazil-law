@@ -262,7 +262,7 @@ noncomputable def c_lei_6216_1975_6 : Coverage :=
 noncomputable def c_lei_6216_1975_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 7, "23", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 7, "23", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 7, "23", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "dá nova redação ao art. 23 da Lei 6015", quote := "Todas as diligências judiciais e extrajudiciais" }] }] }
 
 noncomputable def c_lei_6216_1975_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 8, "28", "", none⟩, lo := 0, hi := 0,
@@ -384,7 +384,7 @@ noncomputable def c_lei_6216_1975_30 : Coverage :=
 noncomputable def c_lei_6216_1975_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 31, "172", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 31, "172", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 31, "172", "", none⟩, rules := [{ kind := .amendment, who := "Lei nº 6.015/1973", what := "Renumerar e alterar art. 172 e criar artigo autônomo", quote := "passa a art. 174, com nova redação" }] }] }
 
 noncomputable def c_lei_6216_1975_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 32, "172", "", none⟩, lo := 0, hi := 0,
@@ -394,17 +394,17 @@ noncomputable def c_lei_6216_1975_32 : Coverage :=
 noncomputable def c_lei_6216_1975_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 33, "173", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 33, "173", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 33, "173", "", none⟩, rules := [{ kind := .amendment, who := "Lei nº 6.015/1973", what := "Renumerar e alterar arts. 173 a 175 e suprimir arts. 227 e 237", refs := [⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 34, "176", "", none⟩, ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 35, "177", "", none⟩], quote := "passa a art. 176, com nova redação" }] }] }
 
 noncomputable def c_lei_6216_1975_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 34, "176", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 34, "176", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 34, "176", "", none⟩, rules := [{ kind := .amendment, who := "Lei nº 6.015/1973", what := "Renumerar e alterar art. 176 para art. 179", quote := "passa a art. 179, com nova redação" }] }] }
 
 noncomputable def c_lei_6216_1975_35 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 35, "177", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 35, "177", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 35, "177", "", none⟩, rules := [{ kind := .amendment, who := "Lei nº 6.015/1973", what := "Renumerar e alterar art. 177 para art. 180", quote := "passa a art. 180, com nova redação" }] }] }
 
 noncomputable def c_lei_6216_1975_36 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 36, "185", "", none⟩, lo := 0, hi := 0,
@@ -444,7 +444,7 @@ noncomputable def c_lei_6216_1975_42 : Coverage :=
 noncomputable def c_lei_6216_1975_43 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 43, "193", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 43, "193", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 43, "193", "", none⟩, rules := [{ kind := .amendment, who := "Lei nº 6.015/1973", what := "Manter redação do art. 193", quote := "mantido com a mesma redação" }] }] }
 
 noncomputable def c_lei_6216_1975_44 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 44, "194", "", none⟩, lo := 0, hi := 0,
@@ -474,7 +474,7 @@ noncomputable def c_lei_6216_1975_48 : Coverage :=
 noncomputable def c_lei_6216_1975_49 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 49, "234", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 49, "234", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 49, "234", "", none⟩, rules := [{ kind := .amendment, who := "Lei nº 6.015/1973", what := "Suprimir art. 234 e acrescentar art. 236", quote := "supressão. Acréscimo:" }] }] }
 
 noncomputable def c_lei_6216_1975_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 50, "235", "", none⟩, lo := 0, hi := 0,
@@ -499,7 +499,7 @@ noncomputable def c_lei_6216_1975_53 : Coverage :=
 noncomputable def c_lei_6216_1975_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 54, "309", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 54, "309", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 54, "309", "", none⟩, rules := [{ kind := .amendment, who := "Lei nº 6.015/1973", what := "Renumerar art. 309 para art. 293", quote := "passa a art. 293" }] }] }
 
 noncomputable def c_lei_6216_1975_55 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 216, "lei-6216-1975", some 55, "310", "", none⟩, lo := 0, hi := 0,
@@ -615,7 +615,7 @@ noncomputable def c_lei_6223_1975_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 223, "lei-6223-1975", some 6, "7", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 223, "lei-6223-1975", some 6, "7", "", none⟩, rules := [{ kind := .effect, who := "entidade privada de capital público majoritário", what := "submete-se à fiscalização financeira do Tribunal de Contas", quote := "ficam submetidas à fiscalização financeira do" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 223, "lei-6223-1975", some 6, "7", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 223, "lei-6223-1975", some 6, "7", "p1", some 0⟩, rules := [{ kind := .duty, who := "Tribunal de Contas competente", what := "Respeitar peculiaridades e limitar-se a exatidão e legitimidade", quote := "respeitará as peculiaridades de funcionamento da" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 223, "lei-6223-1975", some 6, "7", "p2", some 1⟩, rules := [{ kind := .prohibition, who := "Tribunal de Contas competente", what := "impor normas não previstas na legislação geral ou específica", quote := "É vedada a imposição de normas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 223, "lei-6223-1975", some 6, "7", "p3", some 2⟩, rules := [{ kind := .right, who := "ente público com participação minoritária", what := "exercer direito de fiscalização societária sem controle pelo caput", refs := [⟨BrLaw.S.lei_6.cat, 223, "lei-6223-1975", some 6, "7", "", none⟩], quote := "exercerá o direito de fiscalização assegurado" }] }] }
 

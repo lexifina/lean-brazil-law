@@ -199,7 +199,7 @@ noncomputable def c_lei_8022_1990_3 : Coverage :=
 noncomputable def c_lei_8022_1990_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 22, "lei-8022-1990", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 22, "lei-8022-1990", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 22, "lei-8022-1990", some 4, "5", "", none⟩, rules := [{ kind := .power, who := "Secretaria da Administração Federal, órgãos ministeriais", what := "estabelecer formas e condições para realocação de pessoal e cargos", quote := "estabelecerão as formas e condições para" }] }] }
 
 noncomputable def c_lei_8022_1990_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 22, "lei-8022-1990", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -578,7 +578,7 @@ noncomputable def c_lei_8025_1990_14 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 25, "lei-8025-1990", some 14, "15", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 25, "lei-8025-1990", some 14, "15", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 25, "lei-8025-1990", some 14, "15", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 25, "lei-8025-1990", some 14, "15", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 25, "lei-8025-1990", some 14, "15", "I/b", some 2⟩, rules := [{ kind := .duty, who := "permissionário", what := "pagar despesas ordinárias de manutenção mediante rateio mensal", quote := "despesas ordinárias de manutenção, resultantes do" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 25, "lei-8025-1990", some 14, "15", "I/c", some 3⟩, rules := [{ kind := .duty, who := "permissionário", what := "pagar quota de condomínio", cond := ["imóvel em condomínio com terceiros"], quote := "quota de condomínio, exigível quando o" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 25, "lei-8025-1990", some 14, "15", "I/e", some 4⟩, rules := [{ kind := .penalty, who := "permissionário", what := "pagar multa de dez vezes a taxa", when := "cada 30 dias de retenção indevida", quote := "multa equivalente a dez vezes o valor" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 25, "lei-8025-1990", some 14, "15", "II", some 5⟩, rules := [{ kind := .duty, who := "permissionário", what := "aderir à convenção de administração do edifício", quote := "aderir à convenção de administração do" }] },
@@ -784,7 +784,7 @@ noncomputable def c_lei_8029_1990_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 1, "2", "I/b", some 2⟩, rules := [{ kind := .power, who := "IBAC", what := "promover difusão do produto e produção cultural", quote := "promoção de ações voltadas para difusão" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 1, "2", "I/c", some 3⟩, rules := [{ kind := .power, who := "IBAC", what := "prestar assistência em direitos autorais e conexos", quote := "orientação normativa, consulta e assistência no" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 1, "2", "I/d", some 4⟩, rules := [{ kind := .power, who := "IBAC", what := "regulamentar e orientar produção e exibição audiovisual", quote := "orientação normativa, referente à produção e" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 1, "2", "II", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 1, "2", "II", some 5⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "constituir o Instituto Brasileiro do Patrimônio Cultural (IBPC)", quote := "o Instituto Brasileiro do Patrimônio Cultural" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 1, "2", "III", some 6⟩, rules := [{ kind := .establishment, who := "Poder Executivo", what := "transferir atribuições da Pró-Leitura à Biblioteca Nacional", quote := "transferidos as atribuições, o acervo, as" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 1, "2", "p1", some 7⟩, rules := [{ kind := .effect, who := "IBPC", what := "suceder a SPHAN nas competências legais", quote := "sucede a Secretaria do Patrimônio Histórico" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 1, "2", "p2", some 8⟩, rules := [{ kind := .effect, who := "entidades deste artigo", what := "terem diretoria com presidente e até quatro diretores", quote := "dirigidas por diretorias integradas por presidente" }] },

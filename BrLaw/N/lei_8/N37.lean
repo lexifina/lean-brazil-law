@@ -634,7 +634,7 @@ noncomputable def c_lei_8727_1993_9 : Coverage :=
 noncomputable def c_lei_8727_1993_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 727, "lei-8727-1993", some 10, "11", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 727, "lei-8727-1993", some 10, "11", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 727, "lei-8727-1993", some 10, "11", "", none⟩, rules := [{ kind := .duty, who := "Tesouro Nacional", what := "destinar valores recebidos exclusivamente às entidades credoras", when := "no prazo máximo de dois dias úteis", quote := "destinados exclusivamente ao pagamento das entidades" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 727, "lei-8727-1993", some 10, "11", "p1", some 0⟩, rules := [{ kind := .duty, who := "União", what := "assumir risco de crédito e pagar credores em 90 dias se não executar garantias", when := "no prazo máximo de noventa dias", refs := [⟨BrLaw.S.lei_8.cat, 727, "lei-8727-1993", some 2, "3", "", none⟩], quote := "União deverá assumir o risco de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 727, "lei-8727-1993", some 10, "11", "p2", some 1⟩, rules := [{ kind := .duty, who := "União", what := "pagar entidades federais pelos créditos compensados nos prazos e condições dos refinanciamentos", refs := [⟨BrLaw.S.lei_8.cat, 727, "lei-8727-1993", some 10, "11", "", none⟩], quote := "pagos pela União às entidades federais" }] }] }
 

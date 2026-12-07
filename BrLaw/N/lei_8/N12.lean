@@ -394,7 +394,7 @@ noncomputable def c_lei_8147_1990_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 147, "lei-8147-1990", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 147, "lei-8147-1990", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "contribuinte do Finsocial", what := "alíquota da contribuição para o Finsocial é alterada para 2%", when := "a partir do exercício de 1991", amt := "2%", refs := [⟨BrLaw.S.lei_8.cat, 147, "lei-8147-1990", some 0, "1", "", none⟩], quote := "alterada para dois por cento, a partir" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 147, "lei-8147-1990", some 0, "1", "p1", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 147, "lei-8147-1990", some 0, "1", "p1", some 0⟩, rules := [{ kind := .purpose, who := "recursos da lei", what := "aplicar exclusivamente no custeio das despesas da seguridade social", quote := "serão exclusivamente aplicados para custeio das" }] }] }
 
 noncomputable def c_lei_8147_1990_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 147, "lei-8147-1990", some 1, "2", "", none⟩, lo := 0, hi := 0,

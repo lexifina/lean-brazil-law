@@ -206,7 +206,7 @@ noncomputable def c_lei_14148_2021_2 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p5", some 7⟩, rules := [{ kind := .power, who := "órgão ou autoridade competente", what := "intimar devedor a comprovar requerimento de extinção", quote := "poderá ser intimado, a qualquer tempo" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p6", some 8⟩, rules := [{ kind := .power, who := "Procuradoria-Geral da Fazenda Nacional", what := "celebrar acordos e parcerias para divulgação do Perse", refs := [⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p9", some 13⟩], quote := "poderá celebrar acordos e parcerias com entidades" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p7", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p7/I", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p7/I", some 10⟩, rules := [{ kind := .exemption, who := "devedores participantes de transações", what := "não exigir pagamento de entrada mínima como condição à adesão", quote := "pagamento de entrada mínima como" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p7/II", some 11⟩, rules := [{ kind := .exemption, who := "devedores participantes de transações", what := "isenção de apresentação de garantias reais ou fidejussórias", quote := "apresentação de garantias reais ou fidejussórias" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p8", some 12⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "considerar prioritariamente impacto da covid-19 na recuperabilidade", quote := "deverá ser levado em consideração prioritariamente" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 2, "3", "p9", some 13⟩, rules := [{ kind := .permission, who := "associações representativas dos setores", what := "solicitar atendimento preferencial para adesão do Perse", quote := "poderão solicitar atendimento preferencial, com o objetivo" }] }] }
@@ -293,7 +293,7 @@ noncomputable def c_lei_14148_2021_14 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 14, "10", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 14, "10", "I", some 0⟩, rules := [{ kind := .prohibition, who := "FGI vinculado ao PGSC-FGI", what := "não contar com garantia ou aval da União", quote := "não contará com qualquer tipo" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 14, "10", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 14, "10", "II", some 1⟩, rules := [{ kind := .effect, who := "FGI vinculado ao PGSC-FGI", what := "responder por obrigações até o limite do patrimônio segregado", refs := [⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 13, "9", "p2", some 1⟩], quote := "responderá por suas obrigações contraídas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 14, "10", "p1", some 2⟩, rules := [{ kind := .exemption, who := "constituição e operacionalização do PGSC-FGI", what := "dispensar formalidades estatutárias do FGI e validar eletrônicos", quote := "ficam dispensadas as formalidades constantes" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 14, "10", "p2", some 3⟩, rules := [{ kind := .permission, who := "agentes financeiros", what := "aderir à cobertura do FGI sem integralizar cotas", quote := "poderão aderir à cobertura do FGI" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 148, "lei-14148-2021", some 14, "10", "p3", some 4⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "definir outros setores produtivos beneficiários do PGSC-FGI", quote := "Poder Executivo poderá definir outros" }] },
@@ -402,8 +402,8 @@ noncomputable def c_lei_14150_2021_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "p3", some 0⟩, rules := [{ kind := .permission, who := "Municípios", what := "reabrir os instrumentos relacionados durante período previsto", quote := "Ficam os Municípios autorizados à reabertura" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "p1", some 1⟩, rules := [{ kind := .duty, who := "devedor", what := "pagar débitos de linhas de crédito em até 36 meses", when := "a partir de 1º de julho de 2022", quote := "deverão ser pagos no prazo de até" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "pu", some 2⟩, rules := [{ kind := .duty, who := "Estado ou Distrito Federal ou Município", what := "utilizar saldo remanescente para executar ações emergenciais previstas", refs := [⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 1, "2", "", none⟩], quote := "deverá ser utilizado para executar ações emergenciais" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "pu", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "pu", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "pu", some 3⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "pu", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "pu/I", some 5⟩, rules := [{ kind := .procedure, who := "Estado, Município ou Distrito Federal", what := "encerrar prestações de contas de competências de responsabilidade exclusiva", when := "até 30 de junho de 2022", quote := "até 30 de junho de 2022, para" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 150, "lei-14150-2021", some 0, "1", "pu/II", some 6⟩, rules := [{ kind := .procedure, who := "Estado, Município ou Distrito Federal", what := "encerrar prestações de contas dos deveres em relação à União", when := "até 31 de dezembro de 2022", quote := "até 31 de dezembro de 2022, para" }] }] }
 
@@ -769,7 +769,7 @@ noncomputable def c_lei_14165_2021_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 165, "lei-14165-2021", some 9, "10", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 165, "lei-14165-2021", some 9, "10", "", none⟩, rules := [{ kind := .permission, who := "partes", what := "realizar quitação e renegociação de débito ajuizado", cond := ["houver renúncia da ação ou transação homologada"], refs := [⟨BrLaw.S.lei_14.cat, 165, "lei-14165-2021", some 1, "2", "", none⟩, ⟨BrLaw.S.lei_14.cat, 165, "lei-14165-2021", some 2, "3", "", none⟩], quote := "poderão ser realizadas em relação a" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 165, "lei-14165-2021", some 9, "10", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 165, "lei-14165-2021", some 9, "10", "pu", some 0⟩, rules := [{ kind := .duty, who := "cada parte", what := "pagar as próprias custas processuais", quote := "são de responsabilidade de cada parte" }] }] }
 
 noncomputable def c_lei_14165_2021_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 165, "lei-14165-2021", some 10, "11", "", none⟩, lo := 0, hi := 5,

@@ -99,7 +99,7 @@ noncomputable def c_dl_1312_1974_12 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 620, "dl-1312-1974", some 12, "13", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 620, "dl-1312-1974", some 12, "13", "", none⟩, rules := [{ kind := .prohibition, who := "Tesouro Nacional", what := "exceder endividamento em moedas estrangeiras do limite", refs := [⟨BrLaw.S.dl_1.cat, 620, "dl-1312-1974", some 0, "1", "", none⟩, ⟨BrLaw.S.dl_1.cat, 620, "dl-1312-1974", some 7, "8", "", none⟩], quote := "não poderá exceder em qualquer tempo" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 620, "dl-1312-1974", some 12, "13", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 620, "dl-1312-1974", some 12, "13", "pu", some 0⟩, rules := [{ kind := .duty, who := "Banco Central do Brasil", what := "manter atualizados e em separado os registros das operações", quote := "manterá atualizados e em separado os registros" }] }] }
 
 noncomputable def c_dl_1312_1974_13 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 620, "dl-1312-1974", some 13, "14", "", none⟩, lo := 0, hi := 0,

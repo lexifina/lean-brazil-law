@@ -105,11 +105,11 @@ noncomputable def c_ldl_6_1962_4 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "I/a", some 1⟩, rules := [{ kind := .exemption, who := "Companhia Brasileira de Alimentos", what := "gozar de isenção tributária federal", quote := "aos seus bens, rendas e serviços" }] },
+      { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "I/b", some 2⟩, rules := [{ kind := .exemption, who := "Companhia Brasileira de Alimentos", what := "gozar de isenção tributária federal", quote := "à compra, venda, exportação e transportes" }] },
       { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "II", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "II/a", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "II/b", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "II/a", some 4⟩, rules := [{ kind := .exemption, who := "Companhia Brasileira de Alimentos", what := "gozar de isenção de impostos e taxas aduaneiras", quote := "dos bens, materiais e equipamentos" }] },
+      { loc := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 4, "5", "II/b", some 5⟩, rules := [{ kind := .exemption, who := "Companhia Brasileira de Alimentos", what := "gozar de isenção de impostos e taxas aduaneiras", quote := "dos gêneros alimentícios e bens necessários" }] }] }
 
 noncomputable def c_ldl_6_1962_5 : Coverage :=
   { at_ := ⟨BrLaw.S.ldl_0.cat, 5, "ldl-6-1962", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -280,7 +280,7 @@ noncomputable def c_ldl_8_1962_1 : Coverage :=
   { at_ := ⟨BrLaw.S.ldl_0.cat, 7, "ldl-8-1962", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.ldl_0.cat, 7, "ldl-8-1962", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.ldl_0.cat, 7, "ldl-8-1962", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.ldl_0.cat, 7, "ldl-8-1962", some 1, "2", "I", some 0⟩, rules := [{ kind := .purpose, who := "FFAP", what := "estimular e ampliar ação de serviços técnicos", quote := "dos serviços técnicos encarregados dos trabalhos" }] },
       { loc := ⟨BrLaw.S.ldl_0.cat, 7, "ldl-8-1962", some 1, "2", "II", some 1⟩, rules := [{ kind := .purpose, who := "FFAP", what := "estimular ação dos órgãos de distribuição agropecuária", quote := "dois órgãos e serviços responsáveis pelo" }] },
       { loc := ⟨BrLaw.S.ldl_0.cat, 7, "ldl-8-1962", some 1, "2", "pu", some 2⟩, rules := [{ kind := .definition, who := "atividades agropecuárias", what := "relativas à agricultura, pecuária, pesca e florestas", quote := "Consideram-se atividades agropecuárias, para os" }] }] }
 

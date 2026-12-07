@@ -514,7 +514,7 @@ noncomputable def c_lei_4320_1964_3 : Coverage :=
 noncomputable def c_lei_4320_1964_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 327, "lei-4320-1964", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 327, "lei-4320-1964", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 327, "lei-4320-1964", some 4, "5", "", none⟩, rules := [{ kind := .prohibition, who := "Lei de Orçamento", what := "não consignar dotações globais indiferenciadas", exc := ["ressalvado art. 20 e seu parágrafo único"], refs := [⟨BrLaw.S.lei_4.cat, 327, "lei-4320-1964", some 19, "20", "", none⟩], quote := "não consignará dotações globais destinadas" }] }] }
 
 noncomputable def c_lei_4320_1964_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 327, "lei-4320-1964", some 5, "6", "", none⟩, lo := 0, hi := 2,

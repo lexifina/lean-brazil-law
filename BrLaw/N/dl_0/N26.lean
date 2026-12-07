@@ -70,7 +70,7 @@ noncomputable def c_dl_286_1967_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 565, "dl-286-1967", some 1, "2", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 565, "dl-286-1967", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 565, "dl-286-1967", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 565, "dl-286-1967", some 1, "2", "I", some 0⟩, rules := [{ kind := .exemption, who := "empresa concordatária ou falida", what := "afastar sanção do § 4º do art. 17 da Lei 4.728/1965", quote := "à emprêsa que tenha impetrado concordata" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 565, "dl-286-1967", some 1, "2", "II", some 1⟩, rules := [{ kind := .exemption, who := "portadores de títulos", what := "isenção da multa do § 4º do art. 17 da Lei 4.728/1965", cond := ["habilitados os créditos nos respectivos processos"], quote := "aos portadores de títulos de concordatário" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 565, "dl-286-1967", some 1, "2", "III", some 2⟩, rules := [{ kind := .exemption, who := "títulos cambiários", what := "isenção da multa do § 4º do art. 17 da Lei 4.728/1965", cond := ["já registrados pelo Banco Central nos termos da Resolução 24/1966"], quote := "títulos cambiários já registrados pelo Banco" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 565, "dl-286-1967", some 1, "2", "pu", some 3⟩, rules := [{ kind := .power, who := "Banco Central da República do Brasil", what := "solucionar casos não previstos e dispensar aplicação da multa ad referendum", quote := "casos não previstos neste artigo serão" }] }] }
@@ -382,8 +382,8 @@ noncomputable def c_dl_288_1967_40 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 569, "dl-288-1967", some 40, "41", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 569, "dl-288-1967", some 40, "41", "", none⟩, rules := [{ kind := .permission, who := "outros países", what := "instalar depósitos e agências aduaneiras na Zona Franca", scope := "Zona Franca de Manaus", quote := "poderão instalar-se depósitos e agências" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 569, "dl-288-1967", some 40, "41", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 569, "dl-288-1967", some 40, "41", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 569, "dl-288-1967", some 40, "41", "p1", some 0⟩, rules := [{ kind := .duty, who := "Govêrno brasileiro", what := "proporcionar facilidades para construção ou locação de entrepostos", quote := "proporcionará facilidades para a construção" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 569, "dl-288-1967", some 40, "41", "p2", some 1⟩, rules := [{ kind := .permission, who := "Brasil e outros países", what := "estender privilégios e obrigações a outros países", quote := "Poderão estender-se àqueles países" }] }] }
 
 noncomputable def c_dl_288_1967_41 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 569, "dl-288-1967", some 41, "42", "", none⟩, lo := 0, hi := 0,
@@ -474,7 +474,7 @@ noncomputable def c_dl_289_1967_4 : Coverage :=
       { loc := ⟨BrLaw.S.dl_0.cat, 571, "dl-289-1967", some 4, "5", "VI", some 5⟩, rules := [{ kind := .power, who := "IBDF", what := "promover formação e aperfeiçoamento de pessoal necessário", quote := "promover a formação e o aperfeiçoamento" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 571, "dl-289-1967", some 4, "5", "VII", some 6⟩, rules := [{ kind := .power, who := "IBDF", what := "analisar e opinar sobre projetos para incentivos fiscais", quote := "analisar e opinar sôbre os projetos" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 571, "dl-289-1967", some 4, "5", "VIII", some 7⟩, rules := [{ kind := .power, who := "IBDF", what := "administrar Jardim Botânico do Rio, Parques, Florestas e Reservas", quote := "administrar o Jardim Botânico do Rio" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 571, "dl-289-1967", some 4, "5", "pu", some 8⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 571, "dl-289-1967", some 4, "5", "pu", some 8⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "dispor sobre definição de reflorestamento", quote := "O Poder Executivo disporá sôbre" }] }] }
 
 noncomputable def c_dl_289_1967_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 571, "dl-289-1967", some 5, "6", "", none⟩, lo := 0, hi := 2,

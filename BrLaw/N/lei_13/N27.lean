@@ -232,7 +232,7 @@ noncomputable def c_lei_13326_2016_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 31, "32", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 31, "32", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 31, "32", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 31, "32", "I", some 0⟩, rules := [{ kind := .duty, who := "servidor, aposentado ou pensionista", what := "anuir à forma, prazos e percentuais definidos", refs := [⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 28, "29", "", none⟩, ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 29, "30", "", none⟩], quote := "a forma, os prazos e os" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 31, "32", "II", some 1⟩, rules := [{ kind := .procedure, who := "opção dos arts. 29 e 30", what := "exigir renúncia a cálculo reconhecido por decisão administrativa ou judicial", quote := "a renúncia à forma de cálculo" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 31, "32", "III", some 2⟩, rules := [{ kind := .procedure, who := "opção dos arts. 29 e 30", what := "exigir renúncia a pleitos sobre forma de cálculo exceto erro material", quote := "a renúncia ao direito de pleitear" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 31, "32", "pu", some 3⟩, rules := [{ kind := .power, who := "ente público", what := "reaver administrativamente pagamento em duplicidade mediante desconto direto nos proventos", quote := "fica o ente público autorizado a" }] }] }
@@ -261,7 +261,7 @@ noncomputable def c_lei_13326_2016_36 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 36, "53", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 36, "53", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 36, "53", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 36, "53", "II", some 1⟩, rules := [{ kind := .revocation, who := "autoridade aplicadora", what := "revogar dispositivos especificados da Lei nº 10.768/2003", when := "a partir de 1º de janeiro de 2017", quote := "os arts. 8º, 8º -A," }] }] }
 
 noncomputable def c_lei_13326_2016_37 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 326, "lei-13326-2016", some 37, "54", "", none⟩, lo := 0, hi := 2,
@@ -491,7 +491,7 @@ noncomputable def c_lei_13327_2016_33 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 327, "lei-13327-2016", some 33, "34", "p4", some 9⟩, rules := [{ kind := .procedure, who := "CCHA", what := "deliberar por resolução para atos normativos", quote := "deliberará por meio de resolução quando" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 327, "lei-13327-2016", some 33, "34", "p5", some 10⟩, rules := [{ kind := .duty, who := "AGU, Fazenda e autarquias/fundações", what := "prestar auxílio técnico ao CCHA", refs := [⟨BrLaw.S.lei_13.cat, 327, "lei-13327-2016", some 29, "30", "", none⟩], quote := "prestarão ao CCHA o auxílio técnico" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 327, "lei-13327-2016", some 33, "34", "p6", some 11⟩, rules := [{ kind := .duty, who := "Advocacia-Geral da União", what := "prestar apoio administrativo ao CCHA", quote := "Incumbe à Advocacia-Geral da União" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 327, "lei-13327-2016", some 33, "34", "p7", some 12⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 327, "lei-13327-2016", some 33, "34", "p7", some 12⟩, rules := [{ kind := .duty, who := "instituição financeira oficial", what := "reter imposto sobre a renda devido sobre honorários", refs := [⟨BrLaw.S.lei_13.cat, 327, "lei-13327-2016", some 33, "34", "V", some 4⟩], quote := "retidos pela instituição financeira a que" }] }] }
 
 noncomputable def c_lei_13327_2016_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 327, "lei-13327-2016", some 34, "35", "", none⟩, lo := 0, hi := 2,

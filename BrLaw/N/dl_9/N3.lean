@@ -318,7 +318,9 @@ noncomputable def c_dl_9409_1946_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "", none⟩, rules := [{ kind := .amendment, who := "Presidente da República", what := "alterar o art. 26 das Normas Gerais do Decreto-lei nº 4.655/1942", quote := "Pagarão sêlo por verba, ainda que" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "pu", some 0⟩, rules := [{ kind := .amendment, who := "Presidente da República", what := "alterar normas do Decreto-lei nº 4.655/1942", quote := "O dispôsto nos incisos 1º, 2º" }] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "pu/e", some 1⟩, rules := [{ kind := .amendment, who := "Presidente da República", what := "alterar a Tabela e disposições do Decreto-lei nº 4.655/1942", refs := [⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "", none⟩], quote := "os que desobedecerem às formalidades prescritas" }] },
+      { loc := ⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "pu/e", some 1⟩, rules := [{ kind := .amendment, who := "Presidente da República", what := "alterar a Tabela e disposições do Decreto-lei nº 4.655/1942", refs := [⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "", none⟩], quote := "os que desobedecerem às formalidades prescritas" },
+        { kind := .amendment, who := "legislador", what := "alterar dispositivos da Lei do Selo", refs := [⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "", none⟩], quote := "Fica redigida do seguinte modo a" },
+        { kind := .amendment, who := "legislador", what := "alterar dispositivos adicionais da Tabela da Lei do Selo", refs := [⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "", none⟩], quote := "Fica redigida do modo seguinte a" }] },
       { loc := ⟨BrLaw.S.dl_9.cat, 409, "dl-9409-1946", some 1, "26", "pu/e", some 2⟩, rules := [], read := false }] }
 
 noncomputable def c_dl_9415_1946_0 : Coverage :=

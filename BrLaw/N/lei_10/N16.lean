@@ -252,7 +252,7 @@ noncomputable def c_lei_10406_2002_741 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 741, "736", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 741, "736", "", none⟩, rules := [{ kind := .exemption, who := "transporte gratuito por amizade ou cortesia", what := "não se subordina às normas do contrato de transporte", quote := "Não se subordina às normas do" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 741, "736", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 741, "736", "pu", some 0⟩, rules := [{ kind := .definition, who := "transporte gratuito", what := "não abrange transporte quando transportador aufere vantagens indiretas", quote := "Não se considera gratuito o transporte" }] }] }
 
 noncomputable def c_lei_10406_2002_742 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 742, "737", "", none⟩, lo := 0, hi := 0,
@@ -424,7 +424,7 @@ noncomputable def c_lei_10406_2002_820 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 820, "814", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 820, "814", "", none⟩, rules := [{ kind := .effect, who := "dívida de jogo ou aposta", what := "não obriga pagamento nem autoriza repetição do voluntariamente pago", exc := ["ganha por dolo", "perdente menor ou interdito"], quote := "dívidas de jogo ou de aposta" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 820, "814", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 820, "814", "p1", some 0⟩, rules := [{ kind := .effect, who := "contrato que encubra dívida de jogo", what := "sujeitar-se à mesma nulidade", exc := ["oposta a terceiro de boa-fé"], quote := "Estende-se esta disposição a qualquer" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 820, "814", "p2", some 1⟩, rules := [{ kind := .effect, who := "regras de inexigibilidade de dívida", what := "aplicam-se a jogo não proibido salvo expressamente permitido", quote := "tem aplicação, ainda que se trate" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 820, "814", "p3", some 2⟩, rules := [{ kind := .exemption, who := "prêmio esportivo, intelectual ou artístico", what := "não se subordina à inexigibilidade de jogo", cond := ["interessados submetidos a normas legais e regulamentares"], quote := "Excetuam-se, igualmente, os prêmios oferecidos" }] }] }
 

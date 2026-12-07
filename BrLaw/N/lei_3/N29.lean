@@ -240,9 +240,12 @@ noncomputable def c_lei_3998_1961_8 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/a", some 1⟩, rules := [{ kind := .power, who := "Institutos Centrais", what := "ministrar cursos básicos de ciências, letras e artes", quote := "ministrar cursos básicos, de ciências, letras" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/b", some 2⟩, rules := [{ kind := .power, who := "Institutos Centrais", what := "formar pesquisadores e especialistas", quote := "formar pesquisadores e especialistas" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/c", some 3⟩, rules := [{ kind := .power, who := "Institutos Centrais", what := "ministrar pós-graduação e realizar pesquisas e estudos", quote := "dar cursos de pós-graduação e realizar" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/a", some 1⟩, rules := [{ kind := .power, who := "Institutos Centrais", what := "ministrar cursos básicos de ciências, letras e artes", quote := "ministrar cursos básicos, de ciências, letras" },
+        { kind := .purpose, who := "Institutos Centrais", what := "ministrar cursos básicos de ciências, letras, artes", quote := "ministrar cursos básicos, de ciências" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/b", some 2⟩, rules := [{ kind := .power, who := "Institutos Centrais", what := "formar pesquisadores e especialistas", quote := "formar pesquisadores e especialistas" },
+        { kind := .purpose, who := "Institutos Centrais", what := "formar pesquisadores e especialistas", quote := "formar pesquisadores e especialistas" }] },
+      { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/c", some 3⟩, rules := [{ kind := .power, who := "Institutos Centrais", what := "ministrar pós-graduação e realizar pesquisas e estudos", quote := "dar cursos de pós-graduação e realizar" },
+        { kind := .purpose, who := "Institutos Centrais", what := "ministrar pós-graduação e realizar pesquisas especializadas", quote := "dar cursos de pós-graduação e realizar" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/a", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/b", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_3.cat, 1017, "lei-3998-1961", some 8, "9", "I/c", some 6⟩, rules := [], read := false }] }

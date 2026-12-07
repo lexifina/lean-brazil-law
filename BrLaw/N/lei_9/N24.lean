@@ -191,7 +191,7 @@ noncomputable def c_lei_9503_1997_120 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 120, "103", "", none⟩, rules := [{ kind := .prohibition, who := "condutor ou proprietário", what := "transitar sem atender aos requisitos de segurança", quote := "O veículo só poderá transitar pela" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 120, "103", "p1", some 0⟩, rules := [{ kind := .duty, who := "fabricantes, importadores, montadores e encarroçadores", what := "emitir certificado de segurança para cadastramento no Renavam", quote := "deverão emitir certificado de segurança, indispensável" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 120, "103", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 120, "103", "p2", some 1⟩, rules := [{ kind := .duty, who := "CONTRAN", what := "especificar procedimentos e periodicidade para comprovação de segurança veicular", quote := "deverá especificar os procedimentos e a periodicidade" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 120, "103", "p3", some 2⟩, rules := [{ kind := .power, who := "Conselho Nacional de Trânsito", what := "autorizar experimentalmente circulação de veículos especiais", refs := [⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 120, "103", "", none⟩], quote := "poderá autorizar, em caráter experimental e" }] }] }
 
 noncomputable def c_lei_9503_1997_121 : Coverage :=
@@ -252,7 +252,7 @@ noncomputable def c_lei_9503_1997_128 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 128, "111", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 128, "111", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 128, "111", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 128, "111", "II", some 1⟩, rules := [{ kind := .prohibition, who := "condutor ou proprietário", what := "usar cortinas, persianas fechadas ou similares em veículo em movimento", exc := ["possuam espelhos retrovisores em ambos lados"], scope := "áreas envidraçadas", quote := "o uso de cortinas, persianas fechadas" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 128, "111", "III", some 2⟩, rules := [{ kind := .prohibition, who := "pessoa", what := "apor inscrições películas painéis ou pinturas que comprometam segurança", quote := "aposição de inscrições, películas refletivas" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 128, "111", "pu", some 3⟩, rules := [{ kind := .prohibition, who := "pessoa", what := "usar inscrição publicitária que desvie atenção dos condutores", exc := ["não colocar em risco a segurança"], quote := "É proibido o uso de inscrição" }] }] }
 
@@ -325,7 +325,7 @@ noncomputable def c_lei_9503_1997_139 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 139, "122", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 139, "122", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 139, "122", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 139, "122", "I", some 0⟩, rules := [{ kind := .duty, who := "proprietário", what := "apresentar nota fiscal ou documento equivalente", quote := "nota fiscal fornecida pelo fabricante" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 139, "122", "II", some 1⟩, rules := [{ kind := .duty, who := "proprietário", what := "apresentar documento do Ministério das Relações Exteriores se diplomático", quote := "documento fornecido pelo Ministério das Relações" }] }] }
 
 noncomputable def c_lei_9503_1997_140 : Coverage :=
@@ -350,7 +350,7 @@ noncomputable def c_lei_9503_1997_141 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 141, "124", "", none⟩, lo := 0, hi := 12,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 141, "124", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 141, "124", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 141, "124", "I", some 0⟩, rules := [{ kind := .duty, who := "requerente", what := "apresentar Certificado de Registro de Veículo anterior", quote := "Certificado de Registro de Veículo anterior" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 141, "124", "II", some 1⟩, rules := [{ kind := .duty, who := "requerente de novo CRV", what := "apresentar Certificado de Licenciamento Anual", quote := "Certificado de Licenciamento Anual" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 141, "124", "III", some 2⟩, rules := [{ kind := .duty, who := "requerente de novo CRV", what := "apresentar comprovante de transferência de propriedade quando for o caso", quote := "comprovante de transferência de propriedade, quando" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 141, "124", "IV", some 3⟩, rules := [{ kind := .duty, who := "requerente de novo CRV", what := "apresentar Certificado de Segurança Veicular e emissões quando houver alteração", quote := "Certificado de Segurança Veicular e de" }] },
@@ -398,7 +398,7 @@ noncomputable def c_lei_9503_1997_146 : Coverage :=
 noncomputable def c_lei_9503_1997_147 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 147, "129-A", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 147, "129-A", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 147, "129-A", "", none⟩, rules := [{ kind := .duty, who := "Ministério da Agricultura e Pecuária", what := "efetuar registro de tratores e aparelhos automotores agrícolas", amt := "sem ônus", quote := "será efetuado, sem ônus, pelo" }] }] }
 
 noncomputable def c_lei_9503_1997_148 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 148, "129-B", "", none⟩, lo := 0, hi := 1,
@@ -630,7 +630,7 @@ noncomputable def c_lei_9503_1997_175 : Coverage :=
 noncomputable def c_lei_9503_1997_177 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 177, "152", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 177, "152", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 177, "152", "", none⟩, rules := [{ kind := .procedure, who := "órgão executivo local de trânsito", what := "realizar exame de direção perante comissão de 3 membros", quote := "exame de direção veicular será realizado" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 177, "152", "p1", some 0⟩, rules := [{ kind := .duty, who := "comissão examinadora de direção", what := "contar com membro de categoria igual ou superior", quote := "pelo menos um membro deverá ser" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 177, "152", "p2", some 1⟩, rules := [{ kind := .exemption, who := "militar e policial com curso de formação", what := "exames de trânsito correspondentes aprovados no curso", quote := "serão dispensados, para a concessão do" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 177, "152", "p3", some 2⟩, rules := [{ kind := .procedure, who := "militar e policial interessado na dispensa", what := "instruir requerimento com ofício funcional e atas", quote := "instruirá seu requerimento com ofício do" }] }] }
@@ -673,7 +673,7 @@ noncomputable def c_lei_9503_1997_183 : Coverage :=
 noncomputable def c_lei_9503_1997_184 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 184, "159", "", none⟩, lo := 0, hi := 16,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 184, "159", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 184, "159", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 184, "159", "I", some 0⟩, rules := [{ kind := .permission, who := "candidato ou condutor", what := "escolher emissão da CNH física ou digital", quote := "poderá ser emitida em meio físico" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 184, "159", "II", some 1⟩, rules := [{ kind := .duty, who := "órgão expedidor", what := "incluir fotografia, nome, CPF e requisitos na CNH", quote := "deverá conter fotografia, nome, número de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 503, "lei-9503-1997", some 184, "159", "III", some 2⟩, rules := [{ kind := .effect, who := "Carteira Nacional de Habilitação", what := "tem fé pública e equivale a identidade", scope := "território nacional", quote := "terá fé pública e equivalerá a" }] },

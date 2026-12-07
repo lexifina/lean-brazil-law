@@ -213,7 +213,7 @@ noncomputable def c_dl_2152_1984_1 : Coverage :=
 noncomputable def c_dl_2153_1984_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 306, "dl-2153-1984", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_2.cat, 306, "dl-2153-1984", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 306, "dl-2153-1984", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "Presidente da República", what := "acrescer parágrafos ao art. 3º da Lei 6732/1979", refs := [⟨BrLaw.S.dl_1.cat, 1486, "dl-1746-1979", some 0, "1", "", none⟩], quote := "acrescido dos seguintes parágrafos" }] }] }
 
 noncomputable def c_dl_2153_1984_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 306, "dl-2153-1984", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -485,7 +485,7 @@ noncomputable def c_dl_2164_1984_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 328, "dl-2164-1984", some 6, "7", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 328, "dl-2164-1984", some 6, "7", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 328, "dl-2164-1984", some 6, "7", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_2.cat, 328, "dl-2164-1984", some 6, "7", "I", some 0⟩, rules := [{ kind := .duty, who := "Caixa Econômica Federal", what := "administrar prêmios mensais do Seguro de Crédito", when := "a partir de fevereiro de 1984", quote := "prêmios mensais do Seguro de Crédito" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 328, "dl-2164-1984", some 6, "7", "II", some 1⟩, rules := [{ kind := .power, who := "Caixa Econômica Federal", what := "administrar diretamente contribuições ao FUNDHAB de vendedores", quote := "as contribuições ao FUNDHAB, a partir" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 328, "dl-2164-1984", some 6, "7", "III", some 2⟩, rules := [{ kind := .power, who := "Caixa Econômica Federal", what := "administrar 30% do saldo disponível do seguro de crédito", amt := "30%", quote := "o valor equivalente a 30% (trinta por cento)" }] }] }
 

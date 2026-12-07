@@ -332,7 +332,7 @@ noncomputable def c_dl_9909_1946_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 906, "dl-9909-1946", some 9, "10", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_9.cat, 906, "dl-9909-1946", some 9, "10", "", none⟩, rules := [{ kind := .effect, who := "Professor de Curso Normal", what := "ministrar ensino normal com padrão L", quote := "O ensino normal em escolas normais" }] },
-      { loc := ⟨BrLaw.S.dl_9.cat, 906, "dl-9909-1946", some 9, "10", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_9.cat, 906, "dl-9909-1946", some 9, "10", "pu", some 0⟩, rules := [{ kind := .procedure, who := "cargo de Professor de Curso Normal", what := "preenchimento mediante concurso de provas e títulos", quote := "preenchido mediante concurso de provas e títulos" }] }] }
 
 noncomputable def c_dl_9909_1946_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_9.cat, 906, "dl-9909-1946", some 10, "11", "", none⟩, lo := 0, hi := 3,

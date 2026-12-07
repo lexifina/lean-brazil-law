@@ -270,7 +270,7 @@ noncomputable def c_lei_6999_1982_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 999, "lei-6999-1982", some 1, "2", "", none⟩, rules := [{ kind := .duty, who := "Justiça Eleitoral", what := "requisitar servidor lotado na jurisdição do respectivo Juízo Eleitoral", exc := ["casos especiais a critério do TSE"], scope := "Cartórios Eleitorais", quote := "deverão recair em servidor lotado na" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 999, "lei-6999-1982", some 1, "2", "p1", some 0⟩, rules := [{ kind := .effect, who := "requisições para os Cartórios Eleitorais", what := "ter prazo de 1 ano prorrogável limitado à proporção de eleitores", amt := "1 servidor por 10.000 ou fração > 5.000 eleitores", scope := "Cartórios Eleitorais", quote := "serão feitas pelo prazo de 1 (um) ano" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 999, "lei-6999-1982", some 1, "2", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 999, "lei-6999-1982", some 1, "2", "p2", some 1⟩, rules := [{ kind := .permission, who := "Justiça Eleitoral", what := "requisitar um servidor independentemente da proporção prevista", quote := "admitir-se-á a requisição de 1" }] }] }
 
 noncomputable def c_lei_6999_1982_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 999, "lei-6999-1982", some 2, "3", "", none⟩, lo := 0, hi := 3,

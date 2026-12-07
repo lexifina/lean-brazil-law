@@ -105,7 +105,7 @@ noncomputable def c_dl_8828_1946_3 : Coverage :=
 noncomputable def c_dl_8828_1946_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 819, "dl-8828-1946", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 819, "dl-8828-1946", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 819, "dl-8828-1946", some 4, "5", "", none⟩, rules := [{ kind := .commencement, who := "este Decreto-lei", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_dl_8829_1946_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 820, "dl-8829-1946", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -494,7 +494,8 @@ noncomputable def c_dl_8936_1946_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 927, "dl-8936-1946", some 0, "1", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 927, "dl-8936-1946", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "Código da Propriedade Industrial", what := "substituir tabela de taxas, anuidades e contribuições do art. 212", quote := "Tabela discriminativa das taxas, anuidades e" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 927, "dl-8936-1946", some 0, "1", "a", some 0⟩, rules := [{ kind := .effect, who := "interessados", what := "fixar valores para recurso, certidão, cópia fotostática e vista", quote := "Recurso extraordinário para o Ministro do" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 927, "dl-8936-1946", some 0, "1", "a", some 0⟩, rules := [{ kind := .effect, who := "interessados", what := "fixar valores para recurso, certidão, cópia fotostática e vista", quote := "Recurso extraordinário para o Ministro do" },
+        { kind := .effect, who := "requerente", what := "fixar taxas para recursos, cópias e vistas", amt := "Cr$ 2,00 a Cr$ 200,00", quote := "Recurso extraordinário para o Ministro" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 927, "dl-8936-1946", some 0, "1", "a", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_8.cat, 927, "dl-8936-1946", some 0, "1", "b", some 2⟩, rules := [{ kind := .effect, who := "interessados", what := "fixar taxa para pedido de restauração de patente", amt := "Cr$ 200,00", quote := "Pedido de restauração de patente de" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 927, "dl-8936-1946", some 0, "1", "c", some 3⟩, rules := [{ kind := .penalty, who := "infratores", what := "pagar multa para pagamento de anuidades de patentes restauradas", amt := "Cr$ 100,00", quote := "Multa para o pagamento de anuidades" }] },

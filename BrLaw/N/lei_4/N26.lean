@@ -79,8 +79,8 @@ noncomputable def c_lei_4506_1964_56 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 56, "56", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 56, "56", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 56, "56", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 56, "56", "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 56, "56", "a", some 0⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "escriturar perdas de câmbio em Ativo Pendente", cond := ["mediante compra e venda conforme legislação cambial"], quote := "compra ou venda de moeda ou" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 56, "56", "b", some 1⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "escriturar perdas de câmbio em Ativo Pendente", cond := ["mediante liquidação de empréstimo em moeda estrangeira"], quote := "extinção de dívida pela liquidação" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 56, "56", "pu", some 2⟩, rules := [{ kind := .effect, who := "obrigações contraídas em moeda nacional", what := "sujeitar-se ao regime de escrituração em conta especial", cond := ["indexadas ou sujeitas a correção monetária"], quote := "O disposto neste artigo aplicar-se-á, igualmente" }] }] }
 
 noncomputable def c_lei_4506_1964_57 : Coverage :=
@@ -98,8 +98,8 @@ noncomputable def c_lei_4506_1964_57 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p9", some 8⟩, rules := [{ kind := .definition, who := "bens depreciáveis", what := "abranger bens físicos sujeitos a desgaste ou obsolescência", quote := "Podem ser objeto de depreciação todos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p10", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p10/a", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p10/b", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p10/c", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p10/b", some 11⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "deduzir depreciação de prédios não produtivos", quote := "prédios ou construções não alugados" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p10/c", some 12⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "deduzir depreciação de bens que aumentam valor", quote := "bens que normalmente aumentam de valor" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p11", some 13⟩, rules := [{ kind := .effect, who := "ativo imobilizado", what := "reduzir pelo valor não depreciado de bens imprestáveis", quote := "importará na redução do ativo imobilizado" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p12", some 14⟩, rules := [{ kind := .duty, who := "contribuinte sem especificação do imobilizado", what := "utilizar taxas aplicáveis aos bens de maior vida útil", quote := "será obrigado a utilizar as taxas" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p13", some 15⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "depreciar bens com quota de exaustão registrada", quote := "Não será admitida depreciação dos bens" }] },
@@ -111,9 +111,9 @@ noncomputable def c_lei_4506_1964_58 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "d", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "a", some 0⟩, rules := [{ kind := .permission, who := "contribuinte", what := "amortizar patentes fórmulas direitos autorais licenças autorizações ou concessões", quote := "patentes de invenção, fórmulas e processos" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "c", some 2⟩, rules := [{ kind := .permission, who := "contribuinte", what := "amortizar custo de contratos direitos e fundos de comércio", quote := "custo de aquisição, prorrogação ou modificação" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "d", some 3⟩, rules := [{ kind := .permission, who := "contribuinte", what := "amortizar benfeitorias em bens locados arrendados ou de terceiros", exc := ["houver direito ao recebimento do valor"], quote := "custo das construções ou benfeitorias em" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "p1", some 4⟩, rules := [{ kind := .effect, who := "quota anual de amortização", what := "fixar com base no custo e anos restantes", refs := [⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 57, "57", "p1", some 0⟩], quote := "A quota anual de amortização será" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "p2", some 5⟩, rules := [{ kind := .prohibition, who := "pessoa jurídica", what := "acumular quotas anuais além do custo de aquisição", quote := "não poderá ultrapassar o custo de aquisição" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 58, "58", "p4", some 11⟩, rules := [{ kind := .effect, who := "saldo não amortizado", what := "constituir prejuízo no término do direito ou utilização", cond := ["utilização terminar antes da amortização integral"], quote := "constituirá prejuízo no ano em que" }] },
@@ -222,7 +222,7 @@ noncomputable def c_lei_4506_1964_71 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 71, "71", "a", some 0⟩, rules := [{ kind := .permission, who := "contribuinte", what := "deduzir aluguéis necessários para posse, uso ou fruição do bem", quote := "quando necessárias para que o contribuinte" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 71, "71", "b", some 1⟩, rules := [{ kind := .permission, who := "contribuinte", what := "deduzir aluguel se não for aquisição de bem nem distribuição disfarçada", quote := "se o aluguel não constituir aplicação" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 71, "71", "pu", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 71, "71", "pu/a", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 71, "71", "pu/a", some 3⟩, rules := [{ kind := .prohibition, who := "pessoas naturais", what := "deduzir aluguéis pagos por bens que não produzam rendimentos", quote := "os aluguéis pagos pelas pessoas naturais" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 71, "71", "pu/b", some 4⟩, rules := [{ kind := .prohibition, who := "pessoa jurídica", what := "deduzir aluguéis a sócios excedentes ao valor de mercado", quote := "exceder do preço ou valor do" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 516, "lei-4506-1964", some 71, "71", "pu/c", some 5⟩, rules := [{ kind := .prohibition, who := "contribuinte", what := "deduzir valores pagos para adquirir direitos de uso ou modificação", quote := "as importâncias pagas a terceiros para" }] }] }
 
@@ -386,7 +386,7 @@ noncomputable def c_lei_4510_1964_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 10, "11", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 10, "11", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 10, "11", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 10, "11", "II", some 1⟩, rules := [{ kind := .establishment, who := "Diretoria Executiva da Casa da Moeda", what := "integrar Departamento de Organização e Planejamento", quote := "Departamento de Organização e Planejamento;" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 10, "11", "III", some 2⟩, rules := [{ kind := .establishment, who := "Diretoria Executiva da Casa da Moeda", what := "integrar Departamento de Controle e Estatística", quote := "Departamento de Contrôle e Estatística;" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 10, "11", "IV", some 3⟩, rules := [{ kind := .establishment, who := "Diretoria Executiva da Casa da Moeda", what := "integrar Departamento de Produção", quote := "Departamento de Produção;" }] },
@@ -439,7 +439,7 @@ noncomputable def c_lei_4510_1964_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 18, "19", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 18, "19", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 18, "19", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 18, "19", "a", some 0⟩, rules := [{ kind := .effect, who := "Casa da Moeda", what := "ter como receita dotações orçamentárias ou créditos autorizados", quote := "as dotações orçamentárias ou os créditos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 18, "19", "b", some 1⟩, rules := [{ kind := .effect, who := "Casa da Moeda", what := "produto de operações de crédito constitui receita", quote := "o produto de operações de crédito" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 18, "19", "c", some 2⟩, rules := [{ kind := .effect, who := "Casa da Moeda", what := "juros de seus depósitos bancários constituem receita", quote := "os juros de seus depósitos bancários" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 18, "19", "d", some 3⟩, rules := [{ kind := .effect, who := "Casa da Moeda", what := "taxas ou rendas provenientes de serviços ou exploração constituem receita", quote := "as taxas ou rendas provenientes de seus serviços" }] },
@@ -485,7 +485,8 @@ noncomputable def c_lei_4510_1964_25 : Coverage :=
 noncomputable def c_lei_4510_1964_26 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 26, "27", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 26, "27", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 26, "27", "", none⟩, rules := [{ kind := .effect, who := "servidores da Casa da Moeda ou em exercício", what := "submeter-se ao § 3º do art. 7º da Lei 4.341/1964", refs := [⟨BrLaw.S.lei_4.cat, 348, "lei-4341-1964", some 6, "7", "p3", some 2⟩], quote := "Aplica-se aos servidores da Casa da Moeda" },
+        { kind := .power, who := "Conselho Deliberativo", what := "fixar as respectivas gratificações", refs := [⟨BrLaw.S.lei_4.cat, 348, "lei-4341-1964", some 6, "7", "p3", some 2⟩], quote := "competindo ao Conselho Deliberativo fixar as" }] }] }
 
 noncomputable def c_lei_4510_1964_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 520, "lei-4510-1964", some 27, "28", "", none⟩, lo := 0, hi := 0,

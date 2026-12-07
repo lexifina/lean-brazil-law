@@ -811,8 +811,8 @@ noncomputable def c_lei_12794_2013_14 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 794, "lei-12794-2013", some 14, "15", "p5", some 6⟩, rules := [{ kind := .definition, who := "exportação", what := "venda direta ao exterior ou à comercial exportadora para exportação", quote := "considera-se exportação a venda direta" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 794, "lei-12794-2013", some 14, "15", "p6", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 794, "lei-12794-2013", some 14, "15", "p6/I", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 794, "lei-12794-2013", some 14, "15", "p6/II", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 794, "lei-12794-2013", some 14, "15", "p6/III", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 794, "lei-12794-2013", some 14, "15", "p6/II", some 9⟩, rules := [{ kind := .exemption, who := "operações de mera revenda", what := "inaplicabilidade do crédito presumido", quote := "operações que consistam em mera revenda" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 794, "lei-12794-2013", some 14, "15", "p6/III", some 10⟩, rules := [{ kind := .exemption, who := "bens importados", what := "inaplicabilidade do crédito presumido", quote := "bens que tenham sido importados" }] }] }
 
 noncomputable def c_lei_12794_2013_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 794, "lei-12794-2013", some 15, "16", "", none⟩, lo := 0, hi := 6,

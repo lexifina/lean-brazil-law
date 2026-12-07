@@ -33,7 +33,7 @@ noncomputable def c_lei_9051_1995_4 : Coverage :=
 noncomputable def c_lei_9052_1995_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 52, "lei-9052-1995", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 52, "lei-9052-1995", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 52, "lei-9052-1995", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "promover reversão de terreno ao Estado de Goiás", quote := "É o Poder Executivo autorizado a promover" }] }] }
 
 noncomputable def c_lei_9052_1995_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 52, "lei-9052-1995", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -130,7 +130,7 @@ noncomputable def c_lei_9055_1995_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 55, "lei-9055-1995", some 10, "11", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 55, "lei-9055-1995", some 10, "11", "", none⟩, rules := [{ kind := .duty, who := "órgãos fiscalizadores", what := "encaminhar infrações comprovadas ao Ministério Público Federal em até 72 horas", quote := "serão encaminhadas pelos órgãos fiscalizadores, após" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 55, "lei-9055-1995", some 10, "11", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 55, "lei-9055-1995", some 10, "11", "pu", some 0⟩, rules := [{ kind := .right, who := "qualquer pessoa", what := "fazer denúncias de infrações aos órgãos competentes", quote := "Qualquer pessoa é apta para fazer" }] }] }
 
 noncomputable def c_lei_9055_1995_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 55, "lei-9055-1995", some 12, "13", "", none⟩, lo := 0, hi := 0,
@@ -215,7 +215,7 @@ noncomputable def c_lei_9061_1995_2 : Coverage :=
 noncomputable def c_lei_9063_1995_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 63, "lei-9063-1995", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 63, "lei-9063-1995", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 63, "lei-9063-1995", some 1, "2", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "alterar art. 30 da Lei 8212/1991", refs := [⟨BrLaw.S.lei_8.cat, 212, "lei-8212-1991", some 29, "30", "", none⟩], quote := "O art. 30 da Lei nº" }] }] }
 
 noncomputable def c_lei_9063_1995_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 63, "lei-9063-1995", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -276,7 +276,8 @@ noncomputable def c_lei_9064_1995_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 64, "lei-9064-1995", some 5, "6", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 64, "lei-9064-1995", some 5, "6", "", none⟩, rules := [{ kind := .prohibition, who := "PJ contribuinte", what := "deduzir incentivos em mais de cinco por cento", amt := "<= 5%", refs := [⟨BrLaw.S.lei_8.cat, 313, "lei-8313-1991", some 25, "26", "p2", some 3⟩, ⟨BrLaw.S.lei_8.cat, 685, "lei-8685-1993", some 0, "1", "p2", some 1⟩, ⟨BrLaw.S.lei_8.cat, 541, "lei-8541-1992", some 9, "10", "p2", some 3⟩], quote := "não poderá reduzir o imposto devido pela pessoa" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 64, "lei-9064-1995", some 5, "6", "pu", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "fixar anualmente valor absoluto do limite global", quote := "O valor absoluto do limite global dos incentivos" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 64, "lei-9064-1995", some 5, "6", "pu", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "fixar anualmente valor absoluto do limite global", quote := "O valor absoluto do limite global dos incentivos" },
+        { kind := .power, who := "Poder Executivo", what := "fixar anualmente limite global absoluto dos incentivos", quote := "será fixado, anualmente, pelo Poder" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 64, "lei-9064-1995", some 5, "6", "pu", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_9.cat, 64, "lei-9064-1995", some 5, "6", "pu", some 2⟩, rules := [], read := false }] }
 
@@ -438,7 +439,7 @@ noncomputable def c_lei_9066_1995_4 : Coverage :=
 noncomputable def c_lei_9066_1995_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 66, "lei-9066-1995", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 66, "lei-9066-1995", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 66, "lei-9066-1995", some 5, "6", "", none⟩, rules := [{ kind := .commencement, who := "lei", what := "entra em vigor na data da publicação", quote := "entra em vigor na data da sua" }] }] }
 
 noncomputable def c_lei_9066_1995_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 66, "lei-9066-1995", some 6, "7", "", none⟩, lo := 0, hi := 0,
@@ -657,7 +658,7 @@ noncomputable def c_lei_9069_1995_20 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "V", some 4⟩, rules := [{ kind := .procedure, who := "conversão para REAL", what := "converter o valor corrigido pela paridade fixada para aquela data", quote := "convertendo-se em REAL o valor corrigido na" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "p1", some 5⟩, rules := [{ kind := .effect, who := "cálculo da média", what := "basear-se em preços unitários se quantidade de bens/serviços for variável", quote := "cálculo da média a que se refere este" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "p2", some 6⟩, rules := [{ kind := .effect, who := "conversão de obrigação em prazo menor", what := "considerar apenas os valores referentes aos meses a partir da contratação", refs := [⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "", none⟩], quote := "conversão será feita, na forma do caput" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "p3", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "p3", some 7⟩, rules := [{ kind := .procedure, who := "partes", what := "aplica conversão considerando aluguéis dos primeiros seis meses", cond := ["reajuste superior a seis meses"], refs := [⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "", none⟩], quote := "tomando em conta apenas os aluguéis" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "p4", some 8⟩, rules := [{ kind := .right, who := "partes de locação residencial", what := "rever o contrato por negociação ou judicialmente por desequilíbrio", when := "a partir de 1º de janeiro de 1995", quote := "contratos de locação residencial, inclusive os convertidos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 69, "lei-9069-1995", some 20, "21", "p5", some 9⟩, rules := [{ kind := .effect, who := "novo valor do aluguel residencial revisto", what := "vigorar pelo prazo mínimo de um ano", quote := "novo valor do aluguel residencial vigorará pelo" }] }] }
 

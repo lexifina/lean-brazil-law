@@ -388,7 +388,7 @@ noncomputable def c_lei_6729_1979_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 5, "6", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 5, "6", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 5, "6", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 5, "6", "I", some 0⟩, rules := [{ kind := .other, who := "concedente", what := "mercado apresentar condições justificadoras ajustadas", quote := "se o mercado de veículos automotores" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 5, "6", "II", some 1⟩, rules := [{ kind := .right, who := "concedente", what := "contratar nova concessão", cond := ["necessidade de prover vaga extinta"], quote := "necessidade de prover vaga de concessão" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 5, "6", "p1", some 2⟩, rules := [{ kind := .right, who := "concessionário instalado na área", what := "concorrer em igualdade de condições para nova concessão", refs := [⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 5, "6", "I", some 0⟩], quote := "concorrerá com os demais interessados, em" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 5, "6", "p2", some 3⟩, rules := [{ kind := .prohibition, who := "concedente", what := "estabelecer nova contratação em condições que prejudiquem concessionários", quote := "não se poderá estabelecer em condições" }] }] }
@@ -456,8 +456,10 @@ noncomputable def c_lei_6729_1979_14 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "I/a", some 1⟩, rules := [{ kind := .permission, who := "concedente", what := "vender diretamente veículos à Administração Pública ou Corpo Diplomático", quote := "à Administração Pública, direta ou indireta" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "I/b", some 2⟩, rules := [{ kind := .permission, who := "concedente", what := "efetuar venda direta a compradores especiais ajustados", quote := "a outros compradores especiais, nos limites" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "I/a", some 1⟩, rules := [{ kind := .permission, who := "concedente", what := "vender diretamente veículos à Administração Pública ou Corpo Diplomático", quote := "à Administração Pública, direta ou indireta" },
+        { kind := .permission, who := "concedente", what := "vender diretamente à Administração Pública ou Corpo Diplomático", quote := "à Administração Pública, direta ou indireta" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "I/b", some 2⟩, rules := [{ kind := .permission, who := "concedente", what := "efetuar venda direta a compradores especiais ajustados", quote := "a outros compradores especiais, nos limites" },
+        { kind := .permission, who := "concedente", what := "vender diretamente a outros compradores especiais ajustados", quote := "a outros compradores especiais, nos limites" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "I/a", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "I/b", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 14, "15", "I/c", some 5⟩, rules := [], read := false },
@@ -469,7 +471,7 @@ noncomputable def c_lei_6729_1979_15 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 15, "16", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 15, "16", "I", some 0⟩, rules := [{ kind := .prohibition, who := "concedente", what := "vincular concessionário a subordinação ou interferir em sua gestão", quote := "prática de atos pelos quais o" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 15, "16", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 15, "16", "II", some 1⟩, rules := [{ kind := .prohibition, who := "concedente e concessionário", what := "abster-se de exigir obrigação não escrita ou garantias desproporcionais", quote := "exigência entre concedente e concessionário" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 729, "lei-6729-1979", some 15, "16", "III", some 2⟩, rules := [{ kind := .prohibition, who := "concedente e concessionário", what := "diferenciar tratamento quanto a encargos financeiros e prazos equiparáveis", quote := "diferenciação de tratamento entre concedente e" }] }] }
 
 noncomputable def c_lei_6729_1979_16 : Coverage :=

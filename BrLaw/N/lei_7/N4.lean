@@ -186,8 +186,8 @@ noncomputable def c_lei_7106_1983_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 106, "lei-7106-1983", some 4, "5", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 106, "lei-7106-1983", some 4, "5", "", none⟩, rules := [{ kind := .duty, who := "Governador do Distrito Federal e Secretários", what := "responder por crimes conexos até 2 anos pós-cargo", when := "até 2 anos após deixarem cargo", quote := "responderão, até 2 (dois) anos" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 106, "lei-7106-1983", some 4, "5", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 106, "lei-7106-1983", some 4, "5", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 106, "lei-7106-1983", some 4, "5", "p1", some 0⟩, rules := [{ kind := .effect, who := "dirigentes do complexo administrativo do DF", what := "sujeição ao regime do caput", quote := "Aplica-se o disposto neste artigo aos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 106, "lei-7106-1983", some 4, "5", "p2", some 1⟩, rules := [{ kind := .procedure, who := "órgão competente", what := "denúncia, acusação e julgamento por processo administrativo", quote := "a denúncia, a acusação e o julgamento" }] }] }
 
 noncomputable def c_lei_7106_1983_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 106, "lei-7106-1983", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -516,7 +516,7 @@ noncomputable def c_lei_7119_1983_6 : Coverage :=
 noncomputable def c_lei_7119_1983_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 119, "lei-7119-1983", some 7, "8", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 119, "lei-7119-1983", some 7, "8", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 119, "lei-7119-1983", some 7, "8", "", none⟩, rules := [{ kind := .prohibition, who := "Tribunais Regionais do Trabalho", what := "não ultrapassar o nível dos DAS atribuídos no TST aos cargos correspondentes", scope := "Tribunais Regionais do Trabalho", quote := "em comissão poderão ultrapassar o nível" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 119, "lei-7119-1983", some 7, "8", "p1", some 0⟩, rules := [{ kind := .prohibition, who := "JCJ", what := "Chefe de Secretaria ter padrão superior DAS-101.3", quote := "não poderá ser superior ao padrão" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 119, "lei-7119-1983", some 7, "8", "p2", some 1⟩, rules := [{ kind := .right, who := "ocupantes atuais de cargos em comissão", what := "preservar situação pessoal até eventual dispensa", quote := "terão preservada sua situação pessoal" }] }] }
 

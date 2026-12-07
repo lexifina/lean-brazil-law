@@ -601,7 +601,7 @@ noncomputable def c_lei_8112_1990_157 : Coverage :=
 noncomputable def c_lei_8112_1990_158 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 158, "147", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 158, "147", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 158, "147", "", none⟩, rules := [{ kind := .power, who := "autoridade instauradora do processo disciplinar", what := "Determinar afastamento preventivo do servidor sem prejuízo remuneratório", amt := "até 60 dias", quote := "poderá determinar o seu afastamento" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 158, "147", "pu", some 0⟩, rules := [{ kind := .power, who := "autoridade instauradora", what := "prorrogar afastamento preventivo por igual prazo", when := "prorrogado por igual prazo", quote := "afastamento poderá ser prorrogado por igual" }] }] }
 
 noncomputable def c_lei_8112_1990_159 : Coverage :=
@@ -716,7 +716,7 @@ noncomputable def c_lei_8112_1990_175 : Coverage :=
 noncomputable def c_lei_8112_1990_176 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 176, "165", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 176, "165", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 176, "165", "", none⟩, rules := [{ kind := .duty, who := "comissão disciplinar", what := "Elaborar relatório minucioso resumindo autos e provas", when := "apreciada a defesa", quote := "a comissão elaborará relatório minucioso" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 176, "165", "p1", some 0⟩, rules := [{ kind := .duty, who := "comissão disciplinar", what := "concluir relatório quanto à inocência ou à responsabilidade", quote := "relatório será sempre conclusivo quanto à inocência" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 176, "165", "p2", some 1⟩, rules := [{ kind := .duty, who := "comissão disciplinar", what := "indicar norma transgredida e circunstâncias agravantes ou atenuantes", cond := ["reconhecida a responsabilidade do servidor"], quote := "indicará o dispositivo legal ou regulamentar" }] }] }
 
@@ -768,7 +768,7 @@ noncomputable def c_lei_8112_1990_184 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 184, "173", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 184, "173", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 184, "173", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 184, "173", "II", some 1⟩, rules := [{ kind := .right, who := "membros da comissão e secretário", what := "Receber transporte e diárias quando deslocados em missão", quote := "aos membros da comissão e" }] }] }
 
 noncomputable def c_lei_8112_1990_185 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 185, "174", "", none⟩, lo := 0, hi := 2,

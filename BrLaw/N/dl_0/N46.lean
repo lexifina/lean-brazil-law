@@ -574,7 +574,7 @@ noncomputable def c_dl_852_1938_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1684, "dl-852-1938", some 10, "11", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1684, "dl-852-1938", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1684, "dl-852-1938", some 10, "11", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1684, "dl-852-1938", some 10, "11", "a", some 0⟩, rules := [{ kind := .definition, who := "aproveitamentos existentes", what := "aproveitamentos manifestados ao Governo Federal protocolados na repartição técnica competente", scope := "art. 143, § 4º da Constituição de 1937", quote := "os que foram manifestados ao Governo Federal" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1684, "dl-852-1938", some 10, "11", "b", some 1⟩, rules := [{ kind := .definition, who := "aproveitamentos existentes", what := "aproveitamentos realizados por força do decreto 24643 de 1934", quote := "os que foram realizados por força" }] }] }
 
 noncomputable def c_dl_852_1938_11 : Coverage :=

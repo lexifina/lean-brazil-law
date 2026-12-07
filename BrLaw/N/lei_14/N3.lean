@@ -209,7 +209,7 @@ noncomputable def c_lei_14063_2020_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .definition, who := "assinatura eletrônica simples", what := "assinatura que anexa ou associa dados do signatário", quote := "a que anexa ou associa dados" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "II", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "II/a", some 4⟩, rules := [{ kind := .definition, who := "assinatura eletrônica avançada", what := "assinatura associada ao signatário de maneira unívoca", quote := "está associada ao signatário de" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "II/b", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "II/b", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "II/c", some 6⟩, rules := [{ kind := .definition, who := "assinatura eletrônica avançada", what := "assinatura cujas modificações posteriores são detectáveis", quote := "qualquer modificação posterior é detectável" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "III", some 7⟩, rules := [{ kind := .definition, who := "assinatura eletrônica qualificada", what := "assinatura que utiliza certificado digital da ICP-Brasil", refs := [⟨BrLaw.S.mp_2.cat, 499, "mp-2200-2-2001", some 9, "10", "p1", some 0⟩], quote := "a que utiliza certificado digital, nos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "p1", some 8⟩, rules := [{ kind := .definition, who := "tipos de assinatura eletrônica", what := "caracterizar níveis de confiança sobre a manifestação de vontade", refs := [⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "I", some 0⟩, ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "II", some 3⟩, ⟨BrLaw.S.lei_14.cat, 63, "lei-14063-2020", some 3, "4", "III", some 7⟩], quote := "caracterizam o nível de confiança sobre" }] },
@@ -330,9 +330,9 @@ noncomputable def c_lei_14065_2020_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "I/b", some 2⟩, rules := [{ kind := .permission, who := "administração pública", what := "dispensar licitação para outros serviços e compras", cond := ["não se refiram a parcelas de mesmo serviço", "possam ser realizados de uma só vez"], amt := "até R$ 50.000,00", quote := "para outros serviços e compras, desde que" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "II", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "II/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "II/a", some 4⟩, rules := [{ kind := .permission, who := "administração pública", what := "promover pagamento antecipado nas licitações e contratos", cond := ["condição indispensável para obter bem ou serviço"], quote := "represente condição indispensável para obter" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "II/b", some 5⟩, rules := [{ kind := .permission, who := "administração pública dos entes federativos", what := "promover pagamento antecipado nas licitações e contratos", cond := ["propicie significativa economia de recursos"], exc := ["p3"], quote := "propicie significativa economia de recursos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "III", some 6⟩, rules := [{ kind := .permission, who := "administração pública dos entes federativos", what := "aplicar RDC para obras compras alienações e locações", quote := "aplicar o Regime Diferenciado de Contratações" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 65, "lei-14065-2020", some 0, "1", "p1", some 7⟩, rules := [] },
@@ -486,8 +486,8 @@ noncomputable def c_lei_14071_2020_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 71, "lei-14071-2020", some 1, "25", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 71, "lei-14071-2020", some 1, "25", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 71, "lei-14071-2020", some 1, "25", "p2", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 71, "lei-14071-2020", some 1, "25", "pu", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 71, "lei-14071-2020", some 1, "25", "p2", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 71, "lei-14071-2020", some 1, "25", "pu", some 1⟩, rules := [] }] }
 
 noncomputable def c_lei_14071_2020_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 71, "lei-14071-2020", some 2, "2", "", none⟩, lo := 0, hi := 0,
@@ -769,7 +769,7 @@ noncomputable def c_lei_14109_2020_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 109, "lei-14109-2020", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 109, "lei-14109-2020", some 2, "3", "", none⟩, rules := [{ kind := .amendment, who := "destinatário da norma", what := "altera a Lei 9998 de 2000", quote := "passa a vigorar com as seguintes" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 109, "lei-14109-2020", some 2, "3", "p9", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 109, "lei-14109-2020", some 2, "3", "p9", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_14109_2020_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 109, "lei-14109-2020", some 3, "6-A", "", none⟩, lo := 0, hi := 5,

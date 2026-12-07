@@ -294,7 +294,7 @@ noncomputable def c_dl_82_1966_183 : Coverage :=
 noncomputable def c_dl_82_1966_184 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 184, "184", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 184, "184", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 184, "184", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 184, "184", "I", some 0⟩, rules := [{ kind := .effect, who := "Fisco", what := "ter direito de constituir crédito extinto em 5 anos do exercício seguinte", when := "5 anos do primeiro dia do exercício seguinte", quote := "primeiro dia do exercício seguinte àquele" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 184, "184", "II", some 1⟩, rules := [{ kind := .effect, who := "Fisco", what := "ter direito extinto em 5 anos da decisão que anulou lançamento", when := "5 anos da decisão definitiva", quote := "data em que se tornar definitiva" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 161, "dl-82-1966", some 184, "184", "pu", some 2⟩, rules := [{ kind := .effect, who := "Fisco", what := "ter decadência consumada em 5 anos contados da notificação preparatória", when := "5 anos da notificação", quote := "extingue-se definitivamente com o decurso" }] }] }
@@ -627,7 +627,7 @@ noncomputable def c_dl_92_1966_1 : Coverage :=
 noncomputable def c_dl_93_1937_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 182, "dl-93-1937", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 182, "dl-93-1937", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 182, "dl-93-1937", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Instituto Cairú", what := "transformar em Instituto Nacional do Livro", quote := "fica transformado em Instituto Nacional" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 182, "dl-93-1937", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "Instituto Nacional do Livro", what := "sede de trabalhos fixada no edifício da Biblioteca Nacional", quote := "terá a sede da seus" }] }] }
 
 noncomputable def c_dl_93_1937_1 : Coverage :=

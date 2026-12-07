@@ -287,9 +287,9 @@ noncomputable def c_dl_2297_1986_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 0, "1", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 0, "1", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "financiamento do imóvel", what := "concedido anteriormente a 28 de fevereiro de 1986", quote := "o financiamento tenha sido concedido anteriormente" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "transferência de mutuário", what := "inexistência entre 28 de fevereiro de 1986 e publicação", quote := "não tenha havido transferência de mutuário" }] },
+      { loc := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 0, "1", "III", some 2⟩, rules := [{ kind := .effect, who := "contribuinte", what := "não ter se beneficiado de recursos do FCVS", quote := "contribuinte não tenha se beneficiado, na liquidação" }] }] }
 
 noncomputable def c_dl_2297_1986_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 594, "dl-2297-1986", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -318,7 +318,7 @@ noncomputable def c_dl_2298_1986_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_2.cat, 596, "dl-2298-1986", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_2.cat, 596, "dl-2298-1986", some 1, "2", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_2.cat, 596, "dl-2298-1986", some 1, "2", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_2.cat, 596, "dl-2298-1986", some 1, "2", "I/a", some 1⟩, rules := [{ kind := .purpose, who := "CVM", what := "proteger contra emissões e negociações irregulares", quote := "emissões e negociações irregulares" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 596, "dl-2298-1986", some 1, "2", "I/b", some 2⟩, rules := [{ kind := .purpose, who := "CVM", what := "proteger investidores contra atos ilegais", quote := "atos ilegais de administradores e acionistas" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 596, "dl-2298-1986", some 1, "2", "III", some 3⟩, rules := [{ kind := .purpose, who := "CVM", what := "assegurar acesso do público investidor a informações", quote := "assegurar o acesso dos acionistas" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 596, "dl-2298-1986", some 1, "2", "IV", some 4⟩, rules := [{ kind := .purpose, who := "CVM", what := "assegurar práticas equitativas e coibir manipulação", quote := "assegurar a observância de práticas comerciais eqüitativas" }] }] }
@@ -472,7 +472,7 @@ noncomputable def c_dl_2303_1986_17 : Coverage :=
 noncomputable def c_dl_2303_1986_18 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 606, "dl-2303-1986", some 18, "19", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_2.cat, 606, "dl-2303-1986", some 18, "19", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 606, "dl-2303-1986", some 18, "19", "", none⟩, rules := [{ kind := .effect, who := "contribuinte", what := "incide imposto de renda sobre acréscimo patrimonial do artigo anterior", amt := "3%", quote := "sujeito à incidência do imposto" }] }] }
 
 noncomputable def c_dl_2303_1986_19 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 606, "dl-2303-1986", some 19, "20", "", none⟩, lo := 0, hi := 3,
@@ -587,7 +587,7 @@ noncomputable def c_dl_2305_1986_0 : Coverage :=
 noncomputable def c_dl_2305_1986_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 610, "dl-2305-1986", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_2.cat, 610, "dl-2305-1986", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_2.cat, 610, "dl-2305-1986", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "contribuinte", what := "fixa alíquota do IPI incidente sobre veículos do artigo 1º", amt := "25%", refs := [⟨BrLaw.S.dl_2.cat, 610, "dl-2305-1986", some 0, "1", "", none⟩], quote := "fixada em 25% (vinte e" }] }] }
 
 noncomputable def c_dl_2305_1986_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 610, "dl-2305-1986", some 2, "3", "", none⟩, lo := 0, hi := 0,

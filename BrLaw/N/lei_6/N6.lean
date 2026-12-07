@@ -249,7 +249,7 @@ noncomputable def c_lei_6046_1974_6 : Coverage :=
 noncomputable def c_lei_6046_1974_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 46, "lei-6046-1974", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 46, "lei-6046-1974", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 46, "lei-6046-1974", some 7, "8", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data da publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_6047_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 47, "lei-6047-1974", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -295,7 +295,7 @@ noncomputable def c_lei_6048_1974_2 : Coverage :=
 noncomputable def c_lei_6048_1974_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 48, "lei-6048-1974", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 48, "lei-6048-1974", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 48, "lei-6048-1974", some 3, "4", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data da publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_6049_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 49, "lei-6049-1974", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -310,7 +310,7 @@ noncomputable def c_lei_6049_1974_1 : Coverage :=
 noncomputable def c_lei_6049_1974_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 49, "lei-6049-1974", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 49, "lei-6049-1974", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 49, "lei-6049-1974", some 2, "3", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data da publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_6050_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 50, "lei-6050-1974", some 0, "1", "", none⟩, lo := 0, hi := 1,
@@ -336,7 +336,7 @@ noncomputable def c_lei_6051_1974_0 : Coverage :=
 noncomputable def c_lei_6051_1974_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 51, "lei-6051-1974", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 51, "lei-6051-1974", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 51, "lei-6051-1974", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data da publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_6052_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 52, "lei-6052-1974", some 0, "1", "", none⟩, lo := 0, hi := 1,
@@ -385,7 +385,7 @@ noncomputable def c_lei_6052_1974_7 : Coverage :=
 noncomputable def c_lei_6052_1974_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 52, "lei-6052-1974", some 8, "9", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 52, "lei-6052-1974", some 8, "9", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 52, "lei-6052-1974", some 8, "9", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data da publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_6053_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 53, "lei-6053-1974", some 0, "1", "", none⟩, lo := 0, hi := 1,
@@ -434,7 +434,7 @@ noncomputable def c_lei_6053_1974_7 : Coverage :=
 noncomputable def c_lei_6053_1974_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 53, "lei-6053-1974", some 8, "9", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 53, "lei-6053-1974", some 8, "9", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 53, "lei-6053-1974", some 8, "9", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data da publicação", quote := "entrará em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_6056_1974_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 56, "lei-6056-1974", some 0, "1", "", none⟩, lo := 0, hi := 1,

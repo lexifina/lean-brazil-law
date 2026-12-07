@@ -41,9 +41,9 @@ noncomputable def c_dl_1033_1969_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 0, "1", "", none⟩, rules := [{ kind := .duty, who := "SESC e SESI", what := "aplicar receitas compulsórias no desenvolvimento do PEBE", quote := "aplicarão as parcelas de suas receitas" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 0, "1", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 0, "1", "p1", some 0⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "liberar depósitos em contas bloqueadas ao PEBE", quote := "fica autorizado a liberar em favor" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 0, "1", "p2", some 1⟩, rules := [{ kind := .duty, who := "SESC e SESI", what := "transferir receitas vinculadas ao PEBE mediante convênios específicos", amt := "até 60 dias", refs := [⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 22, "21", "", none⟩], quote := "transferirão as receitas existentes à conta" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 0, "1", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 0, "1", "p3", some 2⟩, rules := [{ kind := .exemption, who := "Banco Nacional da Habitação", what := "isento de juros e correção monetária sobre importâncias depositadas", refs := [⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 0, "1", "p1", some 0⟩], quote := "fica isento do pagamento de juros" }] }] }
 
 noncomputable def c_dl_1033_1969_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 65, "dl-1033-1969", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -298,7 +298,7 @@ noncomputable def c_dl_1039_1969_0 : Coverage :=
 noncomputable def c_dl_1039_1969_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 77, "dl-1039-1969", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 77, "dl-1039-1969", some 1, "2", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 77, "dl-1039-1969", some 1, "2", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "promover transformação de sociedades subsidiárias em sociedades de economia mista", quote := "Fica o Poder Executivo autorizado a" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 77, "dl-1039-1969", some 1, "2", "pu", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "fundir subsidiárias em única sociedade mista", quote := "poderão ser fundidas em uma única" }] }] }
 
 noncomputable def c_dl_1039_1969_2 : Coverage :=

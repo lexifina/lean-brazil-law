@@ -100,7 +100,8 @@ noncomputable def c_dl_3810_1941_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "I/a", some 1⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir os quadros de mecânicos e de infantaria de guarda", quote := "Quadro de mecânicos de avião" }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "I/a", some 1⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir os quadros de mecânicos e de infantaria de guarda", quote := "Quadro de mecânicos de avião" },
+        { kind := .definition, who := "Q.ME.AV.", what := "integra o C.P.S.Aer. no Ramo de Aeronáutica", quote := "Quadro de mecânicos de avião - Q.ME.AV." }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "I/b", some 2⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir o Quadro de mecânicos de rádio", quote := "Quadro de mecânicos de rádio" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "I/c", some 3⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir o Quadro de mecânicos de armamento", quote := "Quadro de mecânicos de armamento" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "I/d", some 4⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir o Quadro de Fotógrafos", quote := "Quadro de Fotógrafos - Q.FT." }] },
@@ -108,7 +109,8 @@ noncomputable def c_dl_3810_1941_2 : Coverage :=
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "I/f", some 6⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir o Quadro de Manobra", quote := "Quadro de Manobra - Q.MR." }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "I/a", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "II", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "II/a", some 9⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir quadros de enfermeiros e de taifeiros", quote := "Quadro de Enfermeiros - Q.EF." }] },
+      { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "II/a", some 9⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir quadros de enfermeiros e de taifeiros", quote := "Quadro de Enfermeiros - Q.EF." },
+        { kind := .definition, who := "Q.EF.", what := "integra o C.P.S.Aer. no Ramo dos Serviços", quote := "Quadro de Enfermeiros - Q.EF." }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "II/b", some 10⟩, rules := [{ kind := .establishment, who := "Ministério da Aeronáutica", what := "instituir o Quadro de Escreventes Almoxarifes", quote := "Quadro de Escreventes Almoxarifes" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 810, "dl-3810-1941", some 2, "3", "II/a", some 11⟩, rules := [], read := false }] }
 
@@ -276,7 +278,7 @@ noncomputable def c_dl_3855_1941_2 : Coverage :=
       { loc := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 2, "3", "c", some 3⟩, rules := [{ kind := .definition, who := "não fornecedores", what := "interessados, acionistas, sócios ou proprietários de usinas ou destilarias", exc := ["p1", "p2"], refs := [⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 0, "1", "", none⟩], quote := "as pessoas que, embora satisfazendo as" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 2, "3", "d", some 4⟩, rules := [{ kind := .definition, who := "não fornecedores", what := "parentes até o segundo grau dos possuidores ou proprietários de usinas", exc := ["p1", "p2"], quote := "os parentes até o 2º grau" }] },
       { loc := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 2, "3", "p1", some 5⟩, rules := [{ kind := .exemption, who := "acionistas, sócios ou parentes com lavoura própria", what := "afastar impedimento se reconhecida qualidade de fornecedor antes de 1941", quote := "O impedimento a que aludem as" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 2, "3", "p2", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 2, "3", "p2", some 6⟩, rules := [{ kind := .exemption, who := "fornecimentos", what := "afasta alíneas c e d para fornecimento dentro da cota da usina", quote := "Os dispositivos das letras c e" }] }] }
 
 noncomputable def c_dl_3855_1941_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -311,7 +313,7 @@ noncomputable def c_dl_3855_1941_12 : Coverage :=
 noncomputable def c_dl_3855_1941_13 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 13, "14", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 13, "14", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 13, "14", "", none⟩, rules := [{ kind := .permission, who := "lavradores não constantes nos mapas", what := "reclamar quota de fornecimento ao Instituto", cond := ["não hajam figurado nos mapas do art. 12"], when := "em 120 dias da publicação", refs := [⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 11, "12", "", none⟩], quote := "poderão reclamar ao Instituto, dentro do" }] }] }
 
 noncomputable def c_dl_3855_1941_14 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 855, "dl-3855-1941", some 14, "15", "", none⟩, lo := 0, hi := 3,

@@ -84,7 +84,8 @@ noncomputable def c_lei_11196_2005_68 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 68, "56", "I", some 0⟩, rules := [{ kind := .effect, who := "produtor ou importador de nafta petroquímica", what := "alíquotas de 0,18% e 0,82%", when := "anos de 2013, 2014 e 2015", amt := "0,18%, 0,82%", quote := "0,18% (dezoito centésimos por cento)" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 68, "56", "II", some 1⟩, rules := [{ kind := .effect, who := "produtor ou importador de nafta petroquímica", what := "alíquotas de 0,54% e 2,46%", when := "ano de 2016", amt := "0,54%, 2,46%", quote := "0,54% (cinquenta e quatro centésimos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 68, "56", "III", some 2⟩, rules := [{ kind := .effect, who := "produtor ou importador de nafta petroquímica", what := "alíquotas de 0,90% e 4,10%", when := "ano de 2017", amt := "0,90%, 4,10%", quote := "0,90% (noventa centésimos por cento)" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 68, "56", "IV", some 3⟩, rules := [{ kind := .effect, who := "produtor ou importador de nafta petroquímica", what := "alíquotas de 1% e 4,6%", when := "anos 2018 a 2020 e janeiro a junho 2021", amt := "1%, 4,6%", quote := "1% (um por cento) e 4,6%" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 68, "56", "IV", some 3⟩, rules := [{ kind := .effect, who := "produtor ou importador de nafta petroquímica", what := "alíquotas de 1% e 4,6%", when := "anos 2018 a 2020 e janeiro a junho 2021", amt := "1%, 4,6%", quote := "1% (um por cento) e 4,6%" },
+        { kind := .effect, who := "produtor ou importador", what := "alíquotas de PIS/Pasep e Cofins sobre nafta", when := "2018 a junho de 2021", amt := "PIS/Pasep 1%, Cofins 4,6%", quote := "1% (um por cento) e 4,6%" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 68, "56", "IV", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 68, "56", "V", some 5⟩, rules := [{ kind := .effect, who := "produtor ou importador de nafta petroquímica", what := "alíquotas de 1,13% e 5,2%", when := "julho a dezembro de 2021", amt := "1,13%, 5,2%", quote := "1,13% (um inteiro e treze" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 68, "56", "VI", some 6⟩, rules := [{ kind := .effect, who := "produtor ou importador de nafta petroquímica", what := "alíquotas de 1,26%/5,8% e 1,65%/7,6%", when := "janeiro a dezembro de 2022", amt := "1,26%, 5,8%, 1,65%, 7,6%", quote := "1,26% (um inteiro e vinte" }] },
@@ -571,7 +572,7 @@ noncomputable def c_lei_11196_2005_153 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "", none⟩, lo := 0, hi := 25,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "", none⟩, rules := [{ kind := .commencement, who := "Lei nº 11.196/2005", what := "entrar em vigor na data de sua publicação", quote := "entra em vigor na data de" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "I/a", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "I/b", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "II", some 3⟩, rules := [{ kind := .effect, who := "Lei nº 11.196/2005", what := "produzir efeitos desde 14 de outubro de 2005", quote := "desde 14 de outubro de 2005" }] },
@@ -579,7 +580,7 @@ noncomputable def c_lei_11196_2005_153 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "II/b", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "II/c", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "II/d", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "III", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "III", some 8⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "III/a", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "III/b", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "III/c", some 11⟩, rules := [] },
@@ -587,7 +588,7 @@ noncomputable def c_lei_11196_2005_153 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "IV", some 13⟩, rules := [{ kind := .effect, who := "Lei nº 11.196/2005", what := "produzir efeitos a partir de 1º de janeiro de 2006", quote := "partir de 1º de janeiro de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "IV/a", some 14⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "IV/b", some 15⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "V", some 16⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "V", some 16⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "V/a", some 17⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "V/b", some 18⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 153, "132", "V/c", some 19⟩, rules := [] },
@@ -610,7 +611,7 @@ noncomputable def c_lei_11196_2005_154 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 154, "133", "III", some 6⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar art. 36 da Lei 10637/2002", quote := "art. 36 da Lei nº 10.637" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 154, "133", "IV", some 7⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar art. 11 da Lei 10931/2004", quote := "art. 11 da Lei nº 10.931" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 154, "133", "V", some 8⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar art. 4º da Lei 10755/2003", quote := "art. 4º da Lei nº 10.755" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 154, "133", "VI", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 154, "133", "VI", some 9⟩, rules := [{ kind := .revocation, who := "art. 8º, § 12, VIII, da Lei nº 10.865/2004", what := "revogado no 1º dia do 4º mês subsequente", quote := "o inciso VIII do § 12" }] }] }
 
 noncomputable def c_lei_11197_2005_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 197, "lei-11197-2005", some 0, "1", "", none⟩, lo := 0, hi := 0,

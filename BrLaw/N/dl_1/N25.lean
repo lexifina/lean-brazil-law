@@ -547,7 +547,7 @@ noncomputable def c_dl_1344_1939_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 683, "dl-1344-1939", some 1, "2", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 683, "dl-1344-1939", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 683, "dl-1344-1939", some 1, "2", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 683, "dl-1344-1939", some 1, "2", "a", some 0⟩, rules := [{ kind := .definition, who := "operações à vista", what := "operações para liquidação pronta", quote := "para liquidação pronta" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 683, "dl-1344-1939", some 1, "2", "b", some 1⟩, rules := [{ kind := .definition, who := "operações à vista", what := "operações para liquidação em cinco dias", quote := "para liquidação em cinco dias" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 683, "dl-1344-1939", some 1, "2", "p2", some 2⟩, rules := [{ kind := .procedure, who := "prazos de liquidação", what := "contam-se da sessão em que efetuadas", quote := "Os prazos contam-se da sessão" }] }] }
 

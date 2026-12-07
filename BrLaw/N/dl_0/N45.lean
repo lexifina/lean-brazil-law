@@ -202,7 +202,7 @@ noncomputable def c_dl_788_1969_7 : Coverage :=
 noncomputable def c_dl_788_1969_8 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1558, "dl-788-1969", some 8, "9", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 1558, "dl-788-1969", some 8, "9", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1558, "dl-788-1969", some 8, "9", "", none⟩, rules := [{ kind := .effect, who := "integrantes do Quadro de Pessoal do Ministério da Fazenda", what := "perdem regime remuneratório passando a perceber vencimento mensal do nível", cond := ["designados para funções diferentes dos próprios cargos", "por prazo superior a 90 dias"], quote := "ficam excluídos dêsse regime, passando" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1558, "dl-788-1969", some 8, "9", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1558, "dl-788-1969", some 8, "9", "pu/a", some 1⟩, rules := [{ kind := .exemption, who := "integrantes em funções na Presidência, Gabinete ou Secretaria-Geral", what := "não sofrer exclusão do regime de remuneração", quote := "funções nos órgãos da Presidência da República" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1558, "dl-788-1969", some 8, "9", "pu/b", some 2⟩, rules := [{ kind := .exemption, who := "integrantes na direção de órgãos da RFB", what := "não sofrer exclusão do regime de remuneração", quote := "direção de órgãos da Secretaria da Receita" }] },
@@ -650,7 +650,7 @@ noncomputable def c_dl_806_1969_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "I", some 0⟩, rules := [{ kind := .right, who := "diplomados sob Dec. 20.158/1931 e bacharéis sob DL 7.988/1945", what := "exercer a profissão de atuário em todo o território nacional", quote := "Aos atuários diplomados na vigência do" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "III", some 1⟩, rules := [{ kind := .right, who := "bacharéis em Ciências Atuariais", what := "exercer a profissão de atuário", scope := "em todo o território nacional", quote := "bacharéis em Ciências Atuariais na forma" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "IV", some 2⟩, rules := [{ kind := .right, who := "diplomados no exterior com diploma revalidado", what := "exercer a profissão de atuário", scope := "em todo o território nacional", quote := "revalidem seus diplomas de acôrdo com" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "V", some 3⟩, rules := [] },
@@ -663,10 +663,12 @@ noncomputable def c_dl_806_1969_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 1, "2", "", none⟩, rules := [{ kind := .procedure, who := "atuário", what := "registrar-se no órgão regional do Ministério do Trabalho", quote := "registro profissional, obrigatório a todo atuário" },
         { kind := .duty, who := "atuário", what := "obter registro profissional no órgão regional do Ministério do Trabalho", quote := "registro profissional, obrigatório a todo atuário," },
-        { kind := .duty, who := "atuário", what := "registrar-se no órgão regional do Ministério do Trabalho", quote := "O registro profissional, obrigatório a todo" }] },
+        { kind := .duty, who := "atuário", what := "registrar-se no órgão regional do Ministério do Trabalho", quote := "O registro profissional, obrigatório a todo" },
+        { kind := .duty, who := "todo atuário", what := "efetuar registro profissional em órgão regional do Ministério do Trabalho", quote := "O registro profissional, obrigatório a todo" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 1, "2", "pu", some 0⟩, rules := [{ kind := .duty, who := "profissionais do inciso V do art. 1º", what := "requerer o registro dentro de 1 ano", when := "a contar da publicação da regulamentação", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "V", some 3⟩], quote := "deverão requerer o citado registro, dentro" },
         { kind := .other, who := "atuários enquadrados no art 1º V", what := "requerer registro dentro de um ano da regulamentação", when := "1 ano da publicação do regulamento", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "V", some 3⟩], quote := "deverão requerer o citado registro, dentro" },
-        { kind := .duty, who := "atuário na hipótese do inciso V", what := "requerer registro profissional em um ano após regulamento", when := "1 ano após regulamentação", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "V", some 3⟩], quote := "deverão requerer o citado registro, dentro" }] }] }
+        { kind := .duty, who := "atuário na hipótese do inciso V", what := "requerer registro profissional em um ano após regulamento", when := "1 ano após regulamentação", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "V", some 3⟩], quote := "deverão requerer o citado registro, dentro" },
+        { kind := .duty, who := "profissionais do inciso V do art. 1º", what := "requerer registro profissional em livro próprio", when := "dentro de 1 ano da publicação da regulamentação", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 0, "1", "V", some 3⟩], quote := "deverão requerer o citado registro, dentro" }] }] }
 
 noncomputable def c_dl_806_1969_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 2, "2", "", none⟩, lo := 0, hi := 1,
@@ -678,9 +680,11 @@ noncomputable def c_dl_806_1969_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 3, "3", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 3, "3", "", none⟩, rules := [{ kind := .procedure, who := "Instituto Brasileiro de Atuária", what := "receber pedidos de registro e encaminhar ao Ministério", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 1, "2", "", none⟩], quote := "serão entregues, acompanhados da documentação" },
-        { kind := .procedure, who := "requerente do registro", what := "entregar pedidos documentados ao IBA para encaminhamento ao Ministério do Trabalho", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 1, "2", "", none⟩], quote := "pedidos de registro, a que se" }] },
+        { kind := .procedure, who := "requerente do registro", what := "entregar pedidos documentados ao IBA para encaminhamento ao Ministério do Trabalho", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 1, "2", "", none⟩], quote := "pedidos de registro, a que se" },
+        { kind := .procedure, who := "Instituto Brasileiro de Atuária", what := "receber pedidos de registro e encaminhar ao órgão ministerial competente", refs := [⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 1, "2", "", none⟩], quote := "serão entregues, acompanhados da documentação" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 3, "3", "pu", some 0⟩, rules := [{ kind := .power, who := "Instituto Brasileiro de Atuária e autoridade administrativa", what := "opinar sobre registro cabendo à autoridade decisão final", quote := "opinará sôbre o pedido de registro" },
-        { kind := .duty, who := "Instituto Brasileiro de Atuária e autoridade administrativa", what := "emitir parecer quanto ao mérito e proferir decisão final discricionária", quote := "opinará sôbre o pedido de registro," }] }] }
+        { kind := .duty, who := "Instituto Brasileiro de Atuária e autoridade administrativa", what := "emitir parecer quanto ao mérito e proferir decisão final discricionária", quote := "opinará sôbre o pedido de registro," },
+        { kind := .procedure, who := "Instituto Brasileiro de Atuária", what := "opinar sobre o pedido de registro para instruir processo administrativo", quote := "opinará sôbre o pedido de registro" }] }] }
 
 noncomputable def c_dl_806_1969_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 4, "3", "", none⟩, lo := 0, hi := 1,
@@ -693,7 +697,8 @@ noncomputable def c_dl_806_1969_5 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 5, "4", "", none⟩, rules := [{ kind := .prohibition, who := "autoridade", what := "receber imposto de atuário sem prova do registro", quote := "Nenhuma autoridade poderá receber impostos relativos" },
         { kind := .prohibition, who := "autoridade administrativa", what := "receber impostos de atuário sem prova de prévio registro profissional", quote := "Nenhuma autoridade poderá receber impostos relativos" },
-        { kind := .prohibition, who := "autoridade pública", what := "receber impostos de atuário sem prova de prévio registro", quote := "Nenhuma autoridade poderá receber impostos relativos" }] }] }
+        { kind := .prohibition, who := "autoridade pública", what := "receber impostos de atuário sem prova de prévio registro", quote := "Nenhuma autoridade poderá receber impostos relativos" },
+        { kind := .prohibition, who := "autoridade", what := "receber impostos, permitir concurso, perícias ou atos sem comprovação de registro", quote := "Nenhuma autoridade poderá receber impostos relativos" }] }] }
 
 noncomputable def c_dl_806_1969_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 6, "4", "", none⟩, lo := 0, hi := 0,
@@ -704,25 +709,25 @@ noncomputable def c_dl_806_1969_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "d", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "e", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "f", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "a", some 0⟩, rules := [{ kind := .power, who := "atuário", what := "elaborar planos técnicos e avaliar reservas matemáticas", quote := "elaboração dos planos técnicos e a" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "b", some 1⟩, rules := [{ kind := .power, who := "atuário", what := "determinar e tarifar prêmios de seguros e capitalização", quote := "determinação e tarifação dos prêmios" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "c", some 2⟩, rules := [{ kind := .power, who := "atuário", what := "realizar análise atuarial dos lucros e distribuição", quote := "análise atuarial dos lucros dos" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "d", some 3⟩, rules := [{ kind := .power, who := "atuário", what := "assinar como responsável técnico balanços e balanços técnicos", when := "quando publicados", quote := "assinatura, como responsável técnico, dos" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "e", some 4⟩, rules := [{ kind := .power, who := "atuário", what := "desempenhar cargo técnico-atuarial em órgãos oficiais de fiscalização", quote := "desempenho de cargo técnico-atuarial no Serviço" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 7, "5", "f", some 5⟩, rules := [{ kind := .power, who := "atuário", what := "realizar peritagem e emitir pareceres sobre matérias exclusivas", quote := "peritagem e a emissão de pareceres" }] }] }
 
 noncomputable def c_dl_806_1969_8 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "d", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "e", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "f", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "g", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "h", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "a", some 0⟩, rules := [{ kind := .duty, who := "empréstimos e entidades citadas", what := "manter assessoria obrigatória de atuário na gestão", quote := "direção, gerência e administração das" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "b", some 1⟩, rules := [{ kind := .duty, who := "organizações citadas", what := "manter assessoria obrigatória atuarial na fiscalização e normas", quote := "fiscalização e orientação das atividades técnicas" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "c", some 2⟩, rules := [{ kind := .duty, who := "organizações citadas", what := "manter assessoria obrigatória atuarial na estruturação de serviços", quote := "estruturação, análise, racionalização e mecanização" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "d", some 3⟩, rules := [{ kind := .duty, who := "entidades citadas", what := "manter assessoria obrigatória atuarial em planos de financiamentos", quote := "elaboração de planos de financiamentos" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "e", some 4⟩, rules := [{ kind := .duty, who := "organizações citadas", what := "manter assessoria obrigatória atuarial em balanço e perícia", quote := "elaboração ou perícia de balanço" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "f", some 5⟩, rules := [{ kind := .duty, who := "entidades atuariais", what := "manter assessoria obrigatória atuarial em investigações demográficas", quote := "investigações das leis de mortalidade" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "g", some 6⟩, rules := [{ kind := .duty, who := "entidades citadas", what := "manter assessoria obrigatória atuarial em apólices e cláusulas", quote := "elaboração das cláusulas e condições" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "h", some 7⟩, rules := [{ kind := .duty, who := "entidades citadas", what := "manter assessoria obrigatória atuarial em seleção de riscos", quote := "seleção e aceitação dos riscos" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 1594, "dl-806-1969", some 8, "6", "pu", some 8⟩, rules := [{ kind := .duty, who := "atuário", what := "participar de qualquer perícia referente às suas atividades", quote := "Haverá a participação obrigatória do atuário" }] }] }
 
 noncomputable def c_dl_806_1969_9 : Coverage :=

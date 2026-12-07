@@ -245,7 +245,7 @@ noncomputable def c_lei_8069_1990_257 : Coverage :=
 noncomputable def c_lei_8069_1990_258 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 258, "225", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 258, "225", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 258, "225", "", none⟩, rules := [{ kind := .purpose, who := "aplicador da lei", what := "dispor sobre crimes contra criança e adolescente", quote := "Este Capítulo dispõe sobre crimes praticados" }] }] }
 
 noncomputable def c_lei_8069_1990_259 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 259, "226", "", none⟩, lo := 0, hi := 2,
@@ -649,7 +649,7 @@ noncomputable def c_lei_8069_1990_317 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 317, "260-I", "IV", some 3⟩, rules := [{ kind := .duty, who := "Conselhos dos Direitos da Criança e do Adolescente", what := "divulgar projetos aprovados e recursos previstos por projeto", quote := "a relação dos projetos aprovados em" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 317, "260-I", "V", some 4⟩, rules := [{ kind := .duty, who := "Conselhos dos Direitos da Criança e do Adolescente", what := "divulgar recursos recebidos e destinação com cadastro no SIPIA", quote := "o total dos recursos recebidos e" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 317, "260-I", "VI", some 5⟩, rules := [{ kind := .duty, who := "Conselhos dos Direitos da Criança e do Adolescente", what := "divulgar avaliação dos resultados dos projetos beneficiados", quote := "a avaliação dos resultados dos projetos" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 317, "260-I", "pu", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 317, "260-I", "pu", some 6⟩, rules := [{ kind := .duty, who := "Conselhos dos Direitos da Criança e do Adolescente", what := "apresentar e divulgar relatório detalhado de atividades", when := "periodicidade semestral", refs := [⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 317, "260-I", "IV", some 3⟩, ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 317, "260-I", "V", some 4⟩, ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 317, "260-I", "VI", some 5⟩], quote := "deverão compor relatório detalhado" }] }] }
 
 noncomputable def c_lei_8069_1990_318 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 69, "lei-8069-1990", some 318, "260-J", "", none⟩, lo := 0, hi := 1,
@@ -816,7 +816,7 @@ noncomputable def c_lei_8072_1990_5 : Coverage :=
 noncomputable def c_lei_8072_1990_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 72, "lei-8072-1990", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 72, "lei-8072-1990", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 72, "lei-8072-1990", some 6, "7", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "acrescer parágrafo ao art. 159 do Código Penal", refs := [⟨BrLaw.S.dl_2.cat, 1329, "dl-2848-1940", some 169, "159", "", none⟩], quote := "fica acrescido o seguinte parágrafo" }] }] }
 
 noncomputable def c_lei_8072_1990_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 72, "lei-8072-1990", some 7, "8", "", none⟩, lo := 0, hi := 1,

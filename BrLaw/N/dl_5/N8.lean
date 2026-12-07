@@ -76,7 +76,7 @@ noncomputable def c_dl_5452_1943_1094 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1094, "867", "", none⟩, rules := [{ kind := .procedure, who := "Tribunal", what := "notificar partes por postal e publicar no jornal oficial", quote := "Da decisão do Tribunal serão notificadas" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1094, "867", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1094, "867", "pu/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1094, "867", "pu/a", some 1⟩, rules := [{ kind := .effect, who := "sentença normativa", what := "vigorar da publicação ou do ajuizamento", cond := ["dissídio ajuizado após prazo ou sem norma"], refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 790, "616", "p3", some 2⟩], quote := "a partir da data de sua" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1094, "867", "pu/b", some 2⟩, rules := [{ kind := .effect, who := "sentença normativa", what := "vigorar do dia imediato ao termo final anterior", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 790, "616", "p3", some 2⟩], quote := "a partir do dia imediato ao termo final" }] }] }
 
 noncomputable def c_dl_5452_1943_1095 : Coverage :=
@@ -267,9 +267,9 @@ noncomputable def c_dl_5452_1943_1124 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "III", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "I", some 1⟩, rules := [{ kind := .right, who := "parte", what := "interpor embargos das decisões da Justiça do Trabalho", quote := "embargos;" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "II", some 2⟩, rules := [{ kind := .right, who := "parte", what := "interpor recurso ordinário das decisões da Justiça do Trabalho", quote := "recurso ordinário;" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "III", some 3⟩, rules := [{ kind := .right, who := "parte", what := "interpor recurso de revista das decisões da Justiça do Trabalho", quote := "recurso de revista;" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "IV", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "p1", some 5⟩, rules := [{ kind := .effect, who := "decisões interlocutórias trabalhistas", what := "ter merecimento apreciado somente em recurso definitivo", quote := "admitindo-se a apreciação do merecimento das" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1124, "893", "p2", some 6⟩, rules := [{ kind := .effect, who := "execução trabalhista", what := "não ser prejudicada por recurso ao STF", quote := "A interposição de recurso para o Supremo" }] }] }
@@ -279,7 +279,7 @@ noncomputable def c_dl_5452_1943_1125 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1125, "894", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1125, "894", "I", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1125, "894", "I/a", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1125, "894", "I/a", some 9⟩, rules := [{ kind := .right, who := "parte", what := "interpor embargos de decisão não unânime nos casos especificados", when := "em 8 dias", quote := "conciliar, julgar ou homologar conciliação" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1125, "894", "II", some 11⟩, rules := [{ kind := .right, who := "partes", what := "interpor embargos de decisões divergentes de Turmas", amt := "8 dias", scope := "TST", quote := "das decisões das Turmas que divergirem" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1125, "894", "p2", some 13⟩, rules := [{ kind := .definition, who := "divergência ensejadora de embargos", what := "divergência atual não superada por súmula ou iterativa jurisprudência", scope := "TST", quote := "A divergência apta a ensejar os" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 1125, "894", "p3", some 14⟩, rules := [] },
@@ -755,7 +755,7 @@ noncomputable def c_dl_5530_1943_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 529, "dl-5530-1943", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 529, "dl-5530-1943", some 2, "3", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 529, "dl-5530-1943", some 2, "3", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_5.cat, 529, "dl-5530-1943", some 2, "3", "I/a", some 1⟩, rules := [{ kind := .effect, who := "C. E. P.", what := "dispor de taxa arrecadada sobre pescado negociado", amt := "5%", quote := "da taxa de 5%, que arrecadará" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 529, "dl-5530-1943", some 2, "3", "I/b", some 2⟩, rules := [{ kind := .effect, who := "C.E.P.", what := "disporá do Entreposto da Pesca do Rio de Janeiro", quote := "do Entreposto da Pesca do Rio de janeiro" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 529, "dl-5530-1943", some 2, "3", "I/c", some 3⟩, rules := [{ kind := .effect, who := "C.E.P.", what := "disporá da Fábrica de Produtos e Sub-produtos do Cação", quote := "da \"Fábrica de Produtos e Sub‑produtos do Cação\"" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 529, "dl-5530-1943", some 2, "3", "I/e", some 5⟩, rules := [{ kind := .right, who := "C.E.P.", what := "dispor dos recursos de operações de crédito realizadas", quote := "dos recursos provenientes das operações de crédito" }] },

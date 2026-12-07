@@ -546,7 +546,7 @@ noncomputable def c_lei_1491_1951_3 : Coverage :=
 noncomputable def c_lei_1491_1951_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 508, "lei-1491-1951", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_1.cat, 508, "lei-1491-1951", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_1.cat, 508, "lei-1491-1951", some 4, "5", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "obrigar Tesouro Nacional como fiador e principal pagador", refs := [⟨BrLaw.S.lei_1.cat, 508, "lei-1491-1951", some 2, "3", "", none⟩], quote := "poderá o Poder Executivo obrigar o" }] }] }
 
 noncomputable def c_lei_1491_1951_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_1.cat, 508, "lei-1491-1951", some 5, "6", "", none⟩, lo := 0, hi := 1,

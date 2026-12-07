@@ -456,7 +456,7 @@ noncomputable def c_dl_240_1967_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 2, "3", "I", some 0⟩, rules := [{ kind := .definition, who := "Instituto Nacional de Pesos e Medidas", what := "órgão de atuação central com funções de execução, supervisão e fiscalização", quote := "atuação central: Instituto Nacional de Pesos" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 2, "3", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 2, "3", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 2, "3", "II/a", some 2⟩, rules := [{ kind := .definition, who := "Órgãos Metrológicos Estaduais", what := "órgãos delegados incumbidos de funções de administração e execução", quote := "Órgãos Metrológicos dos Govêrnos Estaduais, que" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 2, "3", "II/b", some 3⟩, rules := [{ kind := .definition, who := "Órgãos Metrológicos Municipais", what := "órgãos delegados incumbidos de administração e execução mediante autorização do INPM", quote := "Órgãos Metrológicos de Govêrnos Municipais, mediante" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 2, "3", "pu", some 4⟩, rules := [{ kind := .duty, who := "órgãos do sistema", what := "exercer serviços de metrologia exclusivamente de forma uniforme e harmônica", quote := "serviços de metrologia serão exercidos, em" }] }] }
@@ -465,9 +465,11 @@ noncomputable def c_dl_240_1967_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "", none⟩, lo := 0, hi := 13,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I/a", some 1⟩, rules := [{ kind := .duty, who := "Instituto Nacional de Pesos e Medidas", what := "supervisionar, orientar e coordenar órgãos públicos de execução metrológica", quote := "supervisionar, orientar e coordenar em todo" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .power, who := "Instituto Nacional de Pesos e Medidas", what := "expedir ou propor normas complementares à execução deste Decreto-lei", quote := "expedir ou propor a expedição de" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I/a", some 1⟩, rules := [{ kind := .duty, who := "Instituto Nacional de Pesos e Medidas", what := "supervisionar, orientar e coordenar órgãos públicos de execução metrológica", quote := "supervisionar, orientar e coordenar em todo" },
+        { kind := .purpose, who := "INPM", what := "supervisionar e orientar autoridades de atividades metrológicas", scope := "território nacional", quote := "supervisionar, orientar e coordenar em" }] },
+      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I/b", some 2⟩, rules := [{ kind := .power, who := "Instituto Nacional de Pesos e Medidas", what := "expedir ou propor normas complementares à execução deste Decreto-lei", quote := "expedir ou propor a expedição de" },
+        { kind := .power, who := "INPM", what := "expedir ou propor normas complementares metrológicas", quote := "expedir ou propor a expedição" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I/c", some 3⟩, rules := [{ kind := .power, who := "Instituto Nacional de Pesos e Medidas", what := "dirimir dúvidas na aplicação de leis e regulamentos metrológicos", quote := "dirimir as dúvidas ocorridas na aplicação" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I/d", some 4⟩, rules := [{ kind := .duty, who := "Instituto Nacional de Pesos e Medidas", what := "colaborar no aperfeiçoamento do ensino da metrologia", quote := "colaborar com os órgãos competentes da" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 3, "4", "I/e", some 5⟩, rules := [{ kind := .duty, who := "Instituto Nacional de Pesos e Medidas", what := "colaborar com a Repartição Internacional e Organização de Metrologia Legal", quote := "colaborar com a Repartição Internacional de" }] },
@@ -634,7 +636,7 @@ noncomputable def c_dl_240_1967_26 : Coverage :=
 noncomputable def c_dl_240_1967_27 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 27, "28", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 27, "28", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 27, "28", "", none⟩, rules := [{ kind := .permission, who := "INPM", what := "celebrar convênios ou acordos para especialização", quote := "poderá estabelecer com a Repartição" }] }] }
 
 noncomputable def c_dl_240_1967_28 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 475, "dl-240-1967", some 28, "29", "", none⟩, lo := 0, hi := 0,

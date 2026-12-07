@@ -23,7 +23,7 @@ noncomputable def c_lc_40_1981_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 40, "41", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 40, "41", "", none⟩, rules := [{ kind := .prohibition, who := "membro do Ministério Público licenciado", what := "exercer função do cargo, pública ou particular", quote := "não pode exercer qualquer de suas" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 40, "41", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 40, "41", "pu", some 0⟩, rules := [{ kind := .permission, who := "membro do Ministério Público licenciado", what := "oficiar em autos com vista antes da licença", exc := ["contra-indicação médica"], quote := "poderá oficiar nos autos que tiver" }] }] }
 
 noncomputable def c_lc_40_1981_41 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 41, "42", "", none⟩, lo := 0, hi := 4,
@@ -38,7 +38,7 @@ noncomputable def c_lc_40_1981_42 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 42, "43", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 42, "43", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 42, "43", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 42, "43", "I", some 0⟩, rules := [{ kind := .effect, who := "membro do Ministério Público", what := "será aposentado por invalidez", quote := "por invalidez" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 42, "43", "II", some 1⟩, rules := [{ kind := .effect, who := "membro do Ministério Público", what := "aposentar-se compulsoriamente aos setenta anos", amt := "70 anos de idade", quote := "compulsoriamente, aos setenta anos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 42, "43", "III", some 2⟩, rules := [{ kind := .right, who := "membro do Ministério Público", what := "aposentar-se voluntariamente", quote := "voluntariamente, nos termos da Constituição" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 39, "lc-40-1981", some 42, "43", "pu", some 3⟩, rules := [{ kind := .effect, who := "proventos de aposentadoria", what := "ser reajustados concomitantemente com membros ativos", quote := "proventos da aposentadoria serão reajustados" }] }] }

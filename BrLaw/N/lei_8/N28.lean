@@ -540,7 +540,7 @@ noncomputable def c_lei_8457_1992_36 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 36, "36", "b", some 1⟩, rules := [{ kind := .effect, who := "candidato simultâneo", what := "ter preferência na promoção por antiguidade pela classificação em concurso", quote := "promoção por antigüidade recairá preferentemente" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 36, "36", "c", some 2⟩, rules := [{ kind := .right, who := "juiz substituto", what := "promoção obrigatória se figurar 3 vezes consecutivas ou 5 alternadas", cond := ["2 anos exercício e primeira quinta parte antiguidade"], quote := "obrigatória a promoção de juiz" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 36, "36", "d", some 3⟩, rules := [{ kind := .procedure, who := "juiz substituto", what := "exigir 2 anos de exercício e integrar primeira quinta parte", exc := ["inexistência de candidato com tais requisitos"], quote := "promoção por merecimento pressupõe 2" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 36, "36", "e", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 36, "36", "e", some 4⟩, rules := [{ kind := .procedure, who := "Tribunal", what := "aferir merecimento por produtividade, presteza e cursos de aperfeiçoamento", quote := "aferição do merecimento pelos critérios objetivos" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 36, "36", "f", some 5⟩, rules := [{ kind := .procedure, who := "STM", what := "aferir merecimento do magistrado no efetivo exercício do cargo", quote := "merecimento do magistrado de primeira" }] }] }
 
 noncomputable def c_lei_8457_1992_37 : Coverage :=
@@ -623,15 +623,15 @@ noncomputable def c_lei_8457_1992_49 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "IX", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "X", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "XI", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "III", some 2⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por falecimento de cônjuge, ascendente, descendente ou irmão", quote := "falecimento de cônjuge, ascendente, descendente" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "IV", some 3⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por prestação de serviços à Justiça Eleitoral", quote := "prestação de serviços à Justiça Eleitoral" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "V", some 4⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por licença à gestante", quote := "licença à gestante" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "VI", some 5⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por licença-paternidade", quote := "licença-paternidade" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "VII", some 6⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por licença por acidente em serviço", quote := "licença por acidente em serviço" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "VIII", some 7⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por licença médica por moléstia especificada em lei", quote := "licença para tratamento de saúde" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "IX", some 8⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento durante período de trânsito", quote := "período de trânsito" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "X", some 9⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento para cursos ou seminários de aperfeiçoamento", amt := "até 2 anos", quote := "freqüência a cursos ou seminários de aperfeiçoamento" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 49, "49", "XI", some 10⟩, rules := [{ kind := .definition, who := "efetivo exercício", what := "afastamento por processo que termine em inocência, advertência ou censura", quote := "desde que reconhecida a inocência do magistrado" }] }] }
 
 noncomputable def c_lei_8457_1992_50 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 457, "lei-8457-1992", some 50, "50", "", none⟩, lo := 0, hi := 4,

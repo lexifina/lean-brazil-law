@@ -137,7 +137,7 @@ noncomputable def c_dl_106_1967_1 : Coverage :=
 noncomputable def c_dl_107_1967_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 211, "dl-107-1967", some 0, "1", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 211, "dl-107-1967", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_0.cat, 211, "dl-107-1967", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_0.cat, 211, "dl-107-1967", some 0, "1", "a", some 0⟩, rules := [{ kind := .purpose, who := "Telecomunicações Aeronáuticas S.A.", what := "implantar operar e explorar circuitos do Serviço Fixo Aeronáutico", quote := "implantar, operar e explorar, industrialmente, os" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 211, "dl-107-1967", some 0, "1", "b", some 1⟩, rules := [{ kind := .purpose, who := "Telecomunicações Aeronáuticas S.A.", what := "implantar operar e explorar Rede do Serviço Móvel Aeronáutico", quote := "implantar, operar e explorar, industrialmente, a" }] },
       { loc := ⟨BrLaw.S.dl_0.cat, 211, "dl-107-1967", some 0, "1", "c", some 2⟩, rules := [{ kind := .purpose, who := "Telecomunicações Aeronáuticas S.A.", what := "ampliar progressivamente serviços de telecomunicações aeronáuticas", quote := "ampliar progressivamente seus serviços de telecomunicações" }] },

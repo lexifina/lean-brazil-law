@@ -594,7 +594,7 @@ noncomputable def c_dl_4655_1942_44 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 44, "45", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 44, "45", "", none⟩, rules := [{ kind := .effect, who := "contribuinte", what := "dedução do selo pago em títulos emitidos conjuntamente", quote := "será levado em conta o selo" }] },
-      { loc := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 44, "45", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 44, "45", "p1", some 0⟩, rules := [{ kind := .duty, who := "tabelião ou repartição arrecadadora", what := "declarar importância do selo pago nos títulos", when := "dentro de 8 dias da assinatura", quote := "o tabelião devera declarar qual a" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 44, "45", "p2", some 1⟩, rules := [{ kind := .effect, who := "contribuinte", what := "incidência de selo proporcional apenas no primeiro exemplar apresentado", when := "apresentados em até 8 dias", quote := "só no primeiro incidirá o selo" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 44, "45", "p3", some 2⟩, rules := [{ kind := .procedure, who := "repartição arrecadadora local", what := "fazer constar na averbação o número do protocolo", quote := "deverá constar o número com que" }] },
       { loc := ⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 44, "45", "p4", some 3⟩, rules := [{ kind := .duty, who := "estabelecimento arrecadador", what := "declarar títulos e exemplares e cobrar por verba bancária", refs := [⟨BrLaw.S.dl_4.cat, 652, "dl-4655-1942", some 25, "26", "", none⟩], quote := "competindo ao estabelecimento arrecadador fazer" }] },

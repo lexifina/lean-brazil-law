@@ -339,7 +339,7 @@ noncomputable def c_lei_3161_1957_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 5, "7", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 5, "7", "", none⟩, rules := [{ kind := .right, who := "membros do Conselho Fiscal", what := "receber ajuda de custo anual de Cr$ 3.000,00", amt := "Cr$ 3.000,00", quote := "membros do Conselho Fiscal terão, cada" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 5, "7", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 5, "7", "pu", some 0⟩, rules := [{ kind := .duty, who := "Comissão de Desenvolvimento do Planalto de Ibiapaba", what := "custear transporte e estada dos membros nas reuniões", refs := [⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 3, "5", "", none⟩], quote := "correrão à conta da Comissão." }] }] }
 
 noncomputable def c_lei_3161_1957_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 6, "8", "", none⟩, lo := 0, hi := 0,
@@ -350,7 +350,7 @@ noncomputable def c_lei_3161_1957_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 7, "9", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 7, "9", "", none⟩, rules := [{ kind := .appropriation, who := "Comissão", what := "receber dotação especial e anual no Orçamento Geral", amt := "Cr$ 30.000.000,00; Cr$ 15.000.000,00", quote := "dotação especial de Cr$ 30.000.000,00" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 7, "9", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 7, "9", "pu", some 0⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "entregar dotações orçamentárias à Comissão", when := "até 31 de março de cada ano", quote := "deverão ser entregues à Comissão." }] }] }
 
 noncomputable def c_lei_3161_1957_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 8, "10", "", none⟩, lo := 0, hi := 0,
@@ -361,7 +361,7 @@ noncomputable def c_lei_3161_1957_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 9, "11", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 9, "11", "", none⟩, rules := [{ kind := .duty, who := "Comissão", what := "depositar importâncias no BNB ou subsidiariamente no Banco do Brasil", quote := "depositadas no Banco do Nordeste do Brasil" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 9, "11", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 9, "11", "pu", some 0⟩, rules := [{ kind := .procedure, who := "Comissão de Desenvolvimento do Planalto de Ibiapaba", what := "assinar documentos por um vogal e pelo presidente", quote := "serão, obrigatòriamente, assinados por um" }] }] }
 
 noncomputable def c_lei_3161_1957_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 166, "lei-3161-1957", some 10, "12", "", none⟩, lo := 0, hi := 0,
@@ -425,7 +425,7 @@ noncomputable def c_lei_3172_1957_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 177, "lei-3172-1957", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 177, "lei-3172-1957", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "Maria das Dores França", what := "receber pensão especial de Cr$ 1.300,00 mensais", amt := "Cr$ 1.300,00", quote := "É concedida a pensão especial de Cr$" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 177, "lei-3172-1957", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 177, "lei-3172-1957", some 0, "1", "pu", some 0⟩, rules := [{ kind := .appropriation, who := "Ministério da Fazenda", what := "custear pensão especial por sua verba orçamentária", quote := "correrá à conta da verba do Ministério" }] }] }
 
 noncomputable def c_lei_3172_1957_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 177, "lei-3172-1957", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -491,7 +491,7 @@ noncomputable def c_lei_3179_1957_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 184, "lei-3179-1957", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 184, "lei-3179-1957", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "incorporar Estrada de Ferro Maricá e Teresópolis à Leopoldina", quote := "autorizado a promover, pelos meios regulares, a" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 184, "lei-3179-1957", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 184, "lei-3179-1957", some 0, "1", "pu", some 0⟩, rules := [{ kind := .duty, who := "Ministério da Viação e Obras Públicas", what := "organizar inventário de bens das ferrovias transferidas", when := "até a data das transferências", quote := "providenciará para a imediata organização do" }] }] }
 
 noncomputable def c_lei_3179_1957_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 184, "lei-3179-1957", some 1, "2", "", none⟩, lo := 0, hi := 0,

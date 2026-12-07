@@ -43,38 +43,38 @@ noncomputable def c_lei_7751_1989_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "", none⟩, lo := 0, hi := 16,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p1", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "rendimento bruto de renda fixa", what := "sujeitar-se à incidência de IRRF de 8%", cond := ["prazo da operação inferior a noventa dias"], amt := "8%", quote := "oito por cento, quando o prazo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "rendimento bruto de renda fixa", what := "sujeitar-se à incidência de IRRF de 5%", cond := ["prazo igual ou superior a noventa dias"], amt := "5%", quote := "cinco por cento, quando o prazo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p1", some 2⟩, rules := [{ kind := .effect, who := "operações de financiamento em bolsas", what := "sujeitar-se às normas do caput", scope := "bolsas de valores, mercadorias, futuros", quote := "aplica-se, também, às operações de financiamento" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/a", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/a/1", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/a/2", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/b", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/c", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/a/1", some 5⟩, rules := [{ kind := .effect, who := "fundos de quotas nominativas não endossáveis", what := "tributar-se à alíquota de 8%", amt := "8%", quote := "oito por cento, no caso de fundo" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/a/2", some 6⟩, rules := [{ kind := .effect, who := "demais aplicações em fundos de curto prazo", what := "tributar-se à alíquota de 12%", amt := "12%", quote := "doze por cento, nos demais casos" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/b", some 7⟩, rules := [{ kind := .effect, who := "operações financeiras de curto prazo no dia", what := "tributar-se à alíquota de 40%", amt := "40%", quote := "operações financeiras de curto prazo, iniciadas" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p2/c", some 8⟩, rules := [{ kind := .effect, who := "saldos de depósitos de poupança", what := "tributar-se na forma da legislação específica", refs := [⟨BrLaw.S.lei_7.cat, 738, "lei-7738-1989", some 29, "30", "", none⟩], quote := "sobre saldos de depósitos mantidos" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p3", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p3/a", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p3/b", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p4", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p3/b", some 11⟩, rules := [{ kind := .duty, who := "fonte pagadora", what := "reter o IRRF na data de cessão", quote := "nos demais casos, na data de" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p4", some 12⟩, rules := [{ kind := .definition, who := "rendimento bruto de que trata este artigo", what := "considerar-se percebido de fonte pagadora única", quote := "considerado como percebido de fonte pagadora" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p5", some 13⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p5/a", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p5/b", some 15⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p5/a", some 14⟩, rules := [{ kind := .right, who := "contribuinte", what := "deduzir o imposto devido na declaração", quote := "redução do devido na declaração anual" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 0, "1", "p5/b", some 15⟩, rules := [{ kind := .effect, who := "imposto de que trata este artigo", what := "ser devido exclusivamente na fonte", quote := "nos demais casos, devido exclusivamente na fonte" }] }] }
 
 noncomputable def c_lei_7751_1989_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "", none⟩, lo := 0, hi := 11,
     items := [
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "I/a", some 1⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "I/b", some 2⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "I/c", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "I/d", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "II", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "III", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "II", some 5⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "III", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "p1", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "p1/a", some 8⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "p1/b", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "p2", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 1, "2", "p2", some 10⟩, rules := [{ kind := .effect, who := "fundos em condomínio de renda fixa", what := "aplicar dispensa de retenção deste artigo", cond := ["quotistas pessoas jurídicas no lucro real"], quote := "O disposto neste artigo aplica-se, também" }] }] }
 
 noncomputable def c_lei_7751_1989_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 751, "lei-7751-1989", some 2, "3", "", none⟩, lo := 0, hi := 2,

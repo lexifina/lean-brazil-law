@@ -39,18 +39,18 @@ noncomputable def c_lei_11945_2009_33 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "", none⟩, rules := [{ kind := .commencement, who := "legislador", what := "entrar em vigor na data de publicação", quote := "entra em vigor na data de sua publicação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/c", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/d", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/e", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/f", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/b", some 2⟩, rules := [{ kind := .commencement, who := "art. 15 da Lei nº 11.945/2009", what := "produz efeitos a partir de 1º de janeiro de 2009", when := "2009-01-01", quote := "no art. 15, relativamente ao inciso V" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/c", some 3⟩, rules := [{ kind := .commencement, who := "art. 16 da Lei nº 11.945/2009", what := "produz efeitos a partir de 1º de janeiro de 2009", when := "2009-01-01", refs := [⟨BrLaw.S.lei_10.cat, 637, "lei-10637-2002", some 0, "1", "p3/VII", some 11⟩], quote := "no art. 16, relativamente ao inciso VII" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/d", some 4⟩, rules := [{ kind := .commencement, who := "art. 17 da Lei nº 11.945/2009", what := "produz efeitos a partir de 1º de janeiro de 2009", when := "2009-01-01", refs := [⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 17, "17", "", none⟩], quote := "no art. 17, relativamente ao inciso VI" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/e", some 5⟩, rules := [{ kind := .commencement, who := "art. 19 da Lei nº 11.945/2009", what := "produz efeitos a partir de 1º de janeiro de 2009", when := "2009-01-01", quote := "no art. 19, relativamente aos §§ 11 e 12" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "I/f", some 6⟩, rules := [{ kind := .commencement, who := "art. 20 da Lei nº 11.945/2009", what := "produz efeitos a partir de 1º de janeiro de 2009", when := "2009-01-01", refs := [⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 20, "20", "", none⟩], quote := "no art. 20, relativamente ao § 6º" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "II", some 7⟩, rules := [{ kind := .commencement, who := "legislador", what := "produzir efeitos a partir de 1º de abril de 2009", when := "a partir de 1º de abril de 2009", refs := [⟨BrLaw.S.lei_10.cat, 865, "lei-10865-2004", some 16, "16", "p2", some 2⟩], quote := "a partir de 1º de abril de 2009" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "III", some 8⟩, rules := [{ kind := .commencement, who := "legislador", what := "produzir efeitos a partir do início de efeitos do dispositivo", refs := [⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 84, "65", "", none⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 84, "65", "p7", some 17⟩], quote := "a partir da data de início de produção" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "IV", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "IV/a", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "IV/b", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "IV/c", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "IV/d", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "IV/b", some 11⟩, rules := [{ kind := .commencement, who := "art. 16 da Lei nº 11.945/2009", what := "produz efeitos a partir de 16 de dezembro de 2008", when := "2008-12-16", refs := [⟨BrLaw.S.lei_10.cat, 637, "lei-10637-2002", some 2, "3", "p15", some 41⟩], quote := "ao art. 16, relativamente ao § 15" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "IV/c", some 12⟩, rules := [{ kind := .commencement, who := "art. 17 da Lei nº 11.945/2009", what := "produz efeitos a partir de 16 de dezembro de 2008", when := "2008-12-16", refs := [⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 17, "17", "", none⟩], quote := "ao art. 17, relativamente ao § 23" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "IV/d", some 13⟩, rules := [{ kind := .commencement, who := "art. 19 da Lei nº 11.945/2009", what := "produz efeitos a partir de 16 de dezembro de 2008", when := "2008-12-16", refs := [⟨BrLaw.S.lei_10.cat, 865, "lei-10865-2004", some 16, "16", "p1", some 1⟩], quote := "ao art. 19, relativamente ao § 1º" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 945, "lei-11945-2009", some 33, "33", "V", some 14⟩, rules := [{ kind := .commencement, who := "legislador", what := "produzir efeitos a partir da publicação quanto aos demais", quote := "a partir da data da publicação desta Lei" }] }] }
 
 noncomputable def c_lei_11946_2009_1 : Coverage :=
@@ -328,7 +328,7 @@ noncomputable def c_lei_11947_2009_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 947, "lei-11947-2009", some 33, "33", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 947, "lei-11947-2009", some 33, "33", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "instituir o Pronera no MDA executado pelo Incra", quote := "Fica o Poder Executivo autorizado a" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 947, "lei-11947-2009", some 33, "33", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 947, "lei-11947-2009", some 33, "33", "pu", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "dispor sobre funcionamento, execução e gestão do Pronera", quote := "Ato do Poder Executivo disporá sobre" }] }] }
 
 noncomputable def c_lei_11947_2009_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 947, "lei-11947-2009", some 34, "33-A", "", none⟩, lo := 0, hi := 3,
@@ -569,7 +569,7 @@ noncomputable def c_lei_11952_2009_11 : Coverage :=
 noncomputable def c_lei_11952_2009_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 952, "lei-11952-2009", some 12, "13", "", none⟩, lo := 0, hi := 26,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 952, "lei-11952-2009", some 12, "13", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 952, "lei-11952-2009", some 12, "13", "", none⟩, rules := [{ kind := .procedure, who := "ocupante", what := "comprovar requisitos por declaração pessoal dispensada vistoria prévia", amt := "até 4 módulos fiscais", quote := "serão averiguados por meio de declaração" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 952, "lei-11952-2009", some 12, "13", "pu", some 25⟩, rules := [{ kind := .power, who := "Ministério do Desenvolvimento Agrário", what := "determinar realização de vistoria de fiscalização do imóvel", refs := [⟨BrLaw.S.lei_11.cat, 952, "lei-11952-2009", some 12, "13", "", none⟩], quote := "facultado ao Ministério do Desenvolvimento Agrário" }] }] }
 
 noncomputable def c_lei_11952_2009_13 : Coverage :=

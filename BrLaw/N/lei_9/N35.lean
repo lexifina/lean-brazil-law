@@ -178,7 +178,7 @@ noncomputable def c_lei_9636_1998_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 636, "lei-9636-1998", some 28, "16-D", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 636, "lei-9636-1998", some 28, "16-D", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 636, "lei-9636-1998", some 28, "16-D", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 636, "lei-9636-1998", some 28, "16-D", "I", some 0⟩, rules := [{ kind := .procedure, who := "adquirente", what := "manifestar interesse para aquisição com desconto", when := "prazo de 30 dias da notificação", refs := [⟨BrLaw.S.lei_9.cat, 636, "lei-9636-1998", some 28, "16-D", "", none⟩, ⟨BrLaw.S.lei_9.cat, 636, "lei-9636-1998", some 27, "16-C", "", none⟩], quote := "prazo de 30 (trinta) dias" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 636, "lei-9636-1998", some 28, "16-D", "II", some 1⟩, rules := [{ kind := .duty, who := "adquirente", what := "efetuar pagamento à vista em 60 dias", when := "60 dias da manifestação de interesse", quote := "tenha sido efetuado o pagamento à" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 636, "lei-9636-1998", some 28, "16-D", "pu", some 2⟩, rules := [{ kind := .prohibition, who := "União", what := "conceder desconto para alienações efetuadas de forma parcelada", quote := "não será concedido desconto" }] }] }
 
@@ -568,7 +568,7 @@ noncomputable def c_lei_9636_1998_84 : Coverage :=
 noncomputable def c_lei_9637_1998_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 637, "lei-9637-1998", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_9.cat, 637, "lei-9637-1998", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 637, "lei-9637-1998", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "qualificar pessoas jurídicas sem fins lucrativos como organizações sociais", quote := "poderá qualificar como organizações sociais" }] }] }
 
 noncomputable def c_lei_9637_1998_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 637, "lei-9637-1998", some 1, "2", "", none⟩, lo := 0, hi := 11,

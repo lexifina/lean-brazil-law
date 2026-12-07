@@ -32,7 +32,7 @@ noncomputable def c_lei_2501_1955_0 : Coverage :=
 noncomputable def c_lei_2501_1955_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 514, "lei-2501-1955", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 514, "lei-2501-1955", some 1, "2", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 514, "lei-2501-1955", some 1, "2", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "despender recursos para cumprimento do encargo financeiro do convênio", amt := "Cr$ 125.000.000,00", quote := "despender a importância de Cr$125.000.000,00" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 514, "lei-2501-1955", some 1, "2", "pu", some 0⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial de Cr$ 25.000.000,00 e incluir dotações nos orçamentos seguintes", amt := "Cr$ 25.000.000,00", quote := "As despesas realizadas durante o" }] }] }
 
 noncomputable def c_lei_2501_1955_2 : Coverage :=

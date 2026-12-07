@@ -580,8 +580,8 @@ noncomputable def c_lei_10406_2002_1196 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1196, "1186", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1196, "1186", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1196, "1186", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1196, "1186", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1196, "1186", "I", some 0⟩, rules := [{ kind := .duty, who := "empresário ou sociedade empresária", what := "registrar a posição diária das contas pelo respectivo saldo", quote := "a posição diária de cada uma" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1196, "1186", "II", some 1⟩, rules := [{ kind := .duty, who := "empresário ou sociedade empresária", what := "registrar o balanço patrimonial e de resultado econômico", when := "no encerramento do exercício", quote := "o balanço patrimonial e o de" }] }] }
 
 noncomputable def c_lei_10406_2002_1197 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1197, "1187", "", none⟩, lo := 0, hi := 8,

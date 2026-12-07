@@ -16,7 +16,7 @@ noncomputable def c_lei_4191_1962_186 : Coverage :=
 noncomputable def c_lei_4191_1962_187 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 187, "188", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 187, "188", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 187, "188", "", none⟩, rules := [{ kind := .exemption, who := "estabelecimentos e sujeitos indicados", what := "desobrigar da emissão de comprovantes de venda", cond := ["a juízo da Fazenda"], refs := [⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 185, "186", "", none⟩], quote := "poderão ficar desobrigados da emissão" }] }] }
 
 noncomputable def c_lei_4191_1962_188 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 188, "189", "", none⟩, lo := 0, hi := 0,
@@ -37,7 +37,8 @@ noncomputable def c_lei_4191_1962_189 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 189, "190", "p1/VII", some 7⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 189, "190", "p1/VIII", some 8⟩, rules := [{ kind := .definition, who := "contribuintes do imposto", what := "agências de locação cinematográfica", quote := "agências de locação ou cessão" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 189, "190", "p1/IX", some 9⟩, rules := [{ kind := .definition, who := "contribuintes do imposto", what := "agências de locação de bens móveis", quote := "agências de locação de máquinas" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 189, "190", "p1/X", some 10⟩, rules := [{ kind := .definition, who := "contribuintes do imposto", what := "armazéns gerais, guarda-móveis e mudanças", quote := "armazéns gerais, depósitos e frigoríficos" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 189, "190", "p1/X", some 10⟩, rules := [{ kind := .definition, who := "contribuintes do imposto", what := "armazéns gerais, guarda-móveis e mudanças", quote := "armazéns gerais, depósitos e frigoríficos" },
+        { kind := .definition, who := "contribuinte do impôsto", what := "compreende armazéns gerais, depósitos, frigoríficos, guarda-móveis e mudanças", quote := "armazéns gerais, depósitos e frigoríficos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 189, "190", "p1/X", some 11⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 189, "190", "p1/XII", some 12⟩, rules := [{ kind := .definition, who := "contribuintes do imposto", what := "consultórios e escritórios profissionais", quote := "consultórios e escritórios profissionais" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 193, "lei-4191-1962", some 189, "190", "p1/XIII", some 13⟩, rules := [{ kind := .definition, who := "contribuintes do imposto", what := "empresas imobiliárias e loteamentos", quote := "emprêsas de loteamentos e de" }] },

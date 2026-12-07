@@ -42,20 +42,20 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 
 | file | rows |
 |---|---|
-| `by-family/logic.csv` | 49 |
-| `by-family/logic.jsonl` | 49 |
-| `by-family/numbering.csv` | 86 |
-| `by-family/numbering.jsonl` | 86 |
-| `by-family/outdated.csv` | 5984 |
-| `by-family/outdated.jsonl` | 5984 |
-| `by-family/reference.csv` | 1847 |
-| `by-family/reference.jsonl` | 1847 |
-| `by-family/wording.csv` | 2046 |
-| `by-family/wording.jsonl` | 2046 |
-| `faults.csv` | 10012 |
-| `faults.jsonl` | 10012 |
-| `logical.csv` | 49 |
-| `logical.jsonl` | 49 |
+| `by-family/logic.csv` | 51 |
+| `by-family/logic.jsonl` | 51 |
+| `by-family/numbering.csv` | 87 |
+| `by-family/numbering.jsonl` | 87 |
+| `by-family/outdated.csv` | 6059 |
+| `by-family/outdated.jsonl` | 6059 |
+| `by-family/reference.csv` | 1851 |
+| `by-family/reference.jsonl` | 1851 |
+| `by-family/wording.csv` | 2135 |
+| `by-family/wording.jsonl` | 2135 |
+| `faults.csv` | 10183 |
+| `faults.jsonl` | 10183 |
+| `logical.csv` | 51 |
+| `logical.jsonl` | 51 |
 | `mechanical.csv` | 2162 |
 | `mechanical.jsonl` | 2162 |
 | `proved.csv` | 1773 |

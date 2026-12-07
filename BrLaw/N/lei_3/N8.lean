@@ -79,7 +79,7 @@ noncomputable def c_lei_3348_1957_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 357, "lei-3348-1957", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 357, "lei-3348-1957", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "Faculdade de Filosofia de Pelotas", what := "receber auxilio para aquisicao ou construcao de sede", amt := "Cr$ 2.000.000,00", scope := "Pelotas RS", quote := "concedido à Faculdade de Filosofia, fundada" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 357, "lei-3348-1957", some 0, "1", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 357, "lei-3348-1957", some 0, "1", "p1", some 0⟩, rules := [{ kind := .duty, who := "Faculdade de Filosofia de Pelotas", what := "prestar contas comprovadas da aplicação do auxílio recebido", quote := "prestará ao Ministério da Educação" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 357, "lei-3348-1957", some 0, "1", "p2", some 1⟩, rules := [{ kind := .duty, who := "Faculdade de Filosofia de Pelotas", what := "criar cursos e conceder gratuidade", when := "dentro de 3 anos", quote := "obrigar-se-á a criar, dentro de 3" }] }] }
 
 noncomputable def c_lei_3348_1957_1 : Coverage :=
@@ -174,7 +174,7 @@ noncomputable def c_lei_3353_1957_3 : Coverage :=
 noncomputable def c_lei_3353_1957_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 362, "lei-3353-1957", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 362, "lei-3353-1957", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 362, "lei-3353-1957", some 4, "5", "", none⟩, rules := [{ kind := .effect, who := "emprêsas mineradoras de carvão", what := "ampliado o total do financiamento autorizado para mecanização e lavadores", amt := "Cr$ 300.000.000,00", quote := "ampliado para Cr$ 300.000.000,00 (trezentos milhões" }] }] }
 
 noncomputable def c_lei_3353_1957_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 362, "lei-3353-1957", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -189,7 +189,7 @@ noncomputable def c_lei_3353_1957_6 : Coverage :=
 noncomputable def c_lei_3353_1957_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 362, "lei-3353-1957", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 362, "lei-3353-1957", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 362, "lei-3353-1957", some 7, "8", "", none⟩, rules := [{ kind := .effect, who := "União", what := "ampliada a quantia destinada a assistência social de trabalhadores do carvão", amt := "Cr$ 25.000.000,00", refs := [⟨BrLaw.S.lei_1.cat, 913, "lei-1886-1953", some 14, "15", "pu", some 0⟩], quote := "ampliada para Cr$ 25.000.000,00 (vinte e cinco" }] }] }
 
 noncomputable def c_lei_3353_1957_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 362, "lei-3353-1957", some 13, "14", "", none⟩, lo := 0, hi := 0,
@@ -298,7 +298,7 @@ noncomputable def c_lei_3363_1957_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 372, "lei-3363-1957", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 372, "lei-3363-1957", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 372, "lei-3363-1957", some 0, "1", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 372, "lei-3363-1957", some 0, "1", "a", some 0⟩, rules := [{ kind := .permission, who := "Estrada de Ferro Santos a Jundiaí ou RFFSA", what := "subscrever capital da COSIPA pelo valor de terreno em Cubatão", amt := "Cr$ 25.500.000,00", quote := "de terreno medindo aproximadamente 3.075.000" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 372, "lei-3363-1957", some 0, "1", "b", some 1⟩, rules := [{ kind := .power, who := "EFSJ ou Rede Ferroviária Nacional", what := "subscrever capital da COSIPA com construção", amt := "Cr$ 136.500.000,00 estimado", quote := "de custo de contrução nesse terreno" }] }] }
 
 noncomputable def c_lei_3363_1957_1 : Coverage :=
@@ -335,7 +335,7 @@ noncomputable def c_lei_3366_1957_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 375, "lei-3366-1957", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 375, "lei-3366-1957", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "Delmira de Faria Fonseca", what := "receber pensão especial mensal", amt := "Cr$ 3.000,00", quote := "É concedida a pensão especial" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 375, "lei-3366-1957", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 375, "lei-3366-1957", some 0, "1", "pu", some 0⟩, rules := [{ kind := .appropriation, who := "Ministério da Fazenda", what := "custear a pensão especial com verba destinada a pensionistas da União", quote := "correrá à, conta de verba orqamentária" }] }] }
 
 noncomputable def c_lei_3366_1957_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 375, "lei-3366-1957", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -597,7 +597,7 @@ noncomputable def c_lei_3382_1958_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 391, "lei-3382-1958", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 391, "lei-3382-1958", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 391, "lei-3382-1958", some 0, "1", "a", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 391, "lei-3382-1958", some 0, "1", "a", some 0⟩, rules := [{ kind := .right, who := "servidores civis de estabelecimentos industriais de pólvoras e explosivos", what := "aposentadoria com vencimentos integrais", cond := ["contem 25 anos de serviço", "requererem"], quote := "25 (vinte e cinco) anos de serviço" }] }] }
 
 noncomputable def c_lei_3382_1958_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 391, "lei-3382-1958", some 1, "2", "", none⟩, lo := 0, hi := 0,

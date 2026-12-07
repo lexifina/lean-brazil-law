@@ -128,7 +128,7 @@ noncomputable def c_lei_4947_1966_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 964, "lei-4947-1966", some 6, "7", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 964, "lei-4947-1966", some 6, "7", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 964, "lei-4947-1966", some 6, "7", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 964, "lei-4947-1966", some 6, "7", "a", some 0⟩, rules := [{ kind := .duty, who := "IBRA", what := "submeter à prévia audiência da Comissão Especial da Faixa de Fronteiras", cond := ["alienar bens da União com finalidades agropecuárias", "tratar-se de área na referida faixa"], quote := "da Comissão Especial da Faixa de" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 964, "lei-4947-1966", some 6, "7", "b", some 1⟩, rules := [{ kind := .duty, who := "IBRA", what := "ouvir Ministérios militares em fortificações ou faixa litorânea", cond := ["proximidades militares ou costa marítima"], quote := "dos Ministérios da Guerra, da" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 964, "lei-4947-1966", some 6, "7", "c", some 2⟩, rules := [{ kind := .duty, who := "IBRA", what := "ouvir Prefeituras Municipais em zona em urbanização", cond := ["terreno situado em zona urbana"], quote := "das Prefeituras Municipais, quando se" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 964, "lei-4947-1966", some 6, "7", "p1", some 3⟩, rules := [{ kind := .procedure, who := "IBRA", what := "versar consulta sobre zona determinada e caracterizada", quote := "A consulta versará sobre zona" }] },
@@ -554,7 +554,7 @@ noncomputable def c_lei_4961_1966_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 978, "lei-4961-1966", some 13, "14", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 978, "lei-4961-1966", some 13, "14", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "renumera § 4º para 5º e insere novo § 4º", quote := "O atual § 4º, do art." }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 978, "lei-4961-1966", some 13, "14", "p4", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 978, "lei-4961-1966", some 13, "14", "p4", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_4961_1966_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 978, "lei-4961-1966", some 14, "15", "", none⟩, lo := 0, hi := 0,

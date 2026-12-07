@@ -194,7 +194,7 @@ noncomputable def c_lei_5579_1970_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 589, "lei-5579-1970", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 589, "lei-5579-1970", some 0, "1", "", none⟩, rules := [{ kind := .establishment, who := "Dia da Cultura e da Ciência", what := "comemorar anualmente em cinco de novembro", when := "5 de novembro de cada ano", quote := "Fica instituído o \"Dia da Cultura" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 589, "lei-5579-1970", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 589, "lei-5579-1970", some 0, "1", "pu", some 0⟩, rules := [{ kind := .purpose, who := "Poder Público", what := "homenagear o Conselheiro Rui Barbosa", quote := "terão como escopo o Conselheiro" }] }] }
 
 noncomputable def c_lei_5579_1970_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 589, "lei-5579-1970", some 1, "2", "", none⟩, lo := 0, hi := 0,

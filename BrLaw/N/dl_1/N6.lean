@@ -145,7 +145,7 @@ noncomputable def c_dl_1002_1969_342 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 342, "342", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 342, "342", "", none⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "avaliar coisas destruídas, deterioradas ou produto de crime", quote := "Proceder-se-á à avaliação de coisas destruídas" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 342, "342", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 342, "342", "pu", some 0⟩, rules := [{ kind := .duty, who := "peritos", what := "avaliar por elementos nos autos, pesquisas ou diligências", cond := ["impossível a avaliação direta"], quote := "peritos procederão à avaliação por meio" }] }] }
 
 noncomputable def c_dl_1002_1969_343 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 343, "343", "", none⟩, lo := 0, hi := 0,
@@ -157,10 +157,10 @@ noncomputable def c_dl_1002_1969_344 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "a", some 0⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "intimar pessoa atribuída para o ato de reconhecimento", cond := ["a pessoa for encontrada"], quote := "a pessoa a quem se atribua" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "d", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "e", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "b", some 1⟩, rules := [{ kind := .permission, who := "autoridade", what := "usar documentos reconhecidos ou autênticos para comparação", quote := "poderão servir quaisquer documentos que ela" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "c", some 2⟩, rules := [{ kind := .power, who := "autoridade", what := "requisitar documentos de repartições públicas ou realizar diligência", cond := ["necessário"], exc := ["documentos não puderem ser retirados"], quote := "requisitará, para o exame, os documentos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "d", some 3⟩, rules := [{ kind := .power, who := "autoridade", what := "mandar que a pessoa escreva o que for ditado", cond := ["não houver escritos ou insuficientes exibidos"], quote := "mandará que a pessoa escreva o" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 344, "344", "e", some 4⟩, rules := [{ kind := .permission, who := "autoridade", what := "realizar diligência de escrita por precatória", cond := ["pessoa ausente, mas em lugar certo"], quote := "diligência poderá ser feita por precatória" }] }] }
 
 noncomputable def c_dl_1002_1969_345 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 345, "345", "", none⟩, lo := 0, hi := 0,
@@ -171,14 +171,14 @@ noncomputable def c_dl_1002_1969_346 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 346, "346", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 346, "346", "", none⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "expedir precatória para perícia em outra jurisdição", refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 283, "283", "", none⟩, ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 359, "359", "", none⟩, ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 360, "360", "", none⟩, ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 361, "361", "", none⟩], quote := "expedir-se-á precatória, que obedecerá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 346, "346", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 346, "346", "pu", some 0⟩, rules := [{ kind := .duty, who := "autoridade deprecante", what := "transcrever na precatória quesitos próprios e das partes", quote := "Os quesitos da autoridade deprecante e" }] }] }
 
 noncomputable def c_dl_1002_1969_347 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 347, "347", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 347, "347", "", none⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "notificar testemunhas por despacho do auditor ou Conselho", quote := "As testemunhas serão notificadas em decorrência" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 347, "347", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 347, "347", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 347, "347", "p1", some 0⟩, rules := [{ kind := .duty, who := "testemunha", what := "comparecer nos termos da notificação", exc := ["motivo de força maior, devidamente justificado"], quote := "O comparecimento é obrigatório, nos têrmos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 347, "347", "p2", some 1⟩, rules := [{ kind := .penalty, who := "testemunha", what := "condução, multa e prisão até quinze dias", cond := ["faltar sem justo motivo ou recusar condução"], amt := "1/20 a 1/10 do salário mínimo vigente", quote := "conduzida por oficial de justiça e" }] }] }
 
 noncomputable def c_dl_1002_1969_348 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 348, "348", "", none⟩, lo := 0, hi := 0,
@@ -189,14 +189,14 @@ noncomputable def c_dl_1002_1969_349 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 349, "349", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 349, "349", "", none⟩, rules := [{ kind := .procedure, who := "autoridade notificante", what := "requisitar comparecimento de militar, assemelhado ou funcionário ao chefe", quote := "comparecimento de militar, assemelhado, ou funcionário" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 349, "349", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 349, "349", "pu", some 0⟩, rules := [{ kind := .procedure, who := "autoridade imediatamente superior", what := "compelir testemunha militar de patente superior a comparecer", refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 347, "347", "p2", some 1⟩], quote := "compelida a comparecer, sob as penas" }] }] }
 
 noncomputable def c_dl_1002_1969_350 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 350, "350", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 350, "350", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 350, "350", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 350, "350", "b", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 350, "350", "a", some 0⟩, rules := [{ kind := .right, who := "autoridades especificadas", what := "ajustar previamente local, dia e hora para inquirição", quote := "serão inquiridos em local, dia" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 350, "350", "b", some 1⟩, rules := [{ kind := .procedure, who := "juiz", what := "inquirir onde estiverem as pessoas impossibilitadas por enfermidade ou velhice", quote := "serão inquiridas onde estiverem" }] }] }
 
 noncomputable def c_dl_1002_1969_351 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 351, "351", "", none⟩, lo := 0, hi := 0,
@@ -207,9 +207,9 @@ noncomputable def c_dl_1002_1969_352 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 352, "352", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 352, "352", "", none⟩, rules := [{ kind := .duty, who := "testemunha", what := "declarar dados pessoais, relações e depor sobre o fato", quote := "A testemunha deve declarar seu nome" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 352, "352", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 352, "352", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 352, "352", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 352, "352", "p1", some 0⟩, rules := [{ kind := .procedure, who := "juiz", what := "verificar identidade da testemunha podendo tomar-lhe o depoimento desde logo", cond := ["ocorrer dúvida sobre a identidade"], quote := "o juiz procederá à verificação" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 352, "352", "p2", some 1⟩, rules := [{ kind := .prohibition, who := "juiz", what := "deferir compromisso a doentes mentais, menores de quatorze ou indicados", refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 354, "354", "", none⟩], quote := "Não se deferirá o compromisso" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 352, "352", "p3", some 2⟩, rules := [{ kind := .right, who := "partes", what := "contraditar testemunha ou arguir suspeição antes de iniciado o depoimento", refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 355, "355", "", none⟩], quote := "as partes poderão contraditar a" }] }] }
 
 noncomputable def c_dl_1002_1969_353 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 353, "353", "", none⟩, lo := 0, hi := 0,
@@ -230,8 +230,8 @@ noncomputable def c_dl_1002_1969_356 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 356, "356", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 356, "356", "", none⟩, rules := [{ kind := .power, who := "juiz", what := "ouvir testemunhas além das indicadas pelas partes", cond := ["quando julgar necessário"], quote := "O juiz, quando julgar necessário, poderá" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 356, "356", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 356, "356", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 356, "356", "p1", some 0⟩, rules := [{ kind := .power, who := "juiz", what := "ouvir pessoas a que as testemunhas se referirem", cond := ["parecer conveniente"], quote := "serão ouvidas as pessoas a" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 356, "356", "p2", some 1⟩, rules := [{ kind := .definition, who := "pessoa que nada souber", what := "não computada como testemunha para decisão da causa", quote := "Não será computada como testemunha" }] }] }
 
 noncomputable def c_dl_1002_1969_357 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 357, "357", "", none⟩, lo := 0, hi := 0,
@@ -247,8 +247,8 @@ noncomputable def c_dl_1002_1969_359 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 359, "359", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 359, "359", "", none⟩, rules := [{ kind := .power, who := "auditor", what := "inquirir testemunha residente fora da jurisdição por precatória", refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 283, "283", "", none⟩], quote := "testemunha que residir fora da jurisdição" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 359, "359", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 359, "359", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 359, "359", "p1", some 0⟩, rules := [{ kind := .effect, who := "expedição da precatória", what := "não suspender a instrução criminal", quote := "não suspenderá a instrução criminal" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 359, "359", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juiz", what := "realizar julgamento após o prazo e juntar precatória devolvida", quote := "poderá realizar-se o julgamento" }] }] }
 
 noncomputable def c_dl_1002_1969_360 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 360, "360", "", none⟩, lo := 0, hi := 0,
@@ -259,7 +259,7 @@ noncomputable def c_dl_1002_1969_361 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 361, "361", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 361, "361", "", none⟩, rules := [{ kind := .power, who := "encarregado do IPM", what := "expedir precatória a autoridade militar superior do local", quote := "encarregado poderá expedir carta precatória à" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 361, "361", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 361, "361", "pu", some 0⟩, rules := [{ kind := .power, who := "encarregado do IPM", what := "ouvir ofendido por carta precatória", cond := ["julgar desnecessário solicitar apresentação"], quote := "Da mesma forma, poderá ser" }] }] }
 
 noncomputable def c_dl_1002_1969_362 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 362, "362", "", none⟩, lo := 0, hi := 0,
@@ -290,8 +290,8 @@ noncomputable def c_dl_1002_1969_366 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 366, "366", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 366, "366", "", none⟩, rules := [{ kind := .duty, who := "autoridade", what := "explicar pontos de divergência e reinquirir acusados conjuntamente", quote := "autoridade que realizar a acareação explicará" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 366, "366", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 366, "366", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 366, "366", "p1", some 0⟩, rules := [{ kind := .procedure, who := "autoridade", what := "lavrar termo da acareação com perguntas e respostas", refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 300, "300", "p3", some 2⟩], quote := "Da acareação será lavrado têrmo" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 366, "366", "p2", some 1⟩, rules := [{ kind := .permission, who := "partes", what := "reperguntar testemunhas ou ofendidos acareados por intermédio do juiz", quote := "As partes poderão, por intermédio" }] }] }
 
 noncomputable def c_dl_1002_1969_367 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 367, "367", "", none⟩, lo := 0, hi := 0,
@@ -303,10 +303,10 @@ noncomputable def c_dl_1002_1969_368 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "a", some 0⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "convidar pessoa reconhecedora a descrever a reconhecenda", quote := "a pessoa que tiver de fazer o" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "p1", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "p2", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "b", some 1⟩, rules := [{ kind := .procedure, who := "autoridade", what := "colocar pessoa ao lado de semelhantes e convidar apontá-la", quote := "a pessoa cujo reconhecimento se pretender" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "c", some 2⟩, rules := [{ kind := .duty, who := "autoridade", what := "providenciar para que pessoa a reconhecer não veja reconhecedor", cond := ["houver receio de intimidação ou influência"], quote := "a autoridade providenciará para que esta" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "p1", some 3⟩, rules := [{ kind := .effect, who := "alínea c", what := "ter aplicação apenas no curso do inquérito", quote := "O disposto na alínea c só" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 368, "368", "p2", some 4⟩, rules := [{ kind := .procedure, who := "autoridade", what := "lavrar termo pormenorizado subscrito por autoridade, reconhecedor e testemunhas", quote := "lavrar-se-á têrmo pormenorizado" }] }] }
 
 noncomputable def c_dl_1002_1969_369 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 369, "369", "", none⟩, lo := 0, hi := 0,
@@ -340,7 +340,7 @@ noncomputable def c_dl_1002_1969_374 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 374, "374", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 374, "374", "", none⟩, rules := [{ kind := .effect, who := "documento particular escrito e assinado", what := "presumir-se verdadeiro em relação ao signatário", quote := "presumen-se verdadeiras em relação ao signatário." }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 374, "374", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 374, "374", "pu", some 0⟩, rules := [{ kind := .effect, who := "documento particular com declaração de ciência", what := "provar declaração mas não fato declarado", quote := "documento particular prova a declaração, mas" }] }] }
 
 noncomputable def c_dl_1002_1969_375 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 375, "375", "", none⟩, lo := 0, hi := 0,
@@ -361,9 +361,9 @@ noncomputable def c_dl_1002_1969_378 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 378, "378", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 378, "378", "", none⟩, rules := [{ kind := .permission, who := "partes", what := "apresentar documentos em qualquer fase do processo", exc := ["se conclusos para julgamento"], refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 379, "379", "", none⟩], quote := "Os documentos poderão ser apresentados em" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 378, "378", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 378, "378", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 378, "378", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 378, "378", "p1", some 0⟩, rules := [{ kind := .duty, who := "juiz", what := "providenciar juntada aos autos de documento de ofício", cond := ["tiver notícia de documento sobre ponto relevante"], quote := "providenciará, independentemente de requerimento" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 378, "378", "p2", some 1⟩, rules := [{ kind := .power, who := "juiz", what := "requisitar certidões a repartições e representar contra funcionário inadimplente", quote := "Poderá, igualmente, requisitar às repartições" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 378, "378", "p3", some 2⟩, rules := [{ kind := .power, who := "encarregado de IPM", what := "tomar providências de requisição e juntada de documentos", cond := ["necessário ao esclarecimento do fato"], quote := "poderá, sempre que necessário ao esclarecimento" }] }] }
 
 noncomputable def c_dl_1002_1969_379 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 379, "379", "", none⟩, lo := 0, hi := 0,
@@ -631,7 +631,7 @@ noncomputable def c_dl_1002_1969_422 : Coverage :=
         { kind := .procedure, who := "depoimento", what := "ser lido e assinado por presentes", quote := "lido à testemunha que, se não" },
         { kind := .procedure, who := "escrivão", what := "certificar e encerrar sem assinatura a rogo", cond := ["testemunha não souber ler ou escrever"], quote := "certificá-lo-á o escrivão e encerrará" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 422, "422", "p1", some 0⟩, rules := [{ kind := .right, who := "testemunha", what := "pedir retificação de tópico do depoimento", when := "após a leitura do depoimento", quote := "pedir a retificação de tópico" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 422, "422", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 422, "422", "p2", some 1⟩, rules := [{ kind := .duty, who := "escrivão", what := "certificar recusa de assinatura de depoimento e motivo", cond := ["recusar a assinar o depoimento"], quote := "o escrivão o certificará" }] }] }
 
 noncomputable def c_dl_1002_1969_423 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 423, "423", "", none⟩, lo := 0, hi := 0,

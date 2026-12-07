@@ -27,7 +27,7 @@ noncomputable def c_lei_10840_2004_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 840, "lei-10840-2004", some 2, "3", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 840, "lei-10840-2004", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 840, "lei-10840-2004", some 2, "3", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 840, "lei-10840-2004", some 2, "3", "I", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "estabelecer critérios técnicos para execução do PEHP", quote := "estabelecer os critérios técnicos a serem observados" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 840, "lei-10840-2004", some 2, "3", "II", some 1⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "descentralizar a execução do PEHP", quote := "descentralizar, diretamente ou por intermédio" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 840, "lei-10840-2004", some 2, "3", "III", some 2⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "coordenar e avaliar execução e resultados do PEHP", quote := "coordenar e avaliar a execução e" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 840, "lei-10840-2004", some 2, "3", "IV", some 3⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "compatibilizar PEHP com outros programas de desenvolvimento urbano", quote := "compatibilizar o PEHP com as ações" }] },
@@ -94,7 +94,7 @@ noncomputable def c_lei_10842_2004_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_10.cat, 842, "lei-10842-2004", some 0, "1", "pu/II/b", some 9⟩, rules := [{ kind := .procedure, who := "TREs", what := "prover 41 funções FC-4 e 768 FC-1 em 2005", when := "no exercício de 2005", amt := "41 FC-4, 768 FC-1", quote := "41 (quarenta e uma) funções comissionadas" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 842, "lei-10842-2004", some 0, "1", "pu/III", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 842, "lei-10842-2004", some 0, "1", "pu/III/a", some 11⟩, rules := [{ kind := .procedure, who := "TREs", what := "prover 862 analistas e 862 técnicos judiciários em 2006", when := "no exercício de 2006", amt := "862 Analistas, 862 Técnicos", quote := "862 (oitocentos e sessenta e dois) cargos" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 842, "lei-10842-2004", some 0, "1", "pu/III/b", some 12⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 842, "lei-10842-2004", some 0, "1", "pu/III/b", some 12⟩, rules := [{ kind := .procedure, who := "Tribunais Regionais Eleitorais", what := "prover 40 funções FC-4 e 768 funções FC-1", when := "no exercício de 2006", amt := "40 FC-4, 768 FC-1", quote := "40 (quarenta) funções comissionadas de" }] }] }
 
 noncomputable def c_lei_10842_2004_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 842, "lei-10842-2004", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -433,7 +433,7 @@ noncomputable def c_lei_10848_2004_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 0, "1", "p10/VI", some 44⟩, rules := [{ kind := .duty, who := "regras de comercialização", what := "prever indisponibilidade externa em instalações de transmissão", quote := "indisponibilidade externa, referente a eventos motivados" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 0, "1", "p11", some 45⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 0, "1", "p11/I", some 46⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 0, "1", "p11/I/a", some 47⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 0, "1", "p11/I/a", some 47⟩, rules := [{ kind := .prohibition, who := "regulador", what := "incluir no encargo custos de restrições operativas sistêmicas", cond := ["documentos de acesso indicarem possibilidade de restrições"], quote := "quando os documentos de acesso dos geradores" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 0, "1", "p11/I/b", some 48⟩, rules := [{ kind := .prohibition, who := "responsável pelo encargo", what := "incluir custos de confiabilidade se gerador operar em desconformidade", quote := "quando os geradores estiverem operando em desconformidade" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 0, "1", "p11/II", some 49⟩, rules := [{ kind := .prohibition, who := "responsável pelo encargo", what := "incluir no encargo custos de sobreoferta por impossibilidade de alocação", quote := "à sobreoferta de energia elétrica, referente a" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 0, "1", "p12", some 50⟩, rules := [{ kind := .duty, who := "revisor de garantia física", what := "limitar revisão ordinária a 5% e limite total a 10%", exc := ["p13"], amt := "5%, 10%", quote := "observarão, tanto para o acréscimo quanto" }] },
@@ -511,7 +511,7 @@ noncomputable def c_lei_10848_2004_4 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 4, "2-A", "", none⟩, rules := [{ kind := .permission, who := "tomador de garantia de fiel cumprimento", what := "substituir seguro-garantia por termo de assunção de dívida", refs := [⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 3, "2", "p6", some 22⟩], quote := "poderá, a seu critério e com anuência" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 4, "2-A", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 4, "2-A", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 4, "2-A", "p1/I", some 1⟩, rules := [{ kind := .prohibition, who := "tomador, sócios e controladores", what := "contratar decorrente de licitação para contratação regulada", when := "até a quitação da dívida assumida", refs := [⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 3, "2", "", none⟩], quote := "licitação para contratação regulada de energia" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 4, "2-A", "p1/II", some 2⟩, rules := [{ kind := .prohibition, who := "tomador, sócios e controladores", what := "contratar em licitação para contratação de reserva de capacidade", exc := ["quitação da dívida assumida"], refs := [⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 10, "3-A", "", none⟩], quote := "licitação para a contratação de reserva" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 4, "2-A", "p1/III", some 3⟩, rules := [{ kind := .prohibition, who := "tomador, sócios e controladores", what := "contratar em licitação de instalações de transmissão", exc := ["quitação da dívida assumida"], refs := [⟨BrLaw.S.lei_9.cat, 74, "lei-9074-1995", some 28, "17", "p1", some 0⟩, ⟨BrLaw.S.lei_9.cat, 74, "lei-9074-1995", some 28, "17", "p6", some 5⟩], quote := "licitação de instalações de transmissão de energia" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 4, "2-A", "p2", some 4⟩, rules := [{ kind := .exemption, who := "empreendimentos hidrelétricos", what := "afastar a substituição de seguro-garantia por termo de assunção", refs := [⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 4, "2-A", "", none⟩], quote := "O disposto no caput não se aplica" }] },
@@ -533,7 +533,7 @@ noncomputable def c_lei_10848_2004_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p2/VIII", some 10⟩, rules := [{ kind := .definition, who := "fonte de geração elegível para VRES", what := "solar fotovoltaica", quote := "solar fotovoltaica" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p3", some 11⟩, rules := [{ kind := .power, who := "ANEEL", what := "estabelecer regulação específica para repasse de custos de aquisição", refs := [⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 3, "2", "p8/II/a", some 34⟩], quote := "estabelecerá regulação específica, considerado o preço" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p4", some 12⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p4/I", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p4/I", some 13⟩, rules := [{ kind := .procedure, who := "agente de distribuição", what := "efetuar chamada pública com competição entre empreendimentos locais", quote := "a competição entre empreendimentos instalados" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p4/II", some 14⟩, rules := [{ kind := .duty, who := "agente de distribuição", what := "efetuar chamada pública observando escolha das fontes de geração", quote := "a possibilidade de escolha das fontes de" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p4/III", some 15⟩, rules := [{ kind := .duty, who := "agente de distribuição", what := "efetuar chamada pública observando preço-teto conforme §§ 2º e 3º", refs := [⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p2", some 2⟩, ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p3", some 11⟩], quote := "a definição do preço-teto do certame" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 5, "2-B", "p4/IV", some 16⟩, rules := [{ kind := .duty, who := "agente de distribuição", what := "efetuar chamada pública observando atualização monetária pelo IPCA", quote := "a atualização monetária do contrato com base" }] },
@@ -706,9 +706,9 @@ noncomputable def c_lei_10848_2004_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 29, "14", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 29, "14", "", none⟩, rules := [{ kind := .establishment, who := "Poder Executivo", what := "institui o Comitê de Monitoramento do Setor Elétrico", quote := "Fica autorizada a constituição, no âmbito do" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 29, "14", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 29, "14", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 29, "14", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 29, "14", "p1", some 0⟩, rules := [{ kind := .definition, who := "CMSE", what := "composto por representantes de entidades de planejamento, operação, comercialização e regulação", quote := "Integram, de forma permanente, o CMSE" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 29, "14", "p2", some 1⟩, rules := [{ kind := .permission, who := "coordenação do CMSE", what := "chamar a participar representantes de entidades governamentais afetas aos assuntos", quote := "poderão ser chamados a participar representantes" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 29, "14", "p3", some 2⟩, rules := [{ kind := .power, who := "coordenação do Comitê", what := "constituir comissões temáticas com representação pluralista dos agentes setoriais", quote := "poderá constituir comissões temáticas incorporando" }] }] }
 
 noncomputable def c_lei_10848_2004_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 30, "15", "", none⟩, lo := 0, hi := 1,

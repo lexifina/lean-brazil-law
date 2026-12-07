@@ -393,7 +393,7 @@ noncomputable def c_lei_4263_1921_21 : Coverage :=
 noncomputable def c_lei_4263_1921_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 268, "lei-4263-1921", some 22, "23", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 268, "lei-4263-1921", some 22, "23", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 268, "lei-4263-1921", some 22, "23", "", none⟩, rules := [{ kind := .power, who := "Justiça Federal", what := "processar e julgar causas de requisições militares e indemnizações", quote := "São da competencia da Justiça Federal" }] }] }
 
 noncomputable def c_lei_4263_1921_23 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 268, "lei-4263-1921", some 23, "24", "", none⟩, lo := 0, hi := 0,

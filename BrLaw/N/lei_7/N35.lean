@@ -574,8 +574,8 @@ noncomputable def c_lei_7652_1988_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 652, "lei-7652-1988", some 11, "12", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 652, "lei-7652-1988", some 11, "12", "", none⟩, rules := [{ kind := .duty, who := "titular do direito real ou ônus", what := "registrar direitos reais e ônus no Tribunal", quote := "deverá ser feito no Tribunal Marítimo," }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 652, "lei-7652-1988", some 11, "12", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 652, "lei-7652-1988", some 11, "12", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 652, "lei-7652-1988", some 11, "12", "p1", some 0⟩, rules := [{ kind := .effect, who := "direitos reais e ônus", what := "subsistir entre as partes e retroagir eficácia à prenotação", exc := ["registrados"], quote := "Enquanto não registrados, os direitos reais" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 652, "lei-7652-1988", some 11, "12", "p2", some 1⟩, rules := [{ kind := .procedure, who := "registro de direitos reais e ônus", what := "registrar em livro próprio, averbar e anotar no título", quote := "Os direitos reais e os ônus serão" }] }] }
 
 noncomputable def c_lei_7652_1988_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 652, "lei-7652-1988", some 12, "13", "", none⟩, lo := 0, hi := 0,

@@ -134,7 +134,7 @@ noncomputable def c_lei_3023_1956_9 : Coverage :=
 noncomputable def c_lei_3023_1956_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 23, "lei-3023-1956", some 10, "11", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 23, "lei-3023-1956", some 10, "11", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 23, "lei-3023-1956", some 10, "11", "", none⟩, rules := [{ kind := .power, who := "Tribunal Regional Eleitoral da Bahia", what := "prover livremente os cargos isolados por proposta do presidente", quote := "Os cargos isolados serão providos livremente" }] }] }
 
 noncomputable def c_lei_3023_1956_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 23, "lei-3023-1956", some 11, "12", "", none⟩, lo := 0, hi := 0,
@@ -453,7 +453,7 @@ noncomputable def c_lei_3049_1956_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 49, "lei-3049-1956", some 0, "1", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 49, "lei-3049-1956", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 49, "lei-3049-1956", some 0, "1", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 49, "lei-3049-1956", some 0, "1", "a", some 0⟩, rules := [{ kind := .exemption, who := "Instituto Sul-Rio-Grandense de Carnes", what := "isenção de direitos de importação, taxas aduaneiras e imposto de consumo", exc := ["previdência social"], quote := "127 volumes contendo peças integrantes" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 49, "lei-3049-1956", some 0, "1", "b", some 1⟩, rules := [{ kind := .exemption, who := "Instituto Sul-Rio-Grandense de Carnes", what := "isenção de direitos de importação, taxas aduaneiras e imposto de consumo", quote := "tubos e peças para instalação" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 49, "lei-3049-1956", some 0, "1", "c", some 2⟩, rules := [{ kind := .exemption, who := "Instituto Sul-Rio-Grandense de Carnes", what := "isenção de direitos de importação, taxas aduaneiras e imposto de consumo", quote := "transportadores aéreos, correntes, engrenagens" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 49, "lei-3049-1956", some 0, "1", "d", some 3⟩, rules := [{ kind := .exemption, who := "Instituto Sul-Rio-Grandense de Carnes", what := "isenção de direitos de importação, taxas aduaneiras e imposto de consumo", quote := "válvulas com flanges de diversas" }] }] }

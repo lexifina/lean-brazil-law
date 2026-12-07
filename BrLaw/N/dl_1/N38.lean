@@ -69,7 +69,7 @@ noncomputable def c_dl_1592_1977_1 : Coverage :=
 noncomputable def c_dl_1593_1977_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 0, "1", "", none⟩, lo := 0, hi := 9,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 0, "1", "", none⟩, rules := [{ kind := .permission, who := "empresas com instalações adequadas e registro especial", what := "fabricar com exclusividade cigarros do código 2402.20.00 da TIPI", quote := "será exercida exclusivamente pelas empresas que" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 0, "1", "p1", some 0⟩, rules := [{ kind := .duty, who := "empresa fabricante de cigarros", what := "constituir sociedade com capital mínimo fixado pela Receita", quote := "constituir-se sob a forma de sociedade" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 0, "1", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 0, "1", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "pessoa jurídica requerente de registro", what := "comprovar regularidade fiscal para concessão de registro especial", quote := "da pessoa jurídica requerente ou detentora" }] },
@@ -290,7 +290,7 @@ noncomputable def c_dl_1593_1977_38 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "V", some 4⟩, rules := [{ kind := .penalty, who := "transportadores", what := "pagar multa de 50% do valor comercial, mínimo R$ 1.000,00", amt := "50%, R$ 1.000,00", quote := "multa igual a 50% (cinqüenta por cento)" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "p1", some 5⟩, rules := [{ kind := .penalty, who := "fornecedores indevidos de selos legítimos", what := "aplicar pena de multa prevista no inciso II", quote := "Aplicar-se-á a mesma pena cominada no inciso" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "p2", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "p2/I", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "p2/I", some 7⟩, rules := [{ kind := .penalty, who := "infrator", what := "sofrer pena de perdimento aos produtos código 24.02.20.00", refs := [⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "I", some 0⟩, ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "V", some 4⟩], quote := "na hipótese de que tratam os incisos" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "p2/II", some 8⟩, rules := [{ kind := .penalty, who := "estabelecimento industrial", what := "sofrer perdimento dos produtos sem selo acondicionados para comercialização", quote := "encontrados no estabelecimento industrial, acondicionados em" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1182, "dl-1593-1977", some 38, "33", "p3", some 9⟩, rules := [{ kind := .effect, who := "autoridade fiscal", what := "considerar irregular a totalidade do lote com selos desconformes", quote := "considerar-se-á irregular a totalidade do lote" }] }] }
 
@@ -474,7 +474,7 @@ noncomputable def c_dl_1598_1977_9 : Coverage :=
 noncomputable def c_dl_1598_1977_10 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 10, "10", "", none⟩, lo := 0, hi := 12,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 10, "10", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 10, "10", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 10, "10", "I", some 0⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "computar custo incorrido e parcela proporcional do preço total", when := "em cada período", quote := "o custo de construção ou de produção" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 10, "10", "p1", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 10, "10", "p1/a", some 2⟩, rules := [{ kind := .permission, who := "contribuinte", what := "apurar porcentagem com base na relação entre custos", quote := "com base na relação entre os custos" }] },
@@ -612,7 +612,7 @@ noncomputable def c_dl_1598_1977_21 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 21, "21", "I", some 0⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "apurar patrimônio líquido com base em balanço com defasagem máxima", when := "até 2 meses antes da data", amt := "2 meses", quote := "o valor de patrimônio líquido será" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 21, "21", "II", some 1⟩, rules := [{ kind := .duty, who := "contribuinte", what := "ajustar balanço da investida para eliminar diversidade de critérios contábeis", quote := "o contribuinte deverá fazer no balanço" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 21, "21", "III", some 2⟩, rules := [{ kind := .duty, who := "contribuinte", what := "ajustar balanço da investida para refletir efeitos de fatos extraordinários", cond := ["balanço levantado em data anterior"], quote := "o balanço ou balancete da investida," }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 21, "21", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 21, "21", "IV", some 3⟩, rules := [{ kind := .effect, who := "prazo de 2 meses do inciso I", what := "aplicar-se aos balanços de investidas indiretas", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 21, "21", "I", some 0⟩], quote := "aplica-se aos balanços ou balancetes" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 21, "21", "V", some 4⟩, rules := [{ kind := .effect, who := "contribuinte", what := "determinar valor do investimento aplicando porcentagem de participação societária", quote := "o valor do investimento do contribuinte" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 21, "21", "VI", some 5⟩, rules := [{ kind := .effect, who := "contribuinte", what := "aplicar normas de legislação local para coligadas e controladas estrangeiras", scope := "no exterior", quote := "no caso de filiais, sucursais," }] }] }
 
@@ -670,14 +670,14 @@ noncomputable def c_dl_1598_1977_28 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 28, "26", "I", some 0⟩, rules := [{ kind := .effect, who := "valor de patrimônio líquido excedente ao custo", what := "não computar no lucro real se creditado a reservas", quote := "não será comutado na determinação do" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 28, "26", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 28, "26", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 28, "26", "II/b", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 28, "26", "II/b", some 3⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "registrar como ágio o que exceder valor de mercado", when := "no balanço de abertura de 1978", quote := "nos termos da letra c do" }] }] }
 
 noncomputable def c_dl_1598_1977_29 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "I/a", some 1⟩, rules := [{ kind := .definition, who := "custo dos imóveis vendidos", what := "abrange custo de aquisição e tributos e despesas", quote := "o custo de aquisição de terrenos" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "I/b", some 2⟩, rules := [{ kind := .definition, who := "custo dos imóveis vendidos", what := "compreender custos diretos de estudo, planejamento, projetos e obras", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 13, "13", "p1", some 0⟩], quote := "os custos diretos (art. 13," }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "II", some 3⟩, rules := [{ kind := .duty, who := "contribuinte com empreendimento de múltiplas unidades", what := "discriminar no estoque o custo de cada unidade", quote := "o registro de estoque deve discriminar," }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "p1", some 5⟩, rules := [{ kind := .effect, who := "lucro bruto na venda de cada unidade", what := "apurar e reconhecer quando contratada a venda", quote := "será apurado e reconhecido quando, contratada" }] },
@@ -732,8 +732,8 @@ noncomputable def c_dl_1598_1977_37 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "", none⟩, rules := [{ kind := .effect, who := "contrapartida do aumento por reavaliação de bens", what := "não computar no lucro real enquanto mantida em reserva", refs := [⟨BrLaw.S.lei_6.cat, 404, "lei-6404-1976", some 8, "8", "", none⟩], quote := "não será computada no lucro real" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "p1/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "p1/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "p1/a", some 1⟩, rules := [{ kind := .effect, who := "valor da reserva de reavaliação", what := "computar no lucro real no período de aumento do capital social", quote := "no período-base em que a reserva for" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "p1/b", some 2⟩, rules := [{ kind := .effect, who := "valor da reserva de reavaliação", what := "computar no lucro real no montante realizado no período", quote := "em cada período-base, no montante do" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "p2", some 3⟩, rules := [{ kind := .duty, who := "contribuinte", what := "discriminar na reserva os bens reavaliados originadores", quote := "deverá discriminar na reserva de reavaliação" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "p3", some 4⟩, rules := [{ kind := .effect, who := "aumento por reavaliação de participação societária avaliada por MEP", what := "computar na determinação do lucro real", quote := "Será computado na determinação do lucro" }] }] }
 
@@ -781,156 +781,157 @@ noncomputable def c_dl_1598_1977_43 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "III", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "IV", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "p1", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "p2", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "p3", some 8⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "I/b", some 2⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "corrigir monetariamente o patrimônio líquido", when := "na elaboração do balanço", quote := "do patrimônio líquido" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "II", some 3⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "registrar contrapartidas dos ajustes em conta especial", quote := "registro, em conta especial, das" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "III", some 4⟩, rules := [{ kind := .right, who := "pessoa jurídica", what := "deduzir como encargo o saldo devedor da conta", quote := "dedução, como encargo do exercício" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "IV", some 5⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "computar no lucro real o saldo credor da conta", quote := "cômputo no lucro real, observado" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "p1", some 6⟩, rules := [{ kind := .permission, who := "contribuinte", what := "corrigir balanço intermediário no curso do exercício social", quote := "poderá, à sua opção, corrigi-lo" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "p2", some 7⟩, rules := [{ kind := .definition, who := "exercício da correção", what := "período entre o último balanço corrigido e o a corrigir", quote := "considera-se exercício da correção o" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "p3", some 8⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "baixar instruções para aplicar a seção a situações especiais", quote := "baixará as instruções que forem" }] }] }
 
 noncomputable def c_dl_1598_1977_44 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "", none⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "proceder à correção com base no aumento nominal da ORTN", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "", none⟩], quote := "será procedida com base no aumento" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "p1", some 0⟩, rules := [{ kind := .effect, who := "bens adquiridos antes de 1965", what := "têm valor determinado com base na ORTN de 1938 a 1964", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 59, "55", "", none⟩], quote := "terá por base o valor nominal" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "p2", some 1⟩, rules := [{ kind := .duty, who := "companhias abertas e grandes empresas", what := "proceder à correção conforme a Subseção II", amt := "Cr$ 100.000.000,00", quote := "deverão proceder à correção com observância" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "p3", some 2⟩, rules := [{ kind := .duty, who := "demais pessoas jurídicas", what := "proceder à correção segundo normas da Subseção III", exc := ["optarem pela correção pela Subseção II"], quote := "deverão procedê-la de acordo com" }] }] }
 
 noncomputable def c_dl_1598_1977_45 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p1", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p2", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p3", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p4", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p5", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "I", some 0⟩, rules := [{ kind := .duty, who := "contribuinte", what := "escriturar cada investimento em subconta distinta", quote := "cada bem classificado como investimento" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "II", some 1⟩, rules := [{ kind := .duty, who := "contribuinte", what := "agrupar bens do imobilizado em contas distintas e registrar certos bens separadamente", quote := "os bens do imobilizado devem" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "III", some 2⟩, rules := [{ kind := .duty, who := "contribuinte", what := "registrar aplicações ou despesas no diferido em subcontas distintas", quote := "as aplicações de recursos ou despesas" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p1", some 3⟩, rules := [{ kind := .duty, who := "contribuinte", what := "manter registros que identifiquem bens do imobilizado e seu histórico", quote := "O contribuinte deve manter registros" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p2", some 4⟩, rules := [{ kind := .definition, who := "valor original do bem", what := "importância em moeda nacional do registro de aquisição", quote := "Valor original do bem é" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p3", some 5⟩, rules := [{ kind := .permission, who := "contribuinte", what := "optar por corrigir custo em função do pagamento efetivo", cond := ["bens adquiridos a prazo sem juros", "adotar critério para quotas de depreciação"], quote := "o contribuinte poderá optar pela" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p4", some 6⟩, rules := [{ kind := .duty, who := "elaborador do laudo", what := "identificar bens reavaliados pela conta e indicar anos relevantes", quote := "O laudo que servir de base" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p5", some 7⟩, rules := [{ kind := .effect, who := "bens baixados", what := "presumir como os mais antigos nas contas registradas", cond := ["registro do imobilizado não satisfizer § 1º"], quote := "os bens baixados serão considerados" }] }] }
 
 noncomputable def c_dl_1598_1977_46 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "", none⟩, rules := [{ kind := .duty, who := "pessoas jurídicas", what := "manter livro Razão Auxiliar escriturado em ORTN", cond := ["tratadas no art. 40 § 2º ou optantes"], refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "p2", some 1⟩], quote := "deverão manter livro Razão Auxiliar" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "p1", some 0⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "determinar saldos de abertura dividindo saldo anterior pela ORTN vigente", when := "no exercício social em que iniciada", quote := "os saldos de abertura das contas" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "p2", some 1⟩, rules := [{ kind := .duty, who := "contribuinte", what := "escriturar movimentação das contas em partidas mensais", exc := ["optar por escrituração em partidas trimestrais"], quote := "A escrituração da movimentação das contas" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 46, "42", "p3", some 2⟩, rules := [{ kind := .permission, who := "contribuinte", what := "fazer lançamentos pelo total dos débitos e créditos", quote := "Os lançamentos no Razão Auxiliar poderão" }] }] }
 
 noncomputable def c_dl_1598_1977_47 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "I", some 0⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter valores oriundos do exercício anterior pelo valor nominal no mês daquele balanço", quote := "os ajustes, baixas, liquidações ou transferências" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "II", some 1⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter acréscimos pelo valor nominal no mês ou valor médio no trimestre", quote := "os valores acrescidos às contas" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "III", some 2⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "deduzir ajustes e baixas dos acréscimos e converter pelo mês ou trimestre", quote := "os ajustes, baixas, liquidações ou" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 47, "43", "IV", some 3⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter patrimônio líquido e reduções pelo valor nominal no mês do balanço anterior", quote := "o valor de patrimônio líquido de" }] }] }
 
 noncomputable def c_dl_1598_1977_48 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I/c", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I/d", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I/a", some 1⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "identificar valor original e época de aquisição inclusive de acréscimos e reavaliações", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "p2", some 4⟩], quote := "serão identificados o valor original" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I/b", some 2⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter valor do bem para ORTN e registrar baixa no Razão Auxiliar", quote := "o valor do bem será convertido" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I/c", some 3⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "efetuar baixa na escrituração multiplicando ORTN pelo valor no mês do balanço anterior", quote := "a baixa na escrituração será feita" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "I/d", some 4⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "adicionar acréscimos do exercício aos valores de baixa", cond := ["houver acréscimo ao custo no exercício"], quote := "se tiver havido, no exercício da" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II/a", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II/b", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II/c", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II/d", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II/a", some 6⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "determinar percentagem total acumulada dos encargos até balanço do exercício anterior", quote := "com base na taxa anual do" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II/b", some 7⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "aplicar percentagem sobre valor em ORTN e registrar encargos no Razão Auxiliar", quote := "a porcentagem de que trata a" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II/c", some 8⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "baixar na escrituração produto dos encargos pelo valor da ORTN no mês anterior", quote := "o valor a ser baixado na" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 48, "44", "II/d", some 9⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "adicionar quotas deduzidas no exercício aos valores determinados para a baixa", cond := ["houver dedução de quotas no exercício"], quote := "se tiver havido, no exercício da" }] }] }
 
 noncomputable def c_dl_1598_1977_49 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "I", some 0⟩, rules := [{ kind := .effect, who := "quota anual em ORTN", what := "ser o produto da taxa sobre o valor do bem", quote := "quota anual em ORTN será o" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "II/b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "II/c", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "pu", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "II/a", some 2⟩, rules := [{ kind := .effect, who := "montante da quota", what := "converter quota em ORTN para cruzeiros pelo valor nominal mensal", cond := ["registrada em duodécimos mensais"], quote := "pelo valor nominal da ORTN" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "II/b", some 3⟩, rules := [{ kind := .effect, who := "montante da quota", what := "converter quota em ORTN para cruzeiros pelo valor médio trimestral", cond := ["registrada trimestralmente"], quote := "pelo valor médio da ORTN no" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "II/c", some 4⟩, rules := [{ kind := .effect, who := "montante da quota", what := "converter quota em ORTN pelo valor médio do exercício", cond := ["registrada no balanço de encerramento"], quote := "pelo valor médio da ORTN no exercício" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 49, "45", "pu", some 5⟩, rules := [{ kind := .effect, who := "quota anual em ORTN", what := "ser ajustada proporcionalmente", cond := ["exercício não de 12 meses", "bem acrescido ou baixado"], quote := "quota anual em ORTN será ajustada" }] }] }
 
 noncomputable def c_dl_1598_1977_50 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 50, "46", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 50, "46", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 50, "46", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 50, "46", "", none⟩, rules := [{ kind := .effect, who := "saldos corrigidos", what := "converter para cruzeiros pelo valor nominal da ORTN do balanço", when := "por ocasião do levantamento do balanço", quote := "saldos corrigidos das contas da escrituração" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 50, "46", "pu", some 0⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "ajustar saldos mediante lançamentos com contrapartida específica", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "", none⟩], quote := "saldos das contas da escrituração serão" }] }] }
 
 noncomputable def c_dl_1598_1977_51 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 51, "47", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 51, "47", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 51, "47", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 51, "47", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 51, "47", "", none⟩, rules := [{ kind := .duty, who := "pessoas jurídicas do art. 40, § 3º", what := "proceder à correção monetária mediante coeficientes para o mês", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 44, "40", "p3", some 2⟩], quote := "procederão à correção monetária mediante a" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 51, "47", "p1", some 0⟩, rules := [{ kind := .duty, who := "contribuinte", what := "determinar coeficientes dividindo ORTN do balanço pela ORTN da época", when := "no levantamento de cada balanço", quote := "contribuinte determinará os coeficientes a aplicar" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 51, "47", "p2", some 1⟩, rules := [{ kind := .duty, who := "contribuinte", what := "manter arquivados mapas e memórias de cálculos da correção", quote := "deverá manter arquivados, como comprovantes" }] }] }
 
 noncomputable def c_dl_1598_1977_52 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/a", some 1⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "deduzir e acrescer valores para ajustar saldo de abertura", quote := "para efeito da correção, o saldo" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/b", some 2⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "multiplicar saldo ajustado por coeficiente de variação da ORTN", quote := "o saldo ajustado será corrigido" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/a", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/b", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/c", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/d", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "III", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "p1", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "p2", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "p3", some 10⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/c", some 5⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "baixar bens do imobilizado nos trimestres de acréscimo", scope := "ativo imobilizado", quote := "os bens do ativo imobilizado serão" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "I/d", some 6⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "multiplicar acréscimos líquidos trimestrais por coeficiente da ORTN", quote := "os acréscimos líquidos de cada trimestre" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "III", some 7⟩, rules := [{ kind := .definition, who := "saldo corrigido da conta", what := "soma dos valores corrigidos do saldo de abertura e dos acréscimos", quote := "o saldo corrigido da conta será" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "p1", some 8⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "tratar lucros ou dividendos como ajustes no saldo de abertura", quote := "Os lucros ou dividendos, recebidos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "p2", some 9⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter para cruzeiros quotas em ORTN deduzidas quotas baixadas", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "II", some 4⟩], quote := "O valor corrigido das quotas de" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 52, "48", "p3", some 10⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "registrar diferença em conta contra débito ou crédito de correção", exc := ["correção do capital social integralizado"], refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "", none⟩], quote := "A diferença entre o valor corrigido" }] }] }
 
 noncomputable def c_dl_1598_1977_53 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "I/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "I/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "I/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "I/a", some 1⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "identificar valor original e época de aquisição do bem baixado", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 45, "41", "", none⟩], quote := "serão identificados o valor original" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "I/b", some 2⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "corrigir valor para balanço anterior e baixar bem por ele", quote := "o valor será corrigido para o" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "I/c", some 3⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "adicionar acréscimo registrado no exercício ao valor baixado", quote := "ao valor de que trata a" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "II", some 4⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "II/a", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "II/b", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "II/c", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "II/a", some 5⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "determinar porcentagem total acumulada até o balanço do exercício anterior", quote := "com base na taxa anual do" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "II/b", some 6⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "aplicar porcentagem sobre valor corrigido para apurar encargos baixados", quote := "a porcentagem de que trata a" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 53, "49", "II/c", some 7⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "adicionar quota de encargos deduzida no exercício ao valor", quote := "se tiver havido, no exercício da" }] }] }
 
 noncomputable def c_dl_1598_1977_54 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "I", some 0⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "calcular quota anual aplicando taxa sobre saldo do balanço anterior", quote := "a quota anual será determinada pela" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "II/b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "II/c", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "II/a", some 2⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter quota em cruzeiros pelo valor nominal mensal da ORTN", cond := ["registrada em duodécimos mensais"], quote := "pelo valor nominal da ORTN em" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "II/b", some 3⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter quota em cruzeiros pelo valor médio trimestral da ORTN", cond := ["registrada trimestralmente"], quote := "pelo valor médio da ORTN no" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "II/c", some 4⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter quota em cruzeiros pelo valor médio anual da ORTN", cond := ["registrada por ocasião do balanço"], quote := "pela valor médio da ORTN no" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "pu", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "pu/a", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "pu/b", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "pu/a", some 6⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "aplicar taxa sobre acréscimo proporcional ao prazo restante do exercício", quote := "mediante a aplicação, sobre o valor" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 54, "50", "pu/b", some 7⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "converter quota pelo valor nominal do mês e apurar em cruzeiros", quote := "o valor da quota será convertido" }] }] }
 
 noncomputable def c_dl_1598_1977_55 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 55, "51", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 55, "51", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 55, "51", "", none⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "computar saldo credor da correção monetária no lucro real", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "", none⟩], quote := "O saldo credor da conta de" },
+        { kind := .permission, who := "contribuinte", what := "diferir tributação do lucro inflacionário não realizado", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 43, "39", "", none⟩], quote := "contribuinte terá opção para diferir" }] }] }
 
 noncomputable def c_dl_1598_1977_56 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "", none⟩, rules := [{ kind := .definition, who := "lucro inflacionário", what := "saldo credor ajustado pela diminuição de variações e correções prefixadas", quote := "Considera-se lucro inflacionário, em cada" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "p1", some 0⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "deduzir do saldo credor excessos de variações passivas e despesas prefixadas", quote := "O ajuste será procedido mediante a" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "p2", some 1⟩, rules := [{ kind := .definition, who := "lucro inflacionário acumulado", what := "soma do lucro inflacionário do exercício com saldo anterior a tributar", quote := "Lucro inflacionário acumulado é a soma" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "p3", some 2⟩, rules := [{ kind := .procedure, who := "pessoa jurídica", what := "registrar lucro a tributar no Lalur e corrigir saldo anterior pela ORTN", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 7, "8", "", none⟩], quote := "O lucro inflacionário a tributar será" }] }] }
 
 noncomputable def c_dl_1598_1977_57 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "", none⟩, lo := 0, hi := 6,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "", none⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "parcela do lucro inflacionário acumulado considera-se realizada", quote := "considerar-se-á realizada parte do lucro" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p1/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p1/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p1/c", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p2", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p3", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p1/a", some 1⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "calcular relação percentual entre lucro inflacionário acumulado e soma indicada", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "", none⟩], quote := "será determinada a relação percentual entre" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p1/b", some 2⟩, rules := [{ kind := .effect, who := "valor realizado do ativo permanente e imóveis", what := "soma dos valores de baixa, depreciação e dividendos", quote := "o valor do ativo-permanente e dos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p1/c", some 3⟩, rules := [{ kind := .effect, who := "lucro inflacionário realizado a computar", what := "porcentagem da alínea a sobre soma da alínea b", quote := "o montante do lucro inflacionário realizado" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p2", some 4⟩, rules := [{ kind := .duty, who := "contribuinte", what := "computar lucro inflacionário realizado e excluir lucro inflacionário do exercício", cond := ["optar pelo diferimento da tributação"], refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 56, "52", "", none⟩], quote := "deverá computar na determinação do lucro" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 57, "53", "p3", some 5⟩, rules := [{ kind := .effect, who := "saldo do lucro inflacionário acumulado", what := "transferir saldo deduzido para o exercício seguinte", quote := "será transferido para o exercício seguinte" }] }] }
 
 noncomputable def c_dl_1598_1977_59 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 59, "55", "", none⟩, lo := 0, hi := 21,
@@ -961,7 +962,7 @@ noncomputable def c_dl_1598_1977_59 : Coverage :=
 noncomputable def c_dl_1598_1977_60 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 60, "56", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 60, "56", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 60, "56", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 60, "56", "I", some 0⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "reajustar saldo de abertura para registrar ações ou quotas bonificadas", when := "durante o exercício de 1978", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 59, "55", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 59, "55", "p1", some 12⟩], quote := "poderá ser reajustado, durante o exercício" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 60, "56", "III", some 1⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "observar artigo 26 na avaliação de investimentos em coligada/controlada", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 28, "26", "", none⟩], quote := "será observado o disposto no artigo 26" }] }] }
 
@@ -974,8 +975,8 @@ noncomputable def c_dl_1598_1977_61 : Coverage :=
 noncomputable def c_dl_1598_1977_62 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 62, "58", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 62, "58", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 62, "58", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 62, "58", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 62, "58", "I", some 0⟩, rules := [{ kind := .permission, who := "pessoa jurídica", what := "excluir do lucro líquido participações nos lucros asseguradas a debêntures", quote := "asseguradas a debêntures de sua emissão" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 62, "58", "pu", some 1⟩, rules := [{ kind := .effect, who := "participações a administradores e beneficiárias", what := "serem adicionadas ao lucro líquido para determinar lucro real", quote := "Serão adicionadas ao lucro líquido do exercício" }] }] }
 
 noncomputable def c_dl_1598_1977_63 : Coverage :=
@@ -1080,9 +1081,9 @@ noncomputable def c_dl_1598_1977_71 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "V", some 8⟩, rules := [{ kind := .effect, who := "pessoas jurídicas em liquidação em 1979", what := "imposto devido será regulado pelo presente Decreto-lei", when := "exercício de 1979", quote := "imposto devido pelas pessoas jurídicas que encerrarem" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VI", some 9⟩, rules := [{ kind := .commencement, who := "arts. 60 a 62", what := "entram em vigor a partir de 1º de janeiro de 1978", when := "1978-01-01", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 64, "60", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 66, "62", "", none⟩], quote := "artigos 60 a 62 deste Decreto-lei entram" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VII", some 10⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VII/a", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VII/b", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VII/c", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VII/a", some 11⟩, rules := [{ kind := .effect, who := "§§ 3º a 5º do art. 19", what := "aplicam-se a todas as pessoas jurídicas quanto aos atos desde 01/01/1978", when := "a partir de 1º de janeiro de 1978", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 19, "19", "p3", some 12⟩, ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 19, "19", "p5", some 18⟩], quote := "os §§ 3º a 5º do artigo 19" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VII/b", some 12⟩, rules := [{ kind := .effect, who := "§ 2º do art. 31", what := "aplica-se a todas as pessoas jurídicas quanto aos atos desde 01/01/1978", when := "a partir de 1º de janeiro de 1978", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 33, "31", "p2", some 1⟩], quote := "o § 2º do artigo 31" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VII/c", some 13⟩, rules := [{ kind := .effect, who := "artigos 35 a 37", what := "aplicam-se a todas as pessoas jurídicas quanto aos atos desde 01/01/1978", when := "a partir de 1º de janeiro de 1978", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 37, "35", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 39, "37", "", none⟩], quote := "artigos 35 a 37, sobre reavaliação" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "VIII", some 14⟩, rules := [{ kind := .effect, who := "arts. 27 a 29", what := "aplicam-se a imóveis em estoque e adquiridos no exercício de 1978", when := "exercício iniciado em 1978", refs := [⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 29, "27", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 31, "29", "", none⟩], quote := "disposto nos artigos 27 a 29, sobre" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "IX", some 15⟩, rules := [{ kind := .effect, who := "regime de excesso de lucros", what := "aplica-se a lucros aprovados a partir de exercício iniciado em 1978", when := "exercício social iniciado em 1978", quote := "novo regime do imposto sobre excesso de" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1192, "dl-1598-1977", some 71, "67", "X", some 16⟩, rules := [{ kind := .revocation, who := "imposto sobre valores brutos a empreiteiros", what := "revogado a partir de 1º de janeiro de 1978", when := "1978-01-01", refs := [⟨BrLaw.S.dl_0.cat, 792, "dl-401-1968", some 8, "9", "", none⟩], quote := "fica revogado, a partir de 1º de" }] },

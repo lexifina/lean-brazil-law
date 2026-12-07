@@ -453,8 +453,8 @@ noncomputable def c_lei_14690_2023_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 3, "4", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 3, "4", "I", some 0⟩, rules := [{ kind := .duty, who := "credores", what := "habilitar-se no Programa", quote := "habilitar-se no Programa;" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 3, "4", "II", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 3, "4", "II/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 3, "4", "II/b", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 3, "4", "II/a", some 2⟩, rules := [{ kind := .duty, who := "credores interessados", what := "oferecer descontos no processo competitivo", scope := "Faixa 1", refs := [⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 14, "15", "", none⟩], quote := "processo competitivo disciplinado pelo art. 15" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 3, "4", "II/b", some 3⟩, rules := [{ kind := .duty, who := "credores interessados", what := "oferecer descontos em negociação direta com devedores", scope := "Faixa 2", quote := "em negociação direta com os devedores" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 690, "lei-14690-2023", some 3, "4", "III", some 4⟩, rules := [{ kind := .duty, who := "credores", what := "excluir dívidas renegociadas dos cadastros de inadimplentes", quote := "excluir dos cadastros de inadimplentes as" }] }] }
 
 noncomputable def c_lei_14690_2023_4 : Coverage :=

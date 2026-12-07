@@ -202,7 +202,7 @@ noncomputable def c_lei_12462_2011_54 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 462, "lei-12462-2011", some 54, "50", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 462, "lei-12462-2011", some 54, "50", "", none⟩, rules := [{ kind := .effect, who := "acervo patrimonial de órgãos", what := "transferido aos órgãos que absorveram competências", quote := "será transferido para os Ministérios, órgãos e" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 462, "lei-12462-2011", some 54, "50", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 462, "lei-12462-2011", some 54, "50", "pu", some 0⟩, rules := [{ kind := .effect, who := "servidores efetivos", what := "transferidos aos Ministérios e órgãos que absorverem competências", quote := "será transferido para os Ministérios" }] }] }
 
 noncomputable def c_lei_12462_2011_55 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 462, "lei-12462-2011", some 55, "51", "", none⟩, lo := 0, hi := 1,

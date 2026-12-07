@@ -200,7 +200,7 @@ noncomputable def c_dl_1994_1982_6 : Coverage :=
 noncomputable def c_dl_1994_1982_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1982, "dl-1994-1982", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1982, "dl-1994-1982", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1982, "dl-1994-1982", some 7, "8", "", none⟩, rules := [{ kind := .commencement, who := "Decreto-lei nº 1.994/1982", what := "entrar em vigor na data de publicação", quote := "entrará em vigor na data de" }] }] }
 
 noncomputable def c_dl_1995_1940_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1983, "dl-1995-1940", some 0, "1", "", none⟩, lo := 0, hi := 3,

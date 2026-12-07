@@ -281,10 +281,10 @@ noncomputable def c_lei_14204_2021_22 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "VI", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "II", some 1⟩, rules := [{ kind := .effect, who := "Funções Comissionadas do Poder Executivo", what := "são extintas se não transformadas em CCE ou FCE", quote := "as Funções Comissionadas do Poder Executivo" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "III", some 2⟩, rules := [{ kind := .effect, who := "Funções Comissionadas Técnicas", what := "são extintas se não transformadas em CCE ou FCE", quote := "as Funções Comissionadas Técnicas (FCT)" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "V", some 4⟩, rules := [{ kind := .effect, who := "gratificações de representação da Presidência da República", what := "são extintas se não transformadas em CCE ou FCE", refs := [⟨BrLaw.S.lei_8.cat, 460, "lei-8460-1992", some 12, "13", "", none⟩], quote := "as gratificações de representação dos órgãos" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "VI", some 5⟩, rules := [{ kind := .effect, who := "Gratificações Temporárias da AGU", what := "são extintas se não transformadas em CCE ou FCE", quote := "as Gratificações Temporárias pelo exercício na" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "pu", some 6⟩, rules := [{ kind := .permission, who := "administração pública", what := "alocar ou utilizar gratificações até a sua extinção", refs := [⟨BrLaw.S.lei_14.cat, 204, "lei-14204-2021", some 22, "17", "", none⟩], quote := "não impede a alocação ou a" }] }] }
 
 noncomputable def c_lei_14204_2021_23 : Coverage :=
@@ -516,7 +516,7 @@ noncomputable def c_lei_14206_2021_16 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p3", some 6⟩, rules := [{ kind := .effect, who := "infrator", what := "multa fixada entre quinhentos e cinquenta e um milhão", amt := "R$ 550,00 a R$ 1.000.000,00", refs := [⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "II", some 1⟩], quote := "estabelecidos entre o mínimo de R$ 550,00" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p4", some 7⟩, rules := [{ kind := .effect, who := "infrator em transporte rodoviário", what := "teto de multa no valor de dez mil e quinhentos reais", amt := "até R$ 10.500,00", refs := [⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p3", some 6⟩], quote := "não poderão ultrapassar R$ 10.500,00" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p5", some 8⟩, rules := [{ kind := .power, who := "Ministro da Infraestrutura e Ministro de Minas e Energia", what := "atualizar anualmente os valores da multa", refs := [⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p3", some 6⟩, ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p4", some 7⟩], quote := "poderão ser anualmente atualizados por meio" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p6", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p6", some 9⟩, rules := [{ kind := .duty, who := "regulamento", what := "tipificar punições, classificar gravidade, definir valores e recursos", refs := [⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "", none⟩], quote := "Regulamento que dispuser sobre as penalidades" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p7", some 10⟩, rules := [{ kind := .prohibition, who := "autoridade fiscalizadora", what := "aplicar penalidade não definida expressamente em regulamento", refs := [⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p6", some 9⟩], quote := "nenhuma hipótese será admitida a aplicação" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p8", some 11⟩, rules := [{ kind := .permission, who := "autoridade sancionadora", what := "cumular multa e suspensão de registro", refs := [⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "II", some 1⟩, ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p1", some 2⟩], quote := "poderão ser cumulativas, sem prejuízo de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 206, "lei-14206-2021", some 16, "17", "p9", some 12⟩, rules := [{ kind := .permission, who := "órgão competente", what := "encaminhar notificações de autuação por meio eletrônico", quote := "notificações de autuação poderão ser encaminhadas" }] },
@@ -681,7 +681,7 @@ noncomputable def c_lei_14214_2021_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 214, "lei-14214-2021", some 6, "7", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 214, "lei-14214-2021", some 6, "7", "", none⟩, rules := [{ kind := .amendment, who := "Congresso Nacional", what := "acresce parágrafo único ao art. 4º da Lei 11346/2006", refs := [⟨BrLaw.S.lei_11.cat, 346, "lei-11346-2006", some 3, "4", "", none⟩, ⟨BrLaw.S.lei_14.cat, 214, "lei-14214-2021", some 3, "4", "", none⟩], quote := "passa a vigorar acrescido do seguinte parágrafo" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 214, "lei-14214-2021", some 6, "7", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 214, "lei-14214-2021", some 6, "7", "pu", some 0⟩, rules := [] }] }
 
 noncomputable def c_lei_14214_2021_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 214, "lei-14214-2021", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -697,143 +697,143 @@ noncomputable def c_lei_14215_2021_0 : Coverage :=
 noncomputable def c_lei_14215_2021_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "", none⟩, lo := 0, hi := 15,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "", none⟩, rules := [{ kind := .effect, who := "vigência do instrumento de parceria", what := "não é afetada por necessidade de suspensão ou complementação decorrente de restrições", cond := ["decorrer de medidas restritivas da pandemia"], refs := [⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 0, "1", "", none⟩], quote := "não afetará a vigência do respectivo" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p1", some 0⟩, rules := [{ kind := .right, who := "parceiro da administração pública", what := "repasse de pelo menos 70% dos recursos e revisão de metas", cond := ["prevista no caput deste artigo"], when := "até 180 dias da entrada em vigor", amt := "70%", refs := [⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "", none⟩], quote := "será assegurado o repasse de pelo" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p2", some 1⟩, rules := [{ kind := .procedure, who := "administração pública", what := "efetivar alterações do § 1º por apostila dispensado termo aditivo", exc := ["necessária a complementação do respectivo objeto"], refs := [⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p1", some 0⟩], quote := "serão efetivadas por apostila, dispensada" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3", some 2⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/I", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/II", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/III", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/I", some 3⟩, rules := [{ kind := .permission, who := "administração pública e parceiro", what := "admitir complementação exclusivamente para enfrentamento da pandemia", quote := "será admitida exclusivamente para adequá-lo" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/II", some 4⟩, rules := [{ kind := .duty, who := "administração pública e parceiro", what := "celebrar termo aditivo e aprovar novo plano de trabalho", quote := "exigirá a celebração de termo aditivo" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/III", some 5⟩, rules := [{ kind := .prohibition, who := "termo aditivo de complementação", what := "vigorar além da duração das medidas restritivas da pandemia", quote := "não poderá vigorar em período que" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/a", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/b", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/c", some 9⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/d", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/e", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/f", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/g", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/h", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/a", some 7⟩, rules := [{ kind := .duty, who := "administração pública e parceiro", what := "manter vigência do instrumento celebrado", quote := "vigência do instrumento por meio do" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/b", some 8⟩, rules := [{ kind := .prohibition, who := "administração pública e parceiro", what := "incluir ações não direcionadas ao combate da covid-19", quote := "vedação da inclusão de ações que" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/c", some 9⟩, rules := [{ kind := .duty, who := "administração pública e parceiro", what := "observar nexo com a política que originou a parceria", quote := "existência de nexo de causalidade com" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/d", some 10⟩, rules := [{ kind := .duty, who := "entidade parceira", what := "observar conformidade com o objeto de sua atuação", quote := "conformidade com o objeto de atuação" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/e", some 11⟩, rules := [{ kind := .duty, who := "partícipes", what := "celebrar acordo prévio", quote := "celebração de acordo prévio entre os" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/f", some 12⟩, rules := [{ kind := .duty, who := "entidade parceira", what := "demonstrar viabilidade da execução", quote := "demonstração de viabilidade da execução" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/g", some 13⟩, rules := [{ kind := .duty, who := "partícipes", what := "redefinir metas, resultados e prazos quando necessária", quote := "redefinição, quando necessária, de metas" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 1, "2", "p3/IV/h", some 14⟩, rules := [{ kind := .prohibition, who := "partícipes", what := "substituir despesas correntes por de capital ou vice-versa", quote := "preservação da categoria econômica da despesa" }] }] }
 
 noncomputable def c_lei_14215_2021_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 2, "3", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 2, "3", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 2, "3", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 2, "3", "", none⟩, rules := [{ kind := .power, who := "administração pública", what := "diferir prazos de prestações de contas em até 180 dias", when := "em até 180 dias após término", amt := "180 dias", quote := "poderão ser diferidos em até 180" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 2, "3", "pu", some 0⟩, rules := [{ kind := .effect, who := "administração pública", what := "prazos de prestação de contas aos Tribunais diferidos igualmente", cond := ["prevista no caput deste artigo"], refs := [⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 2, "3", "", none⟩, ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 2, "3", "", none⟩], quote := "serão diferidos em período igual ao" }] }] }
 
 noncomputable def c_lei_14215_2021_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 3, "4", "", none⟩, rules := [{ kind := .power, who := "administração pública", what := "prorrogar parcerias de ofício durante vigência de medidas restritivas", quote := "poderão ser prorrogadas de ofício" }] }] }
 
 noncomputable def c_lei_14215_2021_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 4, "5", "", none⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "não impedir repasse nem julgar irregulares contas", cond := ["descumprimento decorrer de medidas restritivas"], quote := "não impedirá a continuidade do repasse" }] }] }
 
 noncomputable def c_lei_14215_2021_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "IV", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "", none⟩, rules := [{ kind := .permission, who := "administração pública", what := "celebrar parcerias emergenciais temporárias com OSCs", quote := "autorizada a celebração de parcerias emergenciais" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "I", some 0⟩, rules := [{ kind := .permission, who := "administração pública", what := "dispensar realização de chamamento público", quote := "poderá ser dispensada a realização" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "II", some 1⟩, rules := [{ kind := .procedure, who := "administração pública", what := "simplificar procedimentos preliminares e postergar apresentação de documentos", quote := "serão simplificados os procedimentos preliminares" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "III", some 2⟩, rules := [{ kind := .duty, who := "administração pública", what := "estabelecer plano de trabalho e metas de forma sintética", quote := "serão estabelecidos de forma sintética" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 5, "6", "IV", some 3⟩, rules := [{ kind := .right, who := "organização da sociedade civil", what := "ter preferência se mantiver parceria ou credenciamento", quote := "terão preferência as organizações da" }] }] }
 
 noncomputable def c_lei_14215_2021_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "", none⟩, lo := 0, hi := 8,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "", none⟩, rules := [{ kind := .effect, who := "administração pública", what := "suspender exigibilidade de devolução de recursos ao erário", when := "enquanto durarem medidas restritivas da pandemia", quote := "Fica suspensa a exigibilidade de" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p1", some 0⟩, rules := [{ kind := .permission, who := "interessado", what := "requerer restituição de recursos em parcelas", refs := [⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2", some 1⟩, ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "", none⟩], quote := "poderá ser efetivada em parcelas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/III", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/IV", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/V", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p3", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "administração pública", what := "aplicar exclusivamente correção monetária vedados juros moratórios", quote := "vedada a incidência de juros" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "administração pública", what := "limitar parcelamento a noventa e seis parcelas mensais", amt := "até 96 parcelas mensais", quote := "limitado a 96 (noventa e seis)" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/III", some 4⟩, rules := [{ kind := .permission, who := "administração pública", what := "conceder parcelamento antes de remessa de TCE", quote := "poderá ser concedido apenas enquanto" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/IV", some 5⟩, rules := [{ kind := .duty, who := "interessado", what := "demonstrar previamente prejuízos decorrentes da covid-19", quote := "subordinar-se-á à prévia demonstração" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p2/V", some 6⟩, rules := [{ kind := .effect, who := "devedor", what := "impedir inscrição no Cepim se pagas as parcelas", quote := "impedirá, desde que satisfeitas as" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "p3", some 7⟩, rules := [{ kind := .permission, who := "organização da sociedade civil", what := "substituir devolução por ações compensatórias de interesse público", exc := ["dolo ou fraude", "restituição integral dos recursos"], refs := [⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 6, "7", "", none⟩], quote := "poderá ser substituída pela realização" }] }] }
 
 noncomputable def c_lei_14215_2021_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 7, "8", "", none⟩, rules := [{ kind := .right, who := "entidades parceiras", what := "ter prioridade em créditos de bancos públicos e benefícios", cond := ["preservarem equipe de trabalho e cooperados"], quote := "serão atendidas com prioridade no acesso" }] }] }
 
 noncomputable def c_lei_14215_2021_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 9, "10", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 9, "10", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 215, "lei-14215-2021", some 9, "10", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "vigorar na data de sua publicação", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_14216_2021_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "V", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "", none⟩, rules := [{ kind := .definition, who := "desocupação ou remoção forçada coletiva", what := "retirada de indivíduos ou famílias contra a vontade sem proteção de direitos", quote := "Considera-se desocupação ou remoção forçada" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "I", some 0⟩, rules := [{ kind := .purpose, who := "poder público", what := "garantir habitação sem nova ameaça de remoção viabilizando isolamento social", quote := "garantia de habitação, sem nova ameaça" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "II", some 1⟩, rules := [{ kind := .purpose, who := "poder público", what := "manter acesso a serviços básicos essenciais", quote := "manutenção do acesso a serviços básicos" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "III", some 2⟩, rules := [{ kind := .purpose, who := "poder público", what := "proteger contra intempéries climáticas ou ameaças à saúde e vida", quote := "proteção contra intempéries climáticas ou contra" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "IV", some 3⟩, rules := [{ kind := .purpose, who := "poder público", what := "assegurar acesso aos meios habituais de subsistência", quote := "acesso aos meios habituais de subsistência" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 2, "3", "V", some 4⟩, rules := [{ kind := .purpose, who := "poder público", what := "assegurar privacidade, segurança e proteção contra violência e dano", quote := "privacidade, segurança e proteção contra a" }] }] }
 
 noncomputable def c_lei_14216_2021_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 5, "6", "", none⟩, rules := [{ kind := .permission, who := "locador e locatário", what := "realizar tentativas de acordo por correspondências eletrônicas ou mensagens", quote := "poderão ser realizadas por meio de" }] }] }
 
 noncomputable def c_lei_14216_2021_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 6, "7", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 6, "7", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 6, "7", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 6, "7", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 6, "7", "I", some 0⟩, rules := [{ kind := .exemption, who := "ocupações posteriores a 31 de março de 2021", what := "inaplicabilidade das medidas dos arts. 2º e 3º", quote := "não se aplicam a ocupações ocorridas" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 6, "7", "II", some 1⟩, rules := [{ kind := .exemption, who := "desocupações já perfectibilizadas", what := "inaplicabilidade das medidas dos arts. 2º e 3º", quote := "não alcançam as desocupações já perfectibilizadas" }] }] }
 
 noncomputable def c_lei_14216_2021_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 216, "lei-14216-2021", some 7, "8", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "vigência desta Lei na data de publicação", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_14217_2021_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 0, "1", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "administração pública", what := "dispor sobre medidas excepcionais para aquisições e contratações para Covid-19", quote := "dispõe sobre medidas excepcionais para a" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "aquisição de vacinas e contratações para vacinação", what := "regência exclusiva pela Lei nº 14.124, de 2021", quote := "regidas pelo disposto na Lei nº" }] }] }
 
 noncomputable def c_lei_14217_2021_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "pu", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "I", some 0⟩, rules := [{ kind := .power, who := "administração pública", what := "dispensar a licitação", when := "enquanto perdurar a Espin", quote := "dispensar a licitação" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "II", some 1⟩, rules := [{ kind := .power, who := "administração pública", what := "realizar pregão eletrônico ou presencial com prazos reduzidos", when := "enquanto perdurar a Espin", quote := "realizar licitação na modalidade pregão" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "III", some 2⟩, rules := [{ kind := .power, who := "administração pública", what := "prever cláusula de pagamento antecipado em contrato", when := "enquanto perdurar a Espin", quote := "prever em contrato ou em instrumento" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "pu", some 3⟩, rules := [{ kind := .effect, who := "organizações da sociedade civil", what := "aplicação das disposições a contratações com recursos federais transferidos", quote := "Aplica-se o disposto nesta Lei às" }] }] }
 
 noncomputable def c_lei_14217_2021_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "II", some 1⟩, rules := [{ kind := .effect, who := "administração pública", what := "presumir comprovada a necessidade de pronto atendimento emergencial", refs := [⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "I", some 0⟩], quote := "necessidade de pronto atendimento à situação" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "III", some 2⟩, rules := [{ kind := .effect, who := "administração pública", what := "presumir comprovada a existência de risco à segurança e bens", quote := "existência de risco à segurança de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "pu", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "pu/I", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "pu/II", some 5⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "pu/I", some 4⟩, rules := [{ kind := .duty, who := "administração pública", what := "instruir processo com elementos técnicos e justificativa de preço", quote := "os elementos técnicos referentes à escolha" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 2, "3", "pu/II", some 5⟩, rules := [{ kind := .duty, who := "administração pública", what := "demonstrar necessidade do objeto e limitação ao indispensável à emergência", quote := "demonstração de que o objeto do" }] }] }
 
 noncomputable def c_lei_14217_2021_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p5", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "", none⟩, rules := [{ kind := .permission, who := "órgãos e entidades", what := "utilizar sistema de registro de preços", cond := ["dispensa de licitação", "aquisição por mais de um órgão"], refs := [⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "I", some 0⟩], quote := "poderá ser utilizado o sistema de" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p1", some 0⟩, rules := [{ kind := .permission, who := "ente federativo", what := "aplicar regulamento federal de registro de preços", exc := ["tenha editado regulamento próprio"], refs := [⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "", none⟩], quote := "poderá aplicar o regulamento federal relativo" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p2", some 1⟩, rules := [{ kind := .duty, who := "órgão ou entidade gerenciadora", what := "estabelecer prazo para outros manifestarem interesse", amt := "2 a 8 dias úteis", quote := "estabelecerá prazo de 2 (dois) a" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p3", some 2⟩, rules := [{ kind := .exemption, who := "sistema de registro de preços", what := "afastar a incidência do parágrafo segundo", refs := [⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 7, "8", "p2", some 17⟩], quote := "não se aplica ao sistema de" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p4", some 3⟩, rules := [{ kind := .duty, who := "órgão ou entidade", what := "realizar estimativa de preços de mercado", when := "após 30 dias da ata", quote := "deverá realizar estimativa de preços a" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p5", some 4⟩, rules := [{ kind := .permission, who := "administração pública", what := "adquirir equipamentos não novos", cond := ["indisponibilidade de novos", "fornecedor responsabilizar-se por uso"], refs := [⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "", none⟩], quote := "não se restringe a equipamentos novos" }] }] }
 
 noncomputable def c_lei_14217_2021_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p3", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p4", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p5", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "", none⟩, rules := [{ kind := .effect, who := "prazos dos procedimentos licitatórios", what := "serem reduzidos pela metade", cond := ["pregão eletrônico ou presencial"], refs := [⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 1, "2", "II", some 1⟩], quote := "serão reduzidos pela metade" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p1", some 0⟩, rules := [{ kind := .effect, who := "prazo original ímpar", what := "ser arredondado para número inteiro antecedente", refs := [⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "", none⟩], quote := "será arredondado para o número inteiro" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p2", some 1⟩, rules := [{ kind := .effect, who := "recursos interpostos", what := "terem somente efeito devolutivo", quote := "terão somente efeito devolutivo" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p3", some 2⟩, rules := [{ kind := .exemption, who := "administração pública", what := "dispensar audiência pública", quote := "Fica dispensada a realização da audiência" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p4", some 3⟩, rules := [{ kind := .effect, who := "licitações para registro de preços", what := "serem consideradas compras nacionais", refs := [⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 3, "4", "p2", some 1⟩], quote := "serão consideradas compras nacionais e observarão" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 4, "5", "p5", some 4⟩, rules := [{ kind := .effect, who := "atas de registro de preços", what := "terem prazo de vigência prorrogável", amt := "6 meses", quote := "terão prazo de vigência de 6" }] }] }
 
 noncomputable def c_lei_14217_2021_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 217, "lei-14217-2021", some 5, "6", "", none⟩, lo := 0, hi := 1,

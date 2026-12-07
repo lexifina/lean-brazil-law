@@ -273,7 +273,7 @@ noncomputable def c_lei_9096_1995_23 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 23, "22", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 23, "22", "I", some 0⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 23, "22", "II", some 1⟩, rules := [{ kind := .effect, who := "filiação partidária", what := "cancelamento imediato por perda dos direitos políticos", quote := "perda dos direitos políticos;" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 23, "22", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 23, "22", "III", some 2⟩, rules := [{ kind := .effect, who := "filiação partidária", what := "cancelar-se imediatamente em caso de expulsão", quote := "expulsão" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 23, "22", "IV", some 3⟩, rules := [{ kind := .effect, who := "filiação partidária", what := "cancelamento imediato conforme estatuto com comunicação em 48 horas", when := "48 horas", quote := "outras formas previstas no estatuto, com" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 23, "22", "V", some 4⟩, rules := [{ kind := .effect, who := "filiação partidária", what := "cancelamento imediato por nova filiação comunicada ao Juiz Eleitoral", quote := "filiação a outro partido, desde que" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 23, "22", "pu", some 5⟩, rules := [{ kind := .effect, who := "filiações partidárias coexistentes", what := "prevalência da filiação mais recente e cancelamento das demais pela Justiça", quote := "Havendo coexistência de filiações partidárias, prevalecerá" }] }] }
@@ -567,7 +567,7 @@ noncomputable def c_lei_9096_1995_63 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 63, "50-B", "p2", some 9⟩, rules := [{ kind := .duty, who := "partido político", what := "destinar mínimo de trinta por cento às mulheres", amt := "no mínimo 30%", quote := "no mínimo 30% (trinta por" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 63, "50-B", "p3", some 10⟩, rules := [{ kind := .effect, who := "veiculação de inserções em ano de eleições", what := "ocorrer somente no primeiro semestre", when := "nos anos de eleições", quote := "somente serão veiculadas no primeiro semestre" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 63, "50-B", "p4", some 11⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 63, "50-B", "p4/I", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 63, "50-B", "p4/I", some 12⟩, rules := [{ kind := .prohibition, who := "emissoras e partidos", what := "participação de pessoas não filiadas ao partido", quote := "participação de pessoas não filiadas ao" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 63, "50-B", "p4/II", some 13⟩, rules := [{ kind := .prohibition, who := "partido político", what := "divulgar propaganda eleitoral ou de candidatos em inserções", quote := "divulgação de propaganda de candidatos a" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 63, "50-B", "p4/III", some 14⟩, rules := [{ kind := .prohibition, who := "partido político", what := "utilizar imagens distorcidas ou que falseiem os fatos", quote := "utilização de imagens ou de cenas" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 63, "50-B", "p4/IV", some 15⟩, rules := [{ kind := .prohibition, who := "partido político", what := "utilizar matérias comprováveis como falsas", quote := "utilização de matérias que possam ser" }] },
@@ -624,9 +624,9 @@ noncomputable def c_lei_9096_1995_71 : Coverage :=
         { kind := .duty, who := "partido político com registro definitivo", what := "adaptar estatuto às disposições desta Lei", when := "em seis meses da publicação", quote := "deve providenciar a adaptação de seu" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 71, "55", "p1", some 0⟩, rules := [{ kind := .permission, who := "partido político", what := "alterar estatuto em reunião do órgão nacional", quote := "pode ser realizada pelo partido político" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 71, "55", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 71, "55", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 71, "55", "p2/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 71, "55", "p2/III", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 71, "55", "p2/I", some 2⟩, rules := [{ kind := .effect, who := "partido político", what := "aplicar-se as disposições do caput", cond := ["organização completada e requerido registro definitivo na publicação"], quote := "tenha completado seu processo de organização" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 71, "55", "p2/II", some 3⟩, rules := [{ kind := .effect, who := "partido político", what := "aplicar-se as disposições do caput", cond := ["registro sub judice e sobrevenha decisão favorável"], quote := "tenha seu pedido de registro sub" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 71, "55", "p2/III", some 4⟩, rules := [{ kind := .effect, who := "partido político", what := "aplicar-se as disposições do caput", cond := ["requerido registro de estatutos no TSE após entidade civil"], quote := "tenha requerido registro de seus estatutos" }] }] }
 
 noncomputable def c_lei_9096_1995_72 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 96, "lei-9096-1995", some 72, "55-A", "", none⟩, lo := 0, hi := 0,

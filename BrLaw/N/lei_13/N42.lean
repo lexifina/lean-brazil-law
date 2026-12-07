@@ -205,7 +205,7 @@ noncomputable def c_lei_13653_2018_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "II", some 1⟩, rules := [{ kind := .right, who := "diplomados no exterior com título revalidado", what := "exercer a profissão de arqueólogo", quote := "cujos títulos tenham sido revalidados" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "III", some 2⟩, rules := [{ kind := .right, who := "pós-graduados com área em Arqueologia", what := "exercer a profissão de arqueólogo", cond := ["2 anos consecutivos de atividades comprovadas"], quote := "pós-graduados por escolas ou cursos" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "IV", some 3⟩, rules := [{ kind := .right, who := "diplomados de nível superior com experiência", what := "exercer a profissão de arqueólogo", cond := ["5 anos consecutivos ou 10 intercalados de atividades comprovadas"], when := "na data de publicação desta Lei", quote := "diplomados em outros cursos de nível" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "V", some 4⟩, rules := [{ kind := .right, who := "especialistas em Arqueologia com experiência", what := "exercer privativamente a profissão de arqueólogo", quote := "tenham concluído cursos de especialização" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "pu", some 5⟩, rules := [{ kind := .procedure, who := "interessado", what := "comprovar requisitos dos incisos III, IV e V conforme regulamento", refs := [⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "III", some 2⟩, ⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "IV", some 3⟩, ⟨BrLaw.S.lei_13.cat, 653, "lei-13653-2018", some 1, "2", "V", some 4⟩], quote := "comprovação a que se referem os" }] }] }
 
 noncomputable def c_lei_13653_2018_2 : Coverage :=
@@ -305,7 +305,7 @@ noncomputable def c_lei_13656_2018_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_13.cat, 656, "lei-13656-2018", some 0, "1", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 656, "lei-13656-2018", some 0, "1", "I", some 0⟩, rules := [{ kind := .exemption, who := "candidato de família no CadÚnico com renda até meio salário-mínimo", what := "isenção do pagamento de taxa de concurso público federal", scope := "União", quote := "candidatos que pertençam a família inscrita" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 656, "lei-13656-2018", some 0, "1", "II", some 1⟩, rules := [{ kind := .exemption, who := "candidato doador de medula óssea", what := "isenção do pagamento de taxa de concurso público federal", scope := "União", quote := "candidatos doadores de medula óssea" }] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 656, "lei-13656-2018", some 0, "1", "pu", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_13.cat, 656, "lei-13656-2018", some 0, "1", "pu", some 2⟩, rules := [{ kind := .duty, who := "candidato", what := "comprovar requisitos no momento da inscrição", quote := "cumprimento dos requisitos para a concessão" }] }] }
 
 noncomputable def c_lei_13656_2018_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 656, "lei-13656-2018", some 1, "2", "", none⟩, lo := 0, hi := 3,
@@ -676,7 +676,7 @@ noncomputable def c_lei_13670_2018_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_13.cat, 670, "lei-13670-2018", some 11, "12", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_13.cat, 670, "lei-13670-2018", some 11, "12", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_13.cat, 670, "lei-13670-2018", some 11, "12", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_13.cat, 670, "lei-13670-2018", some 11, "12", "I", some 0⟩, rules := [{ kind := .revocation, who := "ato normativo", what := "revoga o § 2º do art. 25 da Lei 11457/2007", quote := "§ 2º do art. 25 da" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 670, "lei-13670-2018", some 11, "12", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_13.cat, 670, "lei-13670-2018", some 11, "12", "II/a", some 2⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar inciso II do caput do art. 7º da Lei 12546/2011", quote := "o inciso II do caput do" }] },
       { loc := ⟨BrLaw.S.lei_13.cat, 670, "lei-13670-2018", some 11, "12", "II/b", some 3⟩, rules := [{ kind := .revocation, who := "legislador", what := "revogar dispositivos do art. 8º da Lei 12546/2011", quote := "as alíneas \"b\" e \"c\" do" }] },

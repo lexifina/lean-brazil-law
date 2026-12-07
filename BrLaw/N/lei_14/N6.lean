@@ -318,7 +318,7 @@ noncomputable def c_lei_14133_2021_17 : Coverage :=
 noncomputable def c_lei_14133_2021_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 18, "19", "", none⟩, lo := 0, hi := 8,
     items := [
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 18, "19", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 18, "19", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 18, "19", "I", some 0⟩, rules := [{ kind := .duty, who := "órgãos da Administração reguladores", what := "instituir instrumentos para centralização preferencial de contratações", quote := "instituir instrumentos que permitam, preferencialmente" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 18, "19", "II", some 1⟩, rules := [{ kind := .duty, who := "órgãos da Administração reguladores", what := "criar catálogo eletrônico de padronização de compras", quote := "criar catálogo eletrônico de padronização de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 18, "19", "III", some 2⟩, rules := [{ kind := .duty, who := "órgãos da Administração reguladores", what := "instituir sistema informatizado de acompanhamento de obras", quote := "instituir sistema informatizado de acompanhamento de" }] },
@@ -404,16 +404,16 @@ noncomputable def c_lei_14133_2021_25 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "I", some 0⟩, rules := [{ kind := .permission, who := "Administração", what := "estabelecer margem de preferência para bens manufaturados e serviços nacionais", quote := "bens manufaturados e serviços nacionais" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "II", some 1⟩, rules := [{ kind := .permission, who := "Administração", what := "estabelecer margem de preferência para bens reciclados, recicláveis ou biodegradáveis", quote := "bens reciclados, recicláveis ou biodegradáveis" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p1/I", some 3⟩, rules := [{ kind := .duty, who := "Poder Executivo federal", what := "definir margem de preferência em decisão fundamentada", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "I", some 0⟩], quote := "será definida em decisão fundamentada do" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p1/II", some 4⟩, rules := [{ kind := .effect, who := "margem de preferência", what := "ser de até 10% sobre o preço dos bens e serviços", amt := "até 10%", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "I", some 0⟩, ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "II", some 1⟩], quote := "poderá ser de até 10% (dez" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p1/III", some 5⟩, rules := [{ kind := .permission, who := "Poder Executivo federal", what := "estender margem de preferência a bens e serviços do Mercosul", cond := ["haja reciprocidade prevista em acordo aprovado e ratificado"], quote := "poderá ser estendida a bens manufaturados" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p2", some 6⟩, rules := [{ kind := .effect, who := "margem de preferência", what := "ser de até 20% para produtos de inovação tecnológica", amt := "até 20%", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "", none⟩], quote := "poderá ser de até 20% (vinte" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p5", some 9⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p5/I", some 10⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p5/II", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p5/I", some 10⟩, rules := [{ kind := .exemption, who := "bens manufaturados e serviços nacionais", what := "afastar margem de preferência se capacidade produtiva inferior à quantidade", quote := "à quantidade a ser adquirida" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p5/II", some 11⟩, rules := [{ kind := .exemption, who := "bens manufaturados e serviços nacionais", what := "afastar margem de preferência se capacidade inferior aos quantitativos parcelados", quote := "aos quantitativos fixados em razão" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p6", some 12⟩, rules := [{ kind := .permission, who := "autoridade competente", what := "exigir medidas de compensação ou financiamento vantajoso do contratado", cond := ["prévia justificativa"], quote := "poderão, mediante prévia justificativa da autoridade" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 25, "26", "p7", some 13⟩, rules := [{ kind := .permission, who := "Administração Pública", what := "restringir licitação a tecnologia desenvolvida no País com processo básico", quote := "poderá ser restrita a bens e" }] }] }
 
@@ -427,10 +427,10 @@ noncomputable def c_lei_14133_2021_27 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "II", some 1⟩, rules := [{ kind := .definition, who := "concorrência", what := "modalidade de licitação", quote := "concorrência" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "III", some 2⟩, rules := [{ kind := .definition, who := "concurso", what := "modalidade de licitação", quote := "concurso" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "V", some 4⟩, rules := [{ kind := .definition, who := "diálogo competitivo", what := "modalidade de licitação", quote := "diálogo competitivo" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "p1", some 5⟩, rules := [{ kind := .permission, who := "Administração Pública", what := "servir-se dos procedimentos auxiliares previstos no art. 78", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "", none⟩, ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 78, "78", "", none⟩], quote := "a Administração pode servir-se dos procedimentos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "p2", some 6⟩, rules := [{ kind := .prohibition, who := "Administração Pública", what := "criar outras modalidades de licitação ou combinar as existentes", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 27, "28", "", none⟩], quote := "É vedada a criação de outras" }] }] }
 
@@ -444,9 +444,9 @@ noncomputable def c_lei_14133_2021_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "I", some 0⟩, rules := [{ kind := .duty, who := "edital", what := "indicar a qualificação exigida dos participantes no concurso", quote := "a qualificação exigida dos participantes" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "II", some 1⟩, rules := [{ kind := .duty, who := "edital", what := "indicar diretrizes e formas de apresentação do trabalho", quote := "as diretrizes e formas de" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "III", some 2⟩, rules := [{ kind := .duty, who := "edital", what := "indicar condições de realização e prêmio ou remuneração concedida", quote := "as condições de realização e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 29, "30", "pu", some 3⟩, rules := [{ kind := .duty, who := "vencedor de concurso de projeto", what := "ceder direitos patrimoniais do projeto e autorizar sua execução", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 93, "93", "", none⟩], quote := "o vencedor deverá ceder à Administração" }] }] }
 
 noncomputable def c_lei_14133_2021_30 : Coverage :=
@@ -455,11 +455,11 @@ noncomputable def c_lei_14133_2021_30 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "", none⟩, rules := [{ kind := .power, who := "autoridade competente da Administração", what := "cometer leilão a leiloeiro oficial ou servidor designado", quote := "O leilão poderá ser cometido a" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Administração Pública", what := "selecionar leiloeiro por credenciamento ou pregão com critério de maior desconto", cond := ["optar por leiloeiro oficial"], quote := "a Administração deverá selecioná-lo mediante credenciamento" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/II", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/III", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/IV", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/V", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/I", some 2⟩, rules := [{ kind := .duty, who := "Administração", what := "incluir no edital descrição do bem e especificações de imóvel", quote := "descrição do bem, com suas características" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "Administração", what := "incluir no edital valor de avaliação, preço mínimo e pagamento", quote := "valor pelo qual o bem foi avaliado" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/III", some 4⟩, rules := [{ kind := .duty, who := "Administração", what := "indicar no edital lugar de móveis, veículos e semoventes", quote := "indicação do lugar onde estiverem os móveis" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/IV", some 5⟩, rules := [{ kind := .duty, who := "Administração", what := "indicar sítio da internet e período do leilão", exc := ["realizado presencialmente por inviabilidade técnica comprovada"], quote := "sítio da internet e o período" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p2/V", some 6⟩, rules := [{ kind := .duty, who := "Administração", what := "especificar no edital eventuais ônus, gravames ou pendências", quote := "especificação de eventuais ônus, gravames" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p3", some 7⟩, rules := [{ kind := .procedure, who := "Administração Pública", what := "afixar edital na sede e facultar divulgação complementar", quote := "edital do leilão será afixado" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 30, "31", "p4", some 8⟩, rules := [{ kind := .procedure, who := "Administração Pública", what := "homologar leilão sem cadastro prévio nem habilitação após lances, recurso e pagamento", quote := "O leilão não exigirá registro cadastral" }] }] }
 
@@ -478,14 +478,14 @@ noncomputable def c_lei_14133_2021_31 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1", some 9⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/I", some 10⟩, rules := [{ kind := .procedure, who := "Administração Pública", what := "divulgar edital com exigências e prazo mínimo de 25 dias úteis", amt := "mínimo de 25 dias úteis", quote := "estabelecerá prazo mínimo de 25 (vinte" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/II", some 11⟩, rules := [{ kind := .procedure, who := "Administração Pública", what := "admitir interessados que preencherem requisitos objetivos de pré-seleção do edital", quote := "os critérios empregados para pré-seleção dos" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/III", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/IV", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/III", some 12⟩, rules := [{ kind := .prohibition, who := "Administração", what := "divulgar informações de modo discriminatório que implique vantagem", quote := "divulgação de informações de modo discriminatório" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/IV", some 13⟩, rules := [{ kind := .prohibition, who := "Administração", what := "revelar soluções propostas ou informações sigilosas sem consentimento", exc := ["consentimento do licitante"], quote := "não poderá revelar a outros licitantes" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/V", some 14⟩, rules := [{ kind := .permission, who := "Administração Pública", what := "manter fase de diálogo até identificar soluções que atendam às necessidades", quote := "a fase de diálogo poderá ser" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/VI", some 15⟩, rules := [{ kind := .procedure, who := "Administração Pública", what := "registrar reuniões com pré-selecionados em ata e gravações de áudio e vídeo", quote := "as reuniões com os licitantes" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/VII", some 16⟩, rules := [{ kind := .permission, who := "edital", what := "prever fases sucessivas para restringir soluções ou propostas a discutir", quote := "o edital poderá prever a realização" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/VIII", some 17⟩, rules := [{ kind := .procedure, who := "Administração Pública", what := "juntar registros, iniciar fase competitiva com edital e prazo de 60 dias úteis", amt := "não inferior a 60 dias úteis", quote := "abrir prazo, não inferior a 60" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/IX", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/X", some 19⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/IX", some 18⟩, rules := [{ kind := .permission, who := "Administração", what := "solicitar esclarecimentos ou ajustes às propostas apresentadas", exc := ["impliquem discriminação ou distorção concorrencial"], quote := "poderá solicitar esclarecimentos ou ajustes" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/X", some 19⟩, rules := [{ kind := .duty, who := "Administração", what := "definir proposta vencedora conforme critérios divulgados na fase competitiva", quote := "definirá a proposta vencedora de acordo" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/XI", some 20⟩, rules := [{ kind := .procedure, who := "comissão de contratação", what := "conduzir diálogo competitivo com mínimo de 3 servidores efetivos ou empregados", amt := "pelo menos 3 servidores", quote := "o diálogo competitivo será conduzido por" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p2", some 22⟩, rules := [{ kind := .duty, who := "profissionais contratados para assessoramento", what := "assinar termo de confidencialidade e abster-se de conflito de interesses", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 31, "32", "p1/XI", some 20⟩], quote := "assinarão termo de confidencialidade e abster-se-ão" }] }] }
 
@@ -582,8 +582,8 @@ noncomputable def c_lei_14133_2021_39 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p2/III", some 15⟩, rules := [{ kind := .duty, who := "Administração Pública", what := "considerar dever de buscar ampliação da competição e evitar concentração", quote := "o dever de buscar a ampliação" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p3", some 16⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p3/I", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p3/II", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p3/III", some 19⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p3/II", some 18⟩, rules := [{ kind := .prohibition, who := "Administração", what := "adotar parcelamento", cond := ["objeto configurar sistema único e houver risco ao conjunto pretendido"], quote := "o objeto a ser contratado configurar" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p3/III", some 19⟩, rules := [{ kind := .prohibition, who := "Administração", what := "adotar parcelamento", cond := ["padronização ou escolha de marca levar a fornecedor exclusivo"], quote := "o processo de padronização ou de" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p4", some 20⟩, rules := [{ kind := .permission, who := "Administração Pública", what := "exigir manutenção e assistência por deslocamento técnico ou unidade próxima compatível", cond := ["fundamentada em estudo técnico preliminar"], refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 39, "40", "p1/III", some 11⟩], quote := "poderá exigir que os serviços de" }] }] }
 
 noncomputable def c_lei_14133_2021_40 : Coverage :=
@@ -917,7 +917,7 @@ noncomputable def c_lei_14133_2021_69 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "p1", some 2⟩, rules := [{ kind := .permission, who := "Administração", what := "exigir declaração contábil atestando atendimento a índices econômicos do edital", quote := "poderá ser exigida declaração, assinada por" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "p2", some 3⟩, rules := [{ kind := .prohibition, who := "Administração", what := "exigir faturamento mínimo anterior ou índices de rentabilidade ou lucratividade", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "", none⟩], quote := "vedada a exigência de valores mínimos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "p3", some 4⟩, rules := [{ kind := .permission, who := "Administração", what := "exigir relação de compromissos que diminuam capacidade econômico-financeira do licitante", quote := "admitida a exigência da relação dos" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "p4", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "p4", some 5⟩, rules := [{ kind := .permission, who := "Administração", what := "exigir capital mínimo ou patrimônio líquido de até dez por cento", amt := "até 10% do valor estimado", scope := "compras futuras, obras e serviços", quote := "poderá estabelecer no edital a exigência" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "p5", some 6⟩, rules := [{ kind := .prohibition, who := "Administração", what := "exigir índices e valores não usuais na avaliação econômico-financeira", quote := "vedada a exigência de índices e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "p6", some 7⟩, rules := [{ kind := .procedure, who := "pessoa jurídica recente", what := "limitar balanço e demonstrações contábeis ao último exercício", cond := ["constituída há menos de 2 anos"], amt := "menos de 2 anos", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 69, "69", "I", some 0⟩], quote := "limitar-se-ão ao último exercício no caso" }] }] }
 
@@ -1214,7 +1214,7 @@ noncomputable def c_lei_14133_2021_86 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p2/II", some 3⟩, rules := [{ kind := .duty, who := "órgãos e entidades", what := "demonstrar compatibilidade dos valores com o mercado", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 22, "23", "", none⟩], quote := "demonstração de que os valores" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p2/III", some 4⟩, rules := [{ kind := .duty, who := "órgãos e entidades", what := "obter prévias consulta e aceitação", quote := "prévias consulta e aceitação do" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p3", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p3/I", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p3/I", some 6⟩, rules := [{ kind := .permission, who := "órgãos e entidades da Administração Pública", what := "aderir a ata de órgão federal, estadual ou distrital", quote := "por órgãos e entidades da Administração" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p3/II", some 7⟩, rules := [{ kind := .permission, who := "órgãos e entidades da Administração Pública municipal", what := "aderir a ata de gerenciador municipal", cond := ["SRP formalizado mediante licitação"], scope := "Administração Pública municipal", quote := "por órgãos e entidades da" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p4", some 8⟩, rules := [{ kind := .prohibition, who := "órgãos e entidades", what := "exceder 50% dos quantitativos registrados na ata", amt := "até 50%", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p2", some 1⟩], quote := "não poderão exceder, por órgão" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p5", some 9⟩, rules := [{ kind := .effect, who := "quantitativo decorrente das adesões", what := "limitar-se ao dobro do quantitativo registrado", amt := "dobro do quantitativo", refs := [⟨BrLaw.S.lei_14.cat, 133, "lei-14133-2021", some 86, "86", "p2", some 1⟩], quote := "não poderá exceder, na totalidade" }] },

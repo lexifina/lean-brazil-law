@@ -6,6 +6,7 @@ import BrLaw.S.dl_2
 import BrLaw.S.dl_3
 import BrLaw.S.dl_5
 import BrLaw.S.lc_0
+import BrLaw.S.lei_10
 import BrLaw.S.lei_13
 import BrLaw.S.lei_3
 import BrLaw.S.lei_4
@@ -71,10 +72,10 @@ noncomputable def c_lei_8029_1990_18 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "", none⟩, rules := [{ kind := .duty, who := "Conab", what := "contratar transporte rodoviário dispensando licitação para 30% da demanda", amt := "no mínimo 30%", quote := "deve contratar transporte rodoviário de cargas" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "I", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "I/a", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "I/b", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "II", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "III", some 5⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "I/a", some 2⟩, rules := [{ kind := .definition, who := "contratado", what := "cooperativa de transportadores autônomos de cargas", quote := "cooperativa de transportadores autônomos de" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "I/b", some 3⟩, rules := [{ kind := .definition, who := "contratado", what := "associação de transportadores autônomos de cargas", refs := [⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 54, "53", "", none⟩, ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 62, "61", "", none⟩], quote := "associação de transportadores autônomos de" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "II", some 4⟩, rules := [{ kind := .effect, who := "preço contratado", what := "não exceder o praticado nas tabelas referenciais da Conab", quote := "o preço contratado não exceda o" }] },
+      { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "III", some 5⟩, rules := [{ kind := .duty, who := "contratado", what := "atender requisitos do regulamento de contratação aprovado pelo Ministro", quote := "atenda aos requisitos estabelecidos no regulamento" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "pu", some 6⟩, rules := [{ kind := .exemption, who := "Conab", what := "afastar dispensa licitatória obrigatória se oferta for insuficiente", refs := [⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "", none⟩, ⟨BrLaw.S.lei_8.cat, 29, "lei-8029-1990", some 18, "19-A", "I", some 1⟩], quote := "pode deixar de observar o disposto" }] }] }
 
 noncomputable def c_lei_8029_1990_19 : Coverage :=
@@ -294,7 +295,7 @@ noncomputable def c_lei_8033_1990_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 5, "6", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 5, "6", "", none⟩, rules := [{ kind := .permission, who := "contribuinte", what := "obter redução de alíquotas e parcelamento", when := "até 18 de maio de 1990", amt := "15%, 8%, 5 parcelas", refs := [⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 0, "1", "", none⟩], quote := "alíquotas previstas nos incisos II, III" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 5, "6", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 5, "6", "p1", some 0⟩, rules := [{ kind := .duty, who := "contribuinte", what := "indicar intenção de antecipar imposto na declaração", refs := [⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 3, "4", "", none⟩], quote := "deverá ser indicada na declaração de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 5, "6", "p2", some 1⟩, rules := [{ kind := .permission, who := "contribuinte", what := "antecipar imposto isoladamente por espécie de ativo", quote := "opção pela antecipação poderá ser exercida" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 5, "6", "p3", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 33, "lei-8033-1990", some 5, "6", "p3/a", some 3⟩, rules := [{ kind := .procedure, who := "contribuinte", what := "apurar base de antecipação pela cotação média", quote := "no caso dos incisos II e III" }] },
@@ -620,7 +621,7 @@ noncomputable def c_lei_8036_1990_18 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p1", some 0⟩, rules := [{ kind := .duty, who := "Caixa Econômica Federal", what := "creditar atualização monetária e juros mensalmente", when := "no 21º dia do mês", quote := "Caixa Econômica Federal efetuará o" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p1-A", some 1⟩, rules := [{ kind := .effect, who := "depósito regular", what := "compor saldo no 21º dia", refs := [⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p1", some 0⟩], quote := "depósito realizado no prazo legal será" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p1-B", some 2⟩, rules := [{ kind := .effect, who := "depósito intempestivo", what := "compor saldo segundo termo do depósito", quote := "atualização monetária e a parcela de" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p2", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p2", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p2/I", some 4⟩, rules := [{ kind := .duty, who := "Caixa Econômica Federal", what := "creditar atualização no décimo dia", quote := "no décimo dia, com base no" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p2/II", some 5⟩, rules := [{ kind := .duty, who := "Caixa Econômica Federal", what := "creditar atualização complementar no 21º dia", quote := "no vigésimo primeiro dia, com base" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 18, "13", "p3", some 6⟩, rules := [{ kind := .effect, who := "conta de optante pré-1971", what := "render juros na mudança de empresa", amt := "3% ao ano", quote := "capitalização dos juros passará a ser" }] },
@@ -836,7 +837,7 @@ noncomputable def c_lei_8036_1990_35 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 35, "23", "", none⟩, rules := [{ kind := .power, who := "Ministério do Trabalho e Previdência", what := "verificar cumprimento da lei e apurar débitos e infrações", quote := "Compete ao Ministério do Trabalho e Previdência" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 35, "23", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 35, "23", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 35, "23", "p1/I", some 1⟩, rules := [{ kind := .definition, who := "infração", what := "não depositar mensalmente percentual do FGTS e valores devidos", refs := [⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 24, "18", "", none⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 629, "477", "p6", some 7⟩], quote := "não depositar mensalmente o percentual referente" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 35, "23", "p1/IV", some 4⟩, rules := [{ kind := .definition, who := "infração ao FGTS", what := "deixar de computar parcela componente da remuneração", quote := "deixar de computar, para efeito de cálculo" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 35, "23", "p1/V", some 5⟩, rules := [{ kind := .definition, who := "infração ao FGTS", what := "deixar de efetuar depósitos constituídos em notificação de débito", quote := "deixar de efetuar os depósitos" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 35, "23", "p1/VI", some 6⟩, rules := [{ kind := .definition, who := "infração ao FGTS", what := "deixar de apresentar ou apresentar com erros informações exigíveis", refs := [⟨BrLaw.S.lei_8.cat, 36, "lei-8036-1990", some 23, "17-A", "", none⟩], quote := "deixar de apresentar, ou apresentar com erros" }] },

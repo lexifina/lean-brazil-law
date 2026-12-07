@@ -547,11 +547,11 @@ noncomputable def c_dl_1776_1980_0 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/a", some 2⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/b", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/c", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/d", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/e", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/f", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/g", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/h", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/d", some 5⟩, rules := [{ kind := .definition, who := "licenças especificadas", what := "consideradas como de efetivo exercício", quote := "licença especial, licença para tratamento" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/e", some 6⟩, rules := [{ kind := .definition, who := "afastamento por serviços obrigatórios", what := "considerado como de efetivo exercício", quote := "serviços obrigatórios por lei" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/f", some 7⟩, rules := [{ kind := .definition, who := "missão ou estudo no estrangeiro", what := "considerado como de efetivo exercício", cond := ["autorizado pelo Governador do Distrito Federal"], quote := "missão ou estudo no estrangeiro" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/g", some 8⟩, rules := [{ kind := .definition, who := "deslocamento em objeto de serviço", what := "considerado como de efetivo exercício", quote := "deslocamento em objeto de serviço" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p2/h", some 9⟩, rules := [{ kind := .definition, who := "afastamento para treinamento ou aperfeiçoamento", what := "considerado como de efetivo exercício", cond := ["programa promovido ou aprovado pelo órgão"], quote := "indicação para ministrar ou receber" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1546, "dl-1776-1980", some 0, "1", "p3", some 10⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "pagar gratificação cumulativamente com Gratificação de Atividade", quote := "não poderá ser paga cumulativamente com" }] }] }
 
 noncomputable def c_dl_1776_1980_1 : Coverage :=

@@ -698,7 +698,7 @@ noncomputable def c_lei_14257_2021_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 257, "lei-14257-2021", some 10, "11", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 257, "lei-14257-2021", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 257, "lei-14257-2021", some 10, "11", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 257, "lei-14257-2021", some 10, "11", "I", some 0⟩, rules := [{ kind := .duty, who := "instituições do art. 2º", what := "manter controles para identificar saldos de diferenças temporárias", quote := "os saldos dos créditos decorrentes" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 257, "lei-14257-2021", some 10, "11", "II", some 1⟩, rules := [{ kind := .duty, who := "instituições do art. 2º", what := "manter controles e documentação para identificar créditos concedidos no PEC", quote := "os créditos concedidos no âmbito do PEC" }] }] }
 
 noncomputable def c_lei_14257_2021_11 : Coverage :=

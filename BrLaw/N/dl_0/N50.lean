@@ -717,7 +717,8 @@ noncomputable def c_dl_925_1938_174 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 174, "175", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 174, "175", "", none⟩, rules := [{ kind := .duty, who := "autoridade competente", what := "nomear intérprete sob compromisso para traduzir", cond := ["testemunha não souber falar língua portuguesa"], quote := "nomear-se-á um intérprete que" }] },
-      { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 174, "175", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 174, "175", "pu", some 0⟩, rules := [{ kind := .duty, who := "intérprete", what := "escrever depoimento no original e juntar aos autos", quote := "será tambem escrito no original pelo intérprete" },
+        { kind := .duty, who := "autoridade competente", what := "apresentar depoimento à testemunha para assinatura se souber ler e escrever", cond := ["testemunha souber ler e escrever"], quote := "esse depoimento ser-lhe-á apresentado para que" }] }] }
 
 noncomputable def c_dl_925_1938_175 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 1830, "dl-925-1938", some 175, "176", "", none⟩, lo := 0, hi := 0,

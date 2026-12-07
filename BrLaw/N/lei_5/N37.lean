@@ -245,7 +245,7 @@ noncomputable def c_lei_5899_1973_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 915, "lei-5899-1973", some 14, "15", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_5.cat, 915, "lei-5899-1973", some 14, "15", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 915, "lei-5899-1973", some 14, "15", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 915, "lei-5899-1973", some 14, "15", "I", some 0⟩, rules := [{ kind := .duty, who := "Eletrobrás", what := "submeter ao Ministro plano de instalações de energia", when := "até 31 de dezembro de 1973", quote := "até 31 de dezembro de 1973" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 915, "lei-5899-1973", some 14, "15", "II", some 1⟩, rules := [{ kind := .duty, who := "ELETROBRÁS", what := "submeter extensão do plano até 1990 ao Ministro", when := "até 31 de dezembro de 1974", quote := "até 31 de dezembro de 1974" }] }] }
 
 noncomputable def c_lei_5899_1973_15 : Coverage :=
@@ -697,7 +697,7 @@ noncomputable def c_lei_5908_1973_3 : Coverage :=
       { loc := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 3, "4", "VII", some 6⟩, rules := [{ kind := .effect, who := "GEIPOT", what := "constituem recursos operações de crédito obtidos pela Empresa", quote := "recursos de operações de crédito" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 3, "4", "VIII", some 7⟩, rules := [{ kind := .effect, who := "GEIPOT", what := "constituem recursos doações feitas à Empresa", quote := "doações feitas à Empresa" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 3, "4", "IX", some 8⟩, rules := [{ kind := .effect, who := "GEIPOT", what := "constituem recursos quaisquer outras rendas operacionais", quote := "quaisquer outras rendas operacionais" }] },
-      { loc := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 3, "4", "p1", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 3, "4", "p1", some 9⟩, rules := [{ kind := .procedure, who := "órgãos e entidades da Administração Indireta", what := "creditar contribuições em parcelas mensais, iguais e sucessivas", quote := "serão creditadas diretamente à Empresa em" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 3, "4", "p2", some 10⟩, rules := [{ kind := .duty, who := "União", what := "transferir dotações do Orçamento de 1974 destinadas ao Grupo", when := "exercício de 1974", quote := "Serão transferidos à Empresa as dotações" }] }] }
 
 noncomputable def c_lei_5908_1973_4 : Coverage :=
@@ -737,7 +737,7 @@ noncomputable def c_lei_5908_1973_8 : Coverage :=
 noncomputable def c_lei_5908_1973_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 9, "10", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 9, "10", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 924, "lei-5908-1973", some 9, "10", "", none⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entra em vigor na data de sua publicação", quote := "entrará em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_5910_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 926, "lei-5910-1973", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -757,7 +757,7 @@ noncomputable def c_lei_5910_1973_2 : Coverage :=
 noncomputable def c_lei_5910_1973_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 926, "lei-5910-1973", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 926, "lei-5910-1973", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 926, "lei-5910-1973", some 3, "4", "", none⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entra em vigor na data de sua publicação", quote := "entrará em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_5911_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 927, "lei-5911-1973", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -767,7 +767,7 @@ noncomputable def c_lei_5911_1973_0 : Coverage :=
 noncomputable def c_lei_5911_1973_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 927, "lei-5911-1973", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 927, "lei-5911-1973", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 927, "lei-5911-1973", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "ordem jurídica", what := "entra em vigor na data de sua publicação", quote := "entrará em vigor na data de sua publicação" }] }] }
 
 noncomputable def c_lei_5913_1973_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 929, "lei-5913-1973", some 0, "1", "", none⟩, lo := 0, hi := 0,

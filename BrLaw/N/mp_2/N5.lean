@@ -482,7 +482,7 @@ noncomputable def c_mp_2220_2001_6 : Coverage :=
 noncomputable def c_mp_2220_2001_7 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 527, "mp-2220-2001", some 7, "8", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.mp_2.cat, 527, "mp-2220-2001", some 7, "8", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 527, "mp-2220-2001", some 7, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.mp_2.cat, 527, "mp-2220-2001", some 7, "8", "I", some 0⟩, rules := [{ kind := .effect, who := "direito à concessão de uso especial", what := "extinguir-se caso destinação seja diversa de moradia", quote := "o concessionário dar ao imóvel destinação" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 527, "mp-2220-2001", some 7, "8", "II", some 1⟩, rules := [{ kind := .effect, who := "direito à concessão de uso especial", what := "extinguir-se se adquirir propriedade ou concessão de outro", quote := "o concessionário adquirir a propriedade ou" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 527, "mp-2220-2001", some 7, "8", "pu", some 2⟩, rules := [{ kind := .procedure, who := "Poder Público concedente", what := "averbar extinção da concessão no registro de imóveis", quote := "será averbada no cartório de" }] }] }
@@ -581,7 +581,7 @@ noncomputable def c_mp_2225_45_2001_5 : Coverage :=
 noncomputable def c_mp_2225_45_2001_6 : Coverage :=
   { at_ := ⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 6, "7", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 6, "7", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 6, "7", "", none⟩, rules := [{ kind := .right, who := "pessoas referidas no art. 6º", what := "receber remuneração compensatória equivalente à do cargo em comissão", when := "durante o período de impedimento", refs := [⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 5, "6", "", none⟩], quote := "fazendo jus a remuneração compensatória" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 6, "7", "p1", some 0⟩, rules := [{ kind := .permission, who := "servidor público", what := "optar pelo retorno ao cargo efetivo sem compensação", exc := ["houver conflito de interesse"], refs := [⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 6, "7", "", none⟩], quote := "poderá optar pelo retorno ao desempenho" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 6, "7", "p2", some 1⟩, rules := [{ kind := .effect, who := "exoneração a pedido", what := "aplicar impedimento e compensação cumprido interstício mínimo", cond := ["cumprido o interstício de seis meses"], refs := [⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 5, "6", "", none⟩], quote := "aplica-se, também, aos casos de exoneração" }] },
       { loc := ⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 6, "7", "p3", some 2⟩, rules := [{ kind := .effect, who := "nomeação para outro cargo comissionado", what := "cessar efeitos do impedimento e remuneração compensatória", refs := [⟨BrLaw.S.mp_2.cat, 533, "mp-2225-45-2001", some 6, "7", "", none⟩], quote := "faz cessar todos os efeitos do" }] }] }

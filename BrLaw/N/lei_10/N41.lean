@@ -3,6 +3,7 @@ import BrLaw.S.adct_1
 import BrLaw.S.cf_1
 import BrLaw.S.dl_0
 import BrLaw.S.dl_1
+import BrLaw.S.dl_2
 import BrLaw.S.lc_0
 import BrLaw.S.lei_10
 import BrLaw.S.lei_11
@@ -953,7 +954,7 @@ noncomputable def c_lei_10833_2003_122 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 122, "93", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 122, "93", "", none⟩, rules := [{ kind := .commencement, who := "Lei nº 10.833/2003", what := "entra em vigor na data de publicação", quote := "entra em vigor na data de sua" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 122, "93", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 122, "93", "I", some 0⟩, rules := [{ kind := .commencement, who := "arts. 1º a 15 e 25", what := "produzem efeitos a partir de 1º de fevereiro de 2004", when := "a partir de 1º de fevereiro de 2004", refs := [⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 14, "15", "", none⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 24, "25", "", none⟩], quote := "aos arts. 1º a 15 e 25, a partir" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 122, "93", "II", some 1⟩, rules := [{ kind := .commencement, who := "Lei nº 10.833/2003", what := "produz efeito a partir de 1º de fevereiro de 2004", when := "a partir de 1º de fevereiro de 2004", refs := [⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 25, "26", "", none⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 26, "27", "", none⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 28, "29", "", none⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 29, "30", "", none⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 33, "34", "", none⟩], quote := "aos arts. 26, 27, 29, 30" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 122, "93", "III", some 2⟩, rules := [{ kind := .commencement, who := "Lei nº 10.833/2003", what := "produz efeito a partir de 1º de janeiro de 2004", when := "a partir de 1º de janeiro de 2004", refs := [⟨BrLaw.S.lei_8.cat, 850, "lei-8850-1994", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_8.cat, 383, "lei-8383-1991", some 52, "52", "I", some 0⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 41, "42", "", none⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 42, "43", "", none⟩], quote := "a partir de 1º de janeiro de 2004" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 122, "93", "IV", some 3⟩, rules := [{ kind := .commencement, who := "Lei nº 10.833/2003", what := "produz efeito no quarto mês subsequente à publicação", when := "a partir do 1º dia do quarto mês subseqüente", refs := [⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 48, "49", "", none⟩, ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 61, "58", "", none⟩], quote := "a partir do 1º dia do quarto" }] },
@@ -964,7 +965,7 @@ noncomputable def c_lei_10833_2003_123 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 123, "94", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 123, "94", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 123, "94", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 123, "94", "I", some 0⟩, rules := [{ kind := .revocation, who := "Lei nº 10.833/2003", what := "revoga dispositivos do Decreto-Lei nº 37/1966", refs := [⟨BrLaw.S.dl_2.cat, 944, "dl-2472-1988", some 3, "4", "", none⟩], quote := "as alíneas a dos incisos III e IV" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 123, "94", "II", some 1⟩, rules := [{ kind := .revocation, who := "Decreto-Lei nº 1.578/1977", what := "revoga o art. 7º do Decreto-Lei nº 1.578/1977", quote := "o art. 7º do Decreto-Lei nº" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 123, "94", "III", some 2⟩, rules := [{ kind := .revocation, who := "Lei nº 8.981/1995", what := "revoga o inciso II do art. 77", quote := "o inciso II do art. 77 da" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 833, "lei-10833-2003", some 123, "94", "IV", some 3⟩, rules := [{ kind := .revocation, who := "Lei nº 9.532/1997", what := "revoga o art. 75 da Lei nº 9.532/1997", quote := "o art. 75 da Lei nº 9.532" }] },
@@ -993,7 +994,7 @@ noncomputable def c_lei_10834_2003_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 834, "lei-10834-2003", some 3, "4", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 834, "lei-10834-2003", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 834, "lei-10834-2003", some 3, "4", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 834, "lei-10834-2003", some 3, "4", "I", some 0⟩, rules := [{ kind := .exemption, who := "entes federados, autarquias e fundações públicas", what := "isentos do pagamento da TFPC", quote := "a União, os Estados, o Distrito Federal" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 834, "lei-10834-2003", some 3, "4", "II", some 1⟩, rules := [{ kind := .exemption, who := "instituições de ensino e pesquisa", what := "isenção do pagamento da TFPC", cond := ["oficialmente reconhecidas"], quote := "as instituições de ensino e as instituições" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 834, "lei-10834-2003", some 3, "4", "III", some 2⟩, rules := [{ kind := .exemption, who := "usuários exclusivos como fertilizante", what := "isenção do pagamento da TFPC", cond := ["usarem produtos controlados apenas como fertilizante"], quote := "usarem produtos controlados apenas como fertilizante" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 834, "lei-10834-2003", some 3, "4", "IV", some 3⟩, rules := [{ kind := .exemption, who := "hospitais e clínicas médicas", what := "isenção do pagamento da TFPC", cond := ["usarem produtos controlados apenas para fins medicinais"], quote := "quando usarem produtos controlados apenas para" }] },

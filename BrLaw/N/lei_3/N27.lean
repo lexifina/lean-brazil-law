@@ -326,7 +326,7 @@ noncomputable def c_lei_3924_1961_27 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 941, "lei-3924-1961", some 27, "28", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 941, "lei-3924-1961", some 27, "28", "", none⟩, rules := [{ kind := .power, who := "Ministério da Educação e Cultura", what := "delegar atribuições desta lei a unidade da Federação qualificada", quote := "poderão ser delegadas a qualquer unidade" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 941, "lei-3924-1961", some 27, "28", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 941, "lei-3924-1961", some 27, "28", "pu", some 0⟩, rules := [{ kind := .effect, who := "serviço estadual organizado", what := "receber produto das multas e apreensões decorrentes de delegação", quote := "o produto das multas aplicadas e" }] }] }
 
 noncomputable def c_lei_3924_1961_28 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 941, "lei-3924-1961", some 28, "29", "", none⟩, lo := 0, hi := 0,

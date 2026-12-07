@@ -156,7 +156,7 @@ noncomputable def c_ldl_13_1992_15 : Coverage :=
   { at_ := ⟨BrLaw.S.ldl_0.cat, 12, "ldl-13-1992", some 15, "16", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.ldl_0.cat, 12, "ldl-13-1992", some 15, "16", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.ldl_0.cat, 12, "ldl-13-1992", some 15, "16", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.ldl_0.cat, 12, "ldl-13-1992", some 15, "16", "I", some 0⟩, rules := [{ kind := .effect, who := "Gratificações de Dedicação Exclusiva", what := "extinguir gratificações", when := "a partir de 1° de agosto de 1992", quote := "Gratificações de Dedicação Exclusiva a que" }] },
       { loc := ⟨BrLaw.S.ldl_0.cat, 12, "ldl-13-1992", some 15, "16", "II", some 1⟩, rules := [{ kind := .revocation, who := "Poder Público", what := "revogar adicional de dedicação exclusiva", when := "a partir de 1º de agosto de 1992", quote := "adicional de dedicação exclusiva a que" }] }] }
 
 noncomputable def c_ldl_13_1992_16 : Coverage :=

@@ -28,7 +28,7 @@ noncomputable def c_dl_8440_1945_8 : Coverage :=
 noncomputable def c_dl_8440_1945_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 434, "dl-8440-1945", some 9, "10", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 434, "dl-8440-1945", some 9, "10", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 434, "dl-8440-1945", some 9, "10", "", none⟩, rules := [{ kind := .appropriation, who := "despesa com a aquisição", what := "corre à conta do Fundo Especial do Banco", quote := "correrá à conta do \"Fundo Especial\"" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 434, "dl-8440-1945", some 9, "10", "pu", some 0⟩, rules := [{ kind := .appropriation, who := "Fundo Especial do Banco", what := "custeia despesas de manutenção até o limite durante dois anos", amt := "Cr$ 24.300.000,00", quote := "correrão as despesas, até o máximo" }] }] }
 
 noncomputable def c_dl_8440_1945_10 : Coverage :=
@@ -568,7 +568,7 @@ noncomputable def c_dl_8527_1945_1 : Coverage :=
 noncomputable def c_dl_8527_1945_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 2, "3", "", none⟩, rules := [{ kind := .prohibition, who := "autoridade judiciária", what := "delegar a própria jurisdição", exc := ["nos casos estabelecidos em lei"], quote := "Nenhuma autoridade judiciária pode delegar" }] }] }
 
 noncomputable def c_dl_8527_1945_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -586,9 +586,9 @@ noncomputable def c_dl_8527_1945_5 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 5, "6", "", none⟩, rules := [{ kind := .definition, who := "direção do Tribunal de Apelação", what := "composta por presidente, vice-presidente e corregedor | | | |", quote := "Tribunal de Apelação é dirigido por" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 5, "6", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Tribunal de Apelação", what := "eleger presidente, vice-presidente e corregedor bienalmente | | unless: reeleito mais de uma vez | |", quote := "eleitos por pares para servir durante" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 5, "6", "p2", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 5, "6", "p2", some 1⟩, rules := [{ kind := .procedure, who := "Tribunal de Apelação", what := "realiza eleições por escrutínio secreto em dezembro", when := "última semana de dezembro", quote := "As eleições realizar-se-ão por escrutínio" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 5, "6", "p3", some 2⟩, rules := [{ kind := .procedure, who := "Tribunal de Apelação", what := "apurar votos conforme maioria absoluta ou desempate | | | |", quote := "Não se considera eleito quem não" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 5, "6", "p4", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 5, "6", "p4", some 3⟩, rules := [{ kind := .procedure, who := "Tribunal de Apelação", what := "procede a nova eleição para completar biênio", cond := ["ocorrer vaga em qualquer dos cargos"], quote := "proceder-se-á eleição, completando o eleito" }] }] }
 
 noncomputable def c_dl_8527_1945_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 6, "7", "", none⟩, lo := 0, hi := 1,
@@ -649,7 +649,7 @@ noncomputable def c_dl_8527_1945_11 : Coverage :=
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 11, "12", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 11, "12", "I", some 0⟩, rules := [{ kind := .power, who := "Conselho de Justiça", what := "julgar reclamações apresentadas contra juízes | | | |", quote := "Julgar os processos de reclamações" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 11, "12", "II", some 1⟩, rules := [{ kind := .power, who := "Conselho de Justiça", what := "conhecer de recursos contra dirigentes sem recurso | | | |", quote := "Conhecer dos recursos dos atos" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 11, "12", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 11, "12", "III", some 2⟩, rules := [{ kind := .power, who := "Conselho de Justiça", what := "proceder a correições parciais em autos para emendar erros ou abusos", exc := ["haja recurso"], quote := "Proceder, sem prejuízo para o andamento" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 11, "12", "IV", some 3⟩, rules := [{ kind := .power, who := "Conselho de Justiça", what := "conhecer de recursos contra Juiz de Menores | | | |", quote := "Conhecer dos recursos das decisões" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 11, "12", "V", some 4⟩, rules := [{ kind := .power, who := "Conselho de Justiça", what := "determinar provimentos gerais para a disciplina forense | | | |", quote := "determinar, mediante provimento, as medidas" }] }] }
 
@@ -678,12 +678,12 @@ noncomputable def c_dl_8527_1945_16 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 16, "17", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 16, "17", "", none⟩, rules := [{ kind := .procedure, who := "presidente do Conselho de Justiça", what := "distribuir processos alternadamente a todos os membros | | | |", quote := "processos da competência da Conselho" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 16, "17", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 16, "17", "pu", some 0⟩, rules := [{ kind := .duty, who := "relator", what := "indeferir preliminarmente a correição", cond := ["caiba recurso ao plenário para o caso"], quote := "Deverá o relator indeferir preliminarmente" }] }] }
 
 noncomputable def c_dl_8527_1945_17 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 17, "18", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 17, "18", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 17, "18", "", none⟩, rules := [{ kind := .effect, who := "reclamação não preparada", what := "ser considerada deserta e arquivada por despacho do presidente", cond := ["não for preparada em 48 horas"], quote := "será considerada deserta, e arquivada" }] }] }
 
 noncomputable def c_dl_8527_1945_18 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 18, "19", "", none⟩, lo := 0, hi := 0,

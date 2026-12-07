@@ -183,7 +183,7 @@ noncomputable def c_dl_7586_1945_78 : Coverage :=
 noncomputable def c_dl_7586_1945_79 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 79, "80", "", none⟩, lo := 0, hi := 14,
     items := [
-      { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 79, "80", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 79, "80", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 79, "80", "1", some 0⟩, rules := [{ kind := .procedure, who := "eleitor", what := "receber senha numerada rubricada pelo secretário", when := "ao entrar na sala", quote := "eleitor receberá, ao entrar na sala" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 79, "80", "2", some 1⟩, rules := [{ kind := .procedure, who := "eleitor", what := "apresentar título ao presidente perante fiscais", when := "admitido no recinto da mesa", quote := "admitido a penetrar no recinto da" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 79, "80", "3", some 2⟩, rules := [{ kind := .procedure, who := "presidente da mesa", what := "convidar a assinar e entregar sobrecarta vazia", cond := ["achando-se em ordem o título"], quote := "achando-se em ordem o título, e" }] },
@@ -208,7 +208,7 @@ noncomputable def c_dl_7586_1945_80 : Coverage :=
 noncomputable def c_dl_7586_1945_81 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 81, "82", "", none⟩, lo := 0, hi := 14,
     items := [
-      { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 81, "82", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 81, "82", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 81, "82", "a", some 0⟩, rules := [{ kind := .duty, who := "presidente da mesa", what := "selar fenda da urna com tiras rubricadas", when := "após declarar encerrada a votação", quote := "colocará sôbre a fenda de introdução" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 81, "82", "b", some 1⟩, rules := [{ kind := .duty, who := "presidente da mesa", what := "encerrar com assinatura folhas e riscar faltosos", when := "após declarar encerrada a votação", quote := "encerrará com sua assinatura as fôlhas" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 81, "82", "c", some 2⟩, rules := [] },
@@ -265,7 +265,7 @@ noncomputable def c_dl_7586_1945_88 : Coverage :=
 noncomputable def c_dl_7586_1945_89 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 89, "90", "", none⟩, lo := 0, hi := 13,
     items := [
-      { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 89, "90", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 89, "90", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 89, "90", "1", some 0⟩, rules := [{ kind := .duty, who := "Junta Eleitoral", what := "verificar preliminarmente indício de violação da urna", quote := "se há indício de violação da" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 89, "90", "2", some 1⟩, rules := [{ kind := .duty, who := "Junta Eleitoral", what := "verificar se houve demora na entrega da urna", refs := [⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 81, "82", "", none⟩], quote := "se houve demora na entrega da" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 89, "90", "3", some 2⟩, rules := [{ kind := .duty, who := "Junta Eleitoral", what := "verificar se mesa constituiu-se legalmente", quote := "se a mesa receptora se constituiu" }] },
@@ -453,7 +453,7 @@ noncomputable def c_dl_7586_1945_111 : Coverage :=
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 111, "112", "2", some 1⟩, rules := [{ kind := .power, who := "partido político", what := "fazer alegações, recorrer, produzir provas e denunciar", quote := "fazer alegações e protestos, recorrer, produzir" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 111, "112", "3", some 2⟩, rules := [{ kind := .power, who := "partido político", what := "acompanhar qualificação e impugnar inscrição de eleitores", quote := "acompanhar os processos de qualificação e" }] },
       { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 111, "112", "4", some 3⟩, rules := [{ kind := .power, who := "partido político", what := "fiscalizar votação e apuração com limite simultâneo", quote := "fiscalizar a votação junto às urnas" }] },
-      { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 111, "112", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 111, "112", "pu", some 4⟩, rules := [{ kind := .definition, who := "delegados de partidos e fiscais", what := "delegados permanentes e fiscais para atos determinados", quote := "Considerar-se-ão delegados de partidos os que" }] }] }
 
 noncomputable def c_dl_7586_1945_112 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_7.cat, 585, "dl-7586-1945", some 112, "113", "", none⟩, lo := 0, hi := 0,

@@ -201,7 +201,7 @@ noncomputable def c_lei_7661_1988_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 661, "lei-7661-1988", some 2, "3", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 661, "lei-7661-1988", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 661, "lei-7661-1988", some 2, "3", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 661, "lei-7661-1988", some 2, "3", "I", some 0⟩, rules := [{ kind := .duty, who := "PNGC", what := "priorizar conservação de recursos naturais e ecossistemas costeiros", quote := "recursos naturais, renováveis e não renováveis" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 661, "lei-7661-1988", some 2, "3", "II", some 1⟩, rules := [{ kind := .duty, who := "PNGC", what := "priorizar conservação de sítios ecológicos e unidades de preservação permanente", quote := "sítios ecológicos de relevância cultural e demais" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 661, "lei-7661-1988", some 2, "3", "III", some 2⟩, rules := [{ kind := .duty, who := "PNGC", what := "priorizar conservação de monumentos do patrimônio natural e cultural", quote := "monumentos que integrem o patrimônio natural" }] }] }
 

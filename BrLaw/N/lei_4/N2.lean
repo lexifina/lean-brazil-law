@@ -525,8 +525,8 @@ noncomputable def c_lei_4071_1962_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 73, "lei-4071-1962", some 6, "7", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 73, "lei-4071-1962", some 6, "7", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 73, "lei-4071-1962", some 6, "7", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 73, "lei-4071-1962", some 6, "7", "b", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 73, "lei-4071-1962", some 6, "7", "a", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 73, "lei-4071-1962", some 6, "7", "b", some 1⟩, rules := [] }] }
 
 noncomputable def c_lei_4071_1962_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 73, "lei-4071-1962", some 7, "8", "", none⟩, lo := 0, hi := 0,
@@ -563,10 +563,10 @@ noncomputable def c_lei_4074_1962_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "b", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "c", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "d", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "a", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "b", some 1⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "c", some 2⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 0, "1", "d", some 3⟩, rules := [] }] }
 
 noncomputable def c_lei_4074_1962_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 76, "lei-4074-1962", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -592,8 +592,8 @@ noncomputable def c_lei_4076_1962_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 78, "lei-4076-1962", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 78, "lei-4076-1962", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 78, "lei-4076-1962", some 0, "1", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 78, "lei-4076-1962", some 0, "1", "b", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 78, "lei-4076-1962", some 0, "1", "a", some 0⟩, rules := [{ kind := .permission, who := "portadores de diploma oficial de Geólogo", what := "exercer a profissão de geólogo", quote := "portadores de diploma de Geólogo, expedido" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 78, "lei-4076-1962", some 0, "1", "b", some 1⟩, rules := [{ kind := .permission, who := "portadores de diploma estrangeiro revalidado", what := "exercer a profissão de geólogo", quote := "diploma de Geólogo ou de Engenheiro" }] }] }
 
 noncomputable def c_lei_4076_1962_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 78, "lei-4076-1962", some 1, "2", "", none⟩, lo := 0, hi := 0,

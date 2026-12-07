@@ -164,15 +164,15 @@ noncomputable def c_lei_11476_2007_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 1, "2", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 1, "2", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 1, "2", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 1, "2", "II", some 1⟩, rules := [{ kind := .permission, who := "possuidores de diplomas estrangeiros revalidados", what := "exercer a profissão de Enólogo", quote := "possuidores de diplomas expedidos por escolas" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 1, "2", "III", some 2⟩, rules := [{ kind := .permission, who := "possuidores de diploma médio e alunos ingressantes", what := "exercer a profissão de Enólogo", cond := ["diplomados em escolas oficiais reconhecidas"], quote := "possuidores de diploma de nível médio" }] }] }
 
 noncomputable def c_lei_11476_2007_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 2, "3", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 2, "3", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 2, "3", "II", some 1⟩, rules := [{ kind := .permission, who := "possuidores de diplomas de nível médio estrangeiros revalidados", what := "exercer a profissão de Técnico em Enologia", quote := "diplomas de nível médio em Enologia expedidos" }] }] }
 
 noncomputable def c_lei_11476_2007_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 476, "lei-11476-2007", some 3, "4", "", none⟩, lo := 0, hi := 22,
@@ -245,7 +245,8 @@ noncomputable def c_lei_11478_2007_0 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1/V", some 5⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1/V", some 6⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1-A", some 7⟩, rules := [{ kind := .definition, who := "novos projetos de produção econômica intensiva", what := "projetos de pesquisa atendendo normas MCT", when := "a partir da vigência desta Lei", quote := "consideram-se novos os projetos de produção" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p2", some 15⟩, rules := [{ kind := .permission, who := "sociedade de propósito específico", what := "expandir projetos já existentes", cond := ["investimentos segregados ou concessão pública"], refs := [⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1", some 0⟩, ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1-A", some 7⟩], quote := "poderão constituir-se na expansão de projetos" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p2", some 15⟩, rules := [{ kind := .permission, who := "sociedade de propósito específico", what := "expandir projetos já existentes", cond := ["investimentos segregados ou concessão pública"], refs := [⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1", some 0⟩, ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1-A", some 7⟩], quote := "poderão constituir-se na expansão de projetos" },
+        { kind := .permission, who := "novos projetos", what := "constituir-se na expansão de projetos já existentes segregados por SPE", refs := [⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1", some 0⟩, ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p1-A", some 7⟩], quote := "poderão constituir-se na expansão de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p2", some 16⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p3", some 17⟩, rules := [{ kind := .duty, who := "sociedade de propósito específico", what := "organizar-se sob a forma de ações", quote := "serão necessariamente organizadas como sociedade" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 478, "lei-11478-2007", some 0, "1", "p4", some 18⟩, rules := [{ kind := .duty, who := "FIP-IE e FIP-PD&I", what := "aplicar noventa por cento em títulos permitidos", amt := "90% do patrimônio", quote := "deverão ser aplicados em ações" }] },
@@ -287,7 +288,7 @@ noncomputable def c_lei_11478_2007_4 : Coverage :=
 noncomputable def c_lei_11480_2007_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 480, "lei-11480-2007", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 480, "lei-11480-2007", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 480, "lei-11480-2007", some 0, "1", "", none⟩, rules := [{ kind := .permission, who := "ELETROBRÁS", what := "negociar a retirada do fator anual de reajuste", quote := "autorizada a negociar a retirada do fator" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 480, "lei-11480-2007", some 0, "1", "pu", some 0⟩, rules := [{ kind := .right, who := "Eletrobrás", what := "manutenção do fluxo de recebimentos", refs := [⟨BrLaw.S.lei_11.cat, 480, "lei-11480-2007", some 0, "1", "", none⟩], quote := "Fica assegurada à ELETROBRÁS a manutenção" }] }] }
 
 noncomputable def c_lei_11480_2007_1 : Coverage :=
@@ -453,7 +454,7 @@ noncomputable def c_lei_11482_2007_1 : Coverage :=
 noncomputable def c_lei_11482_2007_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 482, "lei-11482-2007", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 482, "lei-11482-2007", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 482, "lei-11482-2007", some 2, "3", "", none⟩, rules := [{ kind := .amendment, who := "legislador", what := "alterar arts. 4º, 8º e 10 da Lei 9250", refs := [⟨BrLaw.S.lei_9.cat, 250, "lei-9250-1995", some 4, "4", "", none⟩, ⟨BrLaw.S.lei_9.cat, 250, "lei-9250-1995", some 9, "8", "", none⟩, ⟨BrLaw.S.lei_9.cat, 250, "lei-9250-1995", some 11, "10", "", none⟩], quote := "passam a vigorar com a seguinte redação" }] }] }
 
 noncomputable def c_lei_11482_2007_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 482, "lei-11482-2007", some 3, "4", "", none⟩, lo := 0, hi := 0,
@@ -619,7 +620,7 @@ noncomputable def c_lei_11483_2007_16 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 483, "lei-11483-2007", some 16, "17", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 483, "lei-11483-2007", some 16, "17", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 483, "lei-11483-2007", some 16, "17", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 483, "lei-11483-2007", some 16, "17", "I/a", some 1⟩, rules := [{ kind := .effect, who := "contratos de trabalho", what := "transferir para a Valec em quadros especiais", quote := "preservando-se a condição de ferroviário e" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 483, "lei-11483-2007", some 16, "17", "I/b", some 2⟩, rules := [{ kind := .effect, who := "Valec", what := "transfere contratos de pessoal agregado oriundo da FEPASA", quote := "do quadro de pessoal agregado" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 483, "lei-11483-2007", some 16, "17", "II", some 3⟩, rules := [{ kind := .effect, who := "Valec", what := "transfere ações judiciais relativas aos empregados transferidos", refs := [⟨BrLaw.S.lei_11.cat, 483, "lei-11483-2007", some 16, "17", "I", some 0⟩], quote := "as ações judiciais relativas aos empregados" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 483, "lei-11483-2007", some 16, "17", "III", some 4⟩, rules := [{ kind := .effect, who := "Valec", what := "transfere SESEF vedando assunção de passivos novos", refs := [⟨BrLaw.S.lei_6.cat, 171, "lei-6171-1974", some 2, "3", "", none⟩], quote := "o Serviço Social das Estradas" }] },
@@ -803,10 +804,10 @@ noncomputable def c_lei_11484_2007_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "II", some 1⟩, rules := [{ kind := .effect, who := "pessoa jurídica habilitada ao Padis", what := "reduzem-se a 0% PIS/Pasep-Importação e Cofins-Importação", cond := ["importadas por habilitada para atividades do Padis"], amt := "0%", quote := "Contribuição para o PIS/Pasep-Importação" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "III", some 2⟩, rules := [{ kind := .effect, who := "pessoa jurídica habilitada ao Padis", what := "reduz-se a 0% a alíquota do IPI", cond := ["adquiridas ou importadas para atividades do Padis"], amt := "0%", quote := "do Imposto sobre Produtos Industrializados" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "IV", some 3⟩, rules := [{ kind := .effect, who := "pessoa jurídica habilitada ao Padis", what := "reduz-se a 0% o Imposto de Importação", cond := ["importadas por habilitada para atividades do Padis"], exc := ["possuam similar nacional"], amt := "0%", quote := "do Imposto de Importação incidente" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "V", some 4⟩, rules := [{ kind := .effect, who := "pessoa jurídica habilitada ao Padis", what := "reduz-se a 0% a alíquota do AFRMM", cond := ["adquiridas ou importadas para atividades do Padis"], amt := "0%", quote := "Adicional ao Frete para a Renovação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "p1", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "p1/I", some 6⟩, rules := [{ kind := .effect, who := "redução de alíquotas", what := "alcançar matérias-primas, produtos intermediários e embalagens", quote := "matérias-primas, os produtos intermediários" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 2, "3", "p1/II", some 7⟩, rules := [{ kind := .effect, who := "redução de alíquotas", what := "alcançar máquinas, aparelhos, equipamentos incorporados e peças", quote := "máquinas, os aparelhos, os instrumentos" }] },
@@ -820,15 +821,15 @@ noncomputable def c_lei_11484_2007_3 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "IV", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "II", some 1⟩, rules := [{ kind := .effect, who := "importador de serviços", what := "alíquotas do PIS/Pasep-Importação e Cofins-Importação reduzidas a 0%", cond := ["destinados a atividades do art. 2º", "importados por habilitada ao Padis"], amt := "0%", quote := "da Contribuição para o PIS/Pasep-Importação e" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "III", some 2⟩, rules := [{ kind := .effect, who := "sujeito passivo da Cide", what := "alíquota da Cide reduzida a 0%", cond := ["destinados a atividades do art. 2º", "contratados por habilitada ao Padis"], amt := "0%", refs := [⟨BrLaw.S.lei_10.cat, 168, "lei-10168-2000", some 1, "2", "", none⟩], quote := "da Contribuição de Intervenção no Domínio" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "IV", some 3⟩, rules := [{ kind := .effect, who := "pessoa jurídica prestadora ou contratante", what := "alíquotas de IRPJ e CSLL reduzidas a 0%", cond := ["destinados a atividades do art. 2º", "contratados por habilitada ao Padis"], amt := "0%", quote := "do Imposto sobre a Renda e" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "p1", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "p1/I", some 5⟩, rules := [{ kind := .duty, who := "prestadora sob lucro real", what := "apurar lucro da exploração referente aos serviços incentivados", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "IV", some 3⟩], quote := "lucro da exploração referente às atividades" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "p1/II", some 6⟩, rules := [{ kind := .prohibition, who := "prestadora sob lucro presumido ou arbitrado", what := "computar receitas dos serviços incentivados na base de cálculo", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "IV", some 3⟩], quote := "não deverão ser computadas na base" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "p2", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "p2/I", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "p2/II", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 3, "3-A", "p2/II", some 9⟩, rules := [{ kind := .effect, who := "pagamentos e remessas", what := "redução alcança pagamentos para atividade preparatória de instalação ou ampliação", cond := ["projeto aprovado pelo MCTI", "contratados por habilitada ao Padis"], refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 1, "2", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 1, "2", "II", some 7⟩], quote := "os pagamentos e as remessas ao" }] }] }
 
 noncomputable def c_lei_11484_2007_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "", none⟩, lo := 0, hi := 12,
@@ -839,7 +840,7 @@ noncomputable def c_lei_11484_2007_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p3", some 5⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "demonstrar em contabilidade receitas, custos e resultados segregados", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "", none⟩], quote := "deverá demonstrar em sua contabilidade" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p4", some 6⟩, rules := [{ kind := .prohibition, who := "pessoa jurídica", what := "distribuir aos sócios valor do imposto reduzido", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "", none⟩], quote := "não poderá ser distribuído aos sócios" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p5", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p5/I", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p5/I", some 8⟩, rules := [{ kind := .definition, who := "distribuição do valor do imposto", what := "restituição de capital aos sócios em redução do capital", amt := "até aumento com reserva", quote := "a restituição de capital aos sócios" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p5/II", some 9⟩, rules := [{ kind := .definition, who := "distribuição do valor do imposto", what := "partilha de acervo líquido até saldo da reserva", quote := "partilha do acervo líquido da sociedade" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p6", some 10⟩, rules := [{ kind := .penalty, who := "pessoa jurídica infratora", what := "perder redução e recolher imposto com juros e multa", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p3", some 5⟩, ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p5", some 7⟩, ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "", none⟩], quote := "importa perda do direito à redução" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "p7", some 11⟩, rules := [{ kind := .prohibition, who := "pessoa jurídica", what := "cumular redução com outros benefícios aos mesmos tributos", exc := ["art. 17, § 2º, Lei 11.196/2005"], refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 4, "4", "", none⟩, ⟨BrLaw.S.lei_11.cat, 196, "lei-11196-2005", some 26, "17", "p2", some 9⟩], quote := "não se aplica cumulativamente a outras" }] }] }
@@ -864,7 +865,7 @@ noncomputable def c_lei_11484_2007_6 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 6, "4-B", "p1/I", some 3⟩, rules := [{ kind := .effect, who := "crédito financeiro", what := "devolver 20% a título de CSLL", amt := "20%", quote := "serão devolvidos a título de Contribuição" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 6, "4-B", "p1/II", some 4⟩, rules := [{ kind := .effect, who := "crédito financeiro", what := "devolver 80% a título de IRPJ", amt := "80%", quote := "serão devolvidos a título de Imposto" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 6, "4-B", "p2", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 6, "4-B", "p2/I", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 6, "4-B", "p2/I", some 6⟩, rules := [{ kind := .exemption, who := "crédito financeiro do art. 4º-A", what := "não computado na base do PIS/Pasep e Cofins", quote := "na base de cálculo da contribuição" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 6, "4-B", "p2/II", some 7⟩, rules := [{ kind := .exemption, who := "crédito financeiro", what := "excluir da apuração do IRPJ e da CSLL", quote := "para fins de apuração do IRPJ" }] }] }
 
 noncomputable def c_lei_11484_2007_7 : Coverage :=
@@ -887,10 +888,10 @@ noncomputable def c_lei_11484_2007_8 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p2", some 5⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "apresentar declaração após efetivar todos os investimentos", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "", none⟩], quote := "somente poderá ser apresentada pela pessoa" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p3", some 6⟩, rules := [{ kind := .permission, who := "sujeito passivo", what := "retificar declaração de investimentos em PD&I", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "", none⟩], quote := "poderá retificar a declaração de que" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4/I", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4/II", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4/I", some 8⟩, rules := [{ kind := .duty, who := "Ministério da Ciência, Tecnologia, Inovações e Comunicações", what := "certificar que a pessoa jurídica é habilitada ao programa", quote := "a pessoa jurídica é habilitada ao" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4/II", some 9⟩, rules := [{ kind := .duty, who := "Ministério da Ciência, Tecnologia, Inovações e Comunicações", what := "certificar entrega de demonstrativo de cumprimento das obrigações", quote := "houve entrega do demonstrativo de cumprimento" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4/III", some 10⟩, rules := [{ kind := .duty, who := "MCTI", what := "certificar inexistência de débitos pendentes em PD&I", quote := "não existem, na data de entrega" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4/IV", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4/IV", some 11⟩, rules := [{ kind := .duty, who := "Ministério da Ciência, Tecnologia, Inovações e Comunicações", what := "certificar compatibilidade do crédito com art. 4º-A e faturamento", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 5, "4-A", "", none⟩], quote := "o valor do crédito financeiro apresentado" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p5", some 12⟩, rules := [{ kind := .effect, who := "pessoa jurídica", what := "responder exclusivamente pelo valor do crédito declarado", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "", none⟩, ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4", some 7⟩], quote := "é de responsabilidade exclusiva da pessoa" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p6", some 13⟩, rules := [{ kind := .duty, who := "MCTI", what := "encaminhar declaração certificada à Receita Federal e outros órgãos", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 7, "4-C", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4", some 7⟩], quote := "encaminhará a declaração apresentada pela pessoa" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p7", some 14⟩, rules := [{ kind := .right, who := "pessoa jurídica", what := "utilizar montante do crédito financeiro gerado para compensação", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 8, "4-D", "p4", some 7⟩], quote := "possibilitará a utilização pela pessoa jurídica" }] },
@@ -903,7 +904,7 @@ noncomputable def c_lei_11484_2007_9 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "p1", some 0⟩, rules := [{ kind := .effect, who := "crédito tributário", what := "extinguir-se sob condição resolutória de homologação", refs := [⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "", none⟩], quote := "extingue o crédito tributário, sob condição" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "p2", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "p2/I", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "p2/II", some 3⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "p2/II", some 3⟩, rules := [{ kind := .prohibition, who := "sujeito passivo", what := "compensar débitos já encaminhados para dívida ativa", quote := "débitos relativos a tributos e a" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "p2/III", some 4⟩, rules := [{ kind := .prohibition, who := "sujeito passivo", what := "compensar débito consolidado em parcelamento concedido", quote := "débito consolidado em qualquer modalidade" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "p2/IV", some 5⟩, rules := [{ kind := .prohibition, who := "sujeito passivo", what := "compensar débito objeto de compensação não homologada", quote := "débito que já tenha sido objeto" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 484, "lei-11484-2007", some 9, "4-E", "p2/V", some 6⟩, rules := [{ kind := .prohibition, who := "sujeito passivo", what := "compensar crédito financeiro indeferido, anulado ou sob procedimento", quote := "crédito financeiro objeto de declaração indeferida" }] },

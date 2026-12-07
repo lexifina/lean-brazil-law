@@ -169,9 +169,12 @@ noncomputable def c_lei_6001_1973_19 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "", none⟩, rules := [{ kind := .power, who := "União", what := "intervir excepcionalmente em área indígena mediante decreto", quote := "poderá a União intervir, se não" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "a", some 0⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação para conter conflito tribal", scope := "art. 20", quote := "para pôr termo à luta entre" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "b", some 1⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação contra epidemias ou grave risco", scope := "art. 20", quote := "para combater graves surtos epidêmicos" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "c", some 2⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação por segurança nacional", scope := "art. 20", quote := "por imposição da segurança nacional" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "a", some 0⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação para conter conflito tribal", scope := "art. 20", quote := "para pôr termo à luta entre" },
+        { kind := .permission, who := "Presidente da República", what := "decretar intervenção para pôr termo à luta", quote := "para pôr termo à luta entre" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "b", some 1⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação contra epidemias ou grave risco", scope := "art. 20", quote := "para combater graves surtos epidêmicos" },
+        { kind := .permission, who := "Presidente da República", what := "decretar intervenção para combater graves surtos epidêmicos", quote := "para combater graves surtos epidêmicos" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "c", some 2⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação por segurança nacional", scope := "art. 20", quote := "por imposição da segurança nacional" },
+        { kind := .permission, who := "Presidente da República", what := "decretar intervenção por segurança nacional", quote := "por imposição da segurança nacional" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "d", some 3⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação para realizar obras públicas nacionais", scope := "art. 20", quote := "para a realização de obras públicas" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "e", some 4⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação para reprimir turbação ou esbulho", scope := "art. 20", quote := "para reprimir a turbação ou esbulho" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 19, "20", "f", some 5⟩, rules := [{ kind := .effect, who := "União", what := "permitir decretação para exploração de riquezas subsolo", scope := "art. 20", quote := "para a exploração de riquezas do" }] },
@@ -395,7 +398,7 @@ noncomputable def c_lei_6001_1973_57 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 57, "58", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 57, "58", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 57, "58", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 57, "58", "I", some 0⟩, rules := [{ kind := .penalty, who := "qualquer pessoa", what := "detenção de um a três meses", amt := "1 a 3 meses", quote := "detenção de um a três meses" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 57, "58", "II", some 1⟩, rules := [{ kind := .penalty, who := "agente", what := "detenção de dois a seis meses", amt := "2 a 6 meses", quote := "Pena - detenção de dois a seis meses" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 57, "58", "III", some 2⟩, rules := [{ kind := .penalty, who := "agente", what := "detenção de seis meses a dois anos", amt := "6 meses a 2 anos", quote := "Pena - detenção de seis meses a dois" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 1, "lei-6001-1973", some 57, "58", "pu", some 3⟩, rules := [{ kind := .effect, who := "penas deste artigo", what := "agravar-se em um terço", cond := ["crime praticado por servidor do órgão assistencial"], amt := "1/3", quote := "As penas estatuídas neste artigo são agravadas" }] }] }
@@ -594,7 +597,7 @@ noncomputable def c_lei_6004_1973_5 : Coverage :=
 noncomputable def c_lei_6004_1973_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 4, "lei-6004-1973", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 4, "lei-6004-1973", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 4, "lei-6004-1973", some 6, "7", "", none⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "contratar serviços ou utilizar colaboradores eventuais", exc := ["hipótese do art. 3º, parágrafo único, Lei 5.645/1970"], quote := "fica vedada a contratação, a qualquer título" }] }] }
 
 noncomputable def c_lei_6004_1973_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 4, "lei-6004-1973", some 7, "8", "", none⟩, lo := 0, hi := 0,

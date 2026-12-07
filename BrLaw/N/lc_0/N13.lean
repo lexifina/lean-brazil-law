@@ -119,7 +119,7 @@ noncomputable def c_lc_109_2001_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 108, "lc-109-2001", some 30, "31", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 108, "lc-109-2001", some 30, "31", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 108, "lc-109-2001", some 30, "31", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 108, "lc-109-2001", some 30, "31", "I", some 0⟩, rules := [{ kind := .definition, who := "entidades fechadas acessíveis a patrocinadores", what := "acessíveis a empregados de empresas ou servidores públicos", quote := "aos empregados de uma empresa" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 108, "lc-109-2001", some 30, "31", "II", some 1⟩, rules := [{ kind := .definition, who := "entidade fechada", what := "acessível exclusivamente a associados de instituidores", quote := "aos associados ou membros de pessoas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 108, "lc-109-2001", some 30, "31", "p1", some 2⟩, rules := [{ kind := .duty, who := "entidade fechada", what := "organizar-se sob forma de fundação ou sociedade civil sem fins lucrativos", quote := "organizar-se-ão sob a forma de fundação" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 108, "lc-109-2001", some 30, "31", "p2", some 3⟩, rules := [] },

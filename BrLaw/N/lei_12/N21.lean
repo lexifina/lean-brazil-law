@@ -329,7 +329,7 @@ noncomputable def c_lei_12480_2011_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 480, "lei-12480-2011", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 480, "lei-12480-2011", some 4, "5", "", none⟩, rules := [{ kind := .effect, who := "criação dos cargos", what := "condicionar-se à autorização em anexo da LOA", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 192, "169", "p1", some 1⟩], quote := "criação dos cargos prevista nesta Lei fica" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 480, "lei-12480-2011", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 480, "lei-12480-2011", some 4, "5", "pu", some 0⟩, rules := [{ kind := .procedure, who := "saldo de autorização e dotações", what := "constará de anexo da LOA do exercício de provimento", cond := ["recursos forem suficientes apenas para provimento parcial"], quote := "deverá constar de anexo da lei" }] }] }
 
 noncomputable def c_lei_12480_2011_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 480, "lei-12480-2011", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -360,7 +360,7 @@ noncomputable def c_lei_12481_2011_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 481, "lei-12481-2011", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 481, "lei-12481-2011", some 4, "5", "", none⟩, rules := [{ kind := .effect, who := "criação dos cargos e funções", what := "condicionar-se à autorização em anexo da LOA", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 192, "169", "p1", some 1⟩], quote := "criação dos cargos e funções prevista nesta" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 481, "lei-12481-2011", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 481, "lei-12481-2011", some 4, "5", "pu", some 0⟩, rules := [{ kind := .procedure, who := "saldo de autorização e dotações", what := "constará de anexo da LOA do exercício de provimento", cond := ["recursos suficientes somente para provimento parcial"], quote := "deverá constar de anexo da lei" }] }] }
 
 noncomputable def c_lei_12481_2011_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 481, "lei-12481-2011", some 5, "6", "", none⟩, lo := 0, hi := 0,
@@ -371,7 +371,7 @@ noncomputable def c_lei_12482_2011_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 0, "1", "", none⟩, rules := [{ kind := .amendment, who := "Tribunal Regional do Trabalho da 21ª Região", what := "aumentar composição para 10 Juízes", scope := "Natal, Rio Grande do Norte", quote := "tem sua composição aumentada para 10" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "vagas de Juiz", what := "um quinto destinado a advogados e membros do MPT", amt := "1/5", scope := "TRT da 21ª Região", quote := "1/5 (um quinto) é destinado a advogados" }] }] }
 
 noncomputable def c_lei_12482_2011_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -387,7 +387,7 @@ noncomputable def c_lei_12482_2011_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 3, "4", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 3, "4", "", none⟩, rules := [{ kind := .establishment, who := "Tribunal Regional do Trabalho da 21ª Região", what := "dividir-se em 2 Turmas de 4 membros", quote := "será dividido em 2 (duas) Turmas" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 3, "4", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 3, "4", "pu", some 0⟩, rules := [{ kind := .power, who := "Regimento Interno do TRT", what := "dispor sobre competência funcionamento e composição das Turmas", scope := "TRT da 21ª Região", quote := "disporá sobre a competência das Turmas" }] }] }
 
 noncomputable def c_lei_12482_2011_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 4, "5", "", none⟩, lo := 0, hi := 4,
@@ -417,7 +417,7 @@ noncomputable def c_lei_12482_2011_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 8, "9", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 8, "9", "", none⟩, rules := [{ kind := .effect, who := "criação dos cargos", what := "condicionar-se à autorização em anexo da LOA", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 192, "169", "p1", some 1⟩], quote := "criação dos cargos prevista nesta Lei fica" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 8, "9", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 8, "9", "pu", some 0⟩, rules := [{ kind := .procedure, who := "saldo de autorização e dotações", what := "constará de anexo da LOA do exercício de provimento", cond := ["recursos suficientes apenas para provimento parcial"], quote := "deverá constar de anexo da lei" }] }] }
 
 noncomputable def c_lei_12482_2011_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 482, "lei-12482-2011", some 9, "10", "", none⟩, lo := 0, hi := 0,
@@ -575,7 +575,7 @@ noncomputable def c_lei_12485_2011_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 8, "9", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 8, "9", "", none⟩, rules := [{ kind := .right, who := "empresas sob leis brasileiras com sede no País", what := "exercer livremente produção, programação e empacotamento", quote := "As atividades de produção, programação e empacotamento" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 8, "9", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 8, "9", "pu", some 0⟩, rules := [{ kind := .power, who := "Ancine", what := "regular e fiscalizar programação e empacotamento", quote := "serão objeto de regulação e fiscalização" }] }] }
 
 noncomputable def c_lei_12485_2011_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 9, "10", "", none⟩, lo := 0, hi := 3,
@@ -713,58 +713,58 @@ noncomputable def c_lei_12485_2011_30 : Coverage :=
 noncomputable def c_lei_12485_2011_31 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "", none⟩, lo := 0, hi := 35,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "IX", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "X", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "", none⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "I", some 0⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar sinal analógico de geradoras locais abertas sem ônus aos assinantes", quote := "canais destinados à distribuição integral" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "II", some 1⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal reservado para a Câmara dos Deputados sem ônus", quote := "um canal reservado para a Câmara" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "III", some 2⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal reservado para o Senado Federal sem ônus", quote := "um canal reservado para o Senado" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "IV", some 3⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal reservado ao Supremo Tribunal Federal sem ônus", quote := "um canal reservado ao Supremo Tribunal" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "V", some 4⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal de radiodifusão pública pelo Poder Executivo sem ônus", quote := "um canal reservado para a prestação" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "VI", some 5⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal reservado para emissora oficial do Poder Executivo", quote := "um canal reservado para a emissora" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "VII", some 6⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal educativo e cultural organizado pelo Governo Federal", quote := "um canal educativo e cultural, organizado" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "VIII", some 7⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal comunitário para entidades não governamentais sem fins lucrativos", quote := "um canal comunitário para utilização livre" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "IX", some 8⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal de cidadania organizado pelo Governo Federal sem ônus", quote := "um canal de cidadania, organizado pelo" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "X", some 9⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal legislativo municipal ou estadual sem ônus", quote := "um canal legislativo municipal/estadual, reservado" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI", some 10⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI/a", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI/b", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI/c", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p1", some 14⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p2", some 15⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p3", some 16⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p4", some 17⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p5", some 18⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p6", some 19⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p7", some 20⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p8", some 21⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p9", some 22⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p10", some 23⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p11", some 24⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p12", some 25⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p13", some 26⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p14", some 27⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p15", some 28⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p16", some 29⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p17", some 30⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p18", some 31⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p19", some 32⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p20", some 33⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p21", some 34⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI/a", some 11⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal universitário priorizando universidades da área de prestação", quote := "universidades;" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI/b", some 12⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal universitário priorizando centros universitários na ausência de universidades", quote := "centros universitários;" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI/c", some 13⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "disponibilizar canal universitário para demais instituições de ensino superior subsidiariamente", quote := "demais instituições de ensino superior." }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p1", some 14⟩, rules := [{ kind := .permission, who := "Mesa do Congresso Nacional", what := "unificar apresentação da programação dos canais da Câmara e Senado", refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "II", some 1⟩, ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "III", some 2⟩], quote := "poderá ser apresentada em um só" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p2", some 15⟩, rules := [{ kind := .effect, who := "cessão de programação do inciso I", what := "ser gratuita e obrigatória às distribuidoras", refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "I", some 0⟩], quote := "será feita a título gratuito e" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p3", some 16⟩, rules := [{ kind := .exemption, who := "distribuidora do serviço de acesso condicionado", what := "não responder por conteúdo nem fornecer infraestrutura para produção ou programação", quote := "não terá responsabilidade sobre o conteúdo" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p4", some 17⟩, rules := [{ kind := .duty, who := "programadoras dos canais dos incisos II a XI", what := "entregar sinais nas instalações indicadas pelas distribuidoras a suas expensas", refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "II", some 1⟩, ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI", some 10⟩], quote := "deverão viabilizar, a suas expensas," }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p5", some 18⟩, rules := [{ kind := .prohibition, who := "canais dos incisos II a XI", what := "comercializar intervalos ou veicular publicidade comercial remunerada", exc := ["patrocínio sob forma de apoio cultural"], refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "II", some 1⟩, ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "XI", some 10⟩], quote := "não terão caráter privado, sendo vedadas" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p6", some 19⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "ofertar canais obrigatórios em bloco e ordem virtual sequencial", quote := "deverão ser ofertados em bloco e" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p7", some 20⟩, rules := [{ kind := .exemption, who := "interessado", what := "dispensar cumprimento do bloco sequencial comunicando à Anatel", cond := ["inviabilidade técnica ou econômica comprovada"], refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p6", some 19⟩], quote := "estará desobrigado do cumprimento do disposto" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p8", some 21⟩, rules := [{ kind := .power, who := "Anatel", what := "dispensar distribuição total ou parcial de canais por inviabilidade", cond := ["inviabilidade técnica ou econômica comprovada"], quote := "determinará a não obrigatoriedade da distribuição" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p9", some 22⟩, rules := [{ kind := .power, who := "Anatel", what := "dispor canais a ofertar observando isonomia e priorizando canal religioso", cond := ["determinada não obrigatoriedade parcial de canais"], refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "I", some 0⟩], quote := "disporá sobre quais canais de programação" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p10", some 23⟩, rules := [{ kind := .prohibition, who := "prestadora do serviço de acesso condicionado", what := "efetuar alterações de qualquer natureza nas programações distribuídas", quote := "não poderá efetuar alterações de qualquer" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p11", some 24⟩, rules := [{ kind := .exemption, who := "distribuidores de modalidades avulsas de conteúdo", what := "não se submeter à distribuição obrigatória de canais", quote := "não se aplica aos distribuidores que" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p12", some 25⟩, rules := [{ kind := .permission, who := "geradora local privada de sons e imagens", what := "ofertar programação digital sob condições comerciais pactuadas", refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "I", some 0⟩], quote := "poderá, a seu critério, ofertar" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p13", some 26⟩, rules := [{ kind := .right, who := "geradora local privada de sons e imagens", what := "exigir distribuição gratuita de sinal digital", cond := ["frustrado acordo comercial", "tecnologia permitir"], quote := "poderá, a seu critério, exigir que" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p14", some 27⟩, rules := [{ kind := .exemption, who := "distribuidora do serviço de acesso condicionado", what := "não pagar sinal digital e desobrigar-se de transmitir programação analógica", cond := ["exigida distribuição gratuita do § 13"], quote := "não ensejará pagamento por parte da" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p15", some 28⟩, rules := [{ kind := .definition, who := "geradoras dos §§ 12 e 13", what := "abrange retransmissoras de fronteira ou redes nacionais qualificadas", refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p12", some 25⟩, ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p13", some 26⟩], quote := "Equiparam-se às geradoras de que" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p16", some 29⟩, rules := [{ kind := .right, who := "geradora integrante de rede nacional", what := "proibir distribuição fora de concessão ou sobreposição de sinal equivalente", quote := "facultado à geradora de radiodifusão que" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p17", some 30⟩, rules := [{ kind := .duty, who := "prestadora do serviço de acesso condicionado", what := "receber sinais do inciso I e observar qualidade técnica da Anatel", quote := "deverão ser observados os critérios de" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p18", some 31⟩, rules := [{ kind := .power, who := "Anatel", what := "regulamentar critérios de compartilhamento do canal universitário", quote := "regulamentará os critérios de compartilhamento do" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p19", some 32⟩, rules := [{ kind := .permission, who := "responsáveis pelos canais comunitário e cidadania", what := "apresentar programação em um só canal por decisão conjunta", refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "VIII", some 7⟩, ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "IX", some 8⟩], quote := "poderá ser apresentada em um só" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p20", some 33⟩, rules := [{ kind := .procedure, who := "interessada", what := "solicitar à Anatel dispensa que se defere tacitamente em 90 dias", quote := "dispensa da obrigação de distribuição de" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "p21", some 34⟩, rules := [{ kind := .duty, who := "distribuidora do serviço de acesso condicionado", what := "distribuir sinal analógico regional incidente onde inexistir concessão local", exc := ["houver programação coincidente"], quote := "deverá distribuir esse sinal, vedada a" }] }] }
 
 noncomputable def c_lei_12485_2011_32 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "VII", some 6⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "I", some 0⟩, rules := [{ kind := .right, who := "assinante do serviço de acesso condicionado", what := "conhecer previamente o tipo de programação a ser exibida", quote := "conhecer, previamente, o tipo de programação" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "II", some 1⟩, rules := [{ kind := .right, who := "assinante do serviço de acesso condicionado", what := "contratar com a distribuidora serviços de instalação e manutenção", quote := "contratar com a distribuidora do serviço" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "IV", some 3⟩, rules := [{ kind := .right, who := "assinante do serviço de acesso condicionado", what := "relacionar-se apenas com a prestadora da qual é assinante", quote := "relacionar-se apenas com a prestadora do" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "V", some 4⟩, rules := [{ kind := .right, who := "assinante do serviço de acesso condicionado", what := "receber cópia dos contratos assim que formalizados", quote := "receber cópia impressa ou em meio" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "VI", some 5⟩, rules := [{ kind := .right, who := "assinante do serviço de acesso condicionado", what := "contratar exclusivamente canais de distribuição obrigatória onerosa", refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 31, "32", "", none⟩], quote := "ter a opção de contratar exclusivamente" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 32, "33", "VII", some 6⟩, rules := [{ kind := .right, who := "assinante do serviço de acesso condicionado", what := "cancelar os serviços por via telefônica ou internet", quote := "ter a opção de cancelar os" }] }] }
 
 noncomputable def c_lei_12485_2011_33 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 33, "34", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 33, "34", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 33, "34", "", none⟩, rules := [{ kind := .duty, who := "prestadoras do serviço de acesso condicionado", what := "atender os usuários em bases não discriminatórias", exc := ["discriminação necessária para objetivos sociais relevantes"], quote := "deverão atender os usuários em bases" }] }] }
 
 noncomputable def c_lei_12485_2011_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 34, "35", "", none⟩, lo := 0, hi := 0,
@@ -779,18 +779,18 @@ noncomputable def c_lei_12485_2011_35 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "II", some 1⟩, rules := [{ kind := .penalty, who := "empresa de programação ou empacotamento", what := "multa, inclusive diária, aplicável pela Ancine", quote := "multa, inclusive diária" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "III", some 2⟩, rules := [{ kind := .penalty, who := "empresa de programação ou empacotamento", what := "suspensão temporária do credenciamento pela Ancine", quote := "suspensão temporária do credenciamento" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "IV", some 3⟩, rules := [{ kind := .penalty, who := "empresa de programação ou empacotamento", what := "cancelamento do credenciamento pela Ancine", quote := "cancelamento do credenciamento" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p1", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p1", some 4⟩, rules := [{ kind := .procedure, who := "Ancine", what := "considerar gravidade, danos, vantagem, antecedentes e reincidência na sanção", quote := "serão considerados a natureza e a gravidade" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p2", some 5⟩, rules := [{ kind := .penalty, who := "administradores ou controladores", what := "multa por infrações praticadas pela pessoa jurídica", cond := ["tiverem agido de má-fé"], quote := "também serão punidos com a sanção" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p3", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p4", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p5", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p6", some 9⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p3", some 6⟩, rules := [{ kind := .effect, who := "Ancine", what := "considerar existência de sanção anterior como agravante", quote := "sanção anterior será considerada como agravante" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p4", some 7⟩, rules := [{ kind := .penalty, who := "infrator", what := "multa entre R$ 2.000,00 e R$ 5.000.000,00 por infração", amt := "R$ 2.000,00 a R$ 5.000.000,00", quote := "não devendo ser inferior a R$ 2.000,00" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p5", some 8⟩, rules := [{ kind := .procedure, who := "Ancine", what := "considerar condição econômica e proporcionalidade na aplicação da multa", quote := "considerados a condição econômica do infrator" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 35, "36", "p6", some 9⟩, rules := [{ kind := .penalty, who := "infrator", what := "suspensão de credenciamento até 30 dias por infração grave", exc := ["circunstâncias justifiquem cancelamento do credenciamento"], quote := "suspensão temporária do credenciamento, que não" }] }] }
 
 noncomputable def c_lei_12485_2011_36 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 36, "37", "", none⟩, lo := 0, hi := 20,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 36, "37", "", none⟩, rules := [{ kind := .revocation, who := "destinatário", what := "revoga art. 31 da MP 2.228-1/2001 e dispositivos da Lei 8.977/1995", quote := "Revogam-se o art. 31 da" }] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 36, "37", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 36, "37", "p1", some 0⟩, rules := [{ kind := .effect, who := "atos de outorga e contratos", what := "continuam em vigor até término de seus prazos de validade", quote := "continuarão em vigor, sem prejuízo da" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 36, "37", "p2", some 1⟩, rules := [{ kind := .permission, who := "atuais prestadoras de TVC, MMDS, DTH e TVA", what := "solicitar à Anatel a adaptação das respectivas outorgas", when := "a partir da aprovação do regulamento", quote := "poderão solicitar à Anatel a adaptação" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 36, "37", "p3", some 2⟩, rules := [{ kind := .duty, who := "prestadoras com outorgas adaptadas", what := "assegurar continuidade da prestação com preços similares ou inferiores", quote := "deverão assegurar a continuidade da prestação" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 36, "37", "p4", some 3⟩, rules := [{ kind := .effect, who := "destinatário", what := "arts. 16 a 18 aplicam-se a empresas de programação ou empacotamento", when := "a partir de 180 dias da vigência", refs := [⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 15, "16", "", none⟩, ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 17, "18", "", none⟩], quote := "será aplicado a partir de 180" }] },
@@ -821,7 +821,7 @@ noncomputable def c_lei_12485_2011_37 : Coverage :=
 noncomputable def c_lei_12485_2011_38 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 38, "39", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 38, "39", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 38, "39", "", none⟩, rules := [{ kind := .prohibition, who := "prestadoras de serviços de TVC, MMDS, DTH e TVA", what := "usar recursos do FNC ou mecanismos de fomento e incentivo", quote := "não poderão fazer uso de recursos" }] }] }
 
 noncomputable def c_lei_12485_2011_39 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 485, "lei-12485-2011", some 39, "40", "", none⟩, lo := 0, hi := 0,

@@ -489,7 +489,7 @@ noncomputable def c_lei_2653_1955_17 : Coverage :=
 noncomputable def c_lei_2653_1955_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 669, "lei-2653-1955", some 18, "19", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 669, "lei-2653-1955", some 18, "19", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 669, "lei-2653-1955", some 18, "19", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir crédito especial ao Ministério da Fazenda", amt := "Cr$ 100.000.000,00", quote := "É o Poder Executivo autorizado a abrir" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 669, "lei-2653-1955", some 18, "19", "pu", some 0⟩, rules := [{ kind := .duty, who := "Poder Executivo", what := "Aplicar no mínimo metade do crédito em coletorias do interior", amt := "no mínimo 50%", quote := "metade do crédito de que trata" }] }] }
 
 noncomputable def c_lei_2653_1955_19 : Coverage :=
@@ -532,7 +532,7 @@ noncomputable def c_lei_2656_1955_0 : Coverage :=
 noncomputable def c_lei_2656_1955_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 672, "lei-2656-1955", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 672, "lei-2656-1955", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 672, "lei-2656-1955", some 1, "2", "", none⟩, rules := [{ kind := .duty, who := "Orçamento Geral da União", what := "consignar dotação não inferior a Cr$ 80.000.000,00", when := "anualmente", amt := "não inferior a Cr$ 80.000.000,00", refs := [⟨BrLaw.S.lei_2.cat, 672, "lei-2656-1955", some 0, "1", "", none⟩], quote := "Anualmente, o Orçamento Geral da União consignará" }] }] }
 
 noncomputable def c_lei_2656_1955_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 672, "lei-2656-1955", some 2, "3", "", none⟩, lo := 0, hi := 4,

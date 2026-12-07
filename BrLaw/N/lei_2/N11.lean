@@ -246,7 +246,7 @@ noncomputable def c_lei_2454_1955_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 466, "lei-2454-1955", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 466, "lei-2454-1955", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 466, "lei-2454-1955", some 0, "1", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 466, "lei-2454-1955", some 0, "1", "a", some 0⟩, rules := [{ kind := .exemption, who := "Prefeitura Municipal de Santa Cruz do Sul", what := "isenção de imposto de consumo e tributos aduaneiros", quote := "um turbo-gerador, \"Stal-Asea\", de 800" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 466, "lei-2454-1955", some 0, "1", "b", some 1⟩, rules := [{ kind := .exemption, who := "Prefeitura Municipal de Santa Cruz do Sul", what := "isenção de imposto de consumo, direitos de importação e taxas aduaneiras", exc := ["taxa de previdência social"], quote := "diversar peças de reserva e acessórios" }] }] }
 
 noncomputable def c_lei_2454_1955_1 : Coverage :=
@@ -258,7 +258,7 @@ noncomputable def c_lei_2458_1955_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 470, "lei-2458-1955", some 0, "1", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 470, "lei-2458-1955", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 470, "lei-2458-1955", some 0, "1", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 470, "lei-2458-1955", some 0, "1", "a", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_2.cat, 470, "lei-2458-1955", some 0, "1", "b", some 1⟩, rules := [{ kind := .exemption, who := "Prefeitura de Sete Lagoas", what := "isenção de impostos e taxas aduaneiras para motor elétrico", exc := ["previdência social"], quote := "um motor elétrico de indução, tipo" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 470, "lei-2458-1955", some 0, "1", "c", some 2⟩, rules := [{ kind := .exemption, who := "Prefeitura de Sete Lagoas", what := "isenção de impostos e taxas aduaneiras para base para motor", exc := ["previdência social"], quote := "uma base para motor com trilhos" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 470, "lei-2458-1955", some 0, "1", "d", some 3⟩, rules := [{ kind := .exemption, who := "Prefeitura de Sete Lagoas", what := "isenção de impostos e taxas aduaneiras para compensador manual", exc := ["previdência social"], quote := "um compensador manual de partida, tipo" }] },

@@ -367,7 +367,7 @@ noncomputable def c_dl_1608_1939_867 : Coverage :=
 noncomputable def c_dl_1608_1939_868 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 868, "868", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 868, "868", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 868, "868", "", none⟩, rules := [{ kind := .permission, who := "requerente", what := "interpor agravo em cinco dias nos autos suplementares ou instrumento", cond := ["denegada interposição do recurso extraordinário"], refs := [⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 843, "844", "", none⟩, ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 844, "845", "", none⟩], quote := "poderá interpor, dentro em cinco dias" }] }] }
 
 noncomputable def c_dl_1608_1939_869 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1211, "dl-1608-1939", some 869, "869", "", none⟩, lo := 0, hi := 0,

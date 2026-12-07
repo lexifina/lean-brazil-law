@@ -44,7 +44,7 @@ noncomputable def c_lei_6328_1976_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 328, "lei-6328-1976", some 3, "4", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 328, "lei-6328-1976", some 3, "4", "", none⟩, rules := [{ kind := .effect, who := "servidor de apoio judiciário do STF", what := "escala de vencimentos conforme Anexo III do Decreto-lei 1445/1976", quote := "serão as constantes do Anexo Ill" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 328, "lei-6328-1976", some 3, "4", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 328, "lei-6328-1976", some 3, "4", "p1", some 0⟩, rules := [{ kind := .procedure, who := "servidor", what := "ser incluído em referência igual ou superior ao reajustamento", refs := [⟨BrLaw.S.lei_6.cat, 328, "lei-6328-1976", some 0, "1", "", none⟩], quote := "o servidor será incIuído na referência" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 328, "lei-6328-1976", some 3, "4", "p2", some 1⟩, rules := [{ kind := .power, who := "STF", what := "definir em ato próprio requisitos para movimentação de referência", quote := "serão definidos em ato regulamentar próprio" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 328, "lei-6328-1976", some 3, "4", "p3", some 2⟩, rules := [{ kind := .effect, who := "servidor do STF", what := "atingimento da Classe Especial limitado a 10% da categoria", amt := "10%", quote := "somente poderão atingir servidores em número" }] }] }
 
@@ -115,7 +115,7 @@ noncomputable def c_lei_6331_1976_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 331, "lei-6331-1976", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 331, "lei-6331-1976", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 331, "lei-6331-1976", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 331, "lei-6331-1976", some 0, "1", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 331, "lei-6331-1976", some 0, "1", "II", some 1⟩, rules := [{ kind := .procedure, who := "funcionários requisitados", what := "formalizar opção no prazo de 90 dias da publicação", when := "prazo de 90 dias da publicação", quote := "formalizem a opção no prazo de 90" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 331, "lei-6331-1976", some 0, "1", "pu", some 2⟩, rules := [{ kind := .duty, who := "Diretoria do Banco Central", what := "pronunciar-se sobre requerimento no prazo de 90 dias", when := "90 dias do recebimento", quote := "deverá pronunciar-se sobre o requerimento de" }] }] }
 
@@ -576,7 +576,7 @@ noncomputable def c_lei_6360_1976_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 9, "10", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 9, "10", "", none⟩, rules := [{ kind := .prohibition, who := "importador", what := "importar produtos abrangidos sem prévia manifestação do Ministério da Saúde", quote := "É vedada a importação de medicamentos" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 9, "10", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 9, "10", "pu", some 0⟩, rules := [{ kind := .prohibition, who := "pessoas de direito público e privado", what := "adquirir ou doar produtos da Lei", cond := ["quantidade e qualidade possam comprometer programas nacionais"], exc := ["prévia e expressa manifestação favorável do Ministério da Saúde"], quote := "Compreendem-se nas exigências deste artigo" }] }] }
 
 noncomputable def c_lei_6360_1976_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 10, "11", "", none⟩, lo := 0, hi := 2,
@@ -651,7 +651,7 @@ noncomputable def c_lei_6360_1976_17 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 17, "17-A", "", none⟩, rules := [{ kind := .procedure, who := "Anvisa", what := "considerar critérios na definição de prazos decisórios", quote := "levarão em conta os seguintes critérios" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 17, "17-A", "I", some 0⟩, rules := [{ kind := .other, who := "Anvisa", what := "considerar complexidade técnica na fixação de prazos", quote := "complexidade técnica" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 17, "17-A", "I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 17, "17-A", "I", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 17, "17-A", "p1", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 17, "17-A", "p1/I", some 3⟩, rules := [{ kind := .definition, who := "Anvisa", what := "classificar medicamento prioritário segundo metodologia própria", quote := "prioritária" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 360, "lei-6360-1976", some 17, "17-A", "p1/II", some 4⟩, rules := [{ kind := .definition, who := "Anvisa", what := "classificar medicamento ordinário segundo metodologia própria", quote := "ordinária" }] },

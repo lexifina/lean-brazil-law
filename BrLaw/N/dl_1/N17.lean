@@ -440,7 +440,7 @@ noncomputable def c_dl_1187_1939_190 : Coverage :=
 noncomputable def c_dl_1187_1939_191 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 191, "194", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 191, "194", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 191, "194", "", none⟩, rules := [{ kind := .penalty, who := "militar negligente ou inativo", what := "sofrer prisão com trabalho e multa", amt := "2 meses a 1 ano de prisão; 50% dos vencimentos de um mês", quote := "incorrerá na pena de prisão com trabalho" }] }] }
 
 noncomputable def c_dl_1187_1939_192 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 370, "dl-1187-1939", some 192, "195", "", none⟩, lo := 0, hi := 0,
@@ -745,7 +745,7 @@ noncomputable def c_dl_1188_1971_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 373, "dl-1188-1971", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 373, "dl-1188-1971", some 0, "1", "", none⟩, rules := [{ kind := .right, who := "pessoas físicas mutuárias do SFH", what := "abater juros e 50% dos reajustamentos pagos da renda bruta", amt := "50%", quote := "Poderão ser abatidas da renda bruta" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 373, "dl-1188-1971", some 0, "1", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 373, "dl-1188-1971", some 0, "1", "p1", some 0⟩, rules := [{ kind := .effect, who := "declarações do Imposto de Renda", what := "aplicar abatimento a partir do exercício de 1972", when := "a partir de 1972", quote := "O disposto neste artigo se aplica" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 373, "dl-1188-1971", some 0, "1", "p2", some 1⟩, rules := [{ kind := .duty, who := "entidades financiadoras", what := "fornecer aos mutuários declaração comprovando juros e reajustamentos", quote := "entidades financiadoras obrigatòriamente fornecerão ao mutuário" }] }] }
 
 noncomputable def c_dl_1188_1971_4 : Coverage :=

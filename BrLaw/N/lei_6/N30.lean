@@ -351,14 +351,14 @@ noncomputable def c_lei_6538_1978_12 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "VIII", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "IX", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "II", some 1⟩, rules := [{ kind := .prohibition, who := "empresa exploradora do serviço postal", what := "recusar aceitar ou entregar substância perigosa, corrosiva ou inflamável", quote := "substância explosiva, deteriorável, fétida, corrosiva" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "III", some 2⟩, rules := [{ kind := .prohibition, who := "empresa exploradora do serviço postal", what := "recusar aceitar ou entregar estupefacientes e substâncias proibidas", quote := "cocaína, ópio, morfina, demais estupefacientes" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "empresa exploradora do serviço postal", what := "recusar aceitar ou entregar objeto injurioso ou ameaçador", quote := "objeto com endereço, dizeres ou desenho" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "V", some 4⟩, rules := [{ kind := .prohibition, who := "empresa exploradora do serviço postal", what := "recusar aceitar ou entregar animal vivo", exc := ["admitidos em convenção internacional ratificada"], quote := "animal vivo, exceto os admitidos" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "VI", some 5⟩, rules := [{ kind := .prohibition, who := "empresa exploradora do serviço postal", what := "recusar aceitar ou entregar planta viva", quote := "planta viva" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "VII", some 6⟩, rules := [{ kind := .prohibition, who := "empresa exploradora do serviço postal", what := "recusar aceitar ou entregar animal morto", quote := "animal morto" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "VIII", some 7⟩, rules := [{ kind := .prohibition, who := "empresa exploradora do serviço postal", what := "recusar aceitar ou entregar objeto com endereçamento incorreto", quote := "objeto cujas indicações de endereçamento" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "IX", some 8⟩, rules := [{ kind := .prohibition, who := "empresa exploradora do serviço postal", what := "recusar aceitar ou entregar objeto proibido por autoridade", quote := "objeto cuja circulação no País" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "p1", some 9⟩, rules := [{ kind := .penalty, who := "infrator", what := "apreensão ou retenção do objeto postal", quote := "acarretará a apreensão ou retenção do" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 12, "13", "p2", some 10⟩, rules := [{ kind := .duty, who := "remetente", what := "indenizar empresa exploradora por danos causados a outro objeto postal", exc := ["erro ou negligência da empresa ou transporte"], quote := "é responsável, perante a empresa exploradora" }] }] }
 
@@ -462,10 +462,10 @@ noncomputable def c_lei_6538_1978_28 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "V", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "II", some 1⟩, rules := [{ kind := .prohibition, who := "empresa expedidora de telegrama", what := "recusar aceitar ou entregar telegrama ofensivo ou injurioso", quote := "contenha dizeres injuriosos, ameaçadores" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "III", some 2⟩, rules := [{ kind := .prohibition, who := "empresa expedidora de telegrama", what := "recusar aceitar ou entregar telegrama facilitador de crime", quote := "possa contribuir para a perpetração" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "empresa expedidora de telegrama", what := "recusar aceitar ou entregar telegrama com notícia falsa", quote := "contenha notícia alarmante, reconhecidamente falsa" }] },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "V", some 4⟩, rules := [{ kind := .prohibition, who := "empresa expedidora de telegrama", what := "recusar aceitar ou entregar telegrama ilegal ou anticonvencional", quote := "Esteja em desacordo com disposições" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "p1", some 5⟩, rules := [{ kind := .exemption, who := "telegrama sem assinatura", what := "não consideração como anônimo se com permissão regulamentar", quote := "Não se considera anônimo o telegrama" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "p2", some 6⟩, rules := [{ kind := .permission, who := "empresa expedidora", what := "exigir identificação e assinatura do expedidor sem responder pelo conteúdo", quote := "Podem ser exigidas identificação e assinatura" }] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 28, "29", "p3", some 7⟩, rules := [{ kind := .effect, who := "telegrama proibido", what := "apreensão por infração de dispositivo legal", quote := "não deva ser transmitido ou entregue será" }] },
@@ -555,7 +555,7 @@ noncomputable def c_lei_6538_1978_39 : Coverage :=
 noncomputable def c_lei_6538_1978_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 40, "41", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 40, "41", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 40, "41", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 40, "41", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 40, "41", "II", some 1⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_6.cat, 538, "lei-6538-1978", some 40, "41", "III", some 2⟩, rules := [] },

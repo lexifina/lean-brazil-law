@@ -149,7 +149,7 @@ noncomputable def c_lei_4677_1965_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 690, "lei-4677-1965", some 4, "5", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 690, "lei-4677-1965", some 4, "5", "", none⟩, rules := [{ kind := .prohibition, who := "entidade beneficiada", what := "não ceder nem alienar material sem expressa permissão aduaneira", exc := ["expressa permissão da autoridade aduaneira competente"], quote := "vedada a cessão ou alienação" }] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 690, "lei-4677-1965", some 4, "5", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 690, "lei-4677-1965", some 4, "5", "pu", some 0⟩, rules := [{ kind := .duty, who := "autoridade aduaneira e Ministério da Saúde", what := "fiscalizar o correto uso do material ou equipamentos", quote := "ficam sujeitos à fiscalização aduaneira" }] }] }
 
 noncomputable def c_lei_4677_1965_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 690, "lei-4677-1965", some 6, "7", "", none⟩, lo := 0, hi := 0,
@@ -240,13 +240,16 @@ noncomputable def c_lei_4680_1965_7 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 7, "8", "", none⟩, rules := [{ kind := .duty, who := "publicitários em exercício", what := "registrar a profissão", when := "no prazo de 120 dias", quote := "tornar-se-á obrigatório no prazo de 120" },
         { kind := .duty, who := "publicitários em exercício à promulgação", what := "registrar a profissão no prazo de cento e vinte dias", when := "no prazo de 120 dias", quote := "tornar-se-á obrigatório no prazo de" },
-        { kind := .duty, who := "publicitário", what := "obter registro profissional obrigatório", when := "prazo de 120 dias", quote := "tornar-se-á obrigatório no prazo de" }] },
+        { kind := .duty, who := "publicitário", what := "obter registro profissional obrigatório", when := "prazo de 120 dias", quote := "tornar-se-á obrigatório no prazo de" },
+        { kind := .establishment, who := "Registro da profissão de Publicitário", what := "instituir o registro da profissão de Publicitário", quote := "O registro da profissão de Publicitário" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 7, "8", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 7, "8", "pu/a", some 1⟩, rules := [{ kind := .duty, who := "interessado no registro de Publicitário", what := "apresentar diploma, atestado de frequência ou atestado de empregador", quote := "diploma de uma escola ou curso de" },
-        { kind := .duty, who := "requerente de registro de publicitário", what := "apresentar diploma, atestado de frequência ou de empregador", quote := "diploma de uma escola ou curso" }] },
+        { kind := .duty, who := "requerente de registro de publicitário", what := "apresentar diploma, atestado de frequência ou de empregador", quote := "diploma de uma escola ou curso" },
+        { kind := .duty, who := "Serviço de Identificação Profissional do Ministério do Trabalho", what := "exigir diploma, atestado de frequência ou atestado de empregador", quote := "1 - diploma de uma escola" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 7, "8", "pu/b", some 2⟩, rules := [{ kind := .duty, who := "interessado já no exercício da profissão", what := "apresentar carteira profissional e prova de pagamento do imposto sindical", quote := "carteira profissional e prova de pagamento do" },
         { kind := .procedure, who := "Serviço de Identificação Profissional do Ministério do Trabalho", what := "exigir carteira profissional e prova de pagamento do imposto", cond := ["já no exercício da profissão"], quote := "carteira profissional e prova de pagamento" },
-        { kind := .duty, who := "requerente em exercício", what := "apresentar carteira profissional e quitação do imposto sindical", quote := "carteira profissional e prova de pagamento" }] }] }
+        { kind := .duty, who := "requerente em exercício", what := "apresentar carteira profissional e quitação do imposto sindical", quote := "carteira profissional e prova de pagamento" },
+        { kind := .duty, who := "Serviço de Identificação Profissional do Ministério do Trabalho", what := "exigir carteira profissional e prova de pagamento de imposto", cond := ["já no exercício da profissão"], quote := "carteira profissional e prova de pagamento" }] }] }
 
 noncomputable def c_lei_4680_1965_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 8, "8", "", none⟩, lo := 0, hi := 3,
@@ -260,7 +263,8 @@ noncomputable def c_lei_4680_1965_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 9, "9", "", none⟩, lo := 0, hi := 0,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 9, "9", "", none⟩, rules := [{ kind := .permission, who := "agenciadores identificados e inscritos no DNT", what := "exercer a profissão de Agenciador de Propaganda", quote := "exercício da profissão de Agenciador de" },
-        { kind := .permission, who := "agenciador de propaganda", what := "exercer a profissão se identificado e inscrito", cond := ["identificados e inscritos nos serviços competentes"], quote := "sòmente será facultado aos que estiverem" }] }] }
+        { kind := .permission, who := "agenciador de propaganda", what := "exercer a profissão se identificado e inscrito", cond := ["identificados e inscritos nos serviços competentes"], quote := "sòmente será facultado aos que estiverem" },
+        { kind := .permission, who := "agenciador de propaganda", what := "exercer a profissão", cond := ["identificados e inscritos no Departamento Nacional do Trabalho"], quote := "O exercício da profissão de Agenciador" }] }] }
 
 noncomputable def c_lei_4680_1965_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 10, "9", "", none⟩, lo := 0, hi := 0,
@@ -273,22 +277,28 @@ noncomputable def c_lei_4680_1965_11 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 11, "10", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 11, "10", "a", some 0⟩, rules := [{ kind := .duty, who := "interessado no registro de Agenciador", what := "comprovar exercício efetivo por 12 meses ou remuneração no período", quote := "prova de exercício efetivo da profissão" },
         { kind := .duty, who := "interessados no registro", what := "apresentar prova de exercício efetivo da profissão por doze meses", quote := "prova de exercício efetivo da profissão" },
-        { kind := .duty, who := "interessado no registro de agenciador", what := "apresentar prova de exercício efetivo por doze meses", quote := "prova de exercício efetivo da profissão" }] },
+        { kind := .duty, who := "interessado no registro de agenciador", what := "apresentar prova de exercício efetivo por doze meses", quote := "prova de exercício efetivo da profissão" },
+        { kind := .duty, who := "interessados", what := "apresentar prova de exercício efetivo da profissão por doze meses", quote := "prova de exercício efetivo da profissão" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 11, "10", "b", some 1⟩, rules := [{ kind := .duty, who := "interessado no registro de Agenciador", what := "apresentar atestado de capacitação concedido por entidades de classe", quote := "atestado de capacitação profissional, concedido por" },
         { kind := .duty, who := "interessados no registro", what := "apresentar atestado de capacitação profissional concedido por classe", quote := "atestado de capacitação profissional" },
-        { kind := .duty, who := "interessado no registro de agenciador", what := "apresentar atestado de capacitação por entidade de classe", quote := "atestado de capacitação profissional, concedido por" }] },
+        { kind := .duty, who := "interessado no registro de agenciador", what := "apresentar atestado de capacitação por entidade de classe", quote := "atestado de capacitação profissional, concedido por" },
+        { kind := .duty, who := "interessados", what := "apresentar atestado de capacitação profissional concedido por entidades de classe", quote := "atestado de capacitação profissional, concedido por" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 11, "10", "c", some 2⟩, rules := [{ kind := .duty, who := "interessado no registro de Agenciador", what := "apresentar prova de pagamento do Imposto Sindical", quote := "prova de pagamento do Impôsto Sindical" },
         { kind := .duty, who := "interessados no registro", what := "apresentar prova de pagamento do Imposto Sindical", quote := "prova de pagamento do Impôsto Sindical" },
-        { kind := .duty, who := "interessado no registro de agenciador", what := "apresentar prova de pagamento de imposto sindical", quote := "prova de pagamento do Impôsto Sindical" }] },
+        { kind := .duty, who := "interessado no registro de agenciador", what := "apresentar prova de pagamento de imposto sindical", quote := "prova de pagamento do Impôsto Sindical" },
+        { kind := .duty, who := "interessados", what := "apresentar prova de pagamento do Imposto Sindical", quote := "prova de pagamento do Impôsto Sindical" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 11, "10", "p1", some 3⟩, rules := [{ kind := .permission, who := "Agenciadores de Propaganda não registrados", what := "encaminhar propaganda aos veículos se filiados ao sindicato", quote := "facultado aos Agenciadores de Propaganda ainda" },
         { kind := .permission, who := "agenciadores de propaganda ainda não registrados", what := "encaminharem propaganda aos veículos filiados ao sindicato", cond := ["comprovem sua filiação ao sindicato"], quote := "será facultado aos Agenciadores de Propaganda" },
-        { kind := .permission, who := "agenciador de propaganda não registrado", what := "encaminhar propaganda se filiado ao sindicato", quote := "será facultado aos Agenciadores de Propaganda" }] },
+        { kind := .permission, who := "agenciador de propaganda não registrado", what := "encaminhar propaganda se filiado ao sindicato", quote := "será facultado aos Agenciadores de Propaganda" },
+        { kind := .permission, who := "Agenciadores de Propaganda ainda não registrados", what := "encaminharem propaganda aos veículos de divulgação", cond := ["comprovarem filiação ao sindicato de classe"], quote := "será facultado aos Agenciadores de Propaganda" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 11, "10", "p2", some 4⟩, rules := [{ kind := .duty, who := "sindicato da classe", what := "manter registro de agenciadores para exercício preparatório por doze meses", quote := "sindicato da classe manterá um registro" },
         { kind := .duty, who := "sindicato da classe", what := "manter registro permitindo exercício preparatório por doze meses improrrogáveis", quote := "manterá um registro dos Agenciadores de" },
-        { kind := .duty, who := "sindicato da classe", what := "manter registro preparatório de agenciadores de propaganda", quote := "O sindicato da classe manterá um registro" }] },
+        { kind := .duty, who := "sindicato da classe", what := "manter registro preparatório de agenciadores de propaganda", quote := "O sindicato da classe manterá um registro" },
+        { kind := .duty, who := "sindicato da classe", what := "manter registro para exercício preparatório por doze meses improrrogáveis", quote := "manterá um registro dos Agenciadores de" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 11, "10", "p3", some 5⟩, rules := [{ kind := .duty, who := "agenciadores em exercício", what := "registrar a profissão", when := "no prazo de 120 dias", quote := "tornar-se-á obrigatório no prazo de 120" },
         { kind := .duty, who := "agenciadores de propaganda em exercício à promulgação", what := "registrar a profissão no prazo de cento e vinte dias", when := "no prazo de 120 dias", quote := "tornar-se-á obrigatório no prazo de" },
-        { kind := .duty, who := "agenciador de propaganda em exercício", what := "obter registro profissional obrigatório", when := "prazo de 120 dias", quote := "tornar-se-á obrigatório no prazo de" }] }] }
+        { kind := .duty, who := "agenciador de propaganda em exercício", what := "obter registro profissional obrigatório", when := "prazo de 120 dias", quote := "tornar-se-á obrigatório no prazo de" },
+        { kind := .duty, who := "praticantes da atividade", what := "registrar profissão de Agenciador de Propaganda", when := "em 120 dias", quote := "tornar-se-á obrigatório no prazo de 120" }] }] }
 
 noncomputable def c_lei_4680_1965_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 12, "10", "", none⟩, lo := 0, hi := 6,
@@ -310,7 +320,7 @@ noncomputable def c_lei_4680_1965_13 : Coverage :=
 noncomputable def c_lei_4680_1965_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 14, "12", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 14, "12", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 14, "12", "", none⟩, rules := [{ kind := .prohibition, who := "veículos de divulgação", what := "descontar da remuneração débitos não saldados por anunciantes", cond := ["propaganda prèviamente aceita pela direção comercial"], quote := "Não será permitido aos veículos de divulgação" }] }] }
 
 noncomputable def c_lei_4680_1965_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 693, "lei-4680-1965", some 15, "13", "", none⟩, lo := 0, hi := 1,

@@ -607,7 +607,7 @@ noncomputable def c_lei_10406_2002_1426 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1426, "1387", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1426, "1387", "", none⟩, rules := [{ kind := .effect, who := "servidão registrada", what := "só se extingue perante terceiros quando cancelada", exc := ["desapropriações"], quote := "só se extingue, com respeito" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1426, "1387", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1426, "1387", "pu", some 0⟩, rules := [{ kind := .effect, who := "cancelamento da servidão", what := "exige consentimento do credor hipotecário do prédio dominante", cond := ["prédio dominante hipotecado com menção da servidão"], quote := "será também preciso, para a cancelar" }] }] }
 
 noncomputable def c_lei_10406_2002_1427 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1427, "1388", "", none⟩, lo := 0, hi := 3,

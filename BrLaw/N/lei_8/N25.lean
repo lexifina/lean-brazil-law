@@ -179,7 +179,7 @@ noncomputable def c_lei_8422_1992_11 : Coverage :=
 noncomputable def c_lei_8422_1992_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 422, "lei-8422-1992", some 12, "13", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 422, "lei-8422-1992", some 12, "13", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 422, "lei-8422-1992", some 12, "13", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "remanejar dotações e saldos de órgãos extintos para absorventes", quote := "autorizado a remanejar as dotações" }] }] }
 
 noncomputable def c_lei_8422_1992_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 422, "lei-8422-1992", some 13, "14", "", none⟩, lo := 0, hi := 3,
@@ -404,19 +404,19 @@ noncomputable def c_lei_8427_1992_8 : Coverage :=
 noncomputable def c_lei_8427_1992_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 9, "5-A", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 9, "5-A", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 9, "5-A", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo federal", what := "conceder subvenções econômicas no âmbito do Pronaf", scope := "operações de crédito rural do Pronaf", quote := "Fica o Poder Executivo federal autorizado" }] }] }
 
 noncomputable def c_lei_8427_1992_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "", none⟩, lo := 0, hi := 16,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "", none⟩, rules := [{ kind := .penalty, who := "infrator", what := "devolver subvenção econômica atualizada monetariamente pela Selic", cond := ["aplicação irregular das subvenções"], quote := "sujeitará o infrator à devolução" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/I", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/I", some 1⟩, rules := [{ kind := .definition, who := "aplicação irregular", what := "contratação de crédito rural subvencionada para finalidade diversa", quote := "a contratação, por instituição financeira, de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/II", some 2⟩, rules := [{ kind := .definition, who := "aplicação irregular", what := "aplicação de recursos em finalidade diversa da prevista", quote := "aplicação, pelo mutuário, dos recursos" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/III", some 3⟩, rules := [{ kind := .definition, who := "aplicação irregular", what := "acesso indevido ao crédito rural subvencionado", quote := "o acesso indevido, pelo mutuário" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/IV", some 4⟩, rules := [{ kind := .definition, who := "aplicação irregular", what := "aplicação dos recursos em desacordo com o art. 2º", refs := [⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 2, "2", "", none⟩], quote := "aplicação dos recursos provenientes de subvenção" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p2", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p2/I", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p2/I", some 6⟩, rules := [{ kind := .duty, who := "instituição financeira", what := "responder pela devolução da subvenção econômica", refs := [⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/I", some 1⟩], quote := "da instituição financeira, na hipótese do" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p2/II", some 7⟩, rules := [{ kind := .duty, who := "mutuário", what := "devolver subvenção econômica", cond := ["hipóteses do § 1º, II e III"], refs := [⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/II", some 2⟩, ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/III", some 3⟩, ⟨BrLaw.S.lei_7.cat, 492, "lei-7492-1986", some 18, "19", "", none⟩, ⟨BrLaw.S.lei_7.cat, 492, "lei-7492-1986", some 19, "20", "", none⟩], quote := "do mutuário, nas hipóteses dos" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p2/III", some 8⟩, rules := [{ kind := .duty, who := "beneficiário de subvenção de equalização", what := "devolver subvenção econômica", cond := ["hipótese do § 1º, IV"], refs := [⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/IV", some 4⟩], quote := "do beneficiário de subvenção de" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p3", some 9⟩, rules := [{ kind := .duty, who := "instituição financeira", what := "recolher à União valor atualizado da subvenção", cond := ["hipótese do § 1º, I"], when := "em até 5 dias da comunicação", refs := [⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "p1/I", some 1⟩, ⟨BrLaw.S.lei_8.cat, 427, "lei-8427-1992", some 10, "6", "", none⟩], quote := "recolherá à União, no prazo" }] },
@@ -695,7 +695,7 @@ noncomputable def c_lei_8429_1992_18 : Coverage :=
       { loc := ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p10-C", some 20⟩, rules := [{ kind := .duty, who := "juiz", what := "proferir decisão indicando tipificação do ato", when := "após a réplica do Ministério Público", quote := "juiz proferirá decisão na qual indicará" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p10-D", some 21⟩, rules := [{ kind := .duty, who := "juiz", what := "indicar apenas um tipo para cada ato", refs := [⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 9, "9", "", none⟩, ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 10, "10", "", none⟩, ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 12, "11", "", none⟩], quote := "deverá necessariamente ser indicado apenas um" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p10-E", some 22⟩, rules := [{ kind := .procedure, who := "partes", what := "ser intimadas a especificar provas a produzir", when := "proferida a decisão do § 10-C", refs := [⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p10-C", some 20⟩], quote := "partes serão intimadas a especificar as" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p10-F", some 23⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p10-F", some 23⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p10-F/I", some 24⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p10-F/II", some 25⟩, rules := [{ kind := .effect, who := "decisão de mérito", what := "ser nula", cond := ["condenar sem produção de provas tempestivamente especificadas"], quote := "condenar o requerido sem a produção" }] },
       { loc := ⟨BrLaw.S.lei_8.cat, 429, "lei-8429-1992", some 18, "17", "p11", some 26⟩, rules := [{ kind := .duty, who := "juiz", what := "julgar a demanda improcedente", cond := ["verificada a inexistência do ato de improbidade"], quote := "julgará a demanda improcedente" }] },

@@ -174,7 +174,7 @@ noncomputable def c_lei_3547_1959_2 : Coverage :=
 noncomputable def c_lei_3548_1959_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 562, "lei-3548-1959", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 562, "lei-3548-1959", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 562, "lei-3548-1959", some 0, "1", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "Abrir crédito especial de Cr$ 2.000.000,00 como auxílio a Machado", amt := "Cr$ 2.000.000,00", quote := "É o Poder Executivo autorizado a abrir" }] }] }
 
 noncomputable def c_lei_3548_1959_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 562, "lei-3548-1959", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -540,7 +540,7 @@ noncomputable def c_lei_3558_1959_2 : Coverage :=
 noncomputable def c_lei_3559_1959_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 573, "lei-3559-1959", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_3.cat, 573, "lei-3559-1959", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 573, "lei-3559-1959", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "Aeroporto de Passo Fundo", what := "Passa a ser denominado Aeroporto Lauro Kurtz", scope := "Passo Fundo, RS", quote := "denominado Aeroporto Lauro Kurtz o Aeroporto" }] }] }
 
 noncomputable def c_lei_3559_1959_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 573, "lei-3559-1959", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -678,7 +678,7 @@ noncomputable def c_lei_3575_1959_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 589, "lei-3575-1959", some 2, "3", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 589, "lei-3575-1959", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 589, "lei-3575-1959", some 2, "3", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_3.cat, 589, "lei-3575-1959", some 2, "3", "a", some 0⟩, rules := [{ kind := .revocation, who := "Administração dos Estabelecimentos Ministro Mallet", what := "Fica extinta", quote := "a administração dos Estabelecimentos Ministro Mallet" }] },
       { loc := ⟨BrLaw.S.lei_3.cat, 589, "lei-3575-1959", some 2, "3", "b", some 1⟩, rules := [{ kind := .effect, who := "órgãos e funções", what := "extinguir função gratificada de Administrador dos Edifícios", quote := "a função gratificada de Administrador dos" }] }] }
 
 noncomputable def all : List Coverage := [c_lei_3534_1959_0, c_lei_3534_1959_1, c_lei_3535_1959_0, c_lei_3535_1959_1, c_lei_3535_1959_2, c_lei_3536_1959_0, c_lei_3536_1959_1, c_lei_3538_1959_0, c_lei_3538_1959_1, c_lei_3538_1959_2, c_lei_3538_1959_3, c_lei_3542_1959_0, c_lei_3542_1959_1, c_lei_3542_1959_2, c_lei_3542_1959_3, c_lei_3542_1959_4, c_lei_3542_1959_5, c_lei_3542_1959_6, c_lei_3542_1959_7, c_lei_3542_1959_8, c_lei_3543_1959_0, c_lei_3543_1959_1, c_lei_3543_1959_2, c_lei_3543_1959_5, c_lei_3543_1959_6, c_lei_3545_1959_0, c_lei_3545_1959_1, c_lei_3547_1959_0, c_lei_3547_1959_1, c_lei_3547_1959_2, c_lei_3548_1959_0, c_lei_3548_1959_1, c_lei_3549_1959_0, c_lei_3549_1959_1, c_lei_3549_1959_2, c_lei_3550_1959_0, c_lei_3550_1959_1, c_lei_3551_1959_0, c_lei_3551_1959_1, c_lei_3551_1959_2, c_lei_3551_1959_3, c_lei_3551_1959_4, c_lei_3552_1959_0, c_lei_3552_1959_1, c_lei_3552_1959_2, c_lei_3552_1959_3, c_lei_3552_1959_4, c_lei_3552_1959_5, c_lei_3552_1959_6, c_lei_3552_1959_7, c_lei_3552_1959_8, c_lei_3552_1959_9, c_lei_3552_1959_10, c_lei_3552_1959_11, c_lei_3552_1959_12, c_lei_3552_1959_13, c_lei_3552_1959_14, c_lei_3552_1959_15, c_lei_3552_1959_17, c_lei_3552_1959_18, c_lei_3552_1959_19, c_lei_3552_1959_20, c_lei_3552_1959_21, c_lei_3552_1959_22, c_lei_3552_1959_23, c_lei_3552_1959_24, c_lei_3552_1959_25, c_lei_3552_1959_26, c_lei_3552_1959_27, c_lei_3552_1959_28, c_lei_3552_1959_29, c_lei_3552_1959_30, c_lei_3552_1959_31, c_lei_3552_1959_32, c_lei_3552_1959_33, c_lei_3552_1959_34, c_lei_3552_1959_35, c_lei_3553_1959_1, c_lei_3553_1959_2, c_lei_3555_1959_0, c_lei_3555_1959_1, c_lei_3555_1959_2, c_lei_3556_1959_0, c_lei_3556_1959_1, c_lei_3556_1959_2, c_lei_3557_1959_0, c_lei_3557_1959_1, c_lei_3557_1959_2, c_lei_3557_1959_3, c_lei_3558_1959_0, c_lei_3558_1959_1, c_lei_3558_1959_2, c_lei_3559_1959_0, c_lei_3559_1959_1, c_lei_3560_1959_0, c_lei_3560_1959_1, c_lei_3561_1959_0, c_lei_3561_1959_1, c_lei_3561_1959_2, c_lei_3561_1959_3, c_lei_3561_1959_4, c_lei_3561_1959_5, c_lei_3561_1959_6, c_lei_3561_1959_7, c_lei_3561_1959_8, c_lei_3561_1959_9, c_lei_3561_1959_10, c_lei_3562_1959_0, c_lei_3562_1959_1, c_lei_3562_1959_2, c_lei_3563_1959_0, c_lei_3563_1959_1, c_lei_3563_1959_2, c_lei_3564_1959_0, c_lei_3564_1959_1, c_lei_3570_1959_0, c_lei_3570_1959_1, c_lei_3575_1959_0, c_lei_3575_1959_1, c_lei_3575_1959_2]

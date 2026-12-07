@@ -306,16 +306,16 @@ noncomputable def c_lei_11357_2006_153 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 153, "62-C", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 153, "62-C", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 153, "62-C", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 153, "62-C", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 153, "62-C", "I", some 0⟩, rules := [{ kind := .right, who := "titular investido em DAS 1 a 3 ou equivalente", what := "perceber gratificação de desempenho conforme § 3º do art. 62", refs := [⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 150, "62", "p3", some 4⟩], quote := "perceberão a respectiva gratificação de desempenho" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 153, "62-C", "II", some 1⟩, rules := [{ kind := .right, who := "titular investido em DAS 4 a 6 ou equivalente", what := "perceber gratificação calculada pelo máximo individual somado à avaliação institucional", quote := "calculada com base no valor máximo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 153, "62-C", "pu", some 2⟩, rules := [{ kind := .definition, who := "avaliação institucional", what := "avaliação institucional do Inep", refs := [⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 153, "62-C", "II", some 1⟩], quote := "avaliação institucional referida no inciso II" }] }] }
 
 noncomputable def c_lei_11357_2006_154 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "I", some 0⟩, rules := [{ kind := .right, who := "titular dos cargos", what := "perceber GDIAE ou GDINEP como em efetivo exercício", cond := ["não estiver em exercício no Inep", "requisitado pela Presidência ou por lei"], quote := "requisitado pela Presidência ou Vice-Presidência da" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "II", some 1⟩, rules := [{ kind := .right, who := "titular dos cargos", what := "perceber GDIAE ou GDINEP pela avaliação institucional", cond := ["não estiver em exercício no Inep", "cedido para União em DAS 4 a 6"], refs := [⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "I", some 0⟩], quote := "cedido para órgãos ou entidades da União" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "p1", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "p1/I", some 4⟩, rules := [{ kind := .definition, who := "avaliação institucional", what := "avaliação do órgão ou entidade com exercício por mais tempo", quote := "órgão ou entidade onde o servidor permaneceu" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 154, "62-D", "p1/II", some 5⟩, rules := [{ kind := .definition, who := "avaliação institucional", what := "avaliação do órgão com exercício ao término do ciclo", cond := ["mesmo número de dias em diferentes órgãos"], quote := "onde o servidor se encontrar em exercício" }] },
@@ -360,7 +360,7 @@ noncomputable def c_lei_11357_2006_159 : Coverage :=
 noncomputable def c_lei_11357_2006_160 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 160, "63-A", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 160, "63-A", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 160, "63-A", "", none⟩, rules := [{ kind := .establishment, who := "Gratificação de Qualificação - GQ", what := "instituída a ser concedida a cargos especificados", quote := "F ica instituída a Gratificação de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 160, "63-A", "p1", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "dispor sobre critérios gerais para concessão da GQ", quote := "disporá sobre os critérios gerais a serem" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 160, "63-A", "p2", some 1⟩, rules := [{ kind := .right, who := "servidores beneficiários", what := "passar a perceber GQ conforme Anexo XXV-E", cond := ["percebiam Adicional de Titulação em 29 de agosto de 2008"], refs := [⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 160, "63-A", "", none⟩], quote := "passarão a perceber a GQ de acordo" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 160, "63-A", "p3", some 2⟩, rules := [{ kind := .effect, who := "GQ", what := "integrar cálculos de proventos de aposentadorias e pensões", cond := ["instituídas até 19/02/2004 ou sob EC 41 ou 47"], refs := [⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 4, "3", "", none⟩, ⟨BrLaw.S.lei_11.cat, 357, "lei-11357-2006", some 4, "3", "", none⟩], quote := "somente integrará os cálculos de proventos" }] },
@@ -472,14 +472,14 @@ noncomputable def c_lei_11358_2006_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "VIII", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "Procurador da Fazenda Nacional", what := "ser remunerado exclusivamente por subsídio", when := "a partir de 1º de julho de 2006", quote := "Procurador da Fazenda Nacional" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "Advogado da União", what := "ser remunerado exclusivamente por subsídio", when := "a partir de 1º de julho de 2006", quote := "Advogado da União" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "III", some 2⟩, rules := [{ kind := .effect, who := "Procurador Federal", what := "ser remunerado exclusivamente por subsídio", when := "a partir de 1º de julho de 2006", quote := "Procurador Federal" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "IV", some 3⟩, rules := [{ kind := .effect, who := "Defensor Público da União", what := "ser remunerado exclusivamente por subsídio", when := "a partir de 1º de julho de 2006", quote := "Defensor Público da União" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "V", some 4⟩, rules := [{ kind := .effect, who := "Procurador do Banco Central do Brasil", what := "ser remunerado exclusivamente por subsídio", when := "a partir de 1º de julho de 2006", quote := "Procurador do Banco Central do Brasil" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "VI", some 5⟩, rules := [{ kind := .effect, who := "Carreira Policial Federal", what := "ser remunerado exclusivamente por subsídio", when := "a partir de 1º de julho de 2006", quote := "Carreira Policial Federal" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "VII", some 6⟩, rules := [{ kind := .effect, who := "Carreira de Policial Rodoviário Federal", what := "ser remunerado exclusivamente por subsídio", when := "a partir de 1º de julho de 2006", quote := "Carreira de Policial Rodoviário Federal" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "VIII", some 7⟩, rules := [{ kind := .effect, who := "Carreira Policial Civil dos extintos Territórios", what := "ser remunerado exclusivamente por subsídio", when := "a partir de 1º de julho de 2006", quote := "Carreira Policial Civil dos extintos" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "p1", some 8⟩, rules := [{ kind := .effect, who := "quadros suplementares da AGU", what := "aplicar regime de remuneração exclusiva por subsídio", refs := [⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "", none⟩, ⟨BrLaw.S.mp_2.cat, 539, "mp-2229-43-2001", some 48, "46", "", none⟩], quote := "Aplica-se o disposto no caput deste" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "p2", some 9⟩, rules := [{ kind := .effect, who := "integrantes das Carreiras", what := "fixar subsídios nos valores dos Anexos I, II, III e VI", refs := [⟨BrLaw.S.lei_11.cat, 358, "lei-11358-2006", some 0, "1", "", none⟩], quote := "valores do subsídio dos integrantes das Carreiras" }] }] }
 
@@ -588,7 +588,7 @@ noncomputable def c_lei_11361_2006_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 361, "lei-11361-2006", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 361, "lei-11361-2006", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 361, "lei-11361-2006", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 361, "lei-11361-2006", some 0, "1", "I", some 0⟩, rules := [{ kind := .effect, who := "Carreira de Delegado de Polícia do DF", what := "ser remunerado exclusivamente por subsídio em parcela única", when := "a partir de 1º de setembro de 2006", quote := "Carreira de Delegado de Polícia do" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 361, "lei-11361-2006", some 0, "1", "II", some 1⟩, rules := [{ kind := .effect, who := "Carreira de Polícia Civil do DF", what := "Remuneração exclusivamente por subsídio vedados acréscimos", when := "a partir de 1º de setembro de 2006", quote := "Carreira de Polícia Civil do Distrito Federal" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 361, "lei-11361-2006", some 0, "1", "pu", some 2⟩, rules := [{ kind := .effect, who := "integrantes das carreiras do caput", what := "Fixar valores do subsídio nos Anexos", refs := [⟨BrLaw.S.lei_11.cat, 361, "lei-11361-2006", some 0, "1", "", none⟩], quote := "Os valores do subsídio dos integrantes das" }] }] }
 

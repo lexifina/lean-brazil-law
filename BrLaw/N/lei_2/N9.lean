@@ -367,7 +367,8 @@ noncomputable def c_lei_2363_1954_0 : Coverage :=
 noncomputable def c_lei_2363_1954_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 374, "lei-2363-1954", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 374, "lei-2363-1954", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "Poder Executivo", what := "vigência na data de publicação", quote := "Esta lei entrará em vigor na data" }] }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 374, "lei-2363-1954", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "Poder Executivo", what := "vigência na data de publicação", quote := "Esta lei entrará em vigor na data" },
+        { kind := .commencement, who := "todos", what := "entra em vigor", quote := "Esta lei entrará em vigor" }] }] }
 
 noncomputable def c_lei_2363_1954_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 374, "lei-2363-1954", some 2, "2", "", none⟩, lo := 0, hi := 0,
@@ -616,7 +617,7 @@ noncomputable def c_lei_2377_1954_5 : Coverage :=
 noncomputable def c_lei_2378_1954_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 389, "lei-2378-1954", some 0, "1", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 389, "lei-2378-1954", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 389, "lei-2378-1954", some 0, "1", "", none⟩, rules := [{ kind := .duty, who := "Govêrno", what := "doar casa residencial à família de expedicionário falecido", refs := [⟨BrLaw.S.dl_8.cat, 785, "dl-8794-1946", some 1, "2", "", none⟩, ⟨BrLaw.S.dl_8.cat, 785, "dl-8794-1946", some 2, "3", "", none⟩], quote := "o Govêrno fará doação de casa" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 389, "lei-2378-1954", some 0, "1", "p1", some 0⟩, rules := [{ kind := .right, who := "familia do expedicionario desaparecido", what := "receber doacao de casa residencial", quote := "Igual direito é assegurado à família" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 389, "lei-2378-1954", some 0, "1", "p2", some 1⟩, rules := [{ kind := .right, who := "expedicionario desaparecido apresentado", what := "ter prioridade para aquisicao do imovel doado a sua familia", cond := ["provada em processo a conduta do militar"], quote := "será assegurada a êste prioridade para" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 389, "lei-2378-1954", some 0, "1", "p3", some 2⟩, rules := [{ kind := .effect, who := "imovel", what := "reverter ao Estado independente de indenizacao", cond := ["expedicionario dispensar imovel ou for condenado pelo desaparecimento"], quote := "êste reverterá ao Estado, independente de" }] }] }

@@ -540,13 +540,13 @@ noncomputable def c_lei_14592_2023_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 3, "3", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 3, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 3, "3", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 3, "3", "III", some 2⟩, rules := [] }] }
 
 noncomputable def c_lei_14592_2023_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 4, "4", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 4, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 4, "4", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 4, "4", "III", some 2⟩, rules := [{ kind := .effect, who := "importador", what := "redução a 0% do PIS/Pasep-Importação e da Cofins-Importação sobre GLP", refs := [⟨BrLaw.S.lei_10.cat, 865, "lei-10865-2004", some 7, "8", "p8", some 22⟩], quote := "gás liquefeito de petróleo derivado de petróleo" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 4, "4", "p1", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 4, "4", "p1/I", some 4⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 592, "lei-14592-2023", some 4, "4", "p1/I/a", some 5⟩, rules := [{ kind := .prohibition, who := "adquirente", what := "aplicar vedação de créditos da Lei nº 10.637", refs := [⟨BrLaw.S.lei_10.cat, 637, "lei-10637-2002", some 2, "3", "p2/II", some 21⟩], quote := "no inciso II do § 2º" }] },
@@ -678,7 +678,7 @@ noncomputable def c_lei_14596_2023_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 596, "lei-14596-2023", some 0, "1", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 596, "lei-14596-2023", some 0, "1", "", none⟩, rules := [{ kind := .purpose, who := "Lei", what := "dispor sobre regras de preços de transferência do IRPJ e da CSLL", quote := "dispõe sobre regras de preços de transferência" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 596, "lei-14596-2023", some 0, "1", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 596, "lei-14596-2023", some 0, "1", "pu", some 0⟩, rules := [{ kind := .effect, who := "pessoas jurídicas domiciliadas no Brasil", what := "aplicação na base de cálculo de transações com exterior", cond := ["realizem transações controladas com partes relacionadas"], quote := "O disposto nesta Lei aplica-se na determinação" }] }] }
 
 noncomputable def c_lei_14596_2023_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 596, "lei-14596-2023", some 1, "2", "", none⟩, lo := 0, hi := 0,

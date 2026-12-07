@@ -36,8 +36,8 @@ noncomputable def c_dl_8527_1945_25 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 25, "26", "", none⟩, rules := [{ kind := .power, who := "vice-presidente do Tribunal", what := "distribuir feitos às Câmaras e aos desembargadores | | | |", quote := "distribuição por classe, alternada e" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 25, "26", "p1", some 0⟩, rules := [{ kind := .procedure, who := "vice-presidente do Tribunal", what := "distribuir habeas corpus às Câmaras Criminais isoladas | | | |", quote := "habeas-corpus e seus recursos serão" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 25, "26", "p2", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 25, "26", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 25, "26", "p2", some 1⟩, rules := [{ kind := .procedure, who := "vice-presidente do Tribunal", what := "distribuir feito a outra Câmara em caso de impedimento", when := "na distribuição ou antes de visto", quote := "êste será distribuído a outra Câmara" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 25, "26", "p3", some 2⟩, rules := [{ kind := .procedure, who := "Câmara", what := "manter competência e relator enviando autos para regularização da distribuição", cond := ["decidir conhecer de recurso por outro"], quote := "Decidindo a Câmara conhecer de um" }] }] }
 
 noncomputable def c_dl_8527_1945_26 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 26, "27", "", none⟩, lo := 0, hi := 0,
@@ -64,16 +64,16 @@ noncomputable def c_dl_8527_1945_30 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 30, "31", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 30, "31", "", none⟩, rules := [{ kind := .permission, who := "juiz do colegiado", what := "pedir conselho em sala secreta após votos | | | |", quote := "poderá qualquer juiz pedir conselho" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 30, "31", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 30, "31", "p1", some 0⟩, rules := [{ kind := .power, who := "qualquer dos juízes", what := "pedir vista dos autos", cond := ["conselho não bastar para esclarecimento"], amt := "5 dias", quote := "pedir vista dos autos pelo prazo" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 30, "31", "p2", some 1⟩, rules := [{ kind := .procedure, who := "juiz do colegiado", what := "deliberar na mesma sessão concluindo o julgamento | | | |", quote := "Voltando os juízes a deliberar" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 30, "31", "p3", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 30, "31", "p3", some 2⟩, rules := [{ kind := .prohibition, who := "juiz que não assistiu ao relatório", what := "tomar parte no julgamento transferido", exc := ["falta de número"], quote := "não tomará parte o juiz que" }] }] }
 
 noncomputable def c_dl_8527_1945_31 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 31, "32", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 31, "32", "", none⟩, rules := [{ kind := .duty, who := "desembargador relator ou revisor", what := "participar de julgamento mesmo após deixar câmara | | | |", quote := "não deixará de tomar parte" }] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 31, "32", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 31, "32", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 31, "32", "p1", some 0⟩, rules := [{ kind := .effect, who := "desembargador efetivo", what := "ter preferência sobre o juiz convocado", cond := ["presente à sessão do julgamento"], quote := "terá preferência o desembargador efetivo ao" }] },
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 31, "32", "p2", some 1⟩, rules := [{ kind := .permission, who := "juiz convocado e desembargador substituído", what := "participarem conjuntamente do julgamento", exc := ["excedido número máximo de composição"], quote := "Não haverá impedimento para que do" }] }] }
 
 noncomputable def c_dl_8527_1945_32 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 32, "33", "", none⟩, lo := 0, hi := 0,
@@ -586,7 +586,7 @@ noncomputable def c_dl_8527_1945_88 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 88, "89", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 88, "89", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 88, "89", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 88, "89", "I", some 0⟩, rules := [{ kind := .effect, who := "data da posse", what := "desempatar antiguidade em primeiro lugar", quote := "a data da posse" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 88, "89", "II", some 1⟩, rules := [{ kind := .effect, who := "critério de desempate", what := "prevalecer data da nomeação", quote := "a data da nomeação" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 88, "89", "III", some 2⟩, rules := [{ kind := .effect, who := "critério de desempate", what := "prevalecer colocação anterior ou concurso", quote := "a colocação anterior na categoria de onde" }] },
       { loc := ⟨BrLaw.S.dl_8.cat, 521, "dl-8527-1945", some 88, "89", "IV", some 3⟩, rules := [], read := false }] }

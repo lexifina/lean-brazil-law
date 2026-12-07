@@ -93,7 +93,7 @@ noncomputable def c_lei_3631_1959_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 645, "lei-3631-1959", some 5, "6", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_3.cat, 645, "lei-3631-1959", some 5, "6", "", none⟩, rules := [{ kind := .right, who := "oficiais homólogos", what := "concorrer com oficiais do Corpo nas promoções por merecimento", quote := "concorrerão com os oficiais do Corpo" }] },
-      { loc := ⟨BrLaw.S.lei_3.cat, 645, "lei-3631-1959", some 5, "6", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_3.cat, 645, "lei-3631-1959", some 5, "6", "pu", some 0⟩, rules := [{ kind := .effect, who := "oficial homólogo promovido por merecimento", what := "Ter alterada a homologação conforme nova posição", quote := "será alterada a homologação de conformidade" }] }] }
 
 noncomputable def c_lei_3631_1959_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_3.cat, 645, "lei-3631-1959", some 6, "7", "", none⟩, lo := 0, hi := 0,

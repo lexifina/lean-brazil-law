@@ -304,7 +304,7 @@ noncomputable def c_lei_5661_1971_3 : Coverage :=
 noncomputable def c_lei_5661_1971_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 674, "lei-5661-1971", some 8, "9", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 674, "lei-5661-1971", some 8, "9", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 674, "lei-5661-1971", some 8, "9", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir ao Poder Judiciário crédito suplementar", amt := "Cr$ 570.000,00", quote := "autorizado a abrir ao Poder Judiciário" }] }] }
 
 noncomputable def c_lei_5661_1971_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 674, "lei-5661-1971", some 9, "10", "", none⟩, lo := 0, hi := 0,
@@ -593,7 +593,7 @@ noncomputable def c_lei_5674_1971_1 : Coverage :=
 noncomputable def c_lei_5674_1971_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 687, "lei-5674-1971", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 687, "lei-5674-1971", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 687, "lei-5674-1971", some 2, "3", "", none⟩, rules := [{ kind := .right, who := "ocupantes de cargo em comissão", what := "receber aumento equivalente ao dos cargos do Executivo", when := "a partir de 1 de março de 1971", quote := "concedido aumento, a partir de" }] }] }
 
 noncomputable def c_lei_5674_1971_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 687, "lei-5674-1971", some 3, "4", "", none⟩, lo := 0, hi := 0,

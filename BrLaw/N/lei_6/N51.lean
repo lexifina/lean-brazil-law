@@ -280,7 +280,7 @@ noncomputable def c_lei_6934_1981_4 : Coverage :=
 noncomputable def c_lei_6935_1981_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 935, "lei-6935-1981", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_6.cat, 935, "lei-6935-1981", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 935, "lei-6935-1981", some 0, "1", "", none⟩, rules := [{ kind := .permission, who := "Superintendência de Desenvolvimento da Amazônia - SUDAM", what := "renunciar créditos de financiamentos do extinto Fundo", scope := "Amazônia Legal", quote := "fica autorizada a renunciar créditos de" }] }] }
 
 noncomputable def c_lei_6935_1981_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 935, "lei-6935-1981", some 1, "2", "", none⟩, lo := 0, hi := 0,

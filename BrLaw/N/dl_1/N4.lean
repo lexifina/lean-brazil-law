@@ -479,7 +479,7 @@ noncomputable def c_dl_1002_1969_154 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 154, "154", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 154, "154", "", none⟩, rules := [{ kind := .permission, who := "partes", what := "arguir por escrito existência de coisa julgada", quote := "Qualquer das partes poderá argüir" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 154, "154", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 154, "154", "pu", some 0⟩, rules := [{ kind := .procedure, who := "juiz", what := "ouvir MP decidir e recorrer de ofício", cond := ["a arguição for do acusado"], quote := "o juiz ouvirá o Ministério Público" }] }] }
 
 noncomputable def c_dl_1002_1969_155 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 155, "155", "", none⟩, lo := 0, hi := 0,
@@ -498,8 +498,8 @@ noncomputable def c_dl_1002_1969_157 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 157, "157", "", none⟩, rules := [{ kind := .procedure, who := "autoridade competente", what := "internar acusado preso em manicômio judiciário", cond := ["acusado estiver preso"], quote := "será internado em manicômio judiciário" },
         { kind := .power, who := "juiz", what := "designar estabelecimento para internação de acusado solto", cond := ["acusado solto e peritos requererem"], quote := "estabelecimento adequado, que o juiz designará" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 157, "157", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 157, "157", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 157, "157", "p1", some 0⟩, rules := [{ kind := .procedure, who := "peritos", what := "apresentar laudo pericial", when := "no prazo de quarenta e cinco dias", quote := "deverá ser apresentado dentro do prazo" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 157, "157", "p2", some 1⟩, rules := [{ kind := .power, who := "juiz ou encarregado do inquérito", what := "autorizar a entrega dos autos aos peritos", exc := ["houver prejuízo para a marcha do processo"], quote := "poderá autorizar a entrega dos autos" }] }] }
 
 noncomputable def c_dl_1002_1969_158 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 158, "158", "", none⟩, lo := 0, hi := 0,
@@ -515,27 +515,27 @@ noncomputable def c_dl_1002_1969_159 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 159, "159", "b", some 1⟩, rules := [{ kind := .duty, who := "peritos", what := "responder sobre o estado mental no momento fático", quote := "se no momento da ação ou" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 159, "159", "c", some 2⟩, rules := [{ kind := .duty, who := "peritos", what := "responder sobre capacidade de entendimento ou autodeterminação", quote := "possuía o indiciado, ou acusado, capacidade" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 159, "159", "d", some 3⟩, rules := [{ kind := .duty, who := "peritos", what := "responder sobre diminuição substancial de capacidade", quote := "diminuiu-lhe, entretanto, consideràvelmente, a capacidade" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 159, "159", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 159, "159", "pu", some 4⟩, rules := [{ kind := .procedure, who := "juiz ou partes", what := "formular quesitos congêneres pertinentes ao caso", cond := ["embriaguez proveniente de caso fortuito ou força maior"], quote := "formular-se-ão quesitos congêneres, pertinentes" }] }] }
 
 noncomputable def c_dl_1002_1969_160 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 160, "160", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 160, "160", "", none⟩, rules := [{ kind := .duty, who := "juiz", what := "nomear curador, declarar inimputabilidade e aplicar medida", cond := ["concordar com conclusão de inimputabilidade penal"], quote := "nomear-lhe-á curador e lhe declarará" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 160, "160", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 160, "160", "pu", some 0⟩, rules := [{ kind := .procedure, who := "juiz ou autoridade policial militar", what := "prosseguir inquérito ou processo e aplicar medida de segurança", cond := ["peritos concluírem pela inimputabilidade relativa"], refs := [⟨BrLaw.S.dl_1.cat, 3, "dl-1001-1969", some 47, "48", "pu", some 0⟩], quote := "o inquérito ou o processo prosseguirá" }] }] }
 
 noncomputable def c_dl_1002_1969_161 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 161, "161", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 161, "161", "", none⟩, rules := [{ kind := .effect, who := "inquérito ou processo iniciado", what := "ficar suspenso até restabelecimento do agente", cond := ["doença mental sobrevier ao crime"], exc := ["diligências passíveis de prejuízo por adiamento"], quote := "inquérito ou o processo ficará suspenso" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 161, "161", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 161, "161", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 161, "161", "p1", some 0⟩, rules := [{ kind := .permission, who := "juiz", what := "internar o acusado em manicômio judiciário ou congênere", quote := "poderá, nesse caso, ser internado" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 161, "161", "p2", some 1⟩, rules := [{ kind := .right, who := "acusado", what := "reinquirir testemunhas ou repetir diligência realizada sem sua presença", when := "desde que o acusado se restabeleça", quote := "ficando-lhe assegurada a faculdade de reinquirir" }] }] }
 
 noncomputable def c_dl_1002_1969_162 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 162, "162", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 162, "162", "", none⟩, rules := [{ kind := .procedure, who := "autoridade judiciária", what := "autuar verificação de insanidade mental em apartado", quote := "autos apartados, que serão apensos" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 162, "162", "p1", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 162, "162", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 162, "162", "p1", some 0⟩, rules := [{ kind := .procedure, who := "Conselho de Justiça", what := "julgar os demais acusados e julgar oportunamente os requerentes", cond := ["laudo não houver sido remetido até data do julgamento"], quote := "não obstará sejam julgados os demais" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 162, "162", "p2", some 1⟩, rules := [{ kind := .procedure, who := "encarregado do inquérito", what := "encerrar inquérito sem laudo e remetê-lo ao juiz", refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 20, "20", "p2", some 1⟩], quote := "poderá ser encerrado sem a apresentação do laudo" }] }] }
 
 noncomputable def c_dl_1002_1969_163 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 163, "163", "", none⟩, lo := 0, hi := 4,
@@ -565,7 +565,7 @@ noncomputable def c_dl_1002_1969_167 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 167, "167", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 167, "167", "", none⟩, rules := [{ kind := .procedure, who := "autoridade judiciária", what := "verificar falsidade no juízo do órgão emissor", exc := ["falsidade for evidente ou apurável pericialmente"], quote := "nêle se procederá à verificação" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 167, "167", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 167, "167", "pu", some 0⟩, rules := [{ kind := .duty, who := "juiz do feito criminal", what := "adotar as providências necessárias para verificação em outro juízo", cond := ["verificação deva ser feita em outro juízo"], quote := "dará, para aquêle fim, as providências necessárias" }] }] }
 
 noncomputable def c_dl_1002_1969_168 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 168, "168", "", none⟩, lo := 0, hi := 0,
@@ -620,13 +620,13 @@ noncomputable def c_dl_1002_1969_175 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 175, "175", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 175, "175", "", none⟩, rules := [{ kind := .procedure, who := "autoridade executora", what := "executar busca domiciliar de dia", exc := ["socorrer vítimas de crime ou desastre"], quote := "busca domiciliar será executada de" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 175, "175", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 175, "175", "pu", some 0⟩, rules := [{ kind := .permission, who := "executor da busca domiciliar", what := "realizar busca domiciliar à noite", cond := ["houver consentimento expresso do morador"], quote := "poderá ser realizada à noite" }] }] }
 
 noncomputable def c_dl_1002_1969_176 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 176, "176", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 176, "176", "", none⟩, rules := [{ kind := .power, who := "juiz ou autoridade policial militar", what := "ordenar busca domiciliar", quote := "busca domiciliar poderá ordenada pelo" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 176, "176", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 176, "176", "pu", some 0⟩, rules := [{ kind := .power, who := "representante do Ministério Público", what := "solicitar do encarregado a realização da busca", cond := ["assessor no inquérito ou dele tomar conhecimento"], quote := "poderá solicitar do seu encarregado" }] }] }
 
 noncomputable def c_dl_1002_1969_177 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 177, "177", "", none⟩, lo := 0, hi := 0,
@@ -640,7 +640,7 @@ noncomputable def c_dl_1002_1969_178 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 178, "178", "a", some 0⟩, rules := [{ kind := .procedure, who := "autoridade expedidora", what := "indicar endereço e alvo no mandado busca", quote := "indicar, o mais precisamente possível" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 178, "178", "b", some 1⟩, rules := [{ kind := .procedure, who := "autoridade expedidora", what := "mencionar motivo e fins da diligência", quote := "mencionar o motivo e os fins" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 178, "178", "c", some 2⟩, rules := [{ kind := .procedure, who := "autoridade expedidora e escrivão", what := "subscrever e assinar mandado de busca", quote := "subscrito pelo escrivão e assinado" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 178, "178", "pu", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 178, "178", "pu", some 3⟩, rules := [{ kind := .duty, who := "autoridade que expedir mandado", what := "fazer constar ordem de prisão do texto do mandado", cond := ["houver ordem de prisão"], quote := "constará do próprio texto do mandado" }] }] }
 
 noncomputable def c_dl_1002_1969_179 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "", none⟩, lo := 0, hi := 15,
@@ -658,9 +658,9 @@ noncomputable def c_dl_1002_1969_179 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "II/c", some 9⟩, rules := [{ kind := .power, who := "executor da busca", what := "entrar na casa arrombando-a se necessário", cond := ["morador estiver ausente"], quote := "entrará na casa, arrombando-a" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "II/d", some 10⟩, rules := [{ kind := .procedure, who := "executor da busca", what := "romper obstáculos em móveis e compartimentos", cond := ["necessário para localizar alvos"], quote := "fará a busca, rompendo, se" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "III", some 11⟩, rules := [{ kind := .procedure, who := "executor da busca", what := "tentar localizar proprietário e seguir rito ausência", cond := ["a casa estiver desabitada"], quote := "tentará localizar o proprietário, procedendo" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "p1", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "p2", some 13⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "p3", some 14⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "p1", some 12⟩, rules := [{ kind := .duty, who := "executor da busca domiciliar", what := "romper obstáculos com menor dano possível e profissional habilitado", quote := "rompimento de obstáculos deve ser feito" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "p2", some 13⟩, rules := [{ kind := .duty, who := "executor da busca domiciliar", what := "repor livros documentos papéis e objetos não apreendidos", quote := "devem ser repostos nos seus lugares" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 179, "179", "p3", some 14⟩, rules := [{ kind := .duty, who := "executor da busca domiciliar", what := "efetuar busca sem molestar moradores além do indispensável", scope := "em casa habitada", quote := "modo que não moleste os moradores" }] }] }
 
 noncomputable def c_dl_1002_1969_180 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 180, "180", "", none⟩, lo := 0, hi := 0,
@@ -671,14 +671,14 @@ noncomputable def c_dl_1002_1969_181 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 181, "181", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 181, "181", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 181, "181", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 181, "181", "b", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 181, "181", "a", some 0⟩, rules := [{ kind := .procedure, who := "autoridade", what := "proceder à revista de pessoa que oculte instrumento do crime", cond := ["fundada suspeita de ocultar instrumento ou produto"], quote := "instrumento ou produto do crime" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 181, "181", "b", some 1⟩, rules := [{ kind := .procedure, who := "autoridade", what := "proceder à revista de pessoa que oculte elementos probatórios", cond := ["fundada suspeita de ocultar elementos de prova"], quote := "elementos de prova" }] }] }
 
 noncomputable def c_dl_1002_1969_182 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 182, "182", "", none⟩, lo := 0, hi := 5,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 182, "182", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 182, "182", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 182, "182", "a", some 0⟩, rules := [{ kind := .exemption, who := "autoridade", what := "dispensar mandado na captura de pessoa a prender", quote := "no ato da captura de pessoa" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 182, "182", "b", some 1⟩, rules := [{ kind := .exemption, who := "executor", what := "dispensa mandado na busca domiciliar", when := "no curso da busca domiciliar", quote := "determinada no curso da busca" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 182, "182", "c", some 2⟩, rules := [{ kind := .exemption, who := "executor", what := "dispensa mandado na suspeita de ocultação", quote := "ocorrer o caso previsto na alínea" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 182, "182", "d", some 3⟩, rules := [{ kind := .exemption, who := "executor", what := "dispensa mandado havendo suspeita sobre corpo delito", cond := ["suspeita de trazer corpo de delito"], quote := "houver fundada suspeita de que" }] },
@@ -753,7 +753,7 @@ noncomputable def c_dl_1002_1969_192 : Coverage :=
 noncomputable def c_dl_1002_1969_193 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 193, "193", "", none⟩, lo := 0, hi := 4,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 193, "193", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 193, "193", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 193, "193", "a", some 0⟩, rules := [{ kind := .power, who := "juiz do processo", what := "ordenar restituição requerida por terceiro boafé", cond := ["preenchidos requisitos do art 191"], refs := [⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 191, "191", "", none⟩], quote := "poderá ordená-la, se estiverem preenchidos" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 193, "193", "b", some 1⟩, rules := [{ kind := .procedure, who := "juiz do processo", what := "processar incidente em apartado para decidir restituição", cond := ["pedida por acusado ou lesado cumulativamente"], quote := "incidente autuar-se-á em apartado" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 193, "193", "p1", some 2⟩, rules := [{ kind := .procedure, who := "autoridade judiciária", what := "remeter reclamantes ao juízo cível se dúvida", exc := ["motivo superveniente torne coisa irrestituível"], quote := "reclamantes serão remetidos para o juízo" }] },

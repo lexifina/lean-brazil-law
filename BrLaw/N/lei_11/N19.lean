@@ -401,9 +401,9 @@ noncomputable def c_lei_11355_2006_175 : Coverage :=
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "III/a", some 18⟩, rules := [{ kind := .definition, who := "vencimentos de cargo de nível auxiliar", what := "compõem-se de Vencimento Básico", quote := "Vencimento Básico; e" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "III/b", some 19⟩, rules := [{ kind := .definition, who := "vencimentos de cargo de nível auxiliar", what := "compõem-se de GDATEM", refs := [⟨BrLaw.S.lei_9.cat, 657, "lei-9657-1998", some 7, "6-A", "", none⟩], quote := "Gratificação de Desempenho de Atividade Técnico-Operacional" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "pu", some 20⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "pu/I", some 21⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "pu/II", some 22⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "pu/III", some 23⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "pu/I", some 21⟩, rules := [{ kind := .prohibition, who := "integrantes do Plano de Carreiras", what := "vedado o recebimento da GAE", quote := "Gratificação de Atividade - GAE, de que trata" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "pu/II", some 22⟩, rules := [{ kind := .prohibition, who := "integrantes do Plano de Carreiras", what := "vedado o recebimento da GDATA", quote := "Gratificação de Desempenho de Atividade Técnico-Administrativa" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 175, "124", "pu/III", some 23⟩, rules := [{ kind := .prohibition, who := "integrantes do Plano de Carreiras", what := "vedado o recebimento da VPI", quote := "Vantagem Pecuniária Individual - VPI, de que trata" }] }] }
 
 noncomputable def c_lei_11355_2006_176 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 176, "125", "", none⟩, lo := 0, hi := 1,
@@ -603,7 +603,8 @@ noncomputable def c_lei_11355_2006_212 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 212, "160", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 212, "160", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 212, "160", "I", some 0⟩, rules := [{ kind := .revocation, who := "Poder Legislativo", what := "revoga dispositivos do art. 1º, § 1º, da Lei 8.691/1993", quote := "incisos III, IV, IX e" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 212, "160", "I", some 0⟩, rules := [{ kind := .revocation, who := "Poder Legislativo", what := "revoga dispositivos do art. 1º, § 1º, da Lei 8.691/1993", quote := "incisos III, IV, IX e" },
+        { kind := .revocation, who := "Lei nº 8.691/1993", what := "revogados os incisos III, IV, IX e X do § 1º do art. 1º", quote := "os incisos III, IV, IX e X" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 212, "160", "II", some 1⟩, rules := [{ kind := .revocation, who := "Poder Legislativo", what := "revoga dispositivos da Lei 9.657/1998", quote := "os arts. 4º, 6º, 7º" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 212, "160", "III", some 2⟩, rules := [{ kind := .revocation, who := "Poder Legislativo", what := "revoga art. 2º e art. 9º, § 2º, da Lei 10.225/2001", quote := "o art. 2º e o" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 355, "lei-11355-2006", some 212, "160", "IV", some 3⟩, rules := [{ kind := .revocation, who := "Poder Legislativo", what := "revoga art. 1º, § 2º, da Lei 10.556/2002", quote := "o § 2º do art. 1º" }] },

@@ -313,7 +313,7 @@ noncomputable def c_dl_6_1937_18 : Coverage :=
 noncomputable def c_dl_6_1937_19 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 10, "dl-6-1937", some 19, "20", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_0.cat, 10, "dl-6-1937", some 19, "20", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_0.cat, 10, "dl-6-1937", some 19, "20", "", none⟩, rules := [{ kind := .permission, who := "autoridade competente", what := "nomear titulares da extinta Justiça Federal", quote := "poderão ser nomeados, independentemente" }] }] }
 
 noncomputable def c_dl_6_1937_20 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_0.cat, 10, "dl-6-1937", some 20, "21", "", none⟩, lo := 0, hi := 0,

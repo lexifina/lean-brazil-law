@@ -281,8 +281,8 @@ noncomputable def c_lei_7897_1989_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 897, "lei-7897-1989", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 897, "lei-7897-1989", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 897, "lei-7897-1989", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_7.cat, 897, "lei-7897-1989", some 0, "1", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_7.cat, 897, "lei-7897-1989", some 0, "1", "I", some 0⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "doar projeções e lotes residenciais ao Distrito Federal", quote := "as projeções e lotes de propriedade" }] },
+      { loc := ⟨BrLaw.S.lei_7.cat, 897, "lei-7897-1989", some 0, "1", "II", some 1⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "doar investimentos em propriedade da Terracap ao Distrito Federal", quote := "os investimentos realizados pela União, por" }] }] }
 
 noncomputable def c_lei_7897_1989_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_7.cat, 897, "lei-7897-1989", some 1, "2", "", none⟩, lo := 0, hi := 2,
@@ -616,7 +616,7 @@ noncomputable def c_lei_7923_1989_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_7.cat, 923, "lei-7923-1989", some 1, "2", "p3/XVII", some 19⟩, rules := [{ kind := .exemption, who := "gratificação do art. 3º, Lei 4491", what := "excluir da absorção pelas remunerações constantes das Tabelas", quote := "gratificação prevista no art. 3º" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 923, "lei-7923-1989", some 1, "2", "p3/XVIII", some 20⟩, rules := [{ kind := .exemption, who := "abono especial da Lei 7333", what := "excluir da absorção pelas remunerações constantes das Tabelas", quote := "abono especial concedido pelo § 2º" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 923, "lei-7923-1989", some 1, "2", "p3/XIX", some 21⟩, rules := [{ kind := .exemption, who := "salário-família", what := "excluir da absorção pelas remunerações constantes das Tabelas", quote := "salário-família" }] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 923, "lei-7923-1989", some 1, "2", "p3/XX", some 22⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 923, "lei-7923-1989", some 1, "2", "p3/XX", some 22⟩, rules := [{ kind := .exemption, who := "diárias", what := "excluídas da absorção pelas novas remunerações", quote := "as diárias" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 923, "lei-7923-1989", some 1, "2", "p3/XXI", some 23⟩, rules := [{ kind := .exemption, who := "ajuda-de-custo por mudança de sede", what := "excluir da absorção pelas remunerações constantes das Tabelas", quote := "ajuda-de-custo em razão de mudança" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 923, "lei-7923-1989", some 1, "2", "p3/XXII", some 24⟩, rules := [{ kind := .exemption, who := "auxílio ou indenização de transporte", what := "excluir da absorção pelas remunerações constantes das Tabelas", quote := "auxílio ou a indenização de" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 923, "lei-7923-1989", some 1, "2", "p3/XXIII", some 25⟩, rules := [{ kind := .exemption, who := "adiantamento do art. 8º da Lei 7686", what := "excluir da absorção pelas remunerações constantes das Tabelas", refs := [⟨BrLaw.S.lei_7.cat, 686, "lei-7686-1988", some 7, "8", "", none⟩], quote := "adiantamento pecuniário a que se refere" }] },

@@ -270,7 +270,7 @@ noncomputable def c_lei_14943_2024_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 943, "lei-14943-2024", some 1, "2", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 943, "lei-14943-2024", some 1, "2", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 943, "lei-14943-2024", some 1, "2", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 943, "lei-14943-2024", some 1, "2", "I", some 0⟩, rules := [{ kind := .exemption, who := "produtos do código 2302.10.00 da Tipi", what := "não se sujeitar aos arts. 8º e 9º da Lei 10.925/2004", quote := "2302.10.00; e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 943, "lei-14943-2024", some 1, "2", "II", some 1⟩, rules := [{ kind := .exemption, who := "produtos código TIPI 2303.30.00", what := "exclusão do regime dos arts 8º e 9º", quote := "2303.30.00" }] }] }
 
 noncomputable def c_lei_14943_2024_2 : Coverage :=
@@ -363,7 +363,7 @@ noncomputable def c_lei_14944_2024_5 : Coverage :=
       { loc := ⟨BrLaw.S.lei_14.cat, 944, "lei-14944-2024", some 5, "6", "IX", some 8⟩, rules := [{ kind := .power, who := "Comitê Nacional de Manejo Integrado do Fogo", what := "acompanhar ações de cooperação técnica internacional sobre manejo", quote := "acompanhar as ações de cooperação técnica" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 944, "lei-14944-2024", some 5, "6", "X", some 9⟩, rules := [{ kind := .power, who := "Comitê Nacional de Manejo Integrado do Fogo", what := "propor instrumentos de análise de impactos de incêndios", quote := "propor instrumentos de análise de impactos" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 944, "lei-14944-2024", some 5, "6", "p1", some 10⟩, rules := [{ kind := .power, who := "Poder Executivo federal", what := "estabelecer organização, composição e funcionamento do Comitê por ato", quote := "serão estabelecidos em ato do Poder" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 944, "lei-14944-2024", some 5, "6", "p2", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 944, "lei-14944-2024", some 5, "6", "p2", some 11⟩, rules := [{ kind := .right, who := "representantes federativos e da sociedade civil", what := "contar com representação com direito a voz e voto", quote := "com direito a voz e a" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 944, "lei-14944-2024", some 5, "6", "p3", some 12⟩, rules := [{ kind := .procedure, who := "representantes da sociedade civil", what := "serem eleitos por seus pares dentre os setores indicados", quote := "serão eleitos por seus pares e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 944, "lei-14944-2024", some 5, "6", "p4", some 13⟩, rules := [{ kind := .duty, who := "Comitê Nacional de Manejo Integrado do Fogo", what := "reservar ao menos 1/3 da composição para sociedade civil", amt := "pelo menos 1/3 dos membros", quote := "deverá ocupar pelo menos 1/3 (um" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 944, "lei-14944-2024", some 5, "6", "p5", some 14⟩, rules := [{ kind := .permission, who := "especialistas e representantes", what := "participar das reuniões do Comitê Nacional", quote := "Poderão participar das reuniões do Comitê" }] },
@@ -755,8 +755,8 @@ noncomputable def c_lei_14945_2024_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 2, "3", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 2, "3", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 2, "3", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 2, "3", "I", some 0⟩, rules := [{ kind := .duty, who := "sistemas de ensino", what := "garantir oferta curricular reconhecendo especificidades e necessidades das populações atendidas", quote := "as especificidades, as singularidades e as" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 2, "3", "II", some 1⟩, rules := [{ kind := .duty, who := "sistemas de ensino", what := "garantir oferta curricular reconhecendo condições necessárias ao atendimento noturno", quote := "as condições necessárias à estruturação da" }] }] }
 
 noncomputable def c_lei_14945_2024_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 3, "4", "", none⟩, lo := 0, hi := 3,
@@ -802,14 +802,14 @@ noncomputable def c_lei_14945_2024_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "", none⟩, lo := 0, hi := 8,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "III", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "IV", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "V", some 4⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "VI", some 5⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "VII", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "VIII", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "I", some 0⟩, rules := [{ kind := .revocation, who := "Brasil", what := "revoga o art. 35-A da LDB", quote := "art. 35-A;" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "II", some 1⟩, rules := [{ kind := .revocation, who := "Brasil", what := "revoga o § 1º do art. 36 da LDB", quote := "§ 1º do art. 36;" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "III", some 2⟩, rules := [{ kind := .revocation, who := "Brasil", what := "revoga o § 3º do art. 36 da LDB", quote := "§ 3º do art. 36;" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "IV", some 3⟩, rules := [{ kind := .revocation, who := "Brasil", what := "revoga o inciso II do § 6º do art. 36", quote := "inciso II do § 6º do art. 36;" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "V", some 4⟩, rules := [{ kind := .revocation, who := "Brasil", what := "revoga o § 8º do art. 36 da LDB", quote := "§ 8º do art. 36;" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "VI", some 5⟩, rules := [{ kind := .revocation, who := "Brasil", what := "revoga o § 10 do art. 36 da LDB", quote := "§ 10 do art. 36;" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "VII", some 6⟩, rules := [{ kind := .revocation, who := "Brasil", what := "revoga o § 11 do art. 36 da LDB", quote := "§ 11 do art. 36; e" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 10, "11", "VIII", some 7⟩, rules := [{ kind := .revocation, who := "Brasil", what := "revoga o § 12 do art. 36 da LDB", quote := "§ 12 do art. 36." }] }] }
 
 noncomputable def c_lei_14945_2024_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 945, "lei-14945-2024", some 11, "12", "", none⟩, lo := 0, hi := 1,

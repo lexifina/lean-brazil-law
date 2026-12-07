@@ -369,7 +369,7 @@ noncomputable def c_dl_3326_1941_8 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 326, "dl-3326-1941", some 8, "9", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_3.cat, 326, "dl-3326-1941", some 8, "9", "", none⟩, rules := [{ kind := .duty, who := "concessionários de transporte urbano em ferro-carris", what := "conceder passe livre a distribuidores postais e telegráficos em serviço", quote := "conceder passo livre, em seus veículos" }] },
-      { loc := ⟨BrLaw.S.dl_3.cat, 326, "dl-3326-1941", some 8, "9", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_3.cat, 326, "dl-3326-1941", some 8, "9", "pu", some 0⟩, rules := [{ kind := .duty, who := "concessionários de transporte urbano ônibus", what := "dar passe livre ao distribuidor da correspondência", quote := "dar passe livre, em cada veículo" }] }] }
 
 noncomputable def c_dl_3326_1941_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_3.cat, 326, "dl-3326-1941", some 9, "10", "", none⟩, lo := 0, hi := 1,

@@ -582,7 +582,7 @@ noncomputable def c_dl_2029_1983_5 : Coverage :=
 noncomputable def c_dl_2030_1983_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_2.cat, 61, "dl-2030-1983", some 0, "1", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.dl_2.cat, 61, "dl-2030-1983", some 0, "1", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_2.cat, 61, "dl-2030-1983", some 0, "1", "", none⟩, rules := [{ kind := .effect, who := "fonte pagadora", what := "acrescer em 10% retenção de imposto", when := "1º de julho a 31 de dezembro de 1983", amt := "10%", quote := "fica acrescido de 10%" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 61, "dl-2030-1983", some 0, "1", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_2.cat, 61, "dl-2030-1983", some 0, "1", "pu/a", some 1⟩, rules := [{ kind := .exemption, who := "fonte pagadora", what := "afastar acréscimo para rendimentos das cédulas C e D", quote := "rendimentos classificados nas cédulas C e" }] },
       { loc := ⟨BrLaw.S.dl_2.cat, 61, "dl-2030-1983", some 0, "1", "pu/b", some 2⟩, rules := [{ kind := .exemption, who := "fonte pagadora", what := "afastar acréscimo para juros de caderneta de poupança", quote := "juros de caderneta de poupança do" }] },

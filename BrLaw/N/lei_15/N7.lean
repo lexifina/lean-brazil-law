@@ -284,7 +284,7 @@ noncomputable def c_lei_15138_2025_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 138, "lei-15138-2025", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 138, "lei-15138-2025", some 1, "2", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 138, "lei-15138-2025", some 1, "2", "I/a", some 1⟩, rules := [{ kind := .purpose, who := "Política Nacional", what := "campanhas de divulgação com elucidação sobre doenças e sintomas", quote := "elucidação sobre as características das doenças" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 138, "lei-15138-2025", some 1, "2", "I/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 138, "lei-15138-2025", some 1, "2", "I/b", some 2⟩, rules := [{ kind := .purpose, who := "poder público", what := "executar campanhas de divulgação sobre precauções", quote := "precauções" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 138, "lei-15138-2025", some 1, "2", "I/c", some 3⟩, rules := [{ kind := .purpose, who := "Política Nacional", what := "campanhas de divulgação sobre tratamento médico adequado", quote := "orientação sobre tratamento médico adequado" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 138, "lei-15138-2025", some 1, "2", "I/d", some 4⟩, rules := [{ kind := .purpose, who := "Política Nacional", what := "campanhas de divulgação de suporte às famílias", quote := "orientação e suporte às famílias" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 138, "lei-15138-2025", some 1, "2", "I/e", some 5⟩, rules := [{ kind := .purpose, who := "Política Nacional", what := "divulgação de cuidados e prevenção ao bullying em instituições de ensino", quote := "informações voltadas às instituições de ensino" }] },

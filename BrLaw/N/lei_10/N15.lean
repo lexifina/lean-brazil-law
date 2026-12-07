@@ -320,8 +320,8 @@ noncomputable def c_lei_10406_2002_630 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 630, "625", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 630, "625", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 630, "625", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 630, "625", "III", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 630, "625", "II", some 1⟩, rules := [{ kind := .permission, who := "empreiteiro", what := "suspender a obra", cond := ["surgirem dificuldades imprevisíveis excessivamente onerosas", "dono se opuser ao reajuste"], quote := "manifestarem dificuldades imprevisíveis de execução" }] },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 630, "625", "III", some 2⟩, rules := [{ kind := .permission, who := "empreiteiro", what := "suspender a obra", cond := ["modificações forem desproporcionais ao projeto aprovado"], quote := "modificações exigidas pelo dono da obra" }] }] }
 
 noncomputable def c_lei_10406_2002_631 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 631, "626", "", none⟩, lo := 0, hi := 0,

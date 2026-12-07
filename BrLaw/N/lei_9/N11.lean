@@ -392,7 +392,7 @@ noncomputable def c_lei_9296_1996_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 296, "lei-9296-1996", some 8, "8-A", "", none⟩, lo := 0, hi := 7,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 296, "lei-9296-1996", some 8, "8-A", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 296, "lei-9296-1996", some 8, "8-A", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 296, "lei-9296-1996", some 8, "8-A", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_9.cat, 296, "lei-9296-1996", some 8, "8-A", "II", some 1⟩, rules := [{ kind := .power, who := "juiz", what := "autorizar captação ambiental quando presentes indícios e crimes graves", amt := "4 anos", quote := "houver elementos probatórios razoáveis" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 296, "lei-9296-1996", some 8, "8-A", "p1", some 2⟩, rules := [{ kind := .duty, who := "requerente", what := "descrever circunstanciadamente local e forma de instalação", quote := "descrever circunstanciadamente o local e" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 296, "lei-9296-1996", some 8, "8-A", "p2", some 3⟩, rules := [{ kind := .permission, who := "autoridade policial", what := "instalar dispositivo em operação disfarçada ou noturna", exc := ["realizada na casa"], refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 4, "5", "XI", some 10⟩], quote := "poderá ser realizada, quando necessária" }] },

@@ -161,7 +161,7 @@ noncomputable def c_lei_14300_2022_34 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 300, "lei-14300-2022", some 34, "35", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 300, "lei-14300-2022", some 34, "35", "", none⟩, rules := [{ kind := .definition, who := "projetos de microgeração e minigeração distribuídas", what := "geradores elegíveis para a Lei 9991/2000", quote := "serão considerados sistemas de geração de" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 300, "lei-14300-2022", some 34, "35", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_14.cat, 300, "lei-14300-2022", some 34, "35", "pu", some 0⟩, rules := [{ kind := .duty, who := "Aneel", what := "garantir contratações por processos de concorrência por chamadas públicas", refs := [⟨BrLaw.S.lei_10.cat, 848, "lei-10848-2004", some 3, "2", "p5/IV", some 21⟩], quote := "Aneel deve garantir que as contratações" }] }] }
 
 noncomputable def c_lei_14300_2022_35 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 300, "lei-14300-2022", some 35, "36", "", none⟩, lo := 0, hi := 6,
@@ -325,7 +325,7 @@ noncomputable def c_lei_14301_2022_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 301, "lei-14301-2022", some 13, "14", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 301, "lei-14301-2022", some 13, "14", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 301, "lei-14301-2022", some 13, "14", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 301, "lei-14301-2022", some 13, "14", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 301, "lei-14301-2022", some 13, "14", "II", some 1⟩, rules := [{ kind := .duty, who := "ANTAQ", what := "definir critérios de enquadramento em grupo econômico", when := "até 90 dias da vigência desta Lei", quote := "pertencente a um mesmo grupo econômico" }] }] }
 
 noncomputable def c_lei_14301_2022_14 : Coverage :=
@@ -849,7 +849,7 @@ noncomputable def c_lei_14312_2022_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 312, "lei-14312-2022", some 10, "11", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 312, "lei-14312-2022", some 10, "11", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 312, "lei-14312-2022", some 10, "11", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 312, "lei-14312-2022", some 10, "11", "I", some 0⟩, rules := [{ kind := .duty, who := "agente financeiro", what := "observar remuneração para concessão de subvenção econômica", quote := "remuneração; e" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 312, "lei-14312-2022", some 10, "11", "II", some 1⟩, rules := [{ kind := .duty, who := "concedente da subvenção econômica", what := "observar valor do imóvel para concessão da subvenção", quote := "valor do imóvel." }] }] }
 
 noncomputable def c_lei_14312_2022_11 : Coverage :=

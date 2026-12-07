@@ -707,7 +707,7 @@ noncomputable def c_lei_8844_1994_2 : Coverage :=
 noncomputable def c_lei_8845_1994_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 845, "lei-8845-1994", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_8.cat, 845, "lei-8845-1994", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 845, "lei-8845-1994", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "a Lei nº 8.845/1994", what := "entra em vigor na data de publicação", quote := "Esta Lei entre em vigor na data" }] }] }
 
 noncomputable def c_lei_8845_1994_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 845, "lei-8845-1994", some 2, "3", "", none⟩, lo := 0, hi := 0,

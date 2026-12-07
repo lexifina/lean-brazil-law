@@ -554,10 +554,10 @@ noncomputable def c_lei_15321_2025_2 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "", none⟩, rules := [{ kind := .duty, who := "elaboração e aprovação do PLOA e execução orçamentária", what := "compatíveis com meta de déficit primário fixada", amt := "R$ 6.751.953.524,00", quote := "deverão ser compatíveis com a meta" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu/III", some 3⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu/IV", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu/I", some 1⟩, rules := [{ kind := .exemption, who := "empresas do Grupo Petrobras", what := "não considerar na meta de déficit primário do caput", quote := "as empresas do Grupo Petrobras" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu/II", some 2⟩, rules := [{ kind := .exemption, who := "empresas do Grupo ENBPar", what := "não considerar na meta de déficit primário do caput", quote := "as empresas do Grupo Empresa Brasileira" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu/III", some 3⟩, rules := [{ kind := .exemption, who := "despesas destinadas ao Novo PAC", what := "desconsiderar na meta de déficit primário até limite", amt := "R$ 5.000.000.000,00", quote := "as despesas do Orçamento de Investimento" }] },
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 2, "3", "pu/IV", some 4⟩, rules := [{ kind := .exemption, who := "despesas de empresas com plano aprovado", what := "desconsiderar na meta de déficit primário até limite", amt := "R$ 10.000.000.000,00", quote := "as despesas do Programa de Dispêndios" }] }] }
 
 noncomputable def c_lei_15321_2025_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 3, "4", "", none⟩, lo := 0, hi := 1,
@@ -628,7 +628,7 @@ noncomputable def c_lei_15321_2025_6 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 6, "7", "p2/V", some 6⟩, rules := [{ kind := .definition, who := "GND 5", what := "inversões financeiras inclusive constituição ou aumento de capital", quote := "inversões financeiras, incluídas as despesas" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 6, "7", "p2/VI", some 7⟩, rules := [{ kind := .definition, who := "GND 6", what := "amortização da dívida", quote := "amortização da dívida (GND 6)" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 6, "7", "p3", some 8⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 6, "7", "p3/I", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 6, "7", "p3/I", some 9⟩, rules := [{ kind := .effect, who := "classificação da reserva", what := "admitir outra classificação se destinada a necessidades do art. 122", refs := [⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 121, "122", "", none⟩], quote := "destinadas especificamente às necessidades previstas" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 6, "7", "p3/II", some 10⟩, rules := [{ kind := .effect, who := "reserva referida no art. 13", what := "admitir outra classificação diferente de GND 9", cond := ["considerada como investimentos nos termos especificados"], quote := "forem consideradas como investimentos" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 6, "7", "p4", some 11⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 6, "7", "p4/I", some 12⟩, rules := [{ kind := .definition, who := "RP 0", what := "despesa primária ou financeira classificada como financeira", quote := "financeira (RP 0)" }] },
@@ -768,7 +768,7 @@ noncomputable def c_lei_15321_2025_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "", none⟩, rules := [{ kind := .establishment, who := "reserva de contingência", what := "constituir-se de recursos do Orçamento Fiscal", amt := "no mínimo 0,2% da RCL", refs := [⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 4, "5", "III", some 2⟩], quote := "reserva de contingência, observado o disposto" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "p1", some 0⟩, rules := [{ kind := .permission, who := "Poder Executivo", what := "receber recursos do Orçamento da Seguridade Social na reserva", cond := ["necessidade de redução do total de despesas"], refs := [⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "", none⟩, ⟨BrLaw.S.lc_0.cat, 100, "lc-101-2000", some 8, "9", "", none⟩], quote := "poderá receber recursos do Orçamento da" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "p2", some 1⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "p2/I", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "p2/I", some 2⟩, rules := [{ kind := .exemption, who := "reserva de contingência", what := "não considerar reservas constituídas à conta de receitas próprias e vinculadas", quote := "à conta de receitas próprias e vinculadas" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "p2/II", some 3⟩, rules := [{ kind := .exemption, who := "reserva de contingência", what := "desconsiderar reservas para atender programação ou necessidade específica", quote := "para atender programação ou necessidade específica" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "p3", some 4⟩, rules := [{ kind := .definition, who := "evento fiscal imprevisto", what := "necessidade de atendimento de despesas não previstas ou insuficientes", quote := "considera-se evento fiscal imprevisto a necessidade" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 12, "13", "p4", some 5⟩, rules := [{ kind := .permission, who := "Poder Executivo", what := "classificar reservas de contingência como despesas financeiras ou primárias", quote := "poderão ser classificadas como despesas financeiras" }] },
@@ -820,7 +820,7 @@ noncomputable def c_lei_15321_2025_17 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "", none⟩, lo := 0, hi := 83,
     items := [
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "I", some 0⟩, rules := [{ kind := .prohibition, who := "administração pública federal", what := "destinar recursos a despesas com imóveis residenciais funcionais ou oficiais", exc := ["p1/I"], quote := "início de construção, ampliação, reforma voluptuária" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "II", some 1⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "destinar recursos para locação de mobiliário residencial", quote := "locação ou arrendamento de mobiliário" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "III", some 2⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "destinar recursos para aquisição de automóveis de representação", quote := "aquisição de automóveis de representação" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "IV", some 3⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "destinar recursos para ações de caráter sigiloso", quote := "ações de caráter sigiloso" }] },
@@ -836,7 +836,7 @@ noncomputable def c_lei_15321_2025_17 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "XIV", some 13⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "adquirir passagens aéreas em desacordo com parágrafo", quote := "aquisição de passagens aéreas em desacordo" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "XV", some 14⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "pagar parcela com efeitos financeiros retroativos à lei", quote := "pagamento a agente público de qualquer" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "XVI", some 15⟩, rules := [{ kind := .prohibition, who := "administração pública", what := "pagar diária para exercício na mesma localidade", quote := "remunerar o exercício em órgão situado" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "XVII", some 16⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "XVII", some 16⟩, rules := [{ kind := .prohibition, who := "administração pública federal", what := "manter construir reformar ou locar Sala VIP em aeroportos concedidos", exc := ["previsto no contrato de concessão"], quote := "construção, reforma, locação ou manutenção de" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "p1", some 17⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "p1/I", some 18⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "p1/I/a", some 19⟩, rules := [{ kind := .exemption, who := "administração pública", what := "destinar recursos a unidades de organizações militares", cond := ["categoria de programação específica", "necessidade comprovada"], quote := "unidades equipadas essenciais à ação" }] },
@@ -902,7 +902,7 @@ noncomputable def c_lei_15321_2025_17 : Coverage :=
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "p8", some 79⟩, rules := [{ kind := .prohibition, who := "administração pública federal", what := "reajustar auxílio-moradia no exercício de 2026", exc := ["correção de base de cálculo"], when := "2026", refs := [⟨BrLaw.S.lei_8.cat, 112, "lei-8112-1990", some 65, "60-D", "", none⟩], quote := "Ficam vedados reajustes, no exercício" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "p9", some 80⟩, rules := [{ kind := .exemption, who := "dirigentes estatutários de estatais dependentes", what := "submeter-se a vedações de moradia e reajuste", cond := ["aprovado em assembleia", "parecer ministerial"], quote := "não se aplicam aos dirigentes estatutários" }] },
       { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "p10", some 81⟩, rules := [{ kind := .definition, who := "mesma localidade", what := "região metropolitana aglomeração urbana ou microrregião limítrofe", refs := [⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "XVI", some 15⟩], quote := "Consideram-se mesma localidade, para efeitos" }] },
-      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "p11", some 82⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 17, "18", "p11", some 82⟩, rules := [{ kind := .effect, who := "novas contratações aditivos e renovações", what := "submeter-se à vedação de Salas VIP em aeroportos concedidos", quote := "A vedação disposta no inciso XVII" }] }] }
 
 noncomputable def c_lei_15321_2025_18 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_15.cat, 321, "lei-15321-2025", some 18, "19", "", none⟩, lo := 0, hi := 1,

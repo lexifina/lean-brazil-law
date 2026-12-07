@@ -1,5 +1,6 @@
 import BrLaw.Kernel.Norm
 import BrLaw.S.cf_1
+import BrLaw.S.dl_3
 import BrLaw.S.lei_10
 import BrLaw.S.lei_11
 import BrLaw.S.lei_6
@@ -691,9 +692,9 @@ noncomputable def c_lei_11421_2006_4 : Coverage :=
 noncomputable def c_lei_11422_2006_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 422, "lei-11422-2006", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_11.cat, 422, "lei-11422-2006", some 0, "1", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 422, "lei-11422-2006", some 0, "1", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 422, "lei-11422-2006", some 0, "1", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 422, "lei-11422-2006", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "desapropriar imóveis urbanos do Município do Rio de Janeiro", scope := "Centro do Município do Rio de Janeiro", refs := [⟨BrLaw.S.dl_3.cat, 365, "dl-3365-1941", some 5, "5", "h", some 7⟩], quote := "É o Poder Executivo autorizado a" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 422, "lei-11422-2006", some 0, "1", "I", some 0⟩, rules := [] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 422, "lei-11422-2006", some 0, "1", "II", some 1⟩, rules := [] }] }
 
 noncomputable def c_lei_11422_2006_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 422, "lei-11422-2006", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -793,7 +794,7 @@ noncomputable def c_lei_11428_2006_10 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 10, "11", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 10, "11", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 10, "11", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 10, "11", "I/a", some 1⟩, rules := [{ kind := .prohibition, who := "qualquer pessoa", what := "não cortar ou suprimir vegetação primária ou média/avançada", cond := ["abrigar espécies ameaçadas e intervenção puser risco"], scope := "Bioma Mata Atlântica", quote := "abrigar espécies da flora e da" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 10, "11", "I/b", some 2⟩, rules := [{ kind := .prohibition, who := "interessado", what := "cortar ou suprimir vegetação primária ou média/avançada", cond := ["vegetação exercer proteção de mananciais ou erosão"], quote := "exercer a função de proteção de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 10, "11", "I/c", some 3⟩, rules := [{ kind := .prohibition, who := "interessado", what := "cortar ou suprimir vegetação primária ou média/avançada", cond := ["formar corredores entre remanescentes primários ou avançados"], quote := "formar corredores entre remanescentes de" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 428, "lei-11428-2006", some 10, "11", "I/d", some 4⟩, rules := [{ kind := .prohibition, who := "interessado", what := "cortar ou suprimir vegetação primária ou média/avançada", cond := ["vegetação proteger o entorno de unidades de conservação"], quote := "proteger o entorno das unidades de" }] },

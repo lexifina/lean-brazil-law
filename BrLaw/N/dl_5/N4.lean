@@ -229,7 +229,8 @@ noncomputable def c_dl_5452_1943_568 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 568, "435", "", none⟩, rules := [{ kind := .penalty, who := "empresa que fizer anotação indevida", what := "pagar multa de um salário mínimo e emissão de via", amt := "1 salário-mínimo", quote := "Fica sujeita à multa de valor" },
         { kind := .penalty, who := "empresa que fizer anotação não prevista na CTPS", what := "pagar multa e emissão de nova via", amt := "1 salário-mínimo regional", quote := "Fica sujeita à multa de valor" },
-        { kind := .penalty, who := "empresa", what := "pagar multa e emissão de nova via por anotação indevida", amt := "1 salário-mínimo regional", quote := "Fica sujeita à multa de valor" }] }] }
+        { kind := .penalty, who := "empresa", what := "pagar multa e emissão de nova via por anotação indevida", amt := "1 salário-mínimo regional", quote := "Fica sujeita à multa de valor" },
+        { kind := .penalty, who := "empresa", what := "pagar multa e emissão de nova via de CTPS", cond := ["fizer anotação não prevista em lei"], amt := "1 salário-mínimo regional", quote := "sujeita à multa de valor igual" }] }] }
 
 noncomputable def c_dl_5452_1943_569 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 569, "435", "", none⟩, lo := 0, hi := 0,
@@ -242,13 +243,16 @@ noncomputable def c_dl_5452_1943_573 : Coverage :=
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 573, "438", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 573, "438", "a", some 0⟩, rules := [{ kind := .power, who := "autoridade do Departamento Nacional do Trabalho", what := "impor penalidades no Distrito Federal", quote := "no Distrito Federal, a autoridade de" },
         { kind := .power, who := "autoridade de 1ª instância do DNT", what := "aplicar penalidades no Distrito Federal", scope := "Distrito Federal", quote := "no Distrito Federal, a autoridade de" },
-        { kind := .power, who := "autoridade do DNT", what := "impor penalidades no Distrito Federal", scope := "Distrito Federal", quote := "no Distrito Federal, a autoridade de" }] },
+        { kind := .power, who := "autoridade do DNT", what := "impor penalidades no Distrito Federal", scope := "Distrito Federal", quote := "no Distrito Federal, a autoridade de" },
+        { kind := .power, who := "autoridade de 1ª instância do DNT", what := "impor penalidades previstas neste Capítulo", scope := "no Distrito Federal", quote := "autoridade de 1ª instância do Departamento" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 573, "438", "b", some 1⟩, rules := [{ kind := .power, who := "delegados regionais do Trabalho", what := "impor penalidades nos Estados e Território do Acre", quote := "nos Estados e Território do Acre," },
         { kind := .power, who := "delegados regionais do Trabalho", what := "aplicar penalidades nos Estados e Território do Acre", scope := "Estados e Território do Acre", quote := "nos Estados e Território do Acre" },
-        { kind := .power, who := "delegado regional do Ministério do Trabalho", what := "impor penalidades nos Estados e no Território do Acre", quote := "nos Estados e Território do Acre" }] },
+        { kind := .power, who := "delegado regional do Ministério do Trabalho", what := "impor penalidades nos Estados e no Território do Acre", quote := "nos Estados e Território do Acre" },
+        { kind := .power, who := "delegados regionais do Ministério do Trabalho", what := "impor penalidades previstas neste Capítulo", scope := "nos Estados e Território do Acre", quote := "delegados regionais do Ministério do Trabalho" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 573, "438", "pu", some 2⟩, rules := [{ kind := .procedure, who := "processo de infrações e multas", what := "reger-se pelo título Do Processo de Multas Administrativas", quote := "O processo, na verificação das infrações" },
         { kind := .procedure, who := "autoridade competente", what := "seguir processo do título do processo de multas administrativas", quote := "O processo, na verificação das infrações" },
-        { kind := .procedure, who := "autoridade competente", what := "observar rito do título de multas administrativas", quote := "O processo, na verificação das infrações" }] }] }
+        { kind := .procedure, who := "autoridade competente", what := "observar rito do título de multas administrativas", quote := "O processo, na verificação das infrações" },
+        { kind := .procedure, who := "autoridade competente", what := "observar processo do título de multas administrativas", quote := "processo, na verificação das infrações" }] }] }
 
 noncomputable def c_dl_5452_1943_574 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 574, "438", "", none⟩, lo := 0, hi := 3,
@@ -387,19 +391,19 @@ noncomputable def c_dl_5452_1943_602 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 602, "455", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 602, "455", "", none⟩, rules := [{ kind := .right, who := "empregado de subempreiteiro", what := "reclamar do empreiteiro principal as obrigações", quote := "cabendo, todavia, aos empregados," }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 602, "455", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 602, "455", "pu", some 0⟩, rules := [{ kind := .right, who := "empreiteiro principal", what := "exercer ação regressiva contra subempreiteiro e reter importâncias", quote := "ressalvada, nos termos da lei civil" }] }] }
 
 noncomputable def c_dl_5452_1943_603 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 603, "456", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 603, "456", "", none⟩, rules := [{ kind := .procedure, who := "interessado", what := "provar contrato de trabalho por anotações", quote := "A prova do contrato individual" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 603, "456", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 603, "456", "pu", some 0⟩, rules := [{ kind := .effect, who := "contrato de trabalho", what := "presumir obrigação a todo serviço compatível com condição pessoal", cond := ["falta de prova ou de cláusula"], quote := "entender-se-á que o empregado se obrigou" }] }] }
 
 noncomputable def c_dl_5452_1943_604 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 604, "456-A", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 604, "456-A", "", none⟩, rules := [{ kind := .power, who := "empregador", what := "definir padrão de vestimenta laboral", quote := "Cabe ao empregador definir o" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 604, "456-A", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 604, "456-A", "pu", some 0⟩, rules := [{ kind := .duty, who := "trabalhador", what := "higienizar o uniforme", exc := ["necessários procedimentos ou produtos especiais"], quote := "higienização do uniforme é de responsabilidade" }] }] }
 
 noncomputable def c_dl_5452_1943_605 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 605, "457", "", none⟩, lo := 0, hi := 31,
@@ -463,7 +467,7 @@ noncomputable def c_dl_5452_1943_613 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 613, "463", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 613, "463", "", none⟩, rules := [{ kind := .duty, who := "empregador", what := "pagar prestação em espécie em moeda corrente", quote := "A prestação, em espécie, do" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 613, "463", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 613, "463", "pu", some 0⟩, rules := [{ kind := .effect, who := "pagamento de salário", what := "considerar-se não feito", cond := ["inobservado o caput"], quote := "realizado com inobservância deste artigo considera-se" }] }] }
 
 noncomputable def c_dl_5452_1943_614 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 614, "464", "", none⟩, lo := 0, hi := 1,
@@ -721,7 +725,7 @@ noncomputable def c_dl_5452_1943_644 : Coverage :=
 noncomputable def c_dl_5452_1943_645 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 645, "490", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 645, "490", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 645, "490", "", none⟩, rules := [{ kind := .penalty, who := "empregador", what := "pagar remuneração do aviso prévio e indenização devida", cond := ["praticar falta grave durante o aviso"], quote := "sujeita-se ao pagamento da remuneração correspondente" }] }] }
 
 noncomputable def c_dl_5452_1943_646 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 646, "491", "", none⟩, lo := 0, hi := 0,

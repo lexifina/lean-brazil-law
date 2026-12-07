@@ -97,7 +97,7 @@ noncomputable def c_lei_8038_1990_41 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 38, "lei-8038-1990", some 41, "41-A", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_8.cat, 38, "lei-8038-1990", some 41, "41-A", "", none⟩, rules := [{ kind := .procedure, who := "Turma do STF ou STJ", what := "tomar decisão por maioria absoluta de membros", quote := "será tomada pelo voto da maioria" }] },
-      { loc := ⟨BrLaw.S.lei_8.cat, 38, "lei-8038-1990", some 41, "41-A", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_8.cat, 38, "lei-8038-1990", some 41, "41-A", "pu", some 0⟩, rules := [{ kind := .effect, who := "órgão colegiado", what := "prevalecer decisão mais favorável ao imputado e proclamar resultado", cond := ["em matéria penal ou processual penal", "havendo empate"], quote := "prevalecerá a decisão mais favorável ao indivíduo" }] }] }
 
 noncomputable def c_lei_8038_1990_42 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_8.cat, 38, "lei-8038-1990", some 42, "41-B", "", none⟩, lo := 0, hi := 1,

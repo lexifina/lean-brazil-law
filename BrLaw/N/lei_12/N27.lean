@@ -284,7 +284,7 @@ noncomputable def c_lei_12598_2012_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 598, "lei-12598-2012", some 22, "18", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 598, "lei-12598-2012", some 22, "18", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 598, "lei-12598-2012", some 22, "18", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 598, "lei-12598-2012", some 22, "18", "I", some 0⟩, rules := [{ kind := .commencement, who := "Lei nº 12.598/2012", what := "entra em vigor em 1º de janeiro de 2013", scope := "art. 16", refs := [⟨BrLaw.S.lei_12.cat, 598, "lei-12598-2012", some 20, "16", "", none⟩], quote := "a partir de 1º de janeiro de" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 598, "lei-12598-2012", some 22, "18", "II", some 1⟩, rules := [{ kind := .commencement, who := "legislador", what := "entrada em vigor dos demais dispositivos na data de publicação", quote := "na data de sua publicação, em relação" }] }] }
 
 noncomputable def c_lei_12599_2012_0 : Coverage :=
@@ -407,7 +407,7 @@ noncomputable def c_lei_12599_2012_14 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "p3/I", some 8⟩, rules := [{ kind := .effect, who := "beneficiário do Recine", what := "conversão de suspensões em isenção de II e IPI após incorporação", quote := "em isenção, no caso do Imposto" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "p3/II", some 9⟩, rules := [{ kind := .effect, who := "beneficiário do Recine", what := "conversão de suspensões em alíquota zero dos demais tributos após incorporação", quote := "em alíquota 0 (zero), no caso" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "p4", some 10⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "p4/I", some 11⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "p4/I", some 11⟩, rules := [{ kind := .duty, who := "adquirente inadimplente", what := "recolher tributos com juros e multa como contribuinte", cond := ["não incorporar ou utilizar bem ou material"], quote := "de contribuinte, em relação à Contribuição" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "p4/II", some 12⟩, rules := [{ kind := .duty, who := "pessoa jurídica beneficiária do Recine", what := "recolher tributos internos com acréscimos legais como responsável", refs := [⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "III", some 2⟩], quote := "de responsável, em relação à Contribuição" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "p5", some 13⟩, rules := [{ kind := .definition, who := "importador", what := "equipara-se adquirente de bens importados por sua conta e ordem", quote := "equipara-se ao importador a pessoa jurídica adquirente" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "p6", some 14⟩, rules := [{ kind := .power, who := "Poder Executivo", what := "relacionar em regulamento bens e materiais contemplados pelo caput", refs := [⟨BrLaw.S.lei_12.cat, 599, "lei-12599-2012", some 14, "14", "", none⟩], quote := "serão relacionados em regulamento" }] }] }

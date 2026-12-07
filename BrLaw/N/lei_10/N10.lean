@@ -287,7 +287,7 @@ noncomputable def c_lei_10406_2002_12 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 12, "13", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 12, "13", "", none⟩, rules := [{ kind := .prohibition, who := "pessoa", what := "dispor do próprio corpo se importar diminuição permanente ou contrariar costumes", exc := ["por exigência médica"], quote := "é defeso o ato de disposição" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 12, "13", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 12, "13", "pu", some 0⟩, rules := [{ kind := .permission, who := "pessoa", what := "dispor do próprio corpo para fins de transplante", quote := "será admitido para fins de transplante" }] }] }
 
 noncomputable def c_lei_10406_2002_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 13, "14", "", none⟩, lo := 0, hi := 1,
@@ -443,7 +443,7 @@ noncomputable def c_lei_10406_2002_40 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 40, "41", "", none⟩, lo := 0, hi := 6,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 40, "41", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 40, "41", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 40, "41", "I", some 0⟩, rules := [{ kind := .definition, who := "a União", what := "pessoa jurídica de direito público interno", quote := "a União;" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 40, "41", "II", some 1⟩, rules := [{ kind := .definition, who := "pessoa jurídica de direito público interno", what := "os Estados, o Distrito Federal e os Territórios", quote := "os Estados, o Distrito Federal e" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 40, "41", "III", some 2⟩, rules := [{ kind := .definition, who := "pessoa jurídica de direito público interno", what := "os Municípios", quote := "os Municípios" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 40, "41", "IV", some 3⟩, rules := [{ kind := .definition, who := "pessoa jurídica de direito público interno", what := "as autarquias, inclusive as associações públicas", quote := "as autarquias, inclusive as associações" }] },

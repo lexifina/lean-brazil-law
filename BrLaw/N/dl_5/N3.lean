@@ -171,16 +171,20 @@ noncomputable def c_dl_5452_1943_416 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 416, "313", "", none⟩, rules := [{ kind := .permission, who := "não profissionais em atividade jornalística", what := "inscrever-se como jornalistas para fins culturais, científicos ou religiosos", quote := "poderão promover sua inscrição como jornalistas" },
         { kind := .permission, who := "exercente de atividade jornalística não profissional", what := "promover inscrição como jornalista", quote := "poderão promover sua inscrição como jornalistas" },
-        { kind := .permission, who := "exercente não profissional de atividade jornalística", what := "promover sua inscrição como jornalista", quote := "poderão promover sua inscrição como jornalistas" }] },
+        { kind := .permission, who := "exercente não profissional de atividade jornalística", what := "promover sua inscrição como jornalista", quote := "poderão promover sua inscrição como jornalistas" },
+        { kind := .permission, who := "exercentes de atividades jornalísticas não profissionais", what := "promover inscrição como jornalistas na forma desta seção", cond := ["visarem fins culturais, científicos ou religiosos"], quote := "poderão promover sua inscrição como jornalistas" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 416, "313", "p1", some 0⟩, rules := [{ kind := .duty, who := "repartições do Ministério do Trabalho", what := "manter registro especial anexo para jornalistas não profissionais", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "b", some 1⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "c", some 2⟩], quote := "repartições competentes do Ministério do Trabalho" },
         { kind := .duty, who := "Ministério do Trabalho", what := "manter registro especial anexo aos jornalistas profissionais", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "b", some 1⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "c", some 2⟩], quote := "manterão, para os fins do artigo" },
-        { kind := .duty, who := "Ministério do Trabalho, Indústria e Comércio", what := "manter registro especial anexo ao dos profissionais", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "b", some 1⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "c", some 2⟩], quote := "manterão, para os fins do artigo" }] },
+        { kind := .duty, who := "Ministério do Trabalho, Indústria e Comércio", what := "manter registro especial anexo ao dos profissionais", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "b", some 1⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "c", some 2⟩], quote := "manterão, para os fins do artigo" },
+        { kind := .duty, who := "repartições competentes do Ministério do Trabalho", what := "manter registro especial anexo ao dos jornalistas profissionais", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "b", some 1⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 414, "311", "c", some 2⟩], quote := "manterão, para os fins do artigo" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 416, "313", "p2", some 1⟩, rules := [{ kind := .power, who := "Ministro do Trabalho", what := "despachar e apreciar prova em pedido de registro não profissional", quote := "pedido de registro será submetido" },
         { kind := .procedure, who := "ministro de estado", what := "apreciar pedido de registro de jornalista não profissional", quote := "submetido a despacho do ministro que" },
-        { kind := .procedure, who := "ministro", what := "apreciar prova em pedido de registro de não-profissional", quote := "O pedido de registro será submetido" }] },
+        { kind := .procedure, who := "ministro", what := "apreciar prova em pedido de registro de não-profissional", quote := "O pedido de registro será submetido" },
+        { kind := .procedure, who := "ministro de estado", what := "apreciar valor da prova ao despachar pedido de registro", quote := "O pedido de registro será submetido" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 416, "313", "p3", some 2⟩, rules := [{ kind := .effect, who := "registro não profissional", what := "eficácia meramente declaratória sem direitos profissionais do jornalismo", quote := "registro de que trata o presente" },
         { kind := .effect, who := "registro especial de jornalista", what := "ter caráter puramente declaratório sem gerar direitos profissionais", quote := "tem carater puramente declaratório e não" },
-        { kind := .effect, who := "registro especial", what := "ter caráter puramente declaratório sem direitos profissionais", quote := "tem carater puramente declaratório e não" }] }] }
+        { kind := .effect, who := "registro especial", what := "ter caráter puramente declaratório sem direitos profissionais", quote := "tem carater puramente declaratório e não" },
+        { kind := .effect, who := "registro de que trata este artigo", what := "ter caráter puramente declaratório sem reconhecer direitos remunerados", quote := "tem carater puramente declaratório e não" }] }] }
 
 noncomputable def c_dl_5452_1943_417 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 417, "313", "", none⟩, lo := 0, hi := 3,
@@ -216,7 +220,8 @@ noncomputable def c_dl_5452_1943_423 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 423, "319", "", none⟩, rules := [{ kind := .prohibition, who := "professores", what := "reger aulas e trabalhar em exames aos domingos", quote := "Aos professores é vedado, aos domingos" },
         { kind := .prohibition, who := "professores", what := "reger aulas e trabalhar em exames aos domingos", when := "aos domingos", quote := "vedado, aos domingos, a regência" },
-        { kind := .prohibition, who := "professor", what := "reger aulas e trabalhar em exames aos domingos", when := "aos domingos", quote := "Aos professores é vedado, aos domingos" }] }] }
+        { kind := .prohibition, who := "professor", what := "reger aulas e trabalhar em exames aos domingos", when := "aos domingos", quote := "Aos professores é vedado, aos domingos" },
+        { kind := .prohibition, who := "professores", what := "reger aulas e trabalhar em exames aos domingos", when := "aos domingos", quote := "Aos professores é vedado, aos domingos" }] }] }
 
 noncomputable def c_dl_5452_1943_424 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 424, "319", "", none⟩, lo := 0, hi := 0,
@@ -270,38 +275,49 @@ noncomputable def c_dl_5452_1943_431 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "", none⟩, rules := [{ kind := .duty, who := "profissional que exercer funções de químico", what := "usar Carteira de Trabalho e registrar diploma", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "b", some 1⟩], quote := "é obrigado ao uso de Carteira" },
         { kind := .duty, who := "exercente de funções de químico", what := "usar CTPS e registrar diploma", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "b", some 1⟩], quote := "é obrigado ao uso de Carteira" },
-        { kind := .duty, who := "exercente das funções de químico", what := "usar Carteira de Trabalho e registrar diploma", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "b", some 1⟩], quote := "é obrigado ao uso de Carteira" }] },
+        { kind := .duty, who := "exercente das funções de químico", what := "usar Carteira de Trabalho e registrar diploma", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "b", some 1⟩], quote := "é obrigado ao uso de Carteira" },
+        { kind := .duty, who := "químico", what := "usar Carteira de Trabalho e registrar diplomas", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "a", some 0⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "b", some 1⟩], quote := "é obrigado ao uso de Carteira" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p1", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p1/a", some 1⟩, rules := [{ kind := .procedure, who := "requerente de CTPS para químicos", what := "apresentar documento que comprove nacionalidade brasileira ou estrangeira", quote := "ser o requerente brasileiro, nato" },
-        { kind := .duty, who := "requerente de carteira de químico", what := "provar nacionalidade brasileira ou estrangeira", quote := "ser o requerente brasileiro, nato ou" }] },
+        { kind := .duty, who := "requerente de carteira de químico", what := "provar nacionalidade brasileira ou estrangeira", quote := "ser o requerente brasileiro, nato ou" },
+        { kind := .procedure, who := "requerente", what := "comprovar nacionalidade brasileira ou estrangeira", quote := "ser o requerente brasileiro, nato ou" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p1/b", some 2⟩, rules := [{ kind := .procedure, who := "requerente brasileiro de CTPS para químicos", what := "apresentar documento que comprove posse de direitos", cond := ["for brasileiro"], quote := "posse dos direitos civis e políticos" },
         { kind := .duty, who := "requerente de CTPS para químico brasileiro", what := "comprovar posse de direitos civis e políticos", cond := ["for brasileiro"], quote := "estar, se for brasileiro, de posse" },
-        { kind := .duty, who := "requerente brasileiro", what := "provar posse dos direitos civis e políticos", cond := ["brasileiro"], quote := "estar, se for brasileiro, de posse" }] },
+        { kind := .duty, who := "requerente brasileiro", what := "provar posse dos direitos civis e políticos", cond := ["brasileiro"], quote := "estar, se for brasileiro, de posse" },
+        { kind := .procedure, who := "requerente brasileiro", what := "comprovar posse dos direitos civis e políticos", quote := "estar, se for brasileiro, de posse" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p1/c", some 3⟩, rules := [{ kind := .procedure, who := "requerente de CTPS para químicos", what := "apresentar diploma de curso superior de química", quote := "ter diploma de químico, químico industrial" },
         { kind := .duty, who := "requerente de CTPS para químico", what := "comprovar posse de diploma expedido por escola oficial", quote := "ter diploma de químico, químico industrial" },
-        { kind := .duty, who := "requerente de carteira de químico", what := "apresentar diploma de químico expedido por escola superior", quote := "ter diploma de químico, químico industrial" }] },
+        { kind := .duty, who := "requerente de carteira de químico", what := "apresentar diploma de químico expedido por escola superior", quote := "ter diploma de químico, químico industrial" },
+        { kind := .procedure, who := "requerente", what := "comprovar diploma expedido por escola superior oficial", quote := "ter diploma de químico, químico industrial" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p1/d", some 4⟩, rules := [{ kind := .procedure, who := "requerente diplomado no estrangeiro", what := "apresentar comprovação de diploma revalidado", cond := ["diplomado no estrangeiro"], quote := "diploma revalidado nos termos da lei" },
         { kind := .duty, who := "diplomado no estrangeiro", what := "comprovar revalidação do respectivo diploma", cond := ["diplomado no estrangeiro"], quote := "ter, se diplomado no estrangeiro, o" },
-        { kind := .duty, who := "diplomado no estrangeiro", what := "apresentar diploma revalidado nos termos da lei", cond := ["diplomado no estrangeiro"], quote := "ter, se diplomado no estrangeiro, o" }] },
+        { kind := .duty, who := "diplomado no estrangeiro", what := "apresentar diploma revalidado nos termos da lei", cond := ["diplomado no estrangeiro"], quote := "ter, se diplomado no estrangeiro, o" },
+        { kind := .procedure, who := "diplomado no estrangeiro", what := "comprovar respectivo diploma revalidado nos termos da lei", quote := "ter, se diplomado no estrangeiro, o" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p1/e", some 5⟩, rules := [{ kind := .procedure, who := "requerente brasileiro naturalizado", what := "comprovar prestação de serviço militar no Brasil", cond := ["for brasileiro naturalizado"], quote := "prestado serviço militar no Brasil" },
         { kind := .duty, who := "brasileiro naturalizado", what := "comprovar haver prestado serviço militar no Brasil", cond := ["brasileiro naturalizado"], quote := "haver, o que for brasileiro naturalizado" },
-        { kind := .duty, who := "brasileiro naturalizado", what := "comprovar prestação de serviço militar no Brasil", cond := ["brasileiro naturalizado"], quote := "haver, o que for brasileiro naturalizado" }] },
+        { kind := .duty, who := "brasileiro naturalizado", what := "comprovar prestação de serviço militar no Brasil", cond := ["brasileiro naturalizado"], quote := "haver, o que for brasileiro naturalizado" },
+        { kind := .procedure, who := "brasileiro naturalizado", what := "comprovar haver prestado serviço militar no Brasil", quote := "haver, o que for brasileiro naturalizado" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p1/f", some 6⟩, rules := [{ kind := .procedure, who := "requerente estrangeiro", what := "comprovar exercício em 1934 ou reciprocidade internacional", cond := ["for estrangeiro"], quote := "exercendo legitimamente, na República" },
         { kind := .duty, who := "estrangeiro", what := "comprovar exercício legítimo na República ou reciprocidade internacional", cond := ["estrangeiro"], quote := "achar-se o estrangeiro, ao ser" },
-        { kind := .duty, who := "estrangeiro", what := "comprovar exercício legítimo em 1934 ou reciprocidade internacional", cond := ["estrangeiro"], quote := "achar-se o estrangeiro, ao ser" }] },
+        { kind := .duty, who := "estrangeiro", what := "comprovar exercício legítimo em 1934 ou reciprocidade internacional", cond := ["estrangeiro"], quote := "achar-se o estrangeiro, ao ser" },
+        { kind := .procedure, who := "químico estrangeiro", what := "comprovar exercício legítimo em 1934 ou reciprocidade internacional", quote := "achar-se o estrangeiro, ao ser" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p2", some 7⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p2/a", some 8⟩, rules := [{ kind := .procedure, who := "requerente de que trata a alínea b do artigo precedente", what := "acompanhar requisição de diploma autenticado e revalidação", quote := "do diploma devidamente autenticado" },
         { kind := .procedure, who := "requerente de CTPS para químico", what := "instruir requisição com diploma revalidado e firmas reconhecidas", quote := "do diploma devidamente autenticado no caso" },
-        { kind := .duty, who := "requerente de carteira de químico", what := "instruir requisição com diploma autenticado ou certidão", quote := "do diploma devidamente autenticado no caso" }] },
+        { kind := .duty, who := "requerente de carteira de químico", what := "instruir requisição com diploma autenticado ou certidão", quote := "do diploma devidamente autenticado no caso" },
+        { kind := .procedure, who := "requerente diplomado no estrangeiro", what := "juntar diploma autenticado e título de revalidação", quote := "do diploma devidamente autenticado no caso" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p2/b", some 9⟩, rules := [{ kind := .procedure, who := "requerente na hipótese da alínea c do artigo precedente", what := "acompanhar requisição de certificado comprovando exercício em 1934", quote := "do certificado ou atestado comprobatório" },
         { kind := .procedure, who := "requerente de CTPS para químico", what := "instruir com atestado de exercício em 12/07/1934", quote := "do certificado ou atestado comprobatório de" },
-        { kind := .duty, who := "requerente de carteira de químico", what := "instruir requisição com certificado de exercício de função", quote := "do certificado ou atestado comprobatório de" }] },
+        { kind := .duty, who := "requerente de carteira de químico", what := "instruir requisição com certificado de exercício de função", quote := "do certificado ou atestado comprobatório de" },
+        { kind := .procedure, who := "requerente prático", what := "juntar certificado de exercício efetivo autenticado", quote := "do certificado ou atestado comprobatório de" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p2/c", some 10⟩, rules := [{ kind := .procedure, who := "requerente de CTPS para químicos", what := "acompanhar 3 fotografias e folha com declarações", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "", none⟩], quote := "de 3 (três) exemplares de fotografia" },
         { kind := .procedure, who := "requerente de CTPS para químico", what := "instruir com 3 fotos e folha com declarações", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "", none⟩], quote := "de 3 (três) exemplares de" },
-        { kind := .duty, who := "requerente de carteira de químico", what := "instruir requisição com fotos e folha de declarações", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "", none⟩], quote := "de 3 (três) exemplares de" }] },
+        { kind := .duty, who := "requerente de carteira de químico", what := "instruir requisição com fotos e folha de declarações", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "", none⟩], quote := "de 3 (três) exemplares de" },
+        { kind := .procedure, who := "requerente", what := "juntar 3 fotografias e declarações para a carteira", amt := "3 fotografias; 1 folha com declarações", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "", none⟩], quote := "de 3 (três) exemplares de fotografia" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 431, "326", "p3", some 11⟩, rules := [{ kind := .procedure, who := "órgãos do Ministério do Trabalho", what := "registrar documentos e devolvê-los com CTPS", quote := "registrarão, em livros próprios, os documentos" },
         { kind := .procedure, who := "Ministério do Trabalho", what := "registrar documentos do diploma e devolver com a CTPS", quote := "registrarão, em livros próprios, os documentos" },
-        { kind := .duty, who := "órgão competente", what := "registrar documentos e devolvê-los com a carteira emitida", quote := "registrarão, em livros próprios, os documentos" }] }] }
+        { kind := .duty, who := "órgão competente", what := "registrar documentos e devolvê-los com a carteira emitida", quote := "registrarão, em livros próprios, os documentos" },
+        { kind := .duty, who := "órgãos do Ministério do Trabalho", what := "registrar documentos em livros próprios e devolvê-los com CTPS", quote := "registrarão, em livros próprios, os documentos" }] }] }
 
 noncomputable def c_dl_5452_1943_432 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 432, "326", "", none⟩, lo := 0, hi := 12,
@@ -325,7 +341,8 @@ noncomputable def c_dl_5452_1943_433 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 433, "327", "", none⟩, rules := [{ kind := .effect, who := "registro do diploma de químico", what := "sujeição à taxa de Cr$ 30,00", amt := "Cr$ 30,00", quote := "registro do diploma fica sujeito à" },
         { kind := .effect, who := "registro de diploma de químico", what := "sujeitar-se à taxa de trinta cruzeiros", amt := "Cr$ 30,00", quote := "fica sujeito à taxa de Cr$ 30,00" },
-        { kind := .effect, who := "requerente de registro de diploma", what := "pagar taxa de registro de diploma", amt := "Cr$ 30,00", quote := "o registro do diploma fica sujeito" }] }] }
+        { kind := .effect, who := "requerente de registro de diploma", what := "pagar taxa de registro de diploma", amt := "Cr$ 30,00", quote := "o registro do diploma fica sujeito" },
+        { kind := .effect, who := "requerente de registro", what := "sujeição à taxa de Cr$ 30,00", amt := "Cr$ 30,00", quote := "registro do diploma fica sujeito à taxa" }] }] }
 
 noncomputable def c_dl_5452_1943_434 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 434, "327", "", none⟩, lo := 0, hi := 0,
@@ -342,17 +359,27 @@ noncomputable def c_dl_5452_1943_436 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "", none⟩, rules := [{ kind := .duty, who := "Departamento Nacional do Trabalho ou Delegacias Regionais", what := "fornecer CTPS numerada com foto e impressões", quote := "será fornecida pelo Departamento Nacional" },
-        { kind := .duty, who := "Ministério do Trabalho", what := "fornecer CTPS com foto e declarações ao inscrito", quote := "será fornecida pelo Departamento Nacional do" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "a", some 0⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter nome por extenso", quote := "o nome por extenso" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "b", some 1⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter nacionalidade e circunstância de naturalização", quote := "a nacionalidade e, se estrangeiro" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "c", some 2⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter data e lugar de nascimento", quote := "a data e lugar do nascimento" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "d", some 3⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter denominação da escola cursada", quote := "a denominação da escola em que" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "e", some 4⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter data de expedição e número do registro", quote := "a data da expedição do diploma" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "f", some 5⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter data da revalidação se estrangeiro", quote := "a data da revalidação do diploma" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "g", some 6⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter especificação de outro título de habilitação", quote := "a especificação, inclusive data, de outro" }] },
-      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "h", some 7⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter assinatura do inscrito", quote := "a assinatura do inscrito" }] },
+        { kind := .duty, who := "Ministério do Trabalho", what := "fornecer CTPS com foto e declarações ao inscrito", quote := "será fornecida pelo Departamento Nacional do" },
+        { kind := .duty, who := "Departamento Nacional do Trabalho e Delegacias Regionais", what := "fornecer Carteira de Trabalho numerada a cada inscrito", quote := "será fornecida pelo Departamento Nacional do" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "a", some 0⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter nome por extenso", quote := "o nome por extenso" },
+        { kind := .definition, who := "carteira de químico", what := "conter o nome por extenso", quote := "o nome por extenso" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "b", some 1⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter nacionalidade e circunstância de naturalização", quote := "a nacionalidade e, se estrangeiro" },
+        { kind := .definition, who := "carteira de químico", what := "conter a nacionalidade e se naturalizado", quote := "nacionalidade e, se estrangeiro" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "c", some 2⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter data e lugar de nascimento", quote := "a data e lugar do nascimento" },
+        { kind := .definition, who := "carteira de químico", what := "conter a data e lugar de nascimento", quote := "data e lugar do nascimento" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "d", some 3⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter denominação da escola cursada", quote := "a denominação da escola em que" },
+        { kind := .definition, who := "carteira de químico", what := "conter denominação da escola do curso", quote := "denominação da escola em que" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "e", some 4⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter data de expedição e número do registro", quote := "a data da expedição do diploma" },
+        { kind := .definition, who := "carteira de químico", what := "conter data de expedição e registro do diploma", quote := "data da expedição do diploma" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "f", some 5⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter data da revalidação se estrangeiro", quote := "a data da revalidação do diploma" },
+        { kind := .definition, who := "carteira de químico", what := "conter data da revalidação se diploma estrangeiro", quote := "data da revalidação do diploma" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "g", some 6⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter especificação de outro título de habilitação", quote := "a especificação, inclusive data, de outro" },
+        { kind := .definition, who := "carteira de químico", what := "conter especificação de outro título de habilitação", quote := "especificação, inclusive data, de outro" }] },
+      { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "h", some 7⟩, rules := [{ kind := .effect, who := "Carteira de Trabalho e Previdência Social", what := "conter assinatura do inscrito", quote := "a assinatura do inscrito" },
+        { kind := .definition, who := "carteira de químico", what := "conter a assinatura do inscrito", quote := "assinatura do inscrito" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "pu", some 8⟩, rules := [{ kind := .effect, who := "carteira destinada aos profissionais do art. 325, § 1º", what := "conter título de licenciado e menção da admissão", exc := ["d", "e", "f"], refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "p1", some 3⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "d", some 3⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "e", some 4⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "f", some 5⟩], quote := "em vez das declarações indicadas nas" },
-        { kind := .effect, who := "CTPS de licenciado", what := "substituir dados escolares por menção do título de admissão", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "p1", some 3⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "d", some 3⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "e", some 4⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "f", some 5⟩], quote := "deverá, em vez das declarações indicadas" }] }] }
+        { kind := .effect, who := "CTPS de licenciado", what := "substituir dados escolares por menção do título de admissão", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "p1", some 3⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "d", some 3⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "e", some 4⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "f", some 5⟩], quote := "deverá, em vez das declarações indicadas" },
+        { kind := .definition, who := "carteira de licenciado", what := "conter menção de nomeação ou exercício profissional", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 430, "325", "p1", some 3⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "d", some 3⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "e", some 4⟩, ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 436, "329", "f", some 5⟩], quote := "carteira destinada aos profissionais a" }] }] }
 
 noncomputable def c_dl_5452_1943_437 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 437, "329", "", none⟩, lo := 0, hi := 9,
@@ -373,7 +400,9 @@ noncomputable def c_dl_5452_1943_438 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 438, "330", "", none⟩, rules := [{ kind := .effect, who := "carteira profissional", what := "ser obrigatória, substituir diploma e servir de identidade", quote := "obrigatória para o exercício da profissão" },
         { kind := .effect, who := "carteira profissional de químico", what := "ser obrigatória para exercer a profissão e valer como identidade", quote := "obrigatória para o exercício da profissão" },
-        { kind := .duty, who := "exercente da profissão de químico", what := "possuir carteira profissional expedida nos termos da seção", quote := "A carteira profissional, expedida nos têrmos" }] }] }
+        { kind := .duty, who := "exercente da profissão de químico", what := "possuir carteira profissional expedida nos termos da seção", quote := "A carteira profissional, expedida nos têrmos" },
+        { kind := .duty, who := "químico", what := "portar carteira profissional para exercício da profissão", quote := "obrigatória para o exercício da profissão" },
+        { kind := .effect, who := "carteira profissional", what := "substituição do diploma e validade como identidade", quote := "substitue em todos os casos o" }] }] }
 
 noncomputable def c_dl_5452_1943_439 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 439, "330", "", none⟩, lo := 0, hi := 0,
@@ -395,7 +424,8 @@ noncomputable def c_dl_5452_1943_442 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 442, "333", "", none⟩, rules := [{ kind := .permission, who := "profissionais de que tratam os dispositivos anteriores", what := "exercer funções de químico apenas após satisfazer obrigações", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 438, "330", "", none⟩], quote := "só poderão exercer legalmente as funções" },
         { kind := .permission, who := "químico", what := "exercer legalmente funções após satisfazer obrigações da carteira", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 438, "330", "", none⟩], quote := "só poderão exercer legalmente as funções" },
-        { kind := .prohibition, who := "químico", what := "exercer funções antes de satisfazer exigências da carteira", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 438, "330", "", none⟩], quote := "só poderão exercer legalmente as funções" }] }] }
+        { kind := .prohibition, who := "químico", what := "exercer funções antes de satisfazer exigências da carteira", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 438, "330", "", none⟩], quote := "só poderão exercer legalmente as funções" },
+        { kind := .prohibition, who := "químico", what := "exercer funções antes de cumprir exigências de carteira", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 438, "330", "", none⟩], quote := "só poderão exercer legalmente as funções" }] }] }
 
 noncomputable def c_dl_5452_1943_443 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 443, "333", "", none⟩, lo := 0, hi := 0,
@@ -476,10 +506,12 @@ noncomputable def c_dl_5452_1943_455 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 455, "345", "", none⟩, rules := [{ kind := .penalty, who := "autores e cúmplices de falsificação documental", what := "sujeição às penalidades estabelecidas em lei", quote := "incorrerão os seus autores e cúmplices" },
         { kind := .penalty, who := "autores e cúmplices de falsificação documental", what := "sujeitar-se às penalidades legais por documentos falsos", quote := "incorrerão os seus autores e cúmplices" },
-        { kind := .penalty, who := "autor e cúmplice de falsidade documental", what := "incorrer nas penalidades estabelecidas em lei", quote := "incorrerão os seus autores e cúmplices" }] },
+        { kind := .penalty, who := "autor e cúmplice de falsidade documental", what := "incorrer nas penalidades estabelecidas em lei", quote := "incorrerão os seus autores e cúmplices" },
+        { kind := .penalty, who := "autores e cúmplices", what := "sujeição às penalidades legais por falsidade documental", quote := "incorrerão os seus autores e cúmplices" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 455, "345", "pu", some 0⟩, rules := [{ kind := .procedure, who := "autoridade que verificar falsificação", what := "comunicar ao Serviço de Identificação Profissional e remeter documentos", quote := "será imediatamente comunicada ao Serviço de" },
         { kind := .procedure, who := "Ministério do Trabalho", what := "comunicar falsificação ao Serviço de Identificação Profissional", quote := "comunicada ao Serviço de Identificação Profissional" },
-        { kind := .procedure, who := "Ministério do Trabalho", what := "comunicar falsificação ao Serviço de Identificação Profissional", quote := "será imediatamente comunicada ao Serviço de" }] }] }
+        { kind := .procedure, who := "Ministério do Trabalho", what := "comunicar falsificação ao Serviço de Identificação Profissional", quote := "será imediatamente comunicada ao Serviço de" },
+        { kind := .duty, who := "autoridade verificadora", what := "comunicar falsificação ao Serviço de Identificação Profissional", quote := "será imediatamente comunicada ao Serviço de" }] }] }
 
 noncomputable def c_dl_5452_1943_456 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 456, "345", "", none⟩, lo := 0, hi := 1,
@@ -593,16 +625,22 @@ noncomputable def c_dl_5452_1943_471 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 471, "360", "", none⟩, rules := [{ kind := .duty, who := "empresa do art. 352, § 1º", what := "apresentar relação anual de empregados em três vias", when := "de 2 de maio a 30 de junho", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 463, "352", "p1", some 0⟩], quote := "deve apresentar anualmente às repartições competentes" },
         { kind := .duty, who := "empresa", what := "apresentar relação de empregados em três vias anualmente", when := "de 2 de maio a 30 de junho", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 463, "352", "p1", some 0⟩], quote := "deve apresentar anualmente às repartições competentes" },
-        { kind := .duty, who := "empresa sujeita ao art. 352, § 1º", what := "apresentar anualmente relação em três vias dos empregados", when := "de 2 de maio a 30 de junho", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 463, "352", "p1", some 0⟩], quote := "deve apresentar anualmente às repartições competentes" }] },
+        { kind := .duty, who := "empresa sujeita ao art. 352, § 1º", what := "apresentar anualmente relação em três vias dos empregados", when := "de 2 de maio a 30 de junho", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 463, "352", "p1", some 0⟩], quote := "deve apresentar anualmente às repartições competentes" },
+        { kind := .duty, who := "empresa", what := "apresentar anualmente relação em três vias dos empregados", when := "de 2 de maio a 30 de junho", refs := [⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 463, "352", "p1", some 0⟩], quote := "deve apresentar anualmente às repartições competentes" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 471, "360", "p1", some 0⟩, rules := [{ kind := .duty, who := "empresa do art. 352, § 1º", what := "apor selos e assinalar modificações ou apresentar primeira relação", quote := "As relações terão, na primeira via" },
         { kind := .duty, who := "empresa", what := "afixar selos e assinalar alterações em tinta vermelha", amt := "Cr$ 3,00, Cr$ 2,00", quote := "terão, na primeira via, o selo" },
-        { kind := .duty, who := "empresa sujeita ao art. 352, § 1º", what := "apor selos e assinalar alterações em vermelho", quote := "As relações terão, na primeira via" }] },
+        { kind := .duty, who := "empresa sujeita ao art. 352, § 1º", what := "apor selos e assinalar alterações em vermelho", quote := "As relações terão, na primeira via" },
+        { kind := .duty, who := "empresa", what := "selar primeira via e assinalar modificações em vermelho", quote := "relações terão, na primeira via, o" },
+        { kind := .duty, who := "nova empresa", what := "apresentar primeira relação no prazo determinado", when := "dentro de 30 dias do registro", quote := "Primeira Relação - deverá ser feita" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 471, "360", "p2", some 1⟩, rules := [{ kind := .procedure, who := "empresa do art. 352, § 1º", what := "entregar relações diretamente ou às Coletorias Federais", quote := "A entrega das relações far-se-á diretamente" },
         { kind := .procedure, who := "empregador", what := "entregar relação ao Ministério do Trabalho mediante recibo especial", quote := "entrega das relações far-se-á diretamente às" },
-        { kind := .procedure, who := "empregador", what := "entregar relação em órgão do Trabalho ou Coletoria", quote := "A entrega das relações far-se-á" }] },
+        { kind := .procedure, who := "empregador", what := "entregar relação em órgão do Trabalho ou Coletoria", quote := "A entrega das relações far-se-á" },
+        { kind := .procedure, who := "empresa", what := "entregar relações diretamente às repartições competentes ou coletorias", quote := "entrega das relações far-se-á diretamente" },
+        { kind := .duty, who := "empregador", what := "exibir recibo especial da entrega em fiscalização", exc := ["devolvida via autenticada da declaração"], quote := "cuja exibição é obrigatória, em caso" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 471, "360", "p3", some 2⟩, rules := [{ kind := .duty, who := "empresa do art. 352, § 1º", what := "fazer declaração negativa", cond := ["não houver empregado"], quote := "far-se-á declaração negativa" },
         { kind := .duty, who := "empresa", what := "fazer declaração negativa se não houver empregado", cond := ["não houver empregado"], quote := "Quando não houver empregado far-se-á declaração" },
-        { kind := .duty, who := "empresa sem empregado", what := "apresentar declaração negativa", quote := "far-se-á declaração negativa" }] }] }
+        { kind := .duty, who := "empresa sem empregado", what := "apresentar declaração negativa", quote := "far-se-á declaração negativa" },
+        { kind := .duty, who := "empresa", what := "fazer declaração negativa", cond := ["quando não houver empregado"], quote := "não houver empregado far-se-á declaração" }] }] }
 
 noncomputable def c_dl_5452_1943_472 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 472, "360", "", none⟩, lo := 0, hi := 3,
@@ -617,7 +655,8 @@ noncomputable def c_dl_5452_1943_473 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 473, "361", "", none⟩, rules := [{ kind := .right, who := "infrator", what := "apresentar defesa no prazo de dez dias", when := "prazo de 10 (dez) dias", quote := "será concedido ao infrator o prazo" },
         { kind := .right, who := "infrator apurado em relações anuais", what := "apresentar defesa em dez dias", quote := "concedido ao infrator o prazo de" },
-        { kind := .procedure, who := "autoridade competente", what := "conceder prazo de defesa de dez dias ao infrator", quote := "será concedido ao infrator o prazo" }] }] }
+        { kind := .procedure, who := "autoridade competente", what := "conceder prazo de defesa de dez dias ao infrator", quote := "será concedido ao infrator o prazo" },
+        { kind := .procedure, who := "autoridade competente", what := "conceder prazo de dez dias para defesa ao infrator", cond := ["apurada infração das relações apresentadas"], quote := "concedido ao infrator o prazo de 10" }] }] }
 
 noncomputable def c_dl_5452_1943_474 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 474, "361", "", none⟩, lo := 0, hi := 0,
@@ -731,7 +770,8 @@ noncomputable def c_dl_5452_1943_502 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 502, "385", "", none⟩, rules := [{ kind := .right, who := "mulher empregada", what := "gozar descanso semanal de 24 horas consecutivas preferencialmente dominicais", exc := ["conveniência pública ou necessidade imperiosa"], amt := "24 horas consecutivas", quote := "descanso semanal será de 24 (vinte" },
         { kind := .right, who := "trabalhador", what := "ter descanso semanal de 24 horas consecutivas preferencialmente aos domingos", amt := "24 horas", quote := "descanso semanal será de 24 (vinte" },
-        { kind := .right, who := "empregado", what := "gozar descanso semanal remunerado de 24 horas consecutivas", exc := ["conveniência pública ou necessidade imperiosa"], quote := "O descanso semanal será de 24" }] },
+        { kind := .right, who := "empregado", what := "gozar descanso semanal remunerado de 24 horas consecutivas", exc := ["conveniência pública ou necessidade imperiosa"], quote := "O descanso semanal será de 24" },
+        { kind := .duty, who := "empregador", what := "conceder descanso semanal de 24 horas consecutivas coincidindo com domingo", exc := ["motivo de conveniência pública", "necessidade imperiosa de serviço"], quote := "descanso semanal será de 24 (vinte" }] },
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 502, "385", "pu", some 0⟩, rules := [{ kind := .duty, who := "empregador", what := "observar legislação geral sobre feriados civis e religiosos", quote := "Observar-se-ão, igualmente, os preceitos da" },
         { kind := .duty, who := "empregador e empregado", what := "observar normas sobre proibição de trabalho em feriados", quote := "Observar-se-ão, igualmente, os preceitos da" },
         { kind := .duty, who := "empregador e empregado", what := "observar proibição de trabalho nos feriados civis e religiosos", quote := "Observar-se-ão, igualmente, os preceitos da" }] }] }
@@ -747,7 +787,8 @@ noncomputable def c_dl_5452_1943_504 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 504, "386", "", none⟩, rules := [{ kind := .duty, who := "empregador", what := "organizar escala de revezamento quinzenal aos domingos", cond := ["houver trabalho aos domingos"], quote := "será organizada uma escala de revezamento" },
         { kind := .duty, who := "empregador", what := "organizar escala de revezamento quinzenal no trabalho aos domingos", cond := ["havendo trabalho aos domingos"], quote := "será organizada uma escala de revezamento" },
-        { kind := .duty, who := "empregador", what := "organizar escala de revezamento quinzenal no trabalho dominical", cond := ["havendo trabalho aos domingos"], quote := "será organizada uma escala de revezamento" }] }] }
+        { kind := .duty, who := "empregador", what := "organizar escala de revezamento quinzenal no trabalho dominical", cond := ["havendo trabalho aos domingos"], quote := "será organizada uma escala de revezamento" },
+        { kind := .duty, who := "empregador", what := "organizar escala de revezamento quinzenal favorecendo repouso dominical", cond := ["havendo trabalho aos domingos"], quote := "será organizada uma escala de revezamento" }] }] }
 
 noncomputable def c_dl_5452_1943_505 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_5.cat, 451, "dl-5452-1943", some 505, "386", "", none⟩, lo := 0, hi := 0,

@@ -3,6 +3,7 @@ import BrLaw.S.dl_0
 import BrLaw.S.dl_1
 import BrLaw.S.dl_5
 import BrLaw.S.lei_2
+import BrLaw.S.lei_3
 import BrLaw.S.lei_4
 import BrLaw.S.lei_5
 
@@ -210,22 +211,22 @@ noncomputable def c_lei_5843_1972_7 : Coverage :=
 noncomputable def c_lei_5843_1972_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 8, "9", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 8, "9", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 8, "9", "", none⟩, rules := [{ kind := .permission, who := "Poder Executivo", what := "transformar funções de assessoramento em cargos em comissão", quote := "poderá o Poder Executivo transformar em" }] }] }
 
 noncomputable def c_lei_5843_1972_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 9, "10", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 9, "10", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 9, "10", "", none⟩, rules := [{ kind := .exemption, who := "funcionários agregados e aposentados abrangidos", what := "não incidência dos vencimentos fixados nesta lei", refs := [⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 0, "1", "", none⟩, ⟨BrLaw.S.lei_3.cat, 797, "lei-3780-1960", some 59, "60", "", none⟩], quote := "não se aplicam aos funcionários que" }] }] }
 
 noncomputable def c_lei_5843_1972_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 10, "11", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 10, "11", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 10, "11", "", none⟩, rules := [{ kind := .effect, who := "órgãos do Decreto-lei nº 200/1967", what := "sujeição ao disposto no art. 6º desta lei", refs := [⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 5, "6", "", none⟩], quote := "Aplica-se o disposto no art. 6º" }] }] }
 
 noncomputable def c_lei_5843_1972_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 11, "12", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 11, "12", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 11, "12", "", none⟩, rules := [{ kind := .right, who := "Procurador-Geral e Consultor-Geral da República", what := "gratificação de representação de doze por cento", amt := "12%", refs := [⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 0, "1", "", none⟩], quote := "farão jus a uma gratificação de" }] },
       { loc := ⟨BrLaw.S.lei_5.cat, 859, "lei-5843-1972", some 11, "12", "pu", some 0⟩, rules := [{ kind := .exemption, who := "ocupante da Procuradoria-Geral da República na data da lei", what := "gratificação de 12% não se aplica, assegurada diferença salarial", quote := "disposto neste artigo não se aplica ao" }] }] }
 
 noncomputable def c_lei_5843_1972_12 : Coverage :=

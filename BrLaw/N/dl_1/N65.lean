@@ -519,7 +519,7 @@ noncomputable def c_dl_1950_1982_9 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1894, "dl-1950-1982", some 9, "10", "", none⟩, lo := 0, hi := 11,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1894, "dl-1950-1982", some 9, "10", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1894, "dl-1950-1982", some 9, "10", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1894, "dl-1950-1982", some 9, "10", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1894, "dl-1950-1982", some 9, "10", "I/a", some 1⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "recolher imposto se alienar imóvel à controladora", quote := "pessoa, física ou Jurídica, que" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1894, "dl-1950-1982", some 9, "10", "I/b", some 2⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "recolher imposto se alienar imóvel à controlada", quote := "pessoa jurídica por ela controlada" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1894, "dl-1950-1982", some 9, "10", "I/c", some 3⟩, rules := [{ kind := .duty, who := "pessoa jurídica", what := "recolher imposto se alienar imóvel à interligada", quote := "pessoa jurídica interligada" }] },
@@ -622,7 +622,7 @@ noncomputable def c_dl_1955_1982_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1904, "dl-1955-1982", some 0, "1", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1904, "dl-1955-1982", some 0, "1", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1904, "dl-1955-1982", some 0, "1", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1904, "dl-1955-1982", some 0, "1", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1904, "dl-1955-1982", some 0, "1", "II", some 1⟩, rules := [{ kind := .other, who := "ordenamento", what := "estabelecer condição cumulativa de financiamento externo com participação", quote := "adquiridos com recursos externos, oriundos" }] }] }
 
 noncomputable def c_dl_1955_1982_1 : Coverage :=

@@ -747,7 +747,7 @@ noncomputable def c_dl_1002_1969_553 : Coverage :=
 noncomputable def c_dl_1002_1969_554 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 554, "554", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 554, "554", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 554, "554", "", none⟩, rules := [{ kind := .power, who := "Superior Tribunal Militar", what := "processar e julgar revisão criminal em processos findos", quote := "processada e julgada pelo Superior Tribunal" }] }] }
 
 noncomputable def c_dl_1002_1969_555 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 5, "dl-1002-1969", some 555, "555", "", none⟩, lo := 0, hi := 2,

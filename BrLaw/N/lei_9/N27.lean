@@ -138,7 +138,7 @@ noncomputable def c_lei_9504_1997_107 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "p2", some 17⟩, rules := [{ kind := .exemption, who := "Presidente e candidatos à reeleição", what := "usar transporte oficial e residências sem ato público", refs := [⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "I", some 0⟩, ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 110, "76", "", none⟩], quote := "A vedação do inciso I" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "p3", some 18⟩, rules := [{ kind := .other, who := "agentes públicos", what := "vedações de publicidade e pronunciamento restringem-se aos concorrentes", quote := "As vedações do inciso VI" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "p4", some 19⟩, rules := [{ kind := .penalty, who := "infratores", what := "sujeitam-se a suspensão de conduta e multa", amt := "5000 a 100000 UFIR", quote := "suspensão imediata da conduta vedada" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "p5", some 20⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "p5", some 20⟩, rules := [{ kind := .penalty, who := "candidato beneficiado", what := "sujeição à cassação do registro ou do diploma", quote := "ficará sujeito à cassação do" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "p6", some 21⟩, rules := [{ kind := .effect, who := "multas deste artigo", what := "duplicam-se a cada reincidência", quote := "As multas de que trata" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "p7", some 22⟩, rules := [{ kind := .effect, who := "condutas do caput", what := "caracterizam atos de improbidade administrativa", refs := [⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "", none⟩], quote := "caracterizam, ainda, atos de improbidade" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 107, "73", "p8", some 23⟩, rules := [{ kind := .effect, who := "sanções do § 4º", what := "aplicam-se a responsáveis partidos coligações e beneficiários", quote := "Aplicam-se as sanções do" }] },
@@ -158,7 +158,7 @@ noncomputable def c_lei_9504_1997_109 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 109, "75", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 109, "75", "", none⟩, rules := [{ kind := .prohibition, who := "Poder Público", what := "contratar shows artísticos em inaugurações públicas", when := "3 meses antes das eleições", quote := "na realização de inaugurações é" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 109, "75", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 109, "75", "pu", some 0⟩, rules := [{ kind := .penalty, who := "candidato beneficiado", what := "sujeitar-se à cassação do registro ou do diploma", cond := ["descumprido o caput"], quote := "ficará sujeito à cassação do registro" }] }] }
 
 noncomputable def c_lei_9504_1997_110 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 504, "lei-9504-1997", some 110, "76", "", none⟩, lo := 0, hi := 4,

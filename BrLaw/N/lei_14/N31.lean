@@ -399,8 +399,8 @@ noncomputable def c_lei_14652_2023_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 652, "lei-14652-2023", some 3, "4", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 652, "lei-14652-2023", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 652, "lei-14652-2023", some 3, "4", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_14.cat, 652, "lei-14652-2023", some 3, "4", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 652, "lei-14652-2023", some 3, "4", "I", some 0⟩, rules := [{ kind := .prohibition, who := "participante, segurado, cotista ou titular", what := "resgatar valor total dado em garantia", exc := ["quitação ou substituição por acordo mútuo"], quote := "resgatado pelo participante de plano" }] },
+      { loc := ⟨BrLaw.S.lei_14.cat, 652, "lei-14652-2023", some 3, "4", "II", some 1⟩, rules := [{ kind := .prohibition, who := "participante, segurado ou cotista do Fapi", what := "portar valor total dado em garantia", exc := ["anuência da instituição credora"], quote := "portado pelo participante de plano de previdência" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 652, "lei-14652-2023", some 3, "4", "pu", some 2⟩, rules := [{ kind := .prohibition, who := "beneficiários", what := "resgatar ou portar valor dado em garantia sem os requisitos legais", refs := [⟨BrLaw.S.lei_14.cat, 652, "lei-14652-2023", some 3, "4", "", none⟩], quote := "As vedações estabelecidas no caput" }] }] }
 
 noncomputable def c_lei_14652_2023_4 : Coverage :=
@@ -660,7 +660,7 @@ noncomputable def c_lei_14666_2023_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 3, "4", "", none⟩, lo := 0, hi := 4,
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 3, "4", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 3, "4", "I", some 0⟩, rules := [{ kind := .duty, who := "poder público", what := "apoiar jovem empreendedor rural mediante educação empreendedora", scope := "federal, estadual, distrital e municipal", quote := "educação empreendedora" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 3, "4", "II", some 1⟩, rules := [{ kind := .procedure, who := "poder público", what := "apoiar jovem empreendedor por meio da capacitação técnica", quote := "capacitação técnica" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 3, "4", "III", some 2⟩, rules := [{ kind := .procedure, who := "poder público", what := "apoiar jovem empreendedor por meio do acesso ao crédito", quote := "acesso ao crédito" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 3, "4", "IV", some 3⟩, rules := [{ kind := .procedure, who := "poder público", what := "apoiar jovem empreendedor por meio da difusão de tecnologias", quote := "difusão de tecnologias no meio rural" }] }] }
@@ -706,7 +706,7 @@ noncomputable def c_lei_14666_2023_7 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 7, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 7, "8", "I", some 0⟩, rules := [{ kind := .procedure, who := "poder público", what := "incentivar criação de polos tecnológicos e redes de jovens empreendedores", quote := "incentivo à criação de polos tecnológicos" }] },
-      { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 7, "8", "II", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 7, "8", "II", some 1⟩, rules := [{ kind := .purpose, who := "poder público", what := "investir em pesquisas de tecnologias apropriadas e difundir resultados", quote := "investimentos em pesquisas de tecnologias apropriadas" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 7, "8", "III", some 2⟩, rules := [{ kind := .procedure, who := "poder público", what := "conceder incentivos financeiros temporários para tecnologias no semiárido", quote := "incentivos financeiros temporários a projetos que" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 7, "8", "IV", some 3⟩, rules := [{ kind := .procedure, who := "poder público", what := "estimular inclusão digital e capacitação no uso de TIC", quote := "estímulo à inclusão digital entre os" }] },
       { loc := ⟨BrLaw.S.lei_14.cat, 666, "lei-14666-2023", some 7, "8", "V", some 4⟩, rules := [{ kind := .procedure, who := "poder público", what := "incentivar formação continuada de agentes de Ater na difusão tecnológica", quote := "incentivo à formação continuada de agentes" }] }] }

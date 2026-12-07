@@ -635,7 +635,7 @@ noncomputable def c_lei_2974_1956_24 : Coverage :=
 noncomputable def c_lei_2974_1956_25 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 999, "lei-2974-1956", some 25, "26", "", none⟩, lo := 0, hi := 3,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 999, "lei-2974-1956", some 25, "26", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 999, "lei-2974-1956", some 25, "26", "", none⟩, rules := [{ kind := .right, who := "devedor em processo fiscal", what := "obter redução de cinquenta por cento na multa", when := "requerer em 90 dias da vigência", amt := "50%", quote := "Gozarão de redução de 50% (cinqüenta" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 999, "lei-2974-1956", some 25, "26", "p1", some 0⟩, rules := [{ kind := .permission, who := "parte interessada", what := "pagar multa superior a Cr$ 100.000,00 parceladamente", cond := ["multa superior a Cr$ 100.000,00"], amt := "10 parcelas iguais", quote := "poderão ser pagas em dez parcelas" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 999, "lei-2974-1956", some 25, "26", "p2", some 1⟩, rules := [{ kind := .exemption, who := "contribuinte", what := "não ter direito aos favores deste artigo", cond := ["multa decorrente de sonegação dolosa ou falsificação"], quote := "Não terão direito aos favores dêste" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 999, "lei-2974-1956", some 25, "26", "p3", some 2⟩, rules := [{ kind := .exemption, who := "pessoa física ou jurídica", what := "excluir-se dos benefícios deste artigo", cond := ["multada em virtude de investigação parlamentar"], quote := "Excluem-se dos benefícios dêste artigo" }] }] }

@@ -531,7 +531,7 @@ noncomputable def c_lei_10406_2002_1071 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1071, "1062", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1071, "1062", "", none⟩, rules := [{ kind := .procedure, who := "administrador designado em ato separado", what := "investir-se mediante termo de posse", quote := "investir-se-á no cargo mediante termo" }] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1071, "1062", "p1", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1071, "1062", "p1", some 0⟩, rules := [{ kind := .effect, who := "designação de administrador em ato separado", what := "tornar-se sem efeito", cond := ["termo não assinado em 30 dias"], quote := "não for assinado nos trinta dias" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 406, "lei-10406-2002", some 1071, "1062", "p2", some 1⟩, rules := [{ kind := .duty, who := "administrador", what := "requerer averbação da nomeação no registro", when := "dez dias seguintes ao da investidura", quote := "deve o administrador requerer seja averbada" }] }] }
 
 noncomputable def c_lei_10406_2002_1072 : Coverage :=

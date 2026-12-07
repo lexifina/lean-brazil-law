@@ -694,7 +694,7 @@ noncomputable def c_lei_10101_2000_1 : Coverage :=
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "p1/II", some 4⟩, rules := [{ kind := .permission, who := "partes", what := "pactuar programas de metas, resultados e prazos", quote := "programas de metas, resultados e prazos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "p2", some 5⟩, rules := [{ kind := .duty, who := "partes", what := "arquivar acordo celebrado na entidade sindical dos trabalhadores", quote := "arquivado na entidade sindical dos trabalhadores" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "p3", some 6⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "p3/I", some 7⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "p3/I", some 7⟩, rules := [{ kind := .definition, who := "empresa", what := "não abrange a pessoa física", quote := "a pessoa física" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "p3/II", some 8⟩, rules := [{ kind := .definition, who := "empresa", what := "não abrange entidade sem fins lucrativos que preencha requisitos", quote := "a entidade sem fins lucrativos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "p3/II/a", some 9⟩, rules := [{ kind := .definition, who := "entidade sem fins lucrativos", what := "não distribuir resultados a dirigentes, administradores ou vinculadas", quote := "não distribua resultados, a qualquer título" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 1, "2", "p3/II/b", some 10⟩, rules := [{ kind := .definition, who := "entidade sem fins lucrativos", what := "aplicar integralmente recursos na atividade institucional no País", quote := "aplique integralmente os seus recursos" }] },
@@ -754,17 +754,20 @@ noncomputable def c_lei_10101_2000_7 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 7, "6", "", none⟩, rules := [{ kind := .permission, who := "comércio em geral", what := "realizar trabalho aos domingos observada a legislação municipal", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "Fica autorizado o trabalho aos domingos" },
         { kind := .permission, who := "comércio em geral", what := "trabalhar aos domingos observada a legislação municipal", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "Fica autorizado o trabalho aos domingos" },
-        { kind := .permission, who := "comércio em geral", what := "trabalhar aos domingos observada a legislação municipal", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "Fica autorizado o trabalho aos domingos" }] },
+        { kind := .permission, who := "comércio em geral", what := "trabalhar aos domingos observada a legislação municipal", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "Fica autorizado o trabalho aos domingos" },
+        { kind := .permission, who := "comércio em geral", what := "trabalhar aos domingos", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "Fica autorizado o trabalho aos domingos" }] },
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 7, "6", "pu", some 0⟩, rules := [{ kind := .duty, who := "empregador do comércio", what := "coincidir RSR com domingo ao menos uma vez a cada 3 semanas", quote := "O repouso semanal remunerado deverá coincidir" },
         { kind := .duty, who := "empregador do comércio", what := "fazer coincidir repouso semanal com domingo", amt := "uma vez em três semanas", quote := "O repouso semanal remunerado deverá coincidir" },
-        { kind := .duty, who := "empregador", what := "coincidir repouso semanal remunerado com domingo periodicamente", when := "no máximo a cada 3 semanas", quote := "O repouso semanal remunerado deverá coincidir" }] }] }
+        { kind := .duty, who := "empregador", what := "coincidir repouso semanal remunerado com domingo periodicamente", when := "no máximo a cada 3 semanas", quote := "O repouso semanal remunerado deverá coincidir" },
+        { kind := .duty, who := "empregador", what := "fazer coincidir repouso semanal remunerado com domingo", when := "período máximo de três semanas", quote := "repouso semanal remunerado deverá coincidir" }] }] }
 
 noncomputable def c_lei_10101_2000_8 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 8, "6-A", "", none⟩, lo := 0, hi := 0,
     items := [
       { loc := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 8, "6-A", "", none⟩, rules := [{ kind := .permission, who := "comércio em geral", what := "trabalhar em feriados se autorizado em convenção e por lei local", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "É permitido o trabalho em feriados" },
         { kind := .permission, who := "comércio em geral", what := "trabalhar em feriados se autorizado em convenção", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "É permitido o trabalho em feriados" },
-        { kind := .permission, who := "comércio em geral", what := "trabalhar em feriados se autorizado em convenção coletiva", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "É permitido o trabalho em feriados" }] }] }
+        { kind := .permission, who := "comércio em geral", what := "trabalhar em feriados se autorizado em convenção coletiva", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "É permitido o trabalho em feriados" },
+        { kind := .permission, who := "comércio em geral", what := "trabalhar em feriados", cond := ["autorizado em convenção coletiva", "observada legislação municipal"], refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 30, "30", "I", some 0⟩], quote := "É permitido o trabalho em feriados" }] }] }
 
 noncomputable def c_lei_10101_2000_9 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_10.cat, 101, "lei-10101-2000", some 9, "6", "", none⟩, lo := 0, hi := 1,

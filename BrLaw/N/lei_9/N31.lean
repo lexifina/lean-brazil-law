@@ -66,7 +66,7 @@ noncomputable def c_lei_9607_1998_1 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 607, "lei-9607-1998", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_9.cat, 607, "lei-9607-1998", some 1, "2", "", none⟩, rules := [{ kind := .establishment, who := "Supremo Tribunal Federal", what := "criar, transformar e extinguir Funções Comissionadas no STF", quote := "Ficam criadas, transformadas e extintas," }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 607, "lei-9607-1998", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 607, "lei-9607-1998", some 1, "2", "pu", some 0⟩, rules := [{ kind := .duty, who := "Supremo Tribunal Federal", what := "destinar FC-01 a FC-06 a servidores", amt := "no mínimo 2/3 para cargo efetivo", quote := "FC-01 a FC-06 são privativas de servidores" }] }] }
 
 noncomputable def c_lei_9607_1998_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 607, "lei-9607-1998", some 2, "3", "", none⟩, lo := 0, hi := 0,
@@ -570,7 +570,7 @@ noncomputable def c_lei_9610_1998_45 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 45, "46", "IV", some 7⟩, rules := [{ kind := .exemption, who := "aluno", what := "apanhar lições ministradas em estabelecimentos de ensino", exc := ["publicação sem autorização expressa"], quote := "o apanhado de lições em estabelecimentos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 45, "46", "V", some 8⟩, rules := [{ kind := .exemption, who := "estabelecimento comercial", what := "demonstrar obras à clientela se comercializar equipamentos adequados", quote := "exclusivamente para demonstração à clientela, desde" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 45, "46", "VI", some 9⟩, rules := [{ kind := .exemption, who := "família ou estabelecimento de ensino", what := "representar ou executar sem intuito lucrativo", quote := "representação teatral e a execução musical" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 45, "46", "VII", some 10⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 45, "46", "VII", some 10⟩, rules := [{ kind := .exemption, who := "qualquer pessoa", what := "utilizar obras para produzir prova judiciária ou administrativa", quote := "para produzir prova judiciária ou administrativa" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 610, "lei-9610-1998", some 45, "46", "VIII", some 11⟩, rules := [{ kind := .exemption, who := "terceiro", what := "reproduzir pequenos trechos sem prejudicar a obra original", quote := "reprodução, em quaisquer obras, de pequenos" }] }] }
 
 noncomputable def c_lei_9610_1998_46 : Coverage :=

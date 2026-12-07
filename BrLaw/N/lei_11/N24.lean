@@ -354,7 +354,7 @@ noncomputable def c_lei_11442_2007_10 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 10, "8", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 10, "8", "", none⟩, rules := [{ kind := .effect, who := "transportador", what := "responsabilidade por atos de empregados, agentes e subcontratados", quote := "responsável pelas ações ou omissões de" }] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 10, "8", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 10, "8", "pu", some 0⟩, rules := [{ kind := .right, who := "transportador", what := "ação regressiva contra terceiros contratados para ressarcimento", quote := "tem direito a ação regressiva contra" }] }] }
 
 noncomputable def c_lei_11442_2007_11 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 11, "9", "", none⟩, lo := 0, hi := 1,
@@ -403,9 +403,9 @@ noncomputable def c_lei_11442_2007_15 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "II", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "III", some 2⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "I", some 0⟩, rules := [{ kind := .duty, who := "transportadores", what := "contratar seguro RCTR-C para cobertura de perdas", quote := "Responsabilidade Civil do Transportador Rodoviário de Carga" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "II", some 1⟩, rules := [{ kind := .duty, who := "transportadores", what := "contratar seguro RC-DC para cobertura de desaparecimento de carga", quote := "Responsabilidade Civil do Transportador Rodoviário por Desaparecimento" }] },
+      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "III", some 2⟩, rules := [{ kind := .duty, who := "transportadores", what := "contratar seguro RC-V para cobertura de terceiros", quote := "Responsabilidade Civil de Veículo (RC-V)" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "p1", some 3⟩, rules := [{ kind := .duty, who := "transportador", what := "vincular seguros I e II a Plano de Gerenciamento", refs := [⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "II", some 1⟩], quote := "deverão estar vinculados a Plano" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "p2", some 4⟩, rules := [{ kind := .permission, who := "transportador", what := "contratar outras coberturas facultativas não contempladas nos seguros", refs := [⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "II", some 1⟩, ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "III", some 2⟩], quote := "não excluem nem impossibilitam a contratação" }] },
       { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "p3", some 5⟩, rules := [{ kind := .permission, who := "transportador", what := "contratar RC-V em apólice globalizada para frota", amt := "mínimo 35.000 DES danos corporais, mínimo 20.000 DES danos materiais", refs := [⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 15, "13", "III", some 2⟩], quote := "poderá ser feito em apólice globalizada" }] },
@@ -450,7 +450,7 @@ noncomputable def c_lei_11442_2007_21 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 21, "17", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 21, "17", "I", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 21, "17", "II", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 21, "17", "II", some 1⟩, rules := [{ kind := .duty, who := "expedidor", what := "indenizar transportador por perdas nos casos do art. 12", cond := ["configurado art. 12, I, II e IV"], refs := [⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 14, "12", "I", some 0⟩, ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 14, "12", "II", some 1⟩, ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 14, "12", "IV", some 3⟩], quote := "quando configurado o disposto nos incisos" }] }] }
 
 noncomputable def c_lei_11442_2007_22 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_11.cat, 442, "lei-11442-2007", some 22, "18", "", none⟩, lo := 0, hi := 0,

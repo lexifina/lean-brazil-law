@@ -87,8 +87,8 @@ noncomputable def c_lei_4375_1964_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 48, "46", "", none⟩, lo := 0, hi := 3,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 48, "46", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 48, "46", "a", some 0⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 48, "46", "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 48, "46", "a", some 0⟩, rules := [{ kind := .penalty, who := "quem não se apresentar nos prazos", what := "pagar multa mínima", refs := [⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 12, "13", "", none⟩], quote := "não se apresentar nos prazos previstos" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 48, "46", "b", some 1⟩, rules := [{ kind := .penalty, who := "quem for considerado refratário", what := "pagar multa mínima", quote := "fôr considerado refratário" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 48, "46", "c", some 2⟩, rules := [{ kind := .penalty, who := "reservista que descumprir obrigações das alíneas c e d", what := "multa mínima", refs := [⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 67, "65", "c", some 2⟩, ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 67, "65", "d", some 3⟩], quote := "deixar de cumprir a obrigação constante" }] }] }
 
 noncomputable def c_lei_4375_1964_49 : Coverage :=
@@ -105,7 +105,8 @@ noncomputable def c_lei_4375_1964_50 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 50, "48", "", none⟩, rules := [{ kind := .penalty, who := "refratário", what := "pagar multa de cinco vezes a multa mínima", cond := ["não se apresentar à seleção pela segunda vez"], amt := "5 vezes a multa mínima", quote := "Incorrerá na multa correspondente a cinco" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 50, "48", "a", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 50, "48", "b", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "pagar multa correspondente a dez vezes a multa mínima", amt := "10 vezes a multa mínima", quote := "Incorrerá na multa correspordente a dez" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 50, "48", "b", some 1⟩, rules := [{ kind := .penalty, who := "infrator", what := "pagar multa correspondente a dez vezes a multa mínima", amt := "10 vezes a multa mínima", quote := "Incorrerá na multa correspordente a dez" },
+        { kind := .penalty, who := "refratário", what := "pagar cinco vezes a multa mínima", when := "em cada uma das demais vezes", amt := "5 * multa mínima", quote := "em cada uma das demais vêzes" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 50, "48", "a", some 2⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 50, "48", "b", some 3⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 50, "48", "c", some 4⟩, rules := [], read := false },
@@ -115,7 +116,7 @@ noncomputable def c_lei_4375_1964_51 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 51, "50", "", none⟩, lo := 0, hi := 2,
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 51, "50", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 51, "50", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 51, "50", "a", some 0⟩, rules := [{ kind := .penalty, who := "chefe de repartição pública ou investido", what := "pagar vinte e cinco vezes a multa mínima", cond := ["retiver documento ou recusar recebimento injustificadamente"], amt := "25 * multa mínima", quote := "retiver, sem motivo justificado, documento" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 383, "lei-4375-1964", some 51, "50", "b", some 1⟩, rules := [{ kind := .penalty, who := "responsável pela inobservância", what := "pagar multa de vinte e cinco vezes a mínima", cond := ["inobservar prescrições do art. 74"], amt := "25 vezes a multa mínima", quote := "os responsáveis pela inobservância de qualquer" }] }] }
 
 noncomputable def c_lei_4375_1964_52 : Coverage :=
@@ -513,9 +514,9 @@ noncomputable def c_lei_4380_1964_15 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/IV", some 4⟩, rules := [{ kind := .duty, who := "credor do SFH", what := "discriminar taxas custas e despesas da prestação", quote := "taxas, custas e demais despesas cobradas" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/V", some 5⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/V/a", some 6⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/V/b", some 7⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/V/c", some 8⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/V/d", some 9⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/V/b", some 7⟩, rules := [{ kind := .duty, who := "credor", what := "apresentar somatório de valores pagos de amortização", when := "na contratação ou quando solicitado", quote := "amortização" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/V/c", some 8⟩, rules := [{ kind := .duty, who := "credor", what := "apresentar somatório pago de prêmio de seguro", when := "na contratação ou quando solicitado", quote := "prêmio de seguro por tipo de" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/V/d", some 9⟩, rules := [{ kind := .duty, who := "credor", what := "apresentar somatório de taxas custas e despesas", when := "na contratação ou quando solicitado", quote := "taxas, custas e demais despesas, discriminando" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/VI", some 10⟩, rules := [{ kind := .duty, who := "credor do SFH", what := "projetar valor mensal das prestações remanescentes", quote := "valor mensal projetado das prestações ainda" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p1/VII", some 11⟩, rules := [{ kind := .duty, who := "credor do SFH", what := "indicar multas e penalidades por atraso", quote := "valor devido em multas e demais" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 15, "15-A", "p2", some 12⟩, rules := [{ kind := .duty, who := "credor do SFH", what := "desconsiderar atualização monetária futura no cômputo projetado", quote := "deve desconsiderar os efeitos de eventual" }] }] }
@@ -847,7 +848,7 @@ noncomputable def c_lei_4380_1964_62 : Coverage :=
 noncomputable def c_lei_4380_1964_63 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 63, "62", "", none⟩, lo := 0, hi := 2,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 63, "62", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 63, "62", "", none⟩, rules := [{ kind := .duty, who := "Oficiais do Registro de Imóveis", what := "inscrever contratos celebrados com declaração expressa de valores estimativos", quote := "inscreverão obrigatòriamente, os contratos" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 63, "62", "p1", some 0⟩, rules := [{ kind := .duty, who := "Oficiais do Registro de Imóveis", what := "averbar correções de valores mediante simples requerimento das partes", quote := "Oficiais do Registro de Imóveis averbarão" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 388, "lei-4380-1964", some 63, "62", "p2", some 1⟩, rules := [{ kind := .power, who := "entidade financiadora", what := "rescindir contrato com notificação de 90 dias se recusada averbação", quote := "rescindir o contrato, com notificação prévia" }] }] }
 

@@ -118,7 +118,7 @@ noncomputable def c_lei_12227_2010_3 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 227, "lei-12227-2010", some 3, "4", "", none⟩, lo := 0, hi := 10,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 227, "lei-12227-2010", some 3, "4", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 227, "lei-12227-2010", some 3, "4", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 227, "lei-12227-2010", some 3, "4", "I", some 0⟩, rules := [{ kind := .procedure, who := "Raseam", what := "basear-se em informações do IBGE por meio do Censo, PNAD e PME", quote := "Fundação Instituto Brasileiro de Geografia e Estatística" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 227, "lei-12227-2010", some 3, "4", "II", some 1⟩, rules := [{ kind := .effect, who := "dados do Raseam", what := "basear-se em informações e levantamentos do IPEA", quote := "do Instituto de Pesquisa Econômica" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 227, "lei-12227-2010", some 3, "4", "III", some 2⟩, rules := [{ kind := .effect, who := "dados do Raseam", what := "basear-se em informações da Presidência da República", quote := "da Presidência da República" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 227, "lei-12227-2010", some 3, "4", "IV", some 3⟩, rules := [{ kind := .effect, who := "dados do Raseam", what := "basear-se em dados do Ministério do Trabalho e Emprego", quote := "do Ministério do Trabalho e Emprego" }] },
@@ -456,7 +456,7 @@ noncomputable def c_lei_12235_2010_1 : Coverage :=
 noncomputable def c_lei_12235_2010_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 235, "lei-12235-2010", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 235, "lei-12235-2010", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 235, "lei-12235-2010", some 2, "3", "", none⟩, rules := [{ kind := .commencement, who := "lei", what := "entra em vigor na data de sua publicação", quote := "entra em vigor na data de sua" }] }] }
 
 noncomputable def c_lei_12236_2010_0 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 236, "lei-12236-2010", some 0, "1", "", none⟩, lo := 0, hi := 0,
@@ -691,8 +691,8 @@ noncomputable def c_lei_12249_2010_13 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 13, "14", "", none⟩, rules := [{ kind := .effect, who := "pessoa jurídica beneficiária do RECOMPE", what := "converte suspensão em alíquota zero após incorporação", refs := [⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 6, "7", "", none⟩, ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 8, "9", "", none⟩], quote := "converte-se em alíquota zero." }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 13, "14", "pu", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 13, "14", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 13, "14", "pu/II", some 2⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 13, "14", "pu/I", some 1⟩, rules := [{ kind := .duty, who := "beneficiária do Recompe", what := "recolher tributos não pagos com juros e multa como contribuinte", cond := ["não efetuada incorporação ou utilização do caput"], quote := "contribuinte, em relação ao IPI vinculado" }] },
+      { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 13, "14", "pu/II", some 2⟩, rules := [{ kind := .duty, who := "beneficiária do Recompe", what := "recolher tributos não pagos com juros e multa como responsável", cond := ["não efetuada incorporação ou utilização do caput"], quote := "responsável, em relação ao IPI" }] }] }
 
 noncomputable def c_lei_12249_2010_14 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 14, "15", "", none⟩, lo := 0, hi := 0,
@@ -822,7 +822,7 @@ noncomputable def c_lei_12249_2010_30 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "", none⟩, lo := 0, hi := 14,
     items := [
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "I", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "I", some 0⟩, rules := [{ kind := .effect, who := "PIS/Pasep e Cofins", what := "suspende exigência sobre receita da pessoa jurídica vendedora", cond := ["aquisição por beneficiária do Retaero"], quote := "a exigência da Contribuição para o" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "II", some 1⟩, rules := [{ kind := .effect, who := "beneficiária do Retaero", what := "suspende PIS-Importação e Cofins-Importação nas importações", quote := "quando a importação for efetuada por" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "III", some 2⟩, rules := [{ kind := .effect, who := "estabelecimento adquirente", what := "suspende IPI na saída para beneficiária do Retaero", quote := "o IPI incidente na saída do" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "IV", some 3⟩, rules := [{ kind := .effect, who := "estabelecimento importador", what := "suspende IPI na importação por beneficiária do Retaero", quote := "Imposto sobre Produtos Industrializados - IPI" }] },
@@ -834,7 +834,7 @@ noncomputable def c_lei_12249_2010_30 : Coverage :=
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "p2/II", some 9⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "p3", some 10⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "p3/I", some 11⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "p3/II", some 12⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "p3/II", some 12⟩, rules := [{ kind := .duty, who := "pessoa jurídica descumpridora", what := "recolher tributos com juros e multa como responsável", cond := ["não utilizar bens ou descumprir compromisso"], quote := "de responsável, em relação à Contribuição" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 249, "lei-12249-2010", some 30, "31", "p4", some 13⟩, rules := [{ kind := .definition, who := "adquirente por conta e ordem", what := "equipara-se a importador para efeitos deste artigo", quote := "equipara-se ao importador a pessoa jurídica" }] }] }
 
 noncomputable def c_lei_12249_2010_31 : Coverage :=

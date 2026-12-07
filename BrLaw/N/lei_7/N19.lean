@@ -246,10 +246,10 @@ noncomputable def c_lei_7377_1985_1 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "I/a", some 1⟩, rules := [{ kind := .definition, who := "Secretário-Executivo", what := "diplomado em Curso Superior de Secretariado no Brasil ou no exterior revalidado", quote := "o profissional diplomado no Brasil" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "I/b", some 2⟩, rules := [{ kind := .definition, who := "Secretário-Executivo", what := "diplomado superior com comprovação de 36 meses na vigência", refs := [⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 3, "4", "", none⟩], quote := "portador de qualquer diploma de nível" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "II", some 3⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "II/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "II/a", some 4⟩, rules := [{ kind := .definition, who := "Técnico em Secretariado", what := "portador de certificado de Curso de Secretariado de 2º grau", quote := "o profissional portador de certificado" }] },
       { loc := ⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 1, "2", "II/b", some 5⟩, rules := [{ kind := .definition, who := "Técnico em Secretariado", what := "portador de certificado de segundo grau com 36 meses comprovados", refs := [⟨BrLaw.S.lei_7.cat, 377, "lei-7377-1985", some 4, "5", "", none⟩], quote := "portador de certificado de conclusão do" }] }] }
 
 noncomputable def c_lei_7377_1985_2 : Coverage :=

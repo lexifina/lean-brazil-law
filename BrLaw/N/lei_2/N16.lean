@@ -345,7 +345,7 @@ noncomputable def c_lei_2695_1955_3 : Coverage :=
 noncomputable def c_lei_2695_1955_4 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 711, "lei-2695-1955", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_2.cat, 711, "lei-2695-1955", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_2.cat, 711, "lei-2695-1955", some 4, "5", "", none⟩, rules := [{ kind := .appropriation, who := "Poder Executivo", what := "abrir créditos especiais à Justiça do Trabalho", amt := "até Cr$ 618.960,00", quote := "É o Poder Executivo autorizado a abrir" }] }] }
 
 noncomputable def c_lei_2695_1955_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 711, "lei-2695-1955", some 5, "6", "", none⟩, lo := 0, hi := 0,

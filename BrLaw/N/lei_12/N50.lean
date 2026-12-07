@@ -380,7 +380,7 @@ noncomputable def c_lei_12986_2014_4 : Coverage :=
 noncomputable def c_lei_12986_2014_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 5, "6", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 5, "6", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 5, "6", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 5, "6", "I", some 0⟩, rules := [{ kind := .penalty, who := "CNDH", what := "aplicar advertência", quote := "advertência" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 5, "6", "II", some 1⟩, rules := [{ kind := .penalty, who := "CNDH", what := "aplicar censura pública", quote := "censura pública" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 5, "6", "III", some 2⟩, rules := [{ kind := .penalty, who := "CNDH", what := "recomendar afastamento de cargo função ou emprego público", quote := "recomendação de afastamento de cargo, função" }] },
@@ -400,7 +400,7 @@ noncomputable def c_lei_12986_2014_6 : Coverage :=
 noncomputable def c_lei_12986_2014_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 7, "8", "", none⟩, lo := 0, hi := 7,
     items := [
-      { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 7, "8", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 7, "8", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 7, "8", "I", some 0⟩, rules := [{ kind := .procedure, who := "Plenário do CNDH", what := "reunir ordinariamente por convocação do Presidente", quote := "ordinariamente, por convocação do Presidente, na" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 7, "8", "II", some 1⟩, rules := [{ kind := .procedure, who := "Plenário do CNDH", what := "reunir extraordinariamente por iniciativa do Presidente ou 1/3 titulares", amt := "1/3", quote := "extraordinariamente, por iniciativa do Presidente ou" }] },
       { loc := ⟨BrLaw.S.lei_12.cat, 986, "lei-12986-2014", some 7, "8", "p1", some 2⟩, rules := [{ kind := .power, who := "Vice-Presidente do CNDH", what := "convocar reuniões ordinárias do Plenário se houver omissão", quote := "Vice-Presidente poderá convocar reuniões ordinárias" }] },

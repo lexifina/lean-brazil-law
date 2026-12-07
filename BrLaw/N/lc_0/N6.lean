@@ -83,7 +83,7 @@ noncomputable def c_lc_73_1993_47 : Coverage :=
 noncomputable def c_lc_73_1993_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 72, "lc-73-1993", some 48, "49", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 72, "lc-73-1993", some 48, "49", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 72, "lc-73-1993", some 48, "49", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 72, "lc-73-1993", some 48, "49", "I", some 0⟩, rules := [{ kind := .power, who := "Presidente da República", what := "nomear titulares de cargos mediante indicação do Advogado-Geral", quote := "mediante indicação do Advogado-Geral da União" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 72, "lc-73-1993", some 48, "49", "II", some 1⟩, rules := [{ kind := .power, who := "Presidente da República", what := "nomear Consultor Jurídico mediante indicação de autoridade competente", quote := "mediante indicação do Ministro de Estado" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 72, "lc-73-1993", some 48, "49", "III", some 2⟩, rules := [{ kind := .power, who := "Presidente da República", what := "nomear Procurador-Geral da Fazenda Nacional sob indicação fazendária", quote := "mediante indicação do Ministro de Estado da" }] },
@@ -222,7 +222,7 @@ noncomputable def c_lc_75_1993_4 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 4, "5", "III/c", some 18⟩, rules := [{ kind := .duty, who := "Ministério Público da União", what := "Defender o patrimônio cultural brasileiro", quote := "o patrimônio cultural brasileiro;" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 4, "5", "III/d", some 19⟩, rules := [{ kind := .duty, who := "Ministério Público da União", what := "Defender o meio ambiente", quote := "o meio ambiente;" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 4, "5", "III/e", some 20⟩, rules := [{ kind := .duty, who := "Ministério Público da União", what := "Defender direitos coletivos de comunidades vulneráveis e família", quote := "os direitos e interesses coletivos, especialmente" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 4, "5", "IV", some 21⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 4, "5", "IV", some 21⟩, rules := [{ kind := .power, who := "Ministério Público da União", what := "zelar por cumprimento de normas de comunicação social", quote := "zelar pelo efetivo respeito dos Poderes" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 4, "5", "V", some 22⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 4, "5", "V/a", some 23⟩, rules := [{ kind := .duty, who := "Ministério Público da União", what := "Zelar pelo respeito a saúde e educação", quote := "aos direitos assegurados na Constituição Federal" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 4, "5", "V/b", some 24⟩, rules := [{ kind := .duty, who := "Ministério Público da União", what := "Zelar pelo respeito aos princípios administrativos pelos Poderes", quote := "aos princípios da legalidade, da impessoalidade," }] },
@@ -468,7 +468,7 @@ noncomputable def c_lc_75_1993_28 : Coverage :=
 noncomputable def c_lc_75_1993_29 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 29, "30", "", none⟩, lo := 0, hi := 5,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 29, "30", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 29, "30", "", none⟩, rules := [{ kind := .duty, who := "Conselho de Assessoramento Superior do MPU", what := "opinar sobre matérias de interesse geral da Instituição", quote := "deverá opinar sobre as matérias de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 29, "30", "I", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 29, "30", "I/a", some 1⟩, rules := [{ kind := .duty, who := "Conselho de Assessoramento Superior do MPU", what := "opinar sobre projetos que alterem Lei Orgânica", quote := "os que visem a alterar normas" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 29, "30", "I/b", some 2⟩, rules := [{ kind := .duty, who := "Conselho de Assessoramento Superior do MPU", what := "opinar sobre proposta de orçamento do MPU", quote := "a proposta de orçamento do Ministério" }] },
@@ -605,21 +605,21 @@ noncomputable def c_lc_75_1993_47 : Coverage :=
 noncomputable def c_lc_75_1993_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "", none⟩, lo := 0, hi := 32,
     items := [
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "", none⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "I", some 0⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "representar o Ministério Público Federal", quote := "representar o Ministério Público Federal" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "II", some 1⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "integrar e presidir Colégio, Conselho e Comissão", quote := "integrar, como membro nato, e presidir" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "III", some 2⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "designar Procurador Federal dos Direitos e chefes", quote := "designar o Procurador Federal dos Direitos" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "IV", some 3⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "designar membros e Coordenadores de Câmaras", quote := "designar um dos membros e o" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "V", some 4⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "nomear Corregedor-Geral do Ministério Público Federal", quote := "nomear o Corregedor-Geral do Ministério" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "VI", some 5⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "designar ofícios dos membros do MPF", quote := "designar, observados os critérios da lei" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "VII", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "VII", some 6⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "VII/a", some 7⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "designar Chefe de Procuradoria Regional da República", quote := "o Chefe da Procuradoria Regional da" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "VII/b", some 8⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "designar Chefe de Procuradoria nos Estados e DF", quote := "o Chefe da Procuradoria da República" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "VIII", some 9⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "decidir recursos em conflitos de atribuições internas", quote := "decidir, em grau de recurso, os" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "IX", some 10⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "determinar abertura de correição, sindicância ou inquérito", quote := "determinar a abertura de correção, sindicância" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "X", some 11⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "determinar instauração de processo contra servidores auxiliares", quote := "determinar instauração de inquérito ou processo" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "XI", some 12⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "decidir processo disciplinar aplicando sanções cabíveis", quote := "decidir processo disciplinar contra membro da" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "XII", some 13⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "XII", some 13⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "XII/a", some 14⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "decidir sobre remoção a pedido ou permuta", quote := "remoção a pedido ou por permuta" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "XII/b", some 15⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "decidir alteração parcial de lista bienal designações", quote := "alteração parcial da lista bienal de" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 48, "49", "XIII", some 16⟩, rules := [{ kind := .power, who := "Procurador-Geral da República", what := "autorizar afastamento de membros do MPF", quote := "autorizar o afastamento de membros do" }] },
@@ -695,7 +695,7 @@ noncomputable def c_lc_75_1993_56 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 56, "57", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 56, "57", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 56, "57", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 56, "57", "I/a", some 1⟩, rules := [{ kind := .power, who := "Conselho Superior do Ministério Público Federal", what := "elaborar e aprovar regimentos internos do Conselho, Colégio e Câmaras", quote := "o seu regimento interno, o do Colégio" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 56, "57", "I/b", some 2⟩, rules := [{ kind := .power, who := "Conselho Superior do Ministério Público Federal", what := "elaborar e aprovar normas para concurso de ingresso", quote := "as normas e as instruções para o concurso" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 56, "57", "I/c", some 3⟩, rules := [{ kind := .power, who := "Conselho Superior do Ministério Público Federal", what := "elaborar e aprovar normas sobre designações de ofícios", quote := "as normas sobre as designações para os diferentes" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 74, "lc-75-1993", some 56, "57", "I/d", some 4⟩, rules := [{ kind := .power, who := "Conselho Superior do Ministério Público Federal", what := "elaborar e aprovar critérios para distribuição de feitos", quote := "os critérios para distribuição de inquéritos" }] },

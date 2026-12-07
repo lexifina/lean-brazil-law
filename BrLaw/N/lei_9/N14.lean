@@ -28,8 +28,8 @@ noncomputable def c_lei_9394_1996_47 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "p1/III", some 9⟩, rules := [{ kind := .duty, who := "instituições de ensino", what := "observar exigências do respectivo projeto pedagógico", quote := "as exigências de cada instituição de" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "p2", some 10⟩, rules := [{ kind := .permission, who := "instituições de ensino", what := "oferecer formas técnicas em articulação com aprendizagem profissional", refs := [⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "I", some 0⟩, ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "II", some 1⟩], quote := "poderão também ser oferecidas em articulação" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "p3", some 11⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "p3/I", some 12⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "p3/II", some 13⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "p3/I", some 12⟩, rules := [{ kind := .permission, who := "instituição de ensino", what := "aproveitar atividades pedagógicas no cumprimento de contrato de aprendizagem", cond := ["oferecida em articulação com aprendizagem profissional"], quote := "das atividades pedagógicas de educação profissional" }] },
+      { loc := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 47, "36-B", "p3/II", some 13⟩, rules := [{ kind := .permission, who := "instituição de ensino", what := "aproveitar horas de aprendizagem para integralização de carga horária", cond := ["oferecida em articulação com aprendizagem profissional"], quote := "das horas de trabalho em aprendizagem" }] }] }
 
 noncomputable def c_lei_9394_1996_48 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 394, "lei-9394-1996", some 48, "36-C", "", none⟩, lo := 0, hi := 5,
@@ -860,7 +860,7 @@ noncomputable def c_lei_9427_1996_4 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p1/V", some 5⟩, rules := [{ kind := .duty, who := "Aneel", what := "considerar capacidade máxima compensatória da distribuidora", quote := "a capacidade máxima de compensação dos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p2", some 6⟩, rules := [{ kind := .procedure, who := "Aneel", what := "destinar repetição nos processos tarifários anuais", refs := [⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "", none⟩], quote := "A destinação de que trata o" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p3", some 7⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p3/I", some 8⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p3/I", some 8⟩, rules := [{ kind := .effect, who := "Aneel e distribuidora", what := "anuência da distribuidora quanto ao valor antecipado", quote := "haja anuência da distribuidora de energia" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p3/II", some 9⟩, rules := [{ kind := .duty, who := "Aneel", what := "restituir remuneração do valor antecipado à distribuidora", exc := ["forma de destinação do inciso II do § 1º"], quote := "seja a distribuidora de energia elétrica" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p4", some 10⟩, rules := [{ kind := .power, who := "Aneel", what := "definir remuneração da antecipação", refs := [⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p3", some 7⟩], quote := "A remuneração da antecipação de que" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p5", some 11⟩, rules := [{ kind := .effect, who := "distribuidora de energia elétrica", what := "aplicar antecipação a crédito não requerido se anuir", refs := [⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 4, "3-B", "p3", some 7⟩], quote := "O disposto no § 3º deste" }] },
@@ -905,7 +905,7 @@ noncomputable def c_lei_9427_1996_12 : Coverage :=
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 12, "11", "V", some 4⟩, rules := [{ kind := .definition, who := "receitas da ANEEL", what := "recursos de convênios, acordos ou contratos celebrados", quote := "recursos provenientes de convênios, acordos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 12, "11", "VI", some 5⟩, rules := [{ kind := .definition, who := "receitas da ANEEL", what := "doações, legados, subvenções e outros recursos destinados", quote := "doações, legados, subvenções e outros recursos" }] },
       { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 12, "11", "VII", some 6⟩, rules := [{ kind := .definition, who := "receitas da ANEEL", what := "valores apurados na alienação ou locação de bens", quote := "valores apurados na venda ou aluguel" }] },
-      { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 12, "11", "pu", some 7⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 12, "11", "pu", some 7⟩, rules := [{ kind := .duty, who := "ANEEL", what := "considerar receitas para dispensar recursos ordinários do Tesouro", when := "em até três anos", refs := [⟨BrLaw.S.cf_1.cat, 0, "cf-1988", some 180, "165", "p5/I", some 8⟩], quote := "deve considerar as receitas previstas neste" }] }] }
 
 noncomputable def c_lei_9427_1996_13 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_9.cat, 427, "lei-9427-1996", some 13, "12", "", none⟩, lo := 0, hi := 8,

@@ -84,7 +84,7 @@ noncomputable def c_lei_4737_1965_282 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 282, "276", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 282, "276", "I", some 0⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 282, "276", "I/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 282, "276", "I/a", some 1⟩, rules := [{ kind := .right, who := "recorrente", what := "interpor recurso especial para o TSE", cond := ["decisão proferida contra expressa disposição legal"], quote := "quando forem proferidas contra expressa" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 282, "276", "I/b", some 2⟩, rules := [{ kind := .right, who := "recorrente", what := "interpor recurso especial por divergência jurisprudencial entre tribunais eleitorais", quote := "divergência na interpretação de lei" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 282, "276", "II", some 3⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 282, "276", "II/a", some 4⟩, rules := [{ kind := .right, who := "recorrente", what := "interpor recurso ordinário sobre expedição de diplomas federais e estaduais", quote := "expedição de diplomas nas eleições" }] },
@@ -170,7 +170,7 @@ noncomputable def c_lei_4737_1965_292 : Coverage :=
 noncomputable def c_lei_4737_1965_293 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 293, "287", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 293, "287", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 293, "287", "", none⟩, rules := [{ kind := .effect, who := "regras gerais do Código Penal", what := "aplicar-se aos fatos incriminados nesta Lei", quote := "Aplicam-se aos fatos incriminados" }] }] }
 
 noncomputable def c_lei_4737_1965_294 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 294, "288", "", none⟩, lo := 0, hi := 0,
@@ -388,8 +388,8 @@ noncomputable def c_lei_4737_1965_334 : Coverage :=
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 334, "326-B", "", none⟩, rules := [{ kind := .penalty, who := "quem praticar conduta", what := "reclusão de um a quatro anos e multa", quote := "reclusão, de 1 (um) a" }] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 334, "326-B", "pu", some 0⟩, rules := [] },
       { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 334, "326-B", "pu/I", some 1⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 334, "326-B", "pu/II", some 2⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 334, "326-B", "pu/III", some 3⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 334, "326-B", "pu/II", some 2⟩, rules := [{ kind := .effect, who := "pena", what := "aumentar de um terço", cond := ["crime cometido contra mulher maior 60 anos"], amt := "1/3", quote := "maior de 60 (sessenta) anos" }] },
+      { loc := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 334, "326-B", "pu/III", some 3⟩, rules := [{ kind := .effect, who := "pena", what := "aumentar de um terço", cond := ["crime cometido contra mulher com deficiência"], amt := "1/3", quote := "com deficiência" }] }] }
 
 noncomputable def c_lei_4737_1965_335 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_4.cat, 750, "lei-4737-1965", some 335, "327", "", none⟩, lo := 0, hi := 5,

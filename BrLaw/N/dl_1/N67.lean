@@ -333,7 +333,7 @@ noncomputable def c_dl_1985_1940_24 : Coverage :=
 noncomputable def c_dl_1985_1940_25 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 25, "26", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 25, "26", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 25, "26", "", none⟩, rules := [{ kind := .procedure, who := "Ministério da Agricultura", what := "Intimar parte para contestar caducidade ou anulação em sessenta dias", quote := "sendo intimada a parte a, dentro" }] }] }
 
 noncomputable def c_dl_1985_1940_26 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 26, "27", "", none⟩, lo := 0, hi := 0,
@@ -474,7 +474,8 @@ noncomputable def c_dl_1985_1940_44 : Coverage :=
       { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 44, "45", "", none⟩, rules := [] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 44, "45", "a", some 0⟩, rules := [{ kind := .duty, who := "DNPM", what := "realizar estudo geológico local", cond := ["necessário"], quote := "estudo geológico local" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 44, "45", "b", some 1⟩, rules := [{ kind := .duty, who := "DNPM", what := "realizar estudo químico, físico e físico-químico das águas", cond := ["necessário"], quote := "estudo químico, físico e físico-químico das" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 44, "45", "c", some 2⟩, rules := [{ kind := .duty, who := "DNPM", what := "realizar estudos crenológicos", cond := ["necessário"], quote := "estudos crenológicos" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 44, "45", "c", some 2⟩, rules := [{ kind := .duty, who := "DNPM", what := "realizar estudos crenológicos", cond := ["necessário"], quote := "estudos crenológicos" },
+        { kind := .duty, who := "D. N. P. M.", what := "Realizar estudos crenológicos", when := "necessário", quote := "estudos crenológicos;" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 44, "45", "d", some 3⟩, rules := [{ kind := .duty, who := "DNPM", what := "realizar trabalhos preliminares de captação", cond := ["necessário"], quote := "trabalhos preliminares de captação (sondagens, poços" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 44, "45", "c", some 4⟩, rules := [], read := false },
       { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 44, "45", "pu", some 5⟩, rules := [{ kind := .duty, who := "DNPM", what := "prestar assistência técnica a pedido e custa do concessionário", quote := "prestar-Ihe-á assistência técnica" }] }] }
@@ -527,7 +528,7 @@ noncomputable def c_dl_1985_1940_52 : Coverage :=
     items := [
       { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 52, "53", "", none⟩, rules := [{ kind := .power, who := "engenheiros de minas e médicos sanitaristas da DFPM", what := "fiscalizar leis e regulamentos sobre pesquisa, lavra e empresas minerárias", quote := "fiscalização do cumprimento das disposições das" }] },
       { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 52, "53", "p1", some 0⟩, rules := [{ kind := .establishment, who := "poder público", what := "fiscalização especial resultante de estipulações, regime tributário e dependência", quote := "Haverá ainda uma fiscalização especial resultante" }] },
-      { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 52, "53", "p2", some 1⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 52, "53", "p2", some 1⟩, rules := [{ kind := .power, who := "D. F. P. M.", what := "solicitar concurso de outras divisões do DNPM para fiscalização especial", when := "sempre que necessário", quote := "solicitará o concurso das outras divisões" }] }] }
 
 noncomputable def c_dl_1985_1940_53 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 1963, "dl-1985-1940", some 53, "54", "", none⟩, lo := 0, hi := 0,

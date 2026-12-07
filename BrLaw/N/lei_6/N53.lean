@@ -138,7 +138,7 @@ noncomputable def c_lei_6971_1981_5 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 971, "lei-6971-1981", some 5, "6", "", none⟩, lo := 0, hi := 1,
     items := [
       { loc := ⟨BrLaw.S.lei_6.cat, 971, "lei-6971-1981", some 5, "6", "", none⟩, rules := [{ kind := .duty, who := "ação administrativa do Governo do Território", what := "obedecer a planos e programas submetidos à aprovação ministerial", quote := "obedecerá a planos e programas previamente" }] },
-      { loc := ⟨BrLaw.S.lei_6.cat, 971, "lei-6971-1981", some 5, "6", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lei_6.cat, 971, "lei-6971-1981", some 5, "6", "pu", some 0⟩, rules := [{ kind := .duty, who := "órgãos da Administração Federal", what := "atuar em consonância com os planos e programas aprovados", scope := "área do Território", quote := "serão sempre realizadas em consonância com" }] }] }
 
 noncomputable def c_lei_6971_1981_6 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_6.cat, 971, "lei-6971-1981", some 6, "7", "", none⟩, lo := 0, hi := 1,

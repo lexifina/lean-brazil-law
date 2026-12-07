@@ -253,7 +253,7 @@ noncomputable def c_lc_151_2015_2 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p3", some 2⟩, rules := [{ kind := .effect, who := "fundo de reserva", what := "constituir-se pelo montante não repassado com saldo mínimo de 30%", amt := "30%", refs := [⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p1", some 0⟩, ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 1, "2", "", none⟩], quote := "constituirá o fundo de reserva referido" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p5", some 4⟩, rules := [{ kind := .right, who := "fundo de reserva", what := "receber remuneração equivalente à taxa referencial do Selic", quote := "terão remuneração equivalente à taxa referencial" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p6", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p6/I", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p6/I", some 6⟩, rules := [{ kind := .duty, who := "instituição financeira gestora", what := "escriturar individualmente valor total do depósito acrescido da remuneração", quote := "o valor total do depósito, acrescido" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p6/II", some 7⟩, rules := [{ kind := .duty, who := "instituição financeira gestora", what := "discriminar parcela mantida, remuneração original e rendimentos do Selic", refs := [⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p3", some 2⟩, ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "p5", some 4⟩], quote := "o valor da parcela do depósito" }] }] }
 
 noncomputable def c_lc_151_2015_3 : Coverage :=
@@ -286,7 +286,7 @@ noncomputable def c_lc_151_2015_6 : Coverage :=
       { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 6, "7", "II", some 1⟩, rules := [{ kind := .duty, who := "Estado, Distrito Federal ou Município", what := "aplicar recursos em dívida fundada se houver dotação para precatórios", cond := ["lei orçamentária prever dotação suficiente para precatórios"], quote := "dívida pública fundada, caso a lei" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 6, "7", "III", some 2⟩, rules := [{ kind := .duty, who := "Estado, Distrito Federal ou Município", what := "aplicar recursos em despesas de capital sob condições específicas", cond := ["previstos precatórios e ausente dívida fundada"], quote := "despesas de capital, caso a lei" }] },
       { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 6, "7", "IV", some 3⟩, rules := [{ kind := .duty, who := "Estado, Distrito Federal ou Município", what := "aplicar recursos em recomposição e equilíbrio atuarial de previdência", cond := ["atendidas as condições do inciso III"], quote := "recomposição dos fluxos de pagamento" }] },
-      { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 6, "7", "pu", some 4⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 6, "7", "pu", some 4⟩, rules := [{ kind := .permission, who := "Estado, Distrito Federal ou Município", what := "utilizar até 10% da parcela repassada para Fundo Garantidor", amt := "até 10%", refs := [⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 6, "7", "", none⟩, ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 2, "3", "", none⟩], quote := "poderá o Estado, o Distrito Federal" }] }] }
 
 noncomputable def c_lc_151_2015_7 : Coverage :=
   { at_ := ⟨BrLaw.S.lc_0.cat, 150, "lc-151-2015", some 7, "8", "", none⟩, lo := 0, hi := 5,

@@ -669,13 +669,13 @@ noncomputable def c_lei_2929_1956_2 : Coverage :=
   { at_ := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "", none⟩, lo := 0, hi := 9,
     items := [
       { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "", none⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "a", some 0⟩, rules := [{ kind := .permission, who := "oficial", what := "ter idade alterada ou retificada", cond := ["evidente equívoco na organização dos documentos"], quote := "evidente equívoco na organização dos documentos" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "b", some 1⟩, rules := [{ kind := .permission, who := "oficial", what := "alterar ou retificar idade", quote := "discordância de datas entre os assentamentos" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "c", some 2⟩, rules := [{ kind := .permission, who := "oficial", what := "alterar ou retificar idade", quote := "êrro de impressão em qualquer dos" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "d", some 3⟩, rules := [{ kind := .permission, who := "oficial", what := "alterar ou retificar idade", quote := "cumprimento de decisão judicial" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "e", some 4⟩, rules := [{ kind := .effect, who := "oficial", what := "prevalecer data constante da certidão de nascimento", cond := ["registro expresso anterior à declaração"], quote := "prevalecerá a data constante da certidão" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "p1", some 5⟩, rules := [] },
-      { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "p1/a", some 6⟩, rules := [], read := false },
+      { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "p1/a", some 6⟩, rules := [{ kind := .prohibition, who := "oficial", what := "ter idade alterada ou retificada", cond := ["consignada por mais de cinco anos"], exc := ["erros administrativos das alíneas a, b e c"], refs := [⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "", none⟩], quote := "consignada, por mais de cinco anos" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "p1/b", some 7⟩, rules := [{ kind := .prohibition, who := "requerente", what := "ter idade alterada ou retificada", cond := ["verificado praça com idade inferior"], quote := "tiver verificado praça com idade inferior" }] },
       { loc := ⟨BrLaw.S.lei_2.cat, 954, "lei-2929-1956", some 2, "3", "p2", some 8⟩, rules := [{ kind := .duty, who := "Ministro", what := "mandar proceder a sindicância e instaurar processo", cond := ["suspeição sobre veracidade ou discordância documental"], quote := "mandará proceder a sindicância sôbre a" }] }] }
 

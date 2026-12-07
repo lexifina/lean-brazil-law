@@ -320,12 +320,12 @@ noncomputable def c_dl_1075_1970_1 : Coverage :=
 noncomputable def c_dl_1075_1970_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 2, "3", "", none⟩, rules := [{ kind := .power, who := "juiz", what := "autorizar imissão provisória na posse", cond := ["expropriante complementar depósito até metade"], when := "valor arbitrado for superior", quote := "autorizará a imissão provisória na" }] }] }
 
 noncomputable def c_dl_1075_1970_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 3, "4", "", none⟩, rules := [{ kind := .effect, who := "depósito do expropriante", what := "limitar ao teto fixado", amt := "2.300 salários-mínimos", quote := "fixado em 2.300 (dois" }] }] }
 
 noncomputable def c_dl_1075_1970_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 4, "5", "", none⟩, lo := 0, hi := 1,
@@ -336,48 +336,49 @@ noncomputable def c_dl_1075_1970_4 : Coverage :=
 noncomputable def c_dl_1075_1970_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 5, "6", "", none⟩, rules := [{ kind := .effect, who := "Decreto-lei", what := "restringir aplicação a prédio residencial urbano habitado", quote := "só se aplica à desapropriação" }] }] }
 
 noncomputable def c_dl_1075_1970_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 6, "7", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 6, "7", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 6, "7", "", none⟩, rules := [{ kind := .commencement, who := "Decreto-lei", what := "entrar em vigor na data da publicação", quote := "entra em vigor na data" }] }] }
 
 noncomputable def c_dl_1075_1970_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 149, "dl-1075-1970", some 7, "8", "", none⟩, rules := [{ kind := .revocation, who := "ordenamento", what := "revogar as disposições em contrário", quote := "Revogam-se as disposições em" }] }] }
 
 noncomputable def c_dl_1076_1970_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 151, "dl-1076-1970", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 151, "dl-1076-1970", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 151, "dl-1076-1970", some 1, "2", "", none⟩, rules := [{ kind := .appropriation, who := "Banco do Brasil S.A.", what := "creditar valor em conta especial do Tesouro", refs := [⟨BrLaw.S.lei_4.cat, 327, "lei-4320-1964", some 43, "43", "", none⟩], quote := "creditado pelo Banco do Brasil" }] }] }
 
 noncomputable def c_dl_1076_1970_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 151, "dl-1076-1970", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 151, "dl-1076-1970", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 151, "dl-1076-1970", some 2, "3", "", none⟩, rules := [{ kind := .commencement, who := "Decreto-lei", what := "entrar em vigor na data de publicação", quote := "entrará em vigor na data" },
+        { kind := .revocation, who := "ordenamento", what := "revogar as disposições em contrário", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_dl_1077_1970_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 0, "1", "", none⟩, rules := [{ kind := .prohibition, who := "qualquer pessoa", what := "veicular publicações contrárias à moral e bons costumes", quote := "Não serão toleradas as publicações" }] }] }
 
 noncomputable def c_dl_1077_1970_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 1, "2", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 1, "2", "", none⟩, rules := [{ kind := .power, who := "Ministério da Justiça", what := "verificar prévia existência de matéria infringente", quote := "Caberá ao Ministério da Justiça" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 1, "2", "pu", some 0⟩, rules := [{ kind := .power, who := "Ministro da Justiça", what := "fixar por portaria modo da verificação", quote := "fixará, por meio de portaria" }] }] }
 
 noncomputable def c_dl_1077_1970_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 2, "3", "", none⟩, rules := [{ kind := .duty, who := "Ministro da Justiça", what := "proibir divulgação e determinar busca e apreensão", when := "verificada matéria ofensiva", quote := "proibirá a divulgação da publicação" }] }] }
 
 noncomputable def c_dl_1077_1970_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 3, "4", "", none⟩, rules := [{ kind := .duty, who := "importadores de publicações", what := "submeter publicações estrangeiras à verificação prévia", when := "de sua entrada no país", quote := "As publicações vindas do estrangeiro" }] }] }
 
 noncomputable def c_dl_1077_1970_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 4, "5", "", none⟩, lo := 0, hi := 2,
@@ -389,18 +390,19 @@ noncomputable def c_dl_1077_1970_4 : Coverage :=
 noncomputable def c_dl_1077_1970_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 5, "6", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 5, "6", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 5, "6", "", none⟩, rules := [{ kind := .power, who := "Juízes de Direito", what := "adotar medidas dos arts. 61 e 62 da Lei 5.250/1967", quote := "não exclui a competência dos Juízes" }] }] }
 
 noncomputable def c_dl_1077_1970_6 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 6, "7", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 6, "7", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 6, "7", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 6, "7", "", none⟩, rules := [{ kind := .effect, who := "diversões, espetáculos e programações de rádio e TV", what := "sujeição à proibição do art. 1º", quote := "A proibição contida no artigo 1º" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 6, "7", "pu", some 0⟩, rules := [{ kind := .duty, who := "Conselho Superior de Censura, DPF e Juizados de Menores", what := "assegurar o respeito à proibição", quote := "assegurarão o respeito ao disposto neste artigo" }] }] }
 
 noncomputable def c_dl_1077_1970_7 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 7, "8", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 7, "8", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 153, "dl-1077-1970", some 7, "8", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de sua publicação" },
+        { kind := .revocation, who := "todos", what := "revogam-se disposições em contrário", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_dl_1080_1970_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 0, "1", "", none⟩, lo := 0, hi := 1,
@@ -411,33 +413,35 @@ noncomputable def c_dl_1080_1970_0 : Coverage :=
 noncomputable def c_dl_1080_1970_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 1, "2", "", none⟩, lo := 0, hi := 1,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 1, "2", "", none⟩, rules := [], read := false },
-      { loc := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 1, "2", "pu", some 0⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 1, "2", "", none⟩, rules := [{ kind := .duty, who := "Banco do Brasil S.A.", what := "creditar e disponibilizar receitas nas contas das Prefeituras", quote := "serão creditados em contas das Prefeituras" }] },
+      { loc := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 1, "2", "pu", some 0⟩, rules := [{ kind := .duty, who := "União", what := "contabilizar apenas 80% do ICM arrecadado nos Territórios", amt := "80%", quote := "A União contabilizará, entre suas receitas" }] }] }
 
 noncomputable def c_dl_1080_1970_2 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 2, "3", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 2, "3", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 2, "3", "", none⟩, rules := [{ kind := .effect, who := "Municípios dos Territórios", what := "aplicação das normas do Decreto-lei 380/1968", exc := ["colidam com as disposições anteriores"], quote := "Aplicam-se aos Municípios dos Territórios" }] }] }
 
 noncomputable def c_dl_1080_1970_3 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 3, "4", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 3, "4", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 159, "dl-1080-1970", some 3, "4", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de sua publicação" },
+        { kind := .revocation, who := "todos", what := "revogam-se disposições em contrário", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_dl_1082_1970_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 163, "dl-1082-1970", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 163, "dl-1082-1970", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 163, "dl-1082-1970", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Comissão Executiva do Conselho de Política Aduaneira", what := "deliberar sobre valores mínimos da CACEX", when := "por 120 dias a partir de 05/03/1970", quote := "Fica prorrogado por 120 (cento e vinte) dias" }] }] }
 
 noncomputable def c_dl_1082_1970_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 163, "dl-1082-1970", some 1, "2", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 163, "dl-1082-1970", some 1, "2", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 163, "dl-1082-1970", some 1, "2", "", none⟩, rules := [{ kind := .commencement, who := "todos", what := "entra em vigor na data de publicação", quote := "entrará em vigor na data de sua publicação" },
+        { kind := .revocation, who := "todos", what := "revogam-se disposições em contrário", quote := "revogadas as disposições em contrário" }] }] }
 
 noncomputable def c_dl_1083_1970_0 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 164, "dl-1083-1970", some 0, "1", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 164, "dl-1083-1970", some 0, "1", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 164, "dl-1083-1970", some 0, "1", "", none⟩, rules := [{ kind := .power, who := "Ministro da Fazenda", what := "permitir lançamento tributário com base na última pauta", when := "até vigorar regulamento do DL 1.038/1969", quote := "fica o Ministro da Fazenda autorizado" }] }] }
 
 noncomputable def c_dl_1083_1970_1 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 164, "dl-1083-1970", some 1, "2", "", none⟩, lo := 0, hi := 0,
@@ -461,7 +465,7 @@ noncomputable def c_dl_1083_1970_3 : Coverage :=
 noncomputable def c_dl_1083_1970_4 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 164, "dl-1083-1970", some 4, "5", "", none⟩, lo := 0, hi := 0,
     items := [
-      { loc := ⟨BrLaw.S.dl_1.cat, 164, "dl-1083-1970", some 4, "5", "", none⟩, rules := [], read := false }] }
+      { loc := ⟨BrLaw.S.dl_1.cat, 164, "dl-1083-1970", some 4, "5", "", none⟩, rules := [{ kind := .definition, who := "desdobramento de blocos de mármore e granito", what := "não constituição de operação de industrialização", refs := [⟨BrLaw.S.dl_1.cat, 75, "dl-1038-1969", some 1, "2", "p5", some 7⟩], quote := "não constitui a operação de industrialização" }] }] }
 
 noncomputable def c_dl_1083_1970_5 : Coverage :=
   { at_ := ⟨BrLaw.S.dl_1.cat, 164, "dl-1083-1970", some 5, "6", "", none⟩, lo := 0, hi := 0,
