@@ -5,6 +5,8 @@ as leis delegadas, os decretos-leis e as medidas provisórias, escrito em Lean 4
 confira o que o texto diz de si mesmo e encontre onde ele falha.
 
 Todas as falhas encontradas: [results/](results/index.html). Números e cobertura: [REPORT.md](REPORT.md).
+O artigo sobre o Brasil ainda será publicado; a abordagem foi muito parecida com a do
+[artigo sobre a legislação federal dos EUA](https://lexifina.com/blog/logical-errors-in-us-law) (em inglês).
 [English below](#english).
 
 **Por espécie de norma.** As leis ordinárias reúnem o maior número de falhas (6.781), seguidas dos decretos-leis
@@ -125,6 +127,8 @@ complementary laws, ordinary laws, delegated laws, decree-laws and provisional m
 proof checker can check what the text says about itself and find where it fails.
 
 Every fault found: [results/](results/index.html). Figures and coverage: [REPORT.md](REPORT.md).
+The write-up on Brazil is still to come; the approach was very similar to the
+[write-up on US federal law](https://lexifina.com/blog/logical-errors-in-us-law).
 
 **By part of the law.** Ordinary laws hold the most faults (6,781), then decree-laws (2,739); outdated is the largest
 family in every part with faults. 51 are logic faults, 28 of them in ordinary laws. Codes: the 14 codes in force and
