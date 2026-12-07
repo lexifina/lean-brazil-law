@@ -4,6 +4,8 @@ O direito federal brasileiro em vigor, a Constituição de 1988 com o ADCT, as l
 as leis delegadas, os decretos-leis e as medidas provisórias, escrito em Lean 4, para que um verificador de provas
 confira o que o texto diz de si mesmo e encontre onde ele falha.
 
+https://github.com/user-attachments/assets/85a694c0-cf57-452b-b87c-93c1b480e8f4
+
 Todas as falhas encontradas: [results/](results/index.html). Números e cobertura: [REPORT.md](REPORT.md).
 O artigo sobre o Brasil ainda será publicado; a abordagem foi muito parecida com a do
 [artigo sobre a legislação federal dos EUA](https://lexifina.com/blog/logical-errors-in-us-law) (em inglês).
@@ -270,10 +272,6 @@ laws hold the most outdated faults (4,233), but by rate they are densest in decr
 ![Faults by family and part of the law](visualisations/02-fampart.png)
 
 [Todas as visualizações / All visualisations](visualisations/)
-
-## Vídeo / Video
-
-https://github.com/user-attachments/assets/86113348-f04e-47ec-948a-e320cc4ea442
 
 ## Licença / Licence
 
