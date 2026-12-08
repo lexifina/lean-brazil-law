@@ -3,7 +3,7 @@
 O direito federal brasileiro em vigor, escrito em Lean 4, para que um verificador de provas confira o que o texto diz
 de si mesmo e encontre onde ele falha.
 
-https://github.com/user-attachments/assets/85a694c0-cf57-452b-b87c-93c1b480e8f4
+https://github.com/user-attachments/assets/f710c5c8-1cf3-44f4-badf-d271e8d4e741
 
 Todas as falhas encontradas: [results/](results/index.html). Números e cobertura: [REPORT.md](REPORT.md).
 O artigo sobre o Brasil ainda será publicado; a abordagem foi muito parecida com a do
