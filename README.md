@@ -110,11 +110,9 @@ Um teorema aqui prova uma afirmação sobre o texto tal como foi lido: que uma r
 que um artigo citado não existe, que dois dispositivos têm a mesma designação. Não prova que a leitura está certa. Cada
 falha e cada regra citam as palavras em que se apoiam, para que o leitor as confira no texto oficial.
 
-Uma falha achada na leitura viu um artigo de cada vez: um termo pode estar definido em outro artigo, e uma definição
-pode valer para um âmbito mais estreito do que parece. A coluna `screen_note` traz a conferência manual de uma amostra
-aleatória das falhas de lógica (`data/screen.jsonl`); as que não se sustentaram foram retiradas. Depois, uma segunda
-revisão das 50 falhas de lógica no texto oficial ([`data/secondary-review/`](data/secondary-review/)) confirmou 45,
-achou 3 que não são falhas e 2 duvidosas; as 3 saíram de `results/` em 7 de dezembro de 2026.
+As falhas seguem a taxonomia e o sistema de verificação de [lean-us-law](https://github.com/lexifina/lean-us-law#limits):
+as mesmas cinco famílias, e cada falha é conhecida de um de três modos: provada em Lean, achada por uma verificação
+mecânica, ou achada na leitura e confirmada por uma segunda leitura.
 
 O texto compilado do Planalto não substitui o publicado no Diário Oficial da União; quando os dois divergem, vale o
 publicado.
@@ -229,11 +227,9 @@ A theorem here proves a statement about the text as it was read: that a referenc
 cited article does not exist, that two provisions share a designation. It does not prove that the reading is right.
 Each fault and each rule quotes the words it rests on, so a reader can check it against the official text.
 
-A fault found in reading saw one article at a time: a term may be defined in another article, and a definition may
-apply to a narrower scope than it seems. The `screen_note` column holds the hand check of a random sample of logic
-faults (`data/screen.jsonl`); those that did not hold were removed. A secondary review of the 50 logic faults against
-the official text ([`data/secondary-review/`](data/secondary-review/)) then confirmed 45, found 3 that are not faults
-and 2 doubtful; the 3 left `results/` on 7 December 2026.
+Faults follow the taxonomy and check system of [lean-us-law](https://github.com/lexifina/lean-us-law#limits): the same
+five families, and each fault is known in one of three ways: proved in Lean, found by a mechanical check, or found in
+reading and confirmed by a second reading.
 
 Planalto's compiled text does not replace the text published in the Diário Oficial da União; where they differ, the
 published text prevails.
