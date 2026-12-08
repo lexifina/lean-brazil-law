@@ -231,18 +231,27 @@ def find_sub(art, path):
 
 
 class RefOut:
-    """Writes reference rows; a negative outcome stands only when the phrase named its act (or "deste artigo") and the
-    target act's articles were read cleanly; otherwise it is kept as skipped, with the reason."""
+    """Writes reference rows; a negative outcome stands only when the phrase named its act (or "deste artigo"), or is an
+    article reference in the Constitution's body to the Constitution itself, and the target act's articles were read
+    cleanly; otherwise it is kept as skipped, with the reason."""
     NEG = {"no-art", "no-sub", "inactive", "act-inactive", "no-act", "year-slip"}
 
     def __init__(self, path, clean):
         self.f = open(path, "w", encoding="utf-8")
         self.clean = clean
 
+    @staticmethod
+    def own_article(o):
+        """An unqualified "art. N ..." in the Constitution's body, read as the Constitution's own article, whose target
+        is not in force or has no such dispositivo. The body names every other act it cites, so a bare article number
+        there is its own; in other acts a bare "art. N" may belong to an act named beside it, and stays skipped."""
+        return (o.get("act") == "cf-1988" and o.get("dst_act") == "cf-1988" and o["outcome"] in ("inactive", "no-sub")
+                and bool(re.search(r"\bart\.\s*\d", o.get("words", ""))))
+
     def write(self, line):
         o = json.loads(line)
         if o.get("outcome") in self.NEG:
-            if not o.get("explicit"):
+            if not o.get("explicit") and not self.own_article(o):
                 o["why"] = "unqualified phrase: " + o.get("why", "")
                 o["outcome"] = "skipped"
             elif o["outcome"] in ("no-art", "no-sub") and not self.clean.get(o.get("dst_act"), False):

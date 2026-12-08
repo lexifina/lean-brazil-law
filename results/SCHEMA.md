@@ -48,18 +48,18 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 | `by-family/numbering.jsonl` | 87 |
 | `by-family/outdated.csv` | 6059 |
 | `by-family/outdated.jsonl` | 6059 |
-| `by-family/reference.csv` | 1851 |
-| `by-family/reference.jsonl` | 1851 |
+| `by-family/reference.csv` | 1853 |
+| `by-family/reference.jsonl` | 1853 |
 | `by-family/wording.csv` | 2135 |
 | `by-family/wording.jsonl` | 2135 |
-| `faults.csv` | 10183 |
-| `faults.jsonl` | 10183 |
+| `faults.csv` | 10185 |
+| `faults.jsonl` | 10185 |
 | `logical.csv` | 51 |
 | `logical.jsonl` | 51 |
-| `mechanical.csv` | 2162 |
-| `mechanical.jsonl` | 2162 |
-| `proved.csv` | 1773 |
-| `proved.jsonl` | 1773 |
+| `mechanical.csv` | 2164 |
+| `mechanical.jsonl` | 2164 |
+| `proved.csv` | 1775 |
+| `proved.jsonl` | 1775 |
 
 `summary.json` / `summary.csv`: counts by family, kind and basis. `faults.sqlite`: tables `faults` and `summary`.
 

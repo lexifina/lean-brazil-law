@@ -5324,6 +5324,7 @@
 {"id": "854faafe721d", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "85544cf665b1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "856d1f2377f4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
+{"id": "85738ecb73d9", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "857c00cfab43", "from": "draftingError", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "857c9a142539", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "857e976dca5b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -9028,6 +9029,7 @@
 {"id": "e4485aa35a8c", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e44bc955bd70", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "e452e60a389e", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
+{"id": "e466ee470f60", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e47aea5e1c47", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "e480e762931a", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e48fbef41122", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}

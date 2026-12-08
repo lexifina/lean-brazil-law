@@ -38,13 +38,13 @@ Left out, with the reason (`data/excluded.jsonl`):
 - Structure: every article and dispositivo with its status; each bucket's index is proved by the kernel (`#index_complete`) to list exactly the acts declared in it.
 - References: 60,576 cross-references, each proved by `decide +kernel` to name a dispositivo that exists and is in force.
 - Rules: 278,071 typed `Norm` rules, each quoting its words exactly; coverage of 307,757 dispositivos in force is proved; 2,900 of them have no reading (no reading passed its checks in three tries) and are marked `read := false`.
-- Faults: 10,183, of which 1,773 are proved in Lean.
+- Faults: 10,185, of which 1,775 are proved in Lean.
 
 ## Faults
 
 | Family | Kind | Proved | Mechanical | Reading | Total |
 |---|---|---:|---:|---:|---:|
-| reference | refToInactive | 1,527 | 0 | 0 | 1,527 |
+| reference | refToInactive | 1,529 | 0 | 0 | 1,529 |
 | reference | wrongReference | 17 | 0 | 249 | 266 |
 | reference | danglingRef | 46 | 0 | 12 | 58 |
 | numbering | duplicateDesignation | 72 | 0 | 3 | 75 |
@@ -61,13 +61,13 @@ Left out, with the reason (`data/excluded.jsonl`):
 | outdated | expired | 0 | 0 | 4,527 | 4,527 |
 | outdated | staleName | 0 | 389 | 1,143 | 1,532 |
 
-Families and kinds as in lean-us-law. Attributes in `results/`: `cause` (why a reference fails: revoked 1,452, vetoed
+Families and kinds as in lean-us-law. Attributes in `results/`: `cause` (why a reference fails: revoked 1,454, vetoed
 57, lapsed 18, wrong year 17) and `shape` (the form a fault takes: its own term has ended 2,005, old currency 389,
 parentheses 105, parágrafo único beside numbered parágrafos 16, lone § 1º 6, and the class of a slip in figures).
 
 Who wrote the words (`words_by`, `words_how`, `words_year`; `data/attribution.jsonl`), from Planalto's notes beside each
-dispositivo ("Incluído pela …", "Redação dada pela …"): 9,047 faults sit in an act's own words, 595 in words a
-later act rewrote and 541 in words a later act inserted. Of the 1,527 references to something no longer in force,
+dispositivo ("Incluído pela …", "Redação dada pela …"): 9,049 faults sit in an act's own words, 595 in words a
+later act rewrote and 541 in words a later act inserted. Of the 1,529 references to something no longer in force,
 69 were written after their target had ended, so were broken when written, and 47 in the year it ended
 (`target_ended_by`, `target_ended_year`).
 
@@ -104,7 +104,7 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 - Annexes, tables and forms are not modelled as dispositivos; references to them are not checked.
 - A wording with future effect that Planalto shows only as a "Vide" note is not applied; the printed wording is modelled.
 - Budget and credit acts for financial years that have ended are left out, and so are earlier reissues of a provisional measure and the decrees of the Provisional Government.
-- A reference is checked only when its target can be read without doubt (act, article and dispositivo named in the words); references to an act by name alone, or to "the previous article", are left unchecked.
+- A reference is checked only when its target can be read without doubt (act, article and dispositivo named in the words); references to an act by name alone, or to "the previous article", are left unchecked. A bare article number with no act named ("art. 28, parágrafo único") makes a fault only in the Constitution's body, which names every other act it cites.
 - A revocation by a provisional measure that was not converted into law is treated as having lost its effect.
 - A provision whose own term has ended is left out only when the second reading confirmed the end date; a reference to it is not counted as a fault.
 - 2,900 dispositivos in force have no rules: no reading passed the checks (exact quotes, known places) in three tries,
@@ -113,6 +113,13 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 
 ## Changes
 
+- **Two references in the Constitution's body** (8 December 2026). Art. 29, XIV cites "art. 28, parágrafo único" and
+  art. 96, I, e cites "art. 169, parágrafo único"; Constitutional Amendment 19/1998 renumbered both to § 1º, and the
+  parágrafo único each cites is revoked. Both references were read, but kept as unchecked because the phrase does not
+  name its act. The Constitution's body names every other act it cites, so a bare article number there is its own:
+  `tools/br_build.py` now keeps such a reference when its target is revoked or missing. In other acts a bare "art. N"
+  may belong to an act named beside it, and stays unchecked. Proved faults: 1,773 to 1,775; faults: 10,183 to 10,185;
+  faults in the Constitution's body: 0 to 2.
 - **Third reading of the unread dispositivos** (7 December 2026). The 7,327 dispositivos in force that no reading had
   accounted for were read again, each with its whole article; only the rules and faults for those dispositivos were
   kept (`data/rules/fill.jsonl`, part "3"). 4,427 now have rules (4,450 more, 278,071 in all);
