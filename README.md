@@ -1,8 +1,7 @@
 # lean-brazil-law
 
-O direito federal brasileiro em vigor, a Constituição de 1988 com o ADCT, as leis complementares, as leis ordinárias,
-as leis delegadas, os decretos-leis e as medidas provisórias, escrito em Lean 4, para que um verificador de provas
-confira o que o texto diz de si mesmo e encontre onde ele falha.
+O direito federal brasileiro em vigor, escrito em Lean 4, para que um verificador de provas confira o que o texto diz
+de si mesmo e encontre onde ele falha.
 
 https://github.com/user-attachments/assets/85a694c0-cf57-452b-b87c-93c1b480e8f4
 
@@ -124,9 +123,8 @@ publicado.
 
 ## English
 
-The federal law of Brazil in force today, the 1988 Constitution with its transitional provisions (ADCT), the
-complementary laws, ordinary laws, delegated laws, decree-laws and provisional measures, written in Lean 4, so that a
-proof checker can check what the text says about itself and find where it fails.
+The federal law of Brazil in force today, written in Lean 4, so that a proof checker can check what the text says
+about itself and find where it fails.
 
 Every fault found: [results/](results/index.html). Figures and coverage: [REPORT.md](REPORT.md).
 The write-up on Brazil is still to come; the approach was very similar to the
