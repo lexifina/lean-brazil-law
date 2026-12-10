@@ -39,3 +39,6 @@
 {"id": "6ca37d65cd52", "verdict": "holds", "note": "art. 25, I, a (1984) seats two desembargadores; art. 26 still elects from three", "sample": true}
 {"id": "7b1cc9046fda", "verdict": "holds", "note": "§ 2º (2001) applies §§ 2º to 6º of art. 30; § 3º (1998, not revoked) only §§ 2º and 4º", "sample": false}
 {"id": "ee034fc397e5", "verdict": "does not hold", "note": "art. 4º lets the 4th Region's court install it while the 6th Region's court is not working; in 2015 the 6th Region was the one EC 73/2013 planned for Paraná. Since 2021 the 6th Region is Minas Gerais, so the paragraph is out of date", "sample": true}
+{"id": "6aff64b42ad7", "verdict": "does not hold", "note": "Planalto's text of art. 1.645 reads 'incisos': the space is not in the law; it came from reading the page", "sample": false}
+{"id": "3a7da2b68f81", "verdict": "does not hold", "note": "Planalto's text of art. 1.341, § 2º reads 'convocada': the space is not in the law; it came from reading the page", "sample": false}
+{"id": "68a1da027cba", "verdict": "does not hold", "note": "art. 1.734 as Planalto prints it opens no parenthesis: the '(' is the start of Planalto's note after the article, cut off when the page was read", "sample": false}

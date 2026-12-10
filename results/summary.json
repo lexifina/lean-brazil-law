@@ -1,16 +1,16 @@
 {
- "faults": 10185,
+ "faults": 10182,
  "by_family": {
   "reference": 1853,
   "numbering": 87,
-  "wording": 2135,
+  "wording": 2132,
   "outdated": 6059,
   "logic": 51
  },
  "by_basis": {
-  "proved": 1775,
+  "proved": 1774,
   "mechanical": 389,
-  "reading": 8021
+  "reading": 8019
  },
  "featured": 5,
  "rows": [
@@ -81,18 +81,18 @@
   {
    "family": "wording",
    "kind": "punctuation",
-   "proved": 105,
+   "proved": 104,
    "mechanical": 0,
    "reading": 121,
-   "all": 226
+   "all": 225
   },
   {
    "family": "wording",
    "kind": "wrongWord",
    "proved": 0,
    "mechanical": 0,
-   "reading": 1388,
-   "all": 1388
+   "reading": 1386,
+   "all": 1386
   },
   {
    "family": "logic",

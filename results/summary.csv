@@ -7,8 +7,8 @@ numbering,duplicateDesignation,72,0,3,75
 wording,extraWord,0,0,137,137
 wording,figureSlip,0,0,57,57
 wording,missingWord,0,0,327,327
-wording,punctuation,105,0,121,226
-wording,wrongWord,0,0,1388,1388
+wording,punctuation,104,0,121,225
+wording,wrongWord,0,0,1386,1386
 logic,contradiction,0,0,23,23
 logic,gap,0,0,1,1
 logic,impossibleRule,0,0,13,13

@@ -2363,7 +2363,6 @@
 {"id": "3a633d58beac", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "3a6f2633582e", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "3a7451002a9e", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
-{"id": "3a7da2b68f81", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "3a7dc7b1c45b", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "3a7df1269e4b", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "3a85092caa7c", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -4182,7 +4181,6 @@
 {"id": "688f7503a82e", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "6895d5196a1f", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "689678715389", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
-{"id": "68a1da027cba", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
 {"id": "68b3ae89cef9", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "68b42cf152b8", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "68b671945c06", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -4290,7 +4288,6 @@
 {"id": "6aec1525a2c2", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "6af59ff50332", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "6afaa24833c8", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
-{"id": "6aff64b42ad7", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "6b1de744bf9b", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "6b1ef3aa1a96", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "6b228cc1fa3a", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}

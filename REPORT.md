@@ -38,7 +38,7 @@ Left out, with the reason (`data/excluded.jsonl`):
 - Structure: every article and dispositivo with its status; each bucket's index is proved by the kernel (`#index_complete`) to list exactly the acts declared in it.
 - References: 60,576 cross-references, each proved by `decide +kernel` to name a dispositivo that exists and is in force.
 - Rules: 278,071 typed `Norm` rules, each quoting its words exactly; coverage of 307,757 dispositivos in force is proved; 2,900 of them have no reading (no reading passed its checks in three tries) and are marked `read := false`.
-- Faults: 10,185, of which 1,775 are proved in Lean.
+- Faults: 10,182, of which 1,774 are proved in Lean.
 
 ## Faults
 
@@ -49,9 +49,9 @@ Left out, with the reason (`data/excluded.jsonl`):
 | reference | danglingRef | 46 | 0 | 12 | 58 |
 | numbering | duplicateDesignation | 72 | 0 | 3 | 75 |
 | numbering | designationGap | 6 | 0 | 6 | 12 |
-| wording | wrongWord | 0 | 0 | 1,388 | 1,388 |
+| wording | wrongWord | 0 | 0 | 1,386 | 1,386 |
 | wording | missingWord | 0 | 0 | 327 | 327 |
-| wording | punctuation | 105 | 0 | 121 | 226 |
+| wording | punctuation | 104 | 0 | 121 | 225 |
 | wording | extraWord | 0 | 0 | 137 | 137 |
 | wording | figureSlip | 0 | 0 | 57 | 57 |
 | logic | contradiction | 0 | 0 | 23 | 23 |
@@ -63,7 +63,7 @@ Left out, with the reason (`data/excluded.jsonl`):
 
 Families and kinds as in lean-us-law. Attributes in `results/`: `cause` (why a reference fails: revoked 1,454, vetoed
 57, lapsed 18, wrong year 17) and `shape` (the form a fault takes: its own term has ended 2,005, old currency 389,
-parentheses 105, parágrafo único beside numbered parágrafos 16, lone § 1º 6, and the class of a slip in figures).
+parentheses 104, parágrafo único beside numbered parágrafos 16, lone § 1º 6, and the class of a slip in figures).
 
 Who wrote the words (`words_by`, `words_how`, `words_year`; `data/attribution.jsonl`), from Planalto's notes beside each
 dispositivo ("Incluído pela …", "Redação dada pela …"): 9,049 faults sit in an act's own words, 595 in words a
@@ -112,6 +112,13 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 - Wording, logic and outdated faults come from reading one article at a time; a term defined elsewhere can make one of them wrong. The hand check above measures this.
 
 ## Changes
+
+- **Three parse artefacts in the Civil Code** (10 December 2026). Three faults in Lei nº 10.406/2002 are not in the law
+  as Planalto prints it; they were made when its page was read: "i ncisos" (art. 1.645) and "co nvocada" (art. 1.341,
+  § 2º), two reading faults, and an open parenthesis at the end of art. 1.734, a proved fault whose "(" is the start of
+  Planalto's note after the article. Each is in `data/screen.jsonl` as not holding, so `gen_lean.py` leaves it out.
+  Proved faults: 1,775 to 1,774; faults: 10,185 to 10,182. The charts in `visualisations/` still show the counts of
+  8 December.
 
 - **Two references in the Constitution's body** (8 December 2026). Art. 29, XIV cites "art. 28, parágrafo único" and
   art. 96, I, e cites "art. 169, parágrafo único"; Constitutional Amendment 19/1998 renumbered both to § 1º, and the
