@@ -1,15 +1,15 @@
 {
- "faults": 10182,
+ "faults": 10213,
  "by_family": {
   "reference": 1853,
   "numbering": 87,
-  "wording": 2132,
+  "wording": 2163,
   "outdated": 6059,
   "logic": 51
  },
  "by_basis": {
   "proved": 1774,
-  "mechanical": 389,
+  "mechanical": 420,
   "reading": 8019
  },
  "featured": 5,
@@ -66,9 +66,9 @@
    "family": "wording",
    "kind": "figureSlip",
    "proved": 0,
-   "mechanical": 0,
+   "mechanical": 3,
    "reading": 57,
-   "all": 57
+   "all": 60
   },
   {
    "family": "wording",
@@ -90,9 +90,9 @@
    "family": "wording",
    "kind": "wrongWord",
    "proved": 0,
-   "mechanical": 0,
+   "mechanical": 28,
    "reading": 1386,
-   "all": 1386
+   "all": 1414
   },
   {
    "family": "logic",

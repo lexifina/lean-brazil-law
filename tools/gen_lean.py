@@ -36,7 +36,8 @@ FAMILY = {"danglingRef": "reference", "noSuchAct": "reference", "refToInactive":
           "loneFirstParagraph": "structure", "unbalancedParens": "structure", "draftingError": "text",
           "contradiction": "logic", "circular": "logic", "undefinedTerm": "logic", "impossibleCondition": "logic",
           "numericInconsistency": "logic", "conflictingDefinition": "logic", "expired": "currency", "sunset": "currency",
-          "staleName": "currency", "staleCurrency": "currency"}
+          "staleName": "currency", "staleCurrency": "currency",
+          "unpointedArticle": "text", "accentSlip": "text"}
 stats = collections.Counter()
 
 
@@ -412,6 +413,89 @@ def main():
             add("staleCurrency", k, ai, si, t,
                 f".mentions {chars(win)} {chars(m.group(0))} \"the Real replaced it in 1994 (Lei 9.069/1995)\"",
                 False, f"states an amount in {m.group(0)}, a currency replaced by the Real in 1994", [])
+
+    # Recall probes (10 December 2026): fixed checks of the words, recorded in Lean without a proof (.mentions).
+    # 1. unpointedArticle: an article number of a thousand or more written without the point ("art. 1597", the
+    #    label "Art. 1337.") in an act that writes such numbers with it elsewhere ("art. 1.597", "Art. 1.336.").
+    # 2. accentSlip: a word written without its accent ("paginas"): it is no more than twice in the act and no more
+    #    than three times in all the acts, and its accented form is in them at least 30 times and 10 times as often.
+    #    A verb ending -ara/-era/-ira against a future in -ará/-erá/-irá is left alone (both are words), and so is a
+    #    word in capitals, which old prints set without accents; the word must follow an article, a preposition or
+    #    a determiner, in lower case (not "que as autentica", where it is a pronoun before a verb), and only in acts
+    #    from 1946 on: older acts keep the spelling of their day.
+    probe_word = re.compile(r"[A-Za-zÀ-ÿ]+")
+    probe_unpointed = re.compile(r"\bart(?:igo)?s?\.?\s+(\d{4,5})(?!\d|[.,]\d|-[A-Za-z])")
+    probe_pointed = re.compile(r"\bart(?:igo)?s?\.?\s+\d{1,2}\.\d{3}\b")
+    probe_label = re.compile(r"^Art\.\s+(\d{4,5})\b")
+    probe_label_pointed = re.compile(r"^Art\.\s+\d{1,2}\.\d{3}\b")
+    probe_det = ("o|a|os|as|um|uma|uns|umas|do|da|dos|das|no|na|nos|nas|ao|aos|à|às|pelo|pela|pelos|pelas|de|em|"
+                 "com|sem|sobre|entre|seu|sua|seus|suas|este|esta|estes|estas|esse|essa|esses|essas|deste|desta|"
+                 "destes|destas|desse|dessa|desses|dessas|cada|qualquer|quaisquer|todo|toda|todos|todas|outro|outra|"
+                 "outros|outras|mesmo|mesma|mesmos|mesmas|novo|nova|novos|novas")
+
+    def bare(w):
+        return unicodedata.normalize("NFKD", w).encode("ascii", "ignore").decode()
+
+    def window(t, m):
+        nt = norm_ws(t)
+        i = nt.find(m)
+        return nt[max(0, i - 80):i + len(m) + 80]
+
+    probe_rows, corpus = {}, collections.Counter()
+    for k in sorted(struct):
+        rows = [(ai, si, s["t"]) for ai, art in enumerate(struct[k]["arts"]) for si, s in enumerate(art["subs"])
+                if s.get("t") and live(k, ai, si)]
+        probe_rows[k] = rows
+        for _, _, t in rows:
+            corpus.update(w.lower() for w in probe_word.findall(t))
+    accented = collections.defaultdict(list)
+    for w, c in corpus.items():
+        if len(w) >= 6 and w != bare(w):
+            accented[bare(w)].append((w, c))
+    for k in sorted(probe_rows):
+        rows, arts = probe_rows[k], struct[k]["arts"]
+        whole = "\n".join(t for _, _, t in rows)
+        pointed = len(probe_pointed.findall(whole)) + sum(1 for a_ in arts if probe_label_pointed.match(a_["label"]))
+        if pointed >= 3:
+            for ai, si, t in rows:
+                for m in probe_unpointed.finditer(t):
+                    if 1000 <= int(m.group(1)) <= 9999:
+                        win = window(t, m.group(0))
+                        add("unpointedArticle", k, ai, si, win,
+                            f".mentions {chars(win)} {chars(m.group(0))} "
+                            f"\"elsewhere the act writes article numbers of a thousand and more with a point\"",
+                            False, f"writes {m.group(0)} without the point the act puts in such numbers elsewhere", [])
+            for ai, art in enumerate(arts):
+                m = probe_label.match(art["label"])
+                if m and art["subs"] and live(k, ai, 0):
+                    add("unpointedArticle", k, ai, 0, art["label"],
+                        f".mentions {chars(art['label'])} {chars(m.group(0))} "
+                        f"\"elsewhere the act writes article numbers of a thousand and more with a point\"",
+                        False, f"the article is labelled {art['label']} without the point the act puts in such numbers elsewhere", [])
+        if (struct[k].get("year") or 0) < 1946:
+            continue   # written before the spelling of 1943, which accents these words
+        own = collections.Counter(w.lower() for w in probe_word.findall(whole))
+        for w, c in sorted(own.items()):
+            if len(w) < 6 or c > 2 or w != bare(w) or corpus[w] > 3 or w not in accented:
+                continue
+            f_, fc = max(accented[w], key=lambda x: x[1])
+            if fc < 30 or fc < 10 * corpus[w]:
+                continue
+            if re.search(r"[aei]ra$", w) and f_.endswith(("ará", "erá", "irá")):
+                continue
+            # Only where the word follows an article, a preposition or a determiner, in lower case: there it is a
+            # noun or an adjective ("das paginas"), not a verb form that needs no accent ("a União licita") or a name.
+            hit = next(((ai, si, t, mm.group(1)) for ai, si, t in rows
+                        for mm in [re.search(rf"(?<!que )(?<!não )(?<!se )(?<![A-Za-zÀ-ÿ])(?:{probe_det})\s+({w})"
+                                             r"(?![A-Za-zÀ-ÿ])", t)] if mm),
+                       None)
+            if not hit:
+                continue
+            ai, si, t, seen_ = hit
+            win = window(t, seen_)
+            add("accentSlip", k, ai, si, win,
+                f".mentions {chars(win)} {chars(seen_)} \"the acts write '{f_}' {fc} times\"",
+                False, f"'{seen_}' is written without its accent ('{f_}')", [])
 
     # second-reading faults (confirmed only)
     texts = {}

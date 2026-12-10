@@ -65,6 +65,12 @@ The build wants about 30 GB of memory with ten workers (`tools/run_lake.sh` retr
 it imports. `data/screen.jsonl` holds the hand check of a random sample of logic faults; a fault found not to hold is
 left out.
 
+`gen_lean.py` also runs two fixed checks of the words, recorded in Lean without a proof (`.mentions`): an article
+number of a thousand or more written without its point in an act that writes such numbers with it elsewhere
+(`unpointedArticle`, laid out as `figureSlip`), and a word written without its accent (`accentSlip`, laid out as
+`wrongWord`): no more than twice in the act and three times in all the acts, its accented form at least 30 times and
+10 times as often, after an article, a preposition or a determiner, in lower case, in an act from 1946 on.
+
 `gen_lean.py` writes each fault under the kind it was found under, which its `id` hashes; `apply_layout.py` then gives
 it its family and kind from `data/layout.jsonl` (the kinds of lean-us-law), drops the faults withdrawn there and
 renumbers `lean_decl`. Running it twice changes nothing.

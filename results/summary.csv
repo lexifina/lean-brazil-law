@@ -5,10 +5,10 @@ reference,wrongReference,17,0,249,266
 numbering,designationGap,6,0,6,12
 numbering,duplicateDesignation,72,0,3,75
 wording,extraWord,0,0,137,137
-wording,figureSlip,0,0,57,57
+wording,figureSlip,0,3,57,60
 wording,missingWord,0,0,327,327
 wording,punctuation,104,0,121,225
-wording,wrongWord,0,0,1386,1386
+wording,wrongWord,0,28,1386,1414
 logic,contradiction,0,0,23,23
 logic,gap,0,0,1,1
 logic,impossibleRule,0,0,13,13

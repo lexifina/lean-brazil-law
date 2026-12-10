@@ -50,14 +50,14 @@ Every file holds one row per fault with these columns (the splits hold a subset 
 | `by-family/outdated.jsonl` | 6059 |
 | `by-family/reference.csv` | 1853 |
 | `by-family/reference.jsonl` | 1853 |
-| `by-family/wording.csv` | 2132 |
-| `by-family/wording.jsonl` | 2132 |
-| `faults.csv` | 10182 |
-| `faults.jsonl` | 10182 |
+| `by-family/wording.csv` | 2163 |
+| `by-family/wording.jsonl` | 2163 |
+| `faults.csv` | 10213 |
+| `faults.jsonl` | 10213 |
 | `logical.csv` | 51 |
 | `logical.jsonl` | 51 |
-| `mechanical.csv` | 2163 |
-| `mechanical.jsonl` | 2163 |
+| `mechanical.csv` | 2194 |
+| `mechanical.jsonl` | 2194 |
 | `proved.csv` | 1774 |
 | `proved.jsonl` | 1774 |
 

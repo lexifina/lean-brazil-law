@@ -38,7 +38,7 @@ Left out, with the reason (`data/excluded.jsonl`):
 - Structure: every article and dispositivo with its status; each bucket's index is proved by the kernel (`#index_complete`) to list exactly the acts declared in it.
 - References: 60,576 cross-references, each proved by `decide +kernel` to name a dispositivo that exists and is in force.
 - Rules: 278,071 typed `Norm` rules, each quoting its words exactly; coverage of 307,757 dispositivos in force is proved; 2,900 of them have no reading (no reading passed its checks in three tries) and are marked `read := false`.
-- Faults: 10,182, of which 1,774 are proved in Lean.
+- Faults: 10,213, of which 1,774 are proved in Lean.
 
 ## Faults
 
@@ -49,11 +49,11 @@ Left out, with the reason (`data/excluded.jsonl`):
 | reference | danglingRef | 46 | 0 | 12 | 58 |
 | numbering | duplicateDesignation | 72 | 0 | 3 | 75 |
 | numbering | designationGap | 6 | 0 | 6 | 12 |
-| wording | wrongWord | 0 | 0 | 1,386 | 1,386 |
+| wording | wrongWord | 0 | 28 | 1,386 | 1,414 |
 | wording | missingWord | 0 | 0 | 327 | 327 |
 | wording | punctuation | 104 | 0 | 121 | 225 |
 | wording | extraWord | 0 | 0 | 137 | 137 |
-| wording | figureSlip | 0 | 0 | 57 | 57 |
+| wording | figureSlip | 0 | 3 | 57 | 60 |
 | logic | contradiction | 0 | 0 | 23 | 23 |
 | logic | invertedRule | 0 | 0 | 14 | 14 |
 | logic | impossibleRule | 0 | 0 | 13 | 13 |
@@ -112,6 +112,15 @@ of each fault module that joins its parts with `simp`: no `sorry`, no `native_de
 - Wording, logic and outdated faults come from reading one article at a time; a term defined elsewhere can make one of them wrong. The hand check above measures this.
 
 ## Changes
+
+- **Two fixed checks of the words** (10 December 2026). `tools/gen_lean.py` now also records, without a proof, (1) an
+  article number of a thousand or more written without its point in an act that writes such numbers with it elsewhere
+  ("art. 1597" in the Civil Code's art. 1.598, the label "Art. 1337."), and (2) a word written without its accent: it
+  is no more than twice in the act and no more than three times in all the acts, its accented form is in them at least
+  30 times and 10 times as often, it follows an article, a preposition or a determiner in lower case, and the act is from
+  1946 on (older acts keep the spelling of their day). 31 new faults: 3 figureSlip and 28 wrongWord, among them
+  "paginas" in the Civil Code's art. 1.868, parágrafo único. Faults: 10,182 to 10,213; mechanical: 389 to 420. The
+  charts in `visualisations/` still show the counts of 8 December.
 
 - **Three parse artefacts in the Civil Code** (10 December 2026). Three faults in Lei nº 10.406/2002 are not in the law
   as Planalto prints it; they were made when its page was read: "i ncisos" (art. 1.645) and "co nvocada" (art. 1.341,

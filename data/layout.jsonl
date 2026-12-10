@@ -102,6 +102,7 @@
 {"id": "02a3489e7316", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "02ac3c316805", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "02ad2a33640c", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
+{"id": "02ad617e84c7", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "02af02e03085", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "02b41db767cc", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "02b77c584b44", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -681,6 +682,7 @@
 {"id": "114bd44272e3", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "114d430145c5", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "1159b80b8628", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
+{"id": "1160250d1a5a", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "116b9f6553c1", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "1172db461c63", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "1175c09cc2ec", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -1046,6 +1048,7 @@
 {"id": "19a134db5f82", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "19a25e00bb28", "from": "draftingError", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "19a302880a43", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
+{"id": "19a59460dcfb", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "19b04112bfaf", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
 {"id": "19bfd31227c5", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "19c3e4502e69", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
@@ -1376,6 +1379,7 @@
 {"id": "22b20e48cdae", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
 {"id": "22b58ce30702", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "22bb91ad84fd", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
+{"id": "22bdeb927a14", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "22c334b47ce6", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "22cbdb9f5ebb", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "22d04a2f2580", "from": "wrongYear", "op": "kind", "family": "reference", "kind": "wrongReference", "cause": "wrong year"}
@@ -1420,6 +1424,7 @@
 {"id": "239ed5aa7df5", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "23a3753e8c85", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "23ab598d7cfc", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
+{"id": "23ad44494aba", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "23ad55c17abf", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "23b6c216153b", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "23b8449f8e3d", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
@@ -1449,6 +1454,7 @@
 {"id": "2441d4ac7787", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "24499a88beaa", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "24519420d6e4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
+{"id": "24530dc4d677", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "24556119062b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "245576177799", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "245cbf11f144", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -1460,6 +1466,7 @@
 {"id": "24760f224341", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "247687048ebf", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "2484d9c324fd", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
+{"id": "24967597f85b", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "249775b7d76a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "249f6cce6e43", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "249f9af7001a", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -1966,6 +1973,7 @@
 {"id": "309ab1587474", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "309e0b8f5705", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "30a57ec3da29", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
+{"id": "30b2b82a8375", "from": "unpointedArticle", "op": "kind", "family": "wording", "kind": "figureSlip"}
 {"id": "30bdc84e7661", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "30c2317a6a1e", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "30c2d5c3d26f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -2426,6 +2434,7 @@
 {"id": "3c1de7b59151", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3c1eb1b109d9", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "3c245f051dcc", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
+{"id": "3c266a6ae058", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "3c26b1fc8549", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
 {"id": "3c2e9ca75066", "from": "unbalancedParens", "op": "kind", "family": "wording", "kind": "punctuation", "shape": "parentheses"}
 {"id": "3c46dbdc43ca", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -2558,6 +2567,7 @@
 {"id": "3fc6ff1d8924", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3fcc5c3fc0a1", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "3fce64d30a53", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
+{"id": "3fcfac4b527b", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "3fdb9c0a6c4d", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "3fddfd28da97", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "3fe2a83aac4e", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -3012,6 +3022,7 @@
 {"id": "4ad7a5f23165", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "4ade8313ee5c", "from": "draftingError", "op": "kind", "family": "numbering", "kind": "designationGap"}
 {"id": "4af3520b57b3", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
+{"id": "4af48035dc75", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "4af72fcdf087", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "4b0051dd7eb7", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "4b085a1bf424", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -3506,6 +3517,7 @@
 {"id": "582396acfc01", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "5824da4d1a1c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "58269d0c7dc4", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
+{"id": "5829c2dd6486", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "58469a503767", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "584e49cdd64d", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "58515b67186b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -3619,6 +3631,7 @@
 {"id": "5b12ea246740", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "5b17ccf5908c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "5b1cf0edc48d", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
+{"id": "5b23f15d8eba", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "5b29be6e833a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "5b2b058ae9f0", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "5b2d687f4caf", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
@@ -4961,6 +4974,7 @@
 {"id": "7bc2cc050925", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "7bc6ae9609f4", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "7bc7d93d648c", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
+{"id": "7bcb342a9e5f", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "7be1feaf1aec", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "7be2324d0088", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "7be8b16df36d", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -4989,6 +5003,7 @@
 {"id": "7c825aa2eb0d", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "7c8448362346", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "7c8a561e7d9c", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
+{"id": "7c91d5164e42", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "7c91f78dbac7", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "7c93a261e47c", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "7c944e540a37", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -5219,6 +5234,7 @@
 {"id": "82f5978fde57", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "82f686f2414d", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "82f68faa2e4d", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
+{"id": "82ff2561cf0c", "from": "unpointedArticle", "op": "kind", "family": "wording", "kind": "figureSlip"}
 {"id": "83162f316421", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "831f7196c894", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "832203b8030a", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -5313,6 +5329,7 @@
 {"id": "85208d67e9aa", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "852908919b9a", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "852f1cfb07d7", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
+{"id": "853c0d65fe83", "from": "unpointedArticle", "op": "kind", "family": "wording", "kind": "figureSlip"}
 {"id": "853f782a35eb", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "8545b5c6ec63", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "854a768b010c", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -5842,6 +5859,7 @@
 {"id": "91aeb67f1759", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "91b56c20e3a1", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "91b71f4f5428", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
+{"id": "91baaa108575", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "91cadb4f2d58", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "91de13a8ef74", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "91def6177a7a", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -6831,6 +6849,7 @@
 {"id": "aae2490c3f4c", "from": "draftingError", "op": "kind", "family": "wording", "kind": "extraWord"}
 {"id": "aaf0d3b6a5f7", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "aaf846371d98", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
+{"id": "aafcf1fc888a", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ab05e38482e8", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "ab0c40cbcfa8", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "ab0ea0e74188", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -6899,6 +6918,7 @@
 {"id": "acf2ebfbe17d", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
 {"id": "acf6b3af868e", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
 {"id": "acf891a1dbc4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
+{"id": "ad01b5ce8908", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ad03db21cd82", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "ad138b132255", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "ad13d89b7a19", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -7186,12 +7206,14 @@
 {"id": "b44a8d79130b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "b44b24696203", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "b44b4126739c", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
+{"id": "b44c2c02df50", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "b457a83e1aea", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "b45c07dafab0", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "b45cfbab0384", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "b46073c3c244", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "b46696d03790", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "b46aa29083c8", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
+{"id": "b47016c4aed9", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "b4750733c95c", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "b47a7194b484", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "b480227cb1ec", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
@@ -7561,6 +7583,7 @@
 {"id": "be44de413413", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "be4a017182a4", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "be4d6496067f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
+{"id": "be5926bd0e79", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "be6978ce07da", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "be6a8e838276", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "be77af9c0345", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
@@ -7598,6 +7621,7 @@
 {"id": "bf7a9f6e1a4d", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "bf80d5929550", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "bf847c9da9d2", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
+{"id": "bf8505939134", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "bf85eb1b9f98", "from": "staleCurrency", "op": "kind", "family": "outdated", "kind": "staleName", "shape": "old currency"}
 {"id": "bf861d0f3c05", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "bf873abf0d89", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -7929,6 +7953,7 @@
 {"id": "c765415c65fc", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "c7682efbfc54", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "c7711c5f5624", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
+{"id": "c77ee3e68ae2", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "c78128650b95", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "c78af7c7c40a", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "c7923a1ce7f5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -8131,6 +8156,7 @@
 {"id": "cca4ce0d745b", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ccb13b1499df", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "ccb5609c6870", "from": "wrongReference", "op": "kind", "family": "reference", "kind": "wrongReference"}
+{"id": "ccb6632ba0b4", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ccd230398c96", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ccd26301065a", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "cce0c0490ccd", "from": "draftingError", "op": "kind", "family": "reference", "kind": "wrongReference"}
@@ -8218,6 +8244,7 @@
 {"id": "cee10d10e3ff", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "cee2e37fcdfd", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "cee4365c33d1", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
+{"id": "cee5889a75fd", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "cee99c3cf864", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "cef45ca919e5", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "cefb6837758d", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
@@ -8881,6 +8908,7 @@
 {"id": "e06389686b95", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e06d03de0917", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e07153ee4b06", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
+{"id": "e073a0e044b8", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e07448ca0be0", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e076022eef26", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e07636ee2d14", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -9177,6 +9205,7 @@
 {"id": "e7f1976947c8", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "e7f3b505c8d6", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e7f3c7ccdbd6", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
+{"id": "e7f801e8c152", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e7fbc3421845", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e80c12769fd9", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "e81a292556e0", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
@@ -9258,6 +9287,7 @@
 {"id": "e9b342d770ce", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e9b5c50fa16c", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "e9b69aa2a8bb", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
+{"id": "e9ba984ec8e8", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "e9bf46d56a3a", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
 {"id": "e9c27cfe71ba", "from": "expired", "op": "kind", "family": "outdated", "kind": "expired"}
 {"id": "e9c378fb6d23", "from": "staleName", "op": "kind", "family": "outdated", "kind": "staleName"}
@@ -9289,6 +9319,7 @@
 {"id": "ea52d701d29f", "from": "draftingError", "op": "kind", "family": "wording", "kind": "missingWord"}
 {"id": "ea53173049fc", "from": "refToInactive", "op": "kind", "family": "reference", "kind": "refToInactive", "cause": "revoked"}
 {"id": "ea6c924063b5", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}
+{"id": "ea709bea1125", "from": "accentSlip", "op": "kind", "family": "wording", "kind": "wrongWord"}
 {"id": "ea79affa4293", "from": "sunset", "op": "kind", "family": "outdated", "kind": "expired", "shape": "its own term has ended"}
 {"id": "ea7d90524740", "from": "draftingError", "op": "kind", "family": "wording", "kind": "punctuation"}
 {"id": "ea7e8b957fea", "from": "draftingError", "op": "kind", "family": "wording", "kind": "wrongWord"}

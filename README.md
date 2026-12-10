@@ -10,8 +10,8 @@ O artigo sobre o Brasil ainda será publicado; a abordagem foi muito parecida co
 [artigo sobre a legislação federal dos EUA](https://lexifina.com/blog/logical-errors-in-us-law) (em inglês).
 [English below](#english).
 
-**Por espécie de norma.** As leis ordinárias reúnem o maior número de falhas (6.778), seguidas dos decretos-leis
-(2.739). Há 51 falhas de lógica, 28 delas nas leis ordinárias. No corpo da Constituição há 2: o art. 29, XIV e o
+**Por espécie de norma.** As leis ordinárias reúnem o maior número de falhas (6.800), seguidas dos decretos-leis
+(2.748). Há 51 falhas de lógica, 28 delas nas leis ordinárias. No corpo da Constituição há 2: o art. 29, XIV e o
 art. 96, I, e remetem a um parágrafo único que a Emenda Constitucional nº 19/1998 renumerou como § 1º. Os códigos
 são os 14 em vigor e a CLT; 2.005 falhas estão em dispositivos cujo próprio prazo terminou.
 
@@ -70,26 +70,26 @@ partir das fontes oficiais e dos insumos em `data/`.
 ## Resultados
 
 Cada falha, com o modo como é conhecida: [`results/index.html`](results/index.html) (os totais, cada falha de lógica
-com as suas palavras destacadas e tabelas pesquisáveis das 10.182 falhas). As cinco falhas de lógica mostradas no filme
+com as suas palavras destacadas e tabelas pesquisáveis das 10.213 falhas). As cinco falhas de lógica mostradas no filme
 *Logical errors in Brazilian law* estão marcadas `featured`.
 
 | Arquivo | Conteúdo | Linhas |
 |---|---|---:|
-| [`faults.csv`](results/faults.csv) (.jsonl · .json · .parquet · .xlsx · .sqlite) | todas as falhas | 10.182 |
+| [`faults.csv`](results/faults.csv) (.jsonl · .json · .parquet · .xlsx · .sqlite) | todas as falhas | 10.213 |
 | [`by-family/reference.csv`](results/by-family/reference.csv) (.jsonl) | falhas de remissão | 1.853 |
 | [`by-family/numbering.csv`](results/by-family/numbering.csv) (.jsonl) | falhas de numeração | 87 |
-| [`by-family/wording.csv`](results/by-family/wording.csv) (.jsonl) | falhas de redação | 2.132 |
+| [`by-family/wording.csv`](results/by-family/wording.csv) (.jsonl) | falhas de redação | 2.163 |
 | [`by-family/logic.csv`](results/by-family/logic.csv) (.jsonl) | falhas de lógica | 51 |
 | [`by-family/outdated.csv`](results/by-family/outdated.csv) (.jsonl) | falhas de desatualização | 6.059 |
-| [`mechanical.csv`](results/mechanical.csv) (.jsonl) | provadas ou achadas por verificação fixa | 2.163 |
+| [`mechanical.csv`](results/mechanical.csv) (.jsonl) | provadas ou achadas por verificação fixa | 2.194 |
 | [`logical.csv`](results/logical.csv) (.jsonl) | falhas de lógica (leitura confirmada) | 51 |
 | [`proved.csv`](results/proved.csv) (.jsonl) | provadas em Lean | 1.774 |
 | [`summary.csv`](results/summary.csv) (.json) | contagens por família, tipo e base | 16 |
 
 Cada falha é conhecida de um de três modos (coluna `basis`). **Provada** (`proved`, 1.774): o kernel do Lean confere a evidência
 contra a estrutura (o artigo citado não está no índice da norma, o dispositivo citado está revogado, dois dispositivos
-têm a mesma designação, os parênteses não fecham). **Mecânica** (`mechanical`, 389): achada por uma verificação fixa das palavras e
-registrada em Lean sem prova (valores em moeda extinta). **Leitura** (`reading`, 8.019): achada numa leitura do artigo e mantida só
+têm a mesma designação, os parênteses não fecham). **Mecânica** (`mechanical`, 420): achada por uma verificação fixa das palavras e
+registrada em Lean sem prova (valores em moeda extinta, números de artigo escritos sem o ponto, palavras escritas sem o acento). **Leitura** (`reading`, 8.019): achada numa leitura do artigo e mantida só
 quando uma segunda leitura, independente, a confirmou; uma falha de leitura nunca é marcada como provada. Colunas:
 [results/SCHEMA.md](results/SCHEMA.md); para gerar tudo de novo, `python3 tools/export_results.py`. Cada falha indica também
 o ato que escreveu as suas palavras (`words_by`), segundo as notas do Planalto ("Incluído pela …", "Redação dada pela …").
@@ -128,7 +128,7 @@ Every fault found: [results/](results/index.html). Figures and coverage: [REPORT
 The write-up on Brazil is still to come; the approach was very similar to the
 [write-up on US federal law](https://lexifina.com/blog/logical-errors-in-us-law).
 
-**By part of the law.** Ordinary laws hold the most faults (6,778), then decree-laws (2,739). 51 are logic faults, 28 of
+**By part of the law.** Ordinary laws hold the most faults (6,800), then decree-laws (2,748). 51 are logic faults, 28 of
 them in ordinary laws. The Constitution's body has 2: art. 29, XIV and art. 96, I, e cite a parágrafo único that
 Constitutional Amendment 19/1998 renumbered as § 1º. Codes: the 14 codes in force and the CLT; 2,005 faults sit on
 provisions whose own term has ended.
@@ -188,26 +188,26 @@ from the official sources and the inputs in `data/`.
 ### Results
 
 Every fault, with how it is known: [`results/index.html`](results/index.html) (totals, every logic fault with its words
-highlighted, and searchable tables of all 10,182). The five logic faults shown in the film *Logical errors in Brazilian
+highlighted, and searchable tables of all 10,213). The five logic faults shown in the film *Logical errors in Brazilian
 law* are marked `featured`.
 
 | File | Holds | Rows |
 |---|---|---:|
-| [`faults.csv`](results/faults.csv) (.jsonl · .json · .parquet · .xlsx · .sqlite) | every fault | 10,182 |
+| [`faults.csv`](results/faults.csv) (.jsonl · .json · .parquet · .xlsx · .sqlite) | every fault | 10,213 |
 | [`by-family/reference.csv`](results/by-family/reference.csv) (.jsonl) | reference faults | 1,853 |
 | [`by-family/numbering.csv`](results/by-family/numbering.csv) (.jsonl) | numbering faults | 87 |
-| [`by-family/wording.csv`](results/by-family/wording.csv) (.jsonl) | wording faults | 2,132 |
+| [`by-family/wording.csv`](results/by-family/wording.csv) (.jsonl) | wording faults | 2,163 |
 | [`by-family/logic.csv`](results/by-family/logic.csv) (.jsonl) | logic faults | 51 |
 | [`by-family/outdated.csv`](results/by-family/outdated.csv) (.jsonl) | outdated faults | 6,059 |
-| [`mechanical.csv`](results/mechanical.csv) (.jsonl) | proved, or found by a fixed check | 2,163 |
+| [`mechanical.csv`](results/mechanical.csv) (.jsonl) | proved, or found by a fixed check | 2,194 |
 | [`logical.csv`](results/logical.csv) (.jsonl) | logic faults (confirmed readings) | 51 |
 | [`proved.csv`](results/proved.csv) (.jsonl) | proved in Lean | 1,774 |
 | [`summary.csv`](results/summary.csv) (.json) | counts by family, kind and basis | 16 |
 
 Each fault is known in one of three ways (column `basis`). **Proved** (1,774): the Lean kernel checks the evidence
 against the structure (the cited article is not in the act's index, the cited provision is revoked, two provisions share
-one designation, the parentheses do not close). **Mechanical** (389): found by a fixed check of the words and recorded
-in Lean without a proof (amounts in a former currency). **Reading** (8,019): found in a reading of the article and kept
+one designation, the parentheses do not close). **Mechanical** (420): found by a fixed check of the words and recorded
+in Lean without a proof (amounts in a former currency, article numbers written without their point, words written without their accent). **Reading** (8,019): found in a reading of the article and kept
 only when a second, independent reading confirmed it; a reading fault is never marked proved. Columns:
 [results/SCHEMA.md](results/SCHEMA.md); regenerate with `python3 tools/export_results.py`. Each fault also names the act
 that wrote its words (`words_by`), from Planalto's notes ("Incluído pela …", "Redação dada pela …").
@@ -257,11 +257,11 @@ published text prevails.
 
 ## Visualizações principais / Key visualisations
 
-**Por família e espécie de norma.** As falhas de desatualização são 6.059 das 10.182 (59%), e as de remissão, 1.853;
+**Por família e espécie de norma.** As falhas de desatualização são 6.059 das 10.213 (59%), e as de remissão, 1.853;
 as leis ordinárias reúnem o maior número de falhas de desatualização (4.233), mas, em proporção, elas são mais densas
 nos decretos-leis, com 27,3 por mil dispositivos.
 
-**By family and part of the law.** Outdated faults are 6,059 of the 10,182 (59%) and reference faults 1,853; ordinary
+**By family and part of the law.** Outdated faults are 6,059 of the 10,213 (59%) and reference faults 1,853; ordinary
 laws hold the most outdated faults (4,233), but by rate they are densest in decree-laws, at 27.3 per 1,000 provisions.
 
 ![Faults by family and part of the law](visualisations/02-fampart.png)
